@@ -1,0 +1,49 @@
+# Calibration, cohort ranges and chronological validation {#sec-anchors}
+
+The dynamic experiments inherit the contracts and payment perimeters developed above. Their results also depend on physical and protocol starting conditions. The calibration distinguishes those conditions from the later dispatch and credit responses.
+
+## Opening work and the installed fleet {#sec-opening-equilibrium}
+
+The original 988.10 EH/s anchor is an estimate from seven days of block production. The expanded model converted it to 988.10 EH/s of installed nameplate capacity and initialized every cohort at full utilization. Neither step establishes installed or energized capacity from the observed headers. Deliverable work is capacity in operation. A site may have installed machines awaiting commissioning, energized machines limited by load or tariff, and work below its engineering output.
+
+At the inherited difficulty of 145.089 trillion, the opening gross block revenue is 20.691 USD per PH/s-day. For cohort $i$ the assumed avoidable cost per EH/s-day is $24{,}000\pi e_i t_i+v_i$, where $e_i$ is J/TH, $t_i$ the tariff per kWh, $\pi$ facility overhead and $v_i$ other avoidable expense. The three modeled costs are 18.829, 26.960 and 51.591 dollars per PH/s-day. The strict competitive allocation therefore has only 474.29 EH/s active. The original zero-floor smooth choice has a target of 354.25 EH/s. Starting instead from full utilization with the archived lag delivers 886.68 EH/s on day 1. The legacy core with positive utilization floor is a different run. This separates the legacy control’s assumed operations from its underlying work estimate.
+
+At a given expected reward worth $B$ dollars per block, an internally stationary operating comparison can set $D_*$ so arrivals average 144 per day. Let $K_i$ be installed capacity and $u_i(x)$ a supplied utilization fraction when revenue is $x$ USD per EH/s-day. Then
+
+$$
+H_* = \sum_i K_i u_i(144B/H_*),\qquad D_* = \frac{86{,}400\,10^{18}}{2^{32}}\frac{H_*}{144}.
+$$
+
+With nondecreasing continuous utilization and positive reward, the right side is nonincreasing in $H_*$. Its crossing of $H_*$ is unique for the tested bounded supply functions. The archived smooth closure gives 722.33 EH/s at 100.908 trillion difficulty. Spreading each avoidable cost uniformly over 75%–125% of its cohort midpoint gives 727.28 EH/s. Adding the archived physical replacement rate, financing carry, and fixed expense to the required return gives 599.60 EH/s under the same cost-band envelope. That is a conditional replacement equilibrium among available operators. It assumes costs can be recovered at renewal and does not estimate the capacity that a global fleet would build.
+
+![A fixed inherited difficulty gives a dispatch merit order. Endogenous difficulty creates a separate stationary supply crossing.](../figures/development/mining-equilibrium.png){#fig-final-mining-equilibrium}
+
+These openings support different comparisons. Retaining historical difficulty, cumulative past work and age makes the exercise a dispatch counterfactual starting from the observed protocol state. Resetting difficulty to a fixed point changes that state. Aligning unfinished epoch age with $1{,}570/144$ days is a second hypothetical change and is kept separate from a counterfactual with the observed age. None of the openings forces work to remain at 988 EH/s. Stationary operating and difficulty states can depart from stationarity when the archived model endogenously invests, retires or loses access to cash. A heterogeneous band is a sensitivity design informed by the original cost distinctions, not a distribution inferred from listed miners’ reported average costs.
+
+
+## Original anchor types and observed cohort ranges {#sec-wp044-043}
+
+The original anchor has 35 inputs. A dated BTC market mark and four archived header observations or derivations are separated from three protocol-based estimates. Four settings use contextual benchmarks and 23 are explicit scenario assumptions. The eight original protocol and market values with quantitative independent comparisons reproduce at their frozen precision. A field classified as benchmark-informed still takes the exact configured value, with its stated model role and its observed counterpart recorded separately. [Original parameters](evidence-access.qmd#ev-5251b212b880ef) · [Complete typed roster](evidence-access.qmd#ev-a9b53a0f87a53a) · [Protocol and vintage replay](bank-balance-sheets.qmd#sec-wp044-044)
+
+Across seven common reporting periods, CleanSpark's reconstructed electricity cost was $52.49–60.42/MWh and $42,656–52,463 per BTC. MARA reports $33,735–48,611 per BTC under its owned perimeter. Riot's gross reported electricity cost was $40,412–58,585 per BTC. Net of separately reported electricity credits the corresponding range was $30,657–49,128. The ranges inherit each issuer's cost boundary. Dorothy 1A and 1B each reported PUE between 1.01 and 1.03 across three dated disclosures. The Greenidge net electrical output to gas-input ratio ranged from 29.52% to 33.00% over 24 EIA reporting months. Installed work, booked power, pooled generation and privately operated units have separate coverage. [Range data](evidence-access.qmd#ev-2cc1791c0fd700) · [Reported costs](competition.qmd#sec-wp044-025) · [Facility energy](physical-accounting.qmd#sec-wp044-079)
+
+The current case uses assumptions for network-wide facility PUE, technology dispersion, physical retirement, representative miner capital, credit terms and opening financial sector balances. The latest source records augment the comparison data and preserve the original experiment. Minima and maxima describe the named facilities or issuer periods. A sampling frame and matched balances would be needed to extrapolate them globally. [Replay](evidence-access.qmd#ev-00692ebca2510e)
+
+
+## Calendar-time historical validation {#sec-wp044-088}
+
+The published Blockchain.com difficulty series was recovered from the original retrieval route and trimmed through the archived cutoff. SHA-256 is 812333a7d452e6efd949c12ad3bb2e30851af9bcd1ac521b8ae1c0f501a99146, an exact match to the source release manifest. The file is a local verification input. Blockchain.com remains the provider. A fresh user can execute the same retrieval command below where terms and access allow. The CSV is missing November 13–15, 2025. Coin Metrics has all dates. The archived inner join dropped these dates before constructing lags, applying trading-row logic to a continuous network. The reproducibility check matches the archived predictor values to floating-point tolerance and confirms the original short lag defect.
+
+With a complete calendar, the strict series has 703 eligible target dates out of 706. It omits a day when prior-day difficulty is absent and can use any valid target whose previous day had difficulty. Persistence and trailing work and fee windows use the full Coin Metrics calendar. A separate variant uses last seen difficulty for at most three absent daily observations. It uses information available before the target and does not assert that the carried value is the actual difficulty.
+
+| Pipeline, available target dates | Targets | Lagged-work RMSE | 144-block RMSE | Previous-day-count RMSE |
+|---|---:|---:|---:|---:|
+| Reproduced original | 703 | 13.34 | 13.74 | 16.49 |
+| Calendar, strict prior-day difficulty | 703 | 13.34 | 13.73 | 16.48 |
+| Calendar, last-seen sensitivity | 706 | 13.33 | 13.71 | 16.45 |
+
+The corrected comparison leaves the pooled ranking unchanged. The independent archived-sample analysis also showed a rank reversal in 2025 and paired resampling intervals compatible with zero average improvement. Difficulty and lagged work prove useful here only as a small sample-average benchmark. The historical price, expenditure and physical validation remains open. [Paired resampling and archive review](independent-accounts.qmd#sec-wp044-179).
+
+From this directory, run `python ../../../retrieve.py --difficulty-only`, then `python calendar_forecast.py`. The corrected pipeline writes predictions and scores here. The provider response is date truncated for exact legacy provenance. [Blockchain.com difficulty series](https://api.blockchain.info/charts/difficulty?timespan=all&format=csv&sampled=false).
+
+

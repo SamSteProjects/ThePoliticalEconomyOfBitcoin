@@ -1,0 +1,159 @@
+# Grid prices, behind-the-meter use and curtailment {#sec-electricity-markets}
+
+## Texas mining entry, wholesale prices and measured facility energy {#sec-wp044-078}
+
+A public Texas settlement-point panel allows the price effect of mining entry to be checked independently. Gill, Stinner and Tyrell estimate a positive effect on nighttime wholesale prices after mining begins. Their result reproduces at **$8.09/MWh** over seven quarters including entry, equivalent to **19.98%** of the specified pre-entry nighttime average. Giving each county equal total weight lowers the estimate to **$6.39/MWh**. County resampling widens the uncertainty compared with the original inference based on settlement points. Both weighting schemes retain positive nighttime intervals. The interval for the difference between nighttime and daytime includes zero with equal settlement-point weights. [Published study](https://doi.org/10.1016/j.isci.2026.117584) · [Archived replication files](https://doi.org/10.5281/zenodo.21597533).
+
+| Weighting | Daytime, $/MWh | Nighttime, $/MWh | Nighttime minus daytime, $/MWh |
+| --- | ---: | ---: | ---: |
+| Settlement points equally | 3.04 [−1.18, 8.64] | 8.09 [4.15, 11.71] | 5.05 [−1.86, 10.75] |
+| Counties equally | 1.39 [−0.21, 2.93] | 6.39 [2.41, 10.26] | 5.01 [1.46, 8.58] |
+
+The intervals are 95% pointwise percentiles from 2,000 county-cluster resamples. The draw reweights all nodes in each sampled county together, recomputes the changes by cohort, and pairs the daytime and nighttime draws for their difference. A county containing multiple settlement points has its total weight divided among them in the county-weighted comparison. Deleting one county at a time puts the pooled night estimate between **$7.15 and $9.22/MWh** with the original weights and between **$5.64 and $7.26/MWh** with equal county weights. These changes quantify two geographic weighting and uncertainty choices. They do not address all spatial spillovers or repair nonparallel trends.
+
+![Event-time profiles by time of day with pointwise county-resampled intervals](../figures/15-texas-entry-price-effects.png)
+
+
+### Which outcomes the source measures {#sec-wp044-078-01}
+
+The processed panel contains **20,768** node-quarter-and-period rows for 649 settlement points in 126 counties from 2021 through 2024. Ninety settlement points are in a county assigned a nonzero first entry date. The primary recipe compares each cohort with the counties not yet treated at the comparison date. Post-entry changes use the quarter before entry. Pre-entry estimates use their previous quarter as a base. Cohort estimates are weighted by the associated node counts and pooled across quarters 0 through 6. The percentage comparison uses the $40.5074/MWh pre-entry nighttime average and omits 2021 Q1 from that particular denominator because of Winter Storm Uri. The [point effects](evidence-access.qmd#ev-8c53d0f397fda3) match all 20 CSV estimates published for this specification. The [independent reconstruction](evidence-access.qmd#ev-18fda7cbab53b5) also verifies 40 weighted event cells and 12 deletion endpoints. The original 9,999-draw settlement-point intervals remain part of the preserved source. Our county intervals answer a separate inference question.
+
+The [article](https://www.sciencedirect.com/science/article/pii/S2589004226029639) reports 112 operational U.S. facilities by the end of 2024. Its linked workbook contains 113 IDs with positive recorded operated capacity in that quarter, representing 9,234.5 MW. Of those, 31 are in Texas, with 4,789 MW. The available records establish the workbook count under this selection and a one-facility difference from the article's summary. These are reported capacity measures. They do not measure instantaneous load or device utilisation.
+
+Treatment dates reflect reported mining entry and commissioning. The article uses the shift of mining toward Texas following China's restrictions to motivate the timing and also documents firm selection into particular counties. Inside the treated counties, entry decisions can still reflect anticipated prices, grid conditions and changes in industrial activity. The paper's pre-entry differences and its [relative-trend sensitivity](evidence-access.qmd#ev-239a6371fc52b1) remain pertinent. The daytime result is sensitive, and the nighttime average also depends on a bound on trend deviations. The study addresses electricity prices around mining entry. It leaves the effect of BTC price and ASIC efficiency changes on mining electricity use unidentified.
+
+Negative wholesale prices serve as one indicator of grid surplus. The [author's threshold results](evidence-access.qmd#ev-1fda8686552a9d) record the frequency of negative-priced hours. They do not directly observe a miner reducing its electrical load. The new finding concerns market price response, with the corresponding operating action requiring a separately matched site meter and dispatch instruction.
+
+
+### Facility evidence for overhead, capacity and actual electricity use {#sec-wp044-078-02}
+
+Soluna provides an operating boundary for two 25 MW facilities co-located with a wind farm. Dorothy 1A hosts third-party miners. Dorothy 1B operates its own fleet with a project partner. The [2024 filing](https://www.sec.gov/Archives/edgar/data/64463/000164117225001756/form10-k.htm) reports consuming more than 45,700 and 44,500 MWh, respectively, from the source category it calls curtailed energy. A 25 MW facility drawing at its nameplate all year in 2024 would use 219,600 MWh. Those reported portions are therefore more than 20.81% and 20.26% of full-nameplate annual energy. This calculation measures the scale of one reported energy source. It does not estimate uptime or actual total consumption.
+
+| Site and scope | 2023 opening measured window | Q1 2024 | FY2024 |
+| --- | ---: | ---: | ---: |
+| Dorothy 1A hosting | >11,900 MWh, PUE 1.03 | >15,100 MWh, PUE 1.03 | >45,700 MWh, PUE 1.01 |
+| Dorothy 1B mining | >10,600 MWh, PUE 1.03 | >15,400 MWh, PUE 1.03 | >44,500 MWh, PUE 1.01 |
+
+The 2023 windows start no earlier than May for Dorothy 1A and July for Dorothy 1B. At a PUE of 1.01, the implied non-IT share of energy is 0.99%, given a common input/output boundary. PUE 1.03 implies 2.91%. Those figures include all overhead represented by the ratio. Cooling cannot be isolated as the only contributor. Raw energy meters and instrumentation boundaries are not provided. The [Cambridge mining survey](https://www.jbs.cam.ac.uk/faculty-research/centres/alternative-finance/publications/cambridge-digital-mining-industry-report/) independently reports a June 2024 hashrate-weighted hardware efficiency of 28.2 J/TH and a median of 29.5 J/TH. Its implied national or global electricity estimates combine efficiency with network work and have a different perimeter from observed site PUE.
+
+The [2023 filing](https://www.sec.gov/Archives/edgar/data/64463/000149315224012303/form10-k.htm) distinguishes 8,378 machines purchased with 868 PH/s of estimated work rate from over 7,900 deployed machines and 817 PH/s installed at Dorothy 1B by year-end. Installed work rate is a stock of capacity. The underlying load factor needs dated delivered hashes or actual power utilisation. A decreased installed unit count in a later year does not by itself establish scrappage. The annual report separately describes ERCOT availability payments for readiness and the obligation to reduce consumption if called. Payments for readiness are distinct from metered response. [Original Q1 report](https://www.sec.gov/Archives/edgar/data/64463/000149315224020047/form10-q.htm) · [Reconstructed observations](evidence-access.qmd#ev-ab274472a9b44b) · [Source and scope checks](evidence-access.qmd#ev-a86a257594c26a).
+
+
+### Source archive {#sec-wp044-078-03}
+
+The 6.26 GB Zenodo archive supports HTTP range requests. The [original member manifest](evidence-access.qmd#ev-bc504b42ac9b13) records selected worksheet data, code, logs, tables, offsets, CRCs and SHA-256 hashes. Reproduction starts from the processed panel and does not rebuild raw ERCOT price files or run the authors' R inference. The [local effect calculations](evidence-access.qmd#ev-d61e06b462687d), [weighted comparisons](evidence-access.qmd#ev-44d8af536d7da9), [reported capacity summary](evidence-access.qmd#ev-997c2f9f90afbf) and [Soluna captures](evidence-access.qmd#ev-7cbf9d9633392f) preserve their separate source and outcome scopes.
+
+
+## Observed Greenidge energy transactions and curtailment {#sec-wp044-080}
+
+The earlier Greenidge study linked a plant-level annual disposition account to hourly gross generation and nodal prices. It identified no hourly sales volumes. This extension recovers the seller's quarterly filings in the Public Utility Data Liberation Project's FERC Electric Quarterly Report archive. The reported energy transactions name Greenidge Generation LLC, seller CID C004988, delivering at NYISO node 23583 under the EMERA ISDA agreement with Emera Energy U.S. Subsidiary No. 3. That is the generating node already identified in the NYISO Gold Book. The contract file separately lists a NYISO participant agreement. The transaction file identifies Emera as purchaser for all the selected energy rows. [Earlier Greenidge evidence](electricity-markets.qmd#sec-wp044-090) · [FERC report access](https://www.ferc.gov/industries-data/electric/power-sales-and-markets/electric-quarterly-reports-eqr/reports-data) · [PUDL data access](evidence-access.qmd#ev-44a72d82266023) · [Source capture register](evidence-access.qmd#ev-a65cd09585a9cf)
+
+
+### Delivery clock and signed balancing {#sec-wp044-080-01}
+
+The eight quarter files preserve 517,409 total transaction rows, including 220,428 energy rows for the stated node and contract. Contract IDs repeat across products. All selected energy rows identify Eastern Prevailing time and $/MWh prices. An hourly energy row describes a day-ahead schedule. A five-minute energy row records signed real-time balancing. The FERC guidance gives examples where the real-time quantity is negative when actual delivered energy falls below an earlier commitment. January delivery hours align with the EPA and NYISO standard-time records. Annual sums do not require resolving repeated daylight-saving labels. Three five-minute rows begin at midnight and have a prior-date trade label. They remain dated by the reported delivery start. [FERC day-ahead and real-time reporting guidance](evidence-access.qmd#ev-90fd736137a8b0) · [Quarter source coverage](evidence-access.qmd#ev-87623e17c7d4a6)
+
+All 744 reported hourly January energy prices equal the corresponding published NYISO day-ahead node prices. Of 9,258 January real-time rows, 8,991 can be matched to an archived NYISO price at the transaction end. That price equals the reported price in 8,944 of the matched rows. Matching the same transactions on the elapsed interval's beginning yields only 462 exact comparisons of 8,990 matched. Remaining price and clock disagreements are preserved. The end-clock mean absolute difference is $0.266/MWh, with an $858.25/MWh maximum exception. The clock check supports using interval end for the rate comparison and delivery start for grouping into flow hours. [Exact price-clock comparisons](evidence-access.qmd#ev-2d41cea3706595)
+
+
+### Annual coverage and January 15 curtailment {#sec-wp044-080-02}
+
+| Energy and revenue | 2022 | 2025 |
+| --- | ---: | ---: |
+| Day-ahead scheduled MWh | 128,403.1 | 209,912.8 |
+| Signed real-time balancing MWh | 17,277.0 | 20,299.4 |
+| Combined reported energy MWh | 145,680.1 | 230,212.2 |
+| EIA reported resale MWh | 147,872 | 234,256 |
+| Combined EQR reported energy amount, USD million | 13.484 | 19.272 |
+| EIA reported resale revenue, USD million | 13.414 | 20.875 |
+
+The combined volume is 1.48% below EIA resale in 2022 and 1.73% below in 2025. The EQR energy charge is $69,956 above the 2022 EIA resale revenue and $1.603 million below in 2025. The filing keeps capacity, reserves, regulation, reactive power and uplift in separate products. Their payment quantities include different units and have no place in the energy volume comparison. Energy amounts are reported settlement line values. The data leave net bank deposits, fees, annual accounting differences and exact completeness of the marketer's downstream sales unknown. [Annual comparison](evidence-access.qmd#ev-e6b675583ac3f8) · [Separate products and charges](evidence-access.qmd#ev-3bf1344bacf9f5)
+
+| Date | EPA gross MWh | DA MWh | Signed RT MWh | Combined reported sales MWh | Reported sales / gross |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| January 14 | 1,879 | 952.0 | −238.36 | 713.64 | 38.0% |
+| January 15 | 2,299 | 1,793.1 | −59.19 | 1,733.91 | 75.4% |
+| January 16 | 2,146 | 1,152.0 | −77.27 | 1,074.73 | 50.1% |
+
+January 15 is the highest reported resale volume and the highest resale-to-gross ratio of the 31 days. Its declared energy charges total $215,333.79. The report's published real-time price alone does not capture the schedule, and the signed adjustment reduces the scheduled amount. The day produces 565.09 MWh of gross generation above the recorded seller energy. The 09:00, 10:00 and 11:00 hours respectively record about 88.16, 88.18 and 88.14 MWh sold against 100 MWh gross each hour. The exact clock and amount previously lacked a transaction observation. [Daily records](evidence-access.qmd#ev-1253e93d8fba02) · [Delivery-hour records](evidence-access.qmd#ev-0679355683e3dd)
+
+[Greenidge hourly EPA gross generation, day-ahead schedules, and signed energy settlements on January 15, above daily January ratios of sales to gross generation.](evidence-access.qmd#wp-figure-16)
+
+The gap includes station use, any onsite consumption, unobserved transactions and differences between agency measurement. The ratio is relative to gross generation, while the issuer reports substantially all available generation over an unspecified curtailment interval. Consequently the full-day ratio does not check that narrower statement directly. The archive has separate wholesale and gross physical observations, but no facility mining meter or matched untreated curtailment. A causal price elasticity, induced emissions, lost BTC output or efficiency rebound remains unidentified. [Issuer January 16 statement](https://greenidge.com/wp-content/uploads/2022/01/Greenidge-Update-1-16-22.pdf#page=1)
+
+The seller rows come from Catalyst Cooperative’s normalized FERC data. Each complete narrowed quarter is preserved offline with its URL and hash. The source URLs point to updateable PUDL partitions. The source selection can be repeated against a later vintage using the staged acquisition script, and the offline archive reproduces the precise results reported here. Direct access to the FERC hosted report-access reference returned HTTP 403, while the public report viewer loaded. The published official reporting guidance and the independent original NYISO and EPA data provide the cross-checks. [PUDL registry attribution](https://registry.opendata.aws/catalyst-cooperative-pudl/) · [Replay](evidence-access.qmd#ev-90e8f7da9769de)
+
+
+## Public electricity telemetry and site attribution {#sec-wp044-083}
+
+ERCOT's public 60-Day SCED Disclosure reports include a named Load Resource member and a telemetered real power field. Report type NP3-965-ER was accessible through the public report directory. We archived the entry posted November 29, 2026 and verified that the underlying load timestamps are all September 30, 2026. This is the last operating day of the Riot holdout and a source-feasibility sample. It cannot have supplied a September 30 forecast. [ERCOT report specification](https://www.ercot.com/mp/data-products/data-product-details?id=NP3-965-ER), [load telemetry specification](https://www.ercot.com/files/docs/2025/07/31/August-1-2025-Nodal-Protocols.pdf#page=277), [Riot filing and described Texas sites](https://www.sec.gov/Archives/edgar/data/1167419/000110465926122417/riot-20260930x10q.htm).
+
+The archive contains 142,373 rows across 301 distinct timestamps and 473 resource names. Every row has a real-power value. Available columns distinguish the resource, status, maximum consumption, actual power, and ancillary-service awards. The supplied report uses load snapshots. A snapshot cannot be summed as MWh without validating elapsed intervals, data quality, and settlement-clock definitions, including daylight transitions. ERCOT's supplemental correction notes also show why base points and missing values need explicit checks. [ERCOT correction notice](https://www.ercot.com/services/comm/mkt_notices/M-B030626-02).
+
+The sampled resource names contain no matches for Riot, Whinstone, Corsicana, Rockdale, Bitcoin, Rhodium, Sandow or Navarro under case-insensitive matching. A field name can be a market code. This test neither rules out those sites nor confirms that they participate under a different resource name. A valid connection requires an independent mapping from a registered load resource to the metered site and a separate scope decision about the site's mining, co-located business, and hosting. Until then, the numerical dispatch data cannot confirm a miner's portfolio load or retrospectively prove a curtailment response. The next step is to match addresses or settlement points in ERCOT's public registration and planning records and reconcile them against issuer-dated facility evidence, retaining any ambiguous mappings.
+
+ERCOT documents a resource-to-load crosswalk in its Network Operations Model. Its public large-load interconnection reports aggregate customer-specific information under NPRR1267. Riot's filing identifies the Sandow Switch as the delivery point for Rockdale contract power. It also describes both facilities as interconnected and energized and separates the existing Corsicana facility from its planned expansion. These sources narrow the search to utility, resource-registration and settlement records that can link metered scope to the issuer. The public aggregated interconnection report cannot supply that crosswalk. [ERCOT load mapping](https://www.ercot.com/mktrules/issues/NPRR866), [ERCOT interconnection disclosure](https://www.ercot.com/mktrules/issues/NPRR1267), [Riot September 2026 filing](https://www.sec.gov/Archives/edgar/data/1167419/000110465926122417/riot-20260930x10q.htm).
+
+[Archived reproduction procedure](archived-reproduction.qmd#sec-archive-procedure-05).
+
+
+## Independent check of public ERCOT resource crosswalks {#sec-wp044-084}
+
+The sampled September 30, 2026 SCED load file contains 473 resource names, 30 qualified scheduling entity codes and seven populated decision-making entity codes. All rows contain a scheduling entity code. Only 5,418 of 142,373 rows contain a decision-making code. No resource, scheduling entity or decision-making code contains a case-insensitive match to Riot, Whinstone, Corsicana, Rockdale, Bitcoin, Rhodium, Sandow or Navarro. These are checks on public identifiers, and site-specific aliases can exist. [ERCOT SCED report](https://www.ercot.com/mp/data-products/data-product-details?id=NP3-965-ER), [operating-day evidence](electricity-markets.qmd#sec-wp044-083).
+
+The separate public decision-making entity report contains only generation and storage in both tested vintages. The November 7 report has 1,326 generation and 353 storage rows. The December 8 report has 1,356 and 358, respectively. The two lists have zero exact name overlaps with the 473 load-resource labels. They post after the selected operating day. The monthly demand-response report covers load zones, which also cannot supply the facility key. ERCOT does publish a participant register, and Riot identifies retail provider MEMSIS under the Corsicana requirements contract and the Sandow Switch for Rockdale. A provider, scheduling entity or substation can serve several loads. The evidence still requires a positive resource-to-meter link and independent meter-boundary reconciliation before attributing hourly power to either facility. [ERCOT decision-making entity report](https://www.ercot.com/mp/data-products/data-product-details?id=NP3-988-ER), [ERCOT zonal response reporting](https://www.ercot.com/mp/data-products/data-product-details?id=NP3-108), [ERCOT participant lists](https://www.ercot.com/committees/mktparticipants), [Riot June 2026 filing](https://www.sec.gov/Archives/edgar/data/1167419/000110465926093448/riot-20260630x10q.htm).
+
+The [independent replay](evidence-access.qmd#ev-42226577014a42) derives both report counts and the overlap from the archived provider files. The [findings](evidence-access.qmd#ev-fc2be2119fb3c4) preserve their checksums. The public market identifiers cannot establish which share of a mixed site-month served mining.
+
+
+## Greenidge generation, onsite use and wholesale prices {#sec-wp044-090}
+
+The Dresden, New York, plant offers a measurement boundary for behind-the-meter mining. Annual federal surveys separate direct onsite use from station use and wholesale resale. Hourly EPA records observe boiler operation, and NYISO records prices at the generator node. The three sources identify different quantities. Together they establish a facility-level electricity and combustion account and narrow what the January 2022 curtailment claim can establish.
+
+
+### Facility and annual reconciliation {#sec-wp044-090-01}
+
+EIA and EPA both identify the plant as 2527. The New York State permit review connects the generating Unit 4 to Boiler No. 6, the EPA reporting unit, and lists a maximum boiler heat input of 1,117 MMBtu/h. The NYISO Gold Book lists steam generator Greenidge 4 at PTID 23583 in Zone C, a 112.5 MW generator nameplate and 234.3 GWh of 2025 market energy for the behind-the-meter resource. That quantity rounds to the EIA resale total. The case uses the nodal series at PTID 23583 and does not infer annual total generation from the grid series. [Permit review, PDF page 2](evidence-access.qmd#ev-0e28ea0cd13c02) · [NYISO Gold Book, PDF page 87](evidence-access.qmd#ev-ee95906ac56e59).
+
+| Measure | 2022 | 2025 |
+| --- | ---: | ---: |
+| EIA gross generation, MWh | 586,145 | 672,434 |
+| EIA station use, MWh | 43,138 | 47,528 |
+| EIA direct use, MWh | 395,135 | 390,650 |
+| EIA electricity sales for resale, MWh | 147,872 | 234,256 |
+| EIA net generation on the fuel schedule, MWh | 543,006 | 624,908 |
+| EIA reported resale revenue, USD million | 13.414 | 20.875 |
+| EIA resale revenue divided by sale volume, USD/MWh | 90.71 | 89.11 |
+| EIA total fuel consumption, MMBtu | 5,972,594 | 6,808,515 |
+| EPA gross generation from load and operating time, MWh | 584,851.36 | 669,105.24 |
+| EPA heat input, MMBtu | 5,786,849.888 | 6,751,156.655 |
+| EPA CO₂, metric tonnes | 311,206 | 363,974 |
+| EPA CO₂ per EIA MWh after station use, metric tonnes/MWh | 0.573 | 0.582 |
+
+EIA Schedule 6 annual source and disposition balance exactly in both years. Direct use fell by 4,485 MWh while sales for resale rose by 86,384 MWh and gross generation rose by 86,289 MWh. The filings describe behind-the-meter datacenter load and sales to NYISO. The EIA direct-use field covers the reported site boundary and does not identify miner ownership, hosting work, cooling loads or individual ASICs. EIA's separately filed generation and fuel schedule differs by −1 MWh in 2022 and +2 MWh in 2025 from gross after station use. The resale dollar-to-energy ratio describes annual reporting aggregates. The ratios do not determine January settlement receipts, fees, gas costs or tariff opportunities. [EIA survey files and metadata](evidence-access.qmd#ev-70c37427636d30) · [Issuer 2026 Q1 filing](https://www.sec.gov/Archives/edgar/data/1844971/000162828026035547/gree-20260331.htm) · [Annual reconciliation](evidence-access.qmd#ev-d090a3e23efc1e).
+
+Only the natural-gas row has positive EIA fuel consumption or generation for the selected years. The annual electrical-to-thermal ratios using EIA fuel and net electricity round to 31.0% and 31.3%. The corresponding heat rates are approximately 11.00 and 10.90 MMBtu/MWh. EPA's separately defined heat input is 3.11% and 0.84% below EIA's reported thermal fuel totals. EPA hour-level gross-load values times operating fractions sum to the official annual EPA gross aggregate in both years. Straight sums of the hour-level CO₂ and heat input match the annual EPA records, including fractional operating hours. The EPA-to-EIA gross differences are −0.22% and −0.50%. The gross and thermal variation remains explicit rather than forcing the two agency surveys to agree. One short ton is 0.90718474 metric tonnes. The monitored CO₂ ratios cover plant combustion across all destinations and exclude upstream, lifecycle and counterfactual grid emissions. The replay records 33 mixed measured/substitute and four substitute CO₂ hours in 2022. [EPA CAMPD guidance](evidence-access.qmd#ev-44a9ae48a1719e) · [EPA 2022 aggregate](evidence-access.qmd#ev-8591fb3c61761a) · [EPA 2025 aggregate](evidence-access.qmd#ev-97befcaa35fa26).
+
+[Annual Greenidge generation split into station use, direct use and wholesale resale, with January 2022 EPA gross generation and NYISO integrated real-time prices by day.](evidence-access.qmd#wp-figure-19)
+
+
+### January 15, 2022 {#sec-wp044-090-02}
+
+A January 16 company statement reports that Greenidge curtailed mining the preceding day during cold-weather demand and supplied the grid with substantially all available generation. The evidence aligns 744 EPA unit hours with 744 NYISO day-ahead and 744 NYISO published integrated real-time hours. The January local market clock is EST, matching the EPA hour basis for this window. The native RT file has 9,258 observations, including irregular dispatch timestamps. Its archive dates run from the first after-midnight price to the following midnight. The principal daily comparison uses NYISO's integrated hourly archive, keeping the native RT archive to audit the difference made by equal-weighting irregular observations. [Issuer January 16 notice](https://greenidge.com/wp-content/uploads/2022/01/Greenidge-Update-1-16-22.pdf#page=1) · [NYISO dispatch manual](https://www.nyiso.com/documents/20142/2923301/trans_disp.pdf#page=134) · [Market source manifest](evidence-access.qmd#ev-70c37427636d30).
+
+| Operating date | EPA gross MWh | EPA CO₂, short tons | Mean nodal day-ahead USD/MWh | Mean integrated nodal RT USD/MWh |
+| --- | ---: | ---: | ---: | ---: |
+| January 14 | 1,879 | 1,039.5 | 127.16 | 70.10 |
+| January 15 | 2,299 | 1,351.9 | 122.58 | 132.38 |
+| January 16 | 2,146 | 1,224.6 | 124.68 | 241.16 |
+
+January 15 ranks sixth out of 31 days for gross electricity and eleventh for mean day-ahead price. Its recorded average gross load was 95.8 MW. The full-day average, generator nameplate, contemporaneous seasonal rating, and output during the claimed curtailment interval measure different things. The 297 native RT observations for the January 15 archive day average $130.57/MWh when given equal weight. NYISO's integrated archive gives $132.38/MWh. Both market measures are price observations. The plant and market records do not give January 15 hourly net export, an internal mining meter, realized settlement receipts, exact curtailment time, or counterfactual on-site demand. Annual balances leave the allocation of that day's output unidentified. The rank and neighboring dates describe the episode and do not identify a causal price-to-mining response. [Daily reconciliation](evidence-access.qmd#ev-49f20ee4675a52) · [Replay coverage and totals](evidence-access.qmd#ev-ab195a93515e38).
+
+
+### Implications for the models {#sec-wp044-090-03}
+
+A behind-the-meter generator needs distinct constraints for fuel-to-electricity conversion, station use, export capability and internal load. The observed coal-to-gas facility is a benchmark for those accounts. The spot price is a potential opportunity cost on a transferable MWh subject to capacity, nominations and settlement terms. A shutdown decision also needs delivered fuel and operating costs, realized revenues and site-specific work. The observed load and prices do not supply those missing inputs. The estimate cannot stand in for a marginal grid emission rate, observed mining electricity per BTC or a clean causal shock. The original ledger therefore retains separate empirical gates for competitive entry and exit, lifecycle effects, and interval mining and export response.
+
+[Archived reproduction procedure](archived-reproduction.qmd#sec-archive-procedure-06).
+
+

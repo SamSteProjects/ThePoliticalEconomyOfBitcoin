@@ -1,0 +1,102 @@
+# Economic laboratories {#sec-laboratories}
+
+The first five interactive examples are teaching exercises that simplify particular mechanisms. The advanced controls display validated, precomputed results from the archived expanded-sector model and the later paired initialization experiments. Use the standalone replication package to change research-model inputs or generate new trajectories. The print and e-reader editions show worked examples and selected results.
+
+| Mechanism | Representative scenario |
+| :--- | :--- |
+| Mining | For 1 EH/s at 130 trillion difficulty, expected coins per day depend on the sum of subsidy and transaction fees. Compare that revenue with daily energy and financing cost on a common time boundary. |
+| Credit | A 100-unit bank loan credits a 100-unit deposit. A loan repayment of 40 extinguishes 40 of both instruments when the borrower uses the deposit. |
+| Fragility | When cash plus time-eligible collateral proceeds are below a payment due, a borrower can have arrears despite a positive mark on net assets. |
+| Fees and subsidy | At equal effort and difficulty, substituting more fees for a reduced subsidy may support revenue. A separate decision and retarget clock determines work. |
+| Rebound | A 20% reduction in energy per unit of work paired with 25% more work leaves total energy unchanged. |
+
+## Mining economics
+
+Dispatch and procurement rules are adapted from the original three-cohort model as one configurable cohort. The financing estimate assumes financed capital equal to installed capacity times the stated replacement-cost anchor. Energy includes PUE 1.10.
+
+::: {.content-visible when-format="html"}
+<div class="econ-lab" data-econ-lab="mining" aria-label="Mining economics interactive exercise"></div>
+:::
+
+## Money and private credit
+
+A single loan and deposit pair follows the archived model’s accounting identities. A simple deposit reserve cap is an additional teaching rule. Repayment first uses opening deposits and reduces loan principal by the same amount.
+
+::: {.content-visible when-format="html"}
+<div class="econ-lab" data-econ-lab="credit" aria-label="Money and private credit interactive exercise"></div>
+:::
+
+## Financial fragility
+
+A stylized one-lender deadline exposes the difference between a mark and settled receipts. Sales use capacity and linear price impact. Refinancing has a first claim on the pledged slice. The illustrated lender loss assumes remaining unencumbered collateral ultimately recovers its opening mark. The timing shortfall does not have to equal this conditional loss.
+
+::: {.content-visible when-format="html"}
+<div class="econ-lab" data-econ-lab="fragility" aria-label="Financial fragility interactive exercise"></div>
+:::
+
+## Halving and the difficulty clock
+
+The archived mean-rate, 2,016-block retarget function is translated with a fourfold adjustment bound. Work and fee conditions are held fixed across this exercise. The result is a work and revenue comparison, without a calibrated security probability.
+
+::: {.content-visible when-format="html"}
+<div class="econ-lab" data-econ-lab="security" aria-label="Halving and the difficulty clock interactive exercise"></div>
+:::
+
+## Biophysical rebound
+
+The original power conversion is used at fixed and responsive work. Work growth is a scenario assumption. No outcome identifies historical rebound.
+
+::: {.content-visible when-format="html"}
+<div class="econ-lab" data-econ-lab="rebound" aria-label="Biophysical rebound interactive exercise"></div>
+:::
+
+::: {.content-visible when-format="html"}
+<script type="module" src="assets/labs.mjs"></script>
+:::
+
+## Expanded-sector experiments {#sec-sector-experiments}
+
+The advanced lab compares paths from the complete archived expanded-sector model. Each simulation runs for 180 days. The controls choose among the 13 previously validated scenarios and change the series and day displayed. For a new parameter experiment, run the standalone Python model and retain the altered assumption file with the resulting accounts. The ledger equations, modeled sectors and validation rules are in the [expanded-sector chapter](chapters/sfc-core.qmd#sec-wp044-089) and the [accounting matrices](chapters/sfc-matrices.qmd#sec-wp044-117).
+
+The linked financial and physical schedules use separate units. At each daily step, the modeled electricity drawn inside the facility is device electricity plus infrastructure demand. Electricity purchased upstream includes transmission loss. On the material side, closing installed hardware is opening hardware plus additions less retirements. Financing or market changes can affect utilization sooner than the physical equipment stock. A stable installed stock therefore need not imply stable electricity use. The price and issuance paths are conditional on the scenario and block clock.
+
+The table reports day 180 for the same trajectories available in the interactive view. Compare control with stress by examining price, operating electricity and the installed fleet together. When comparing the efficiency scenarios, the investment rule determines how the fleet can respond to improved efficiency. The resulting differences do not estimate historical rebound.
+
+| Scenario | Price (USD/BTC) | Facility electricity (MWh/day) | Hardware (t) |
+|---|---:|---:|---:|
+| control | 46,002 | 310,724 | 73,999 |
+| stress | 22,734 | 0 | 70,541 |
+| stress no sales feedback | 22,734 | 0 | 70,541 |
+| stress fixed difficulty | 22,734 | 0 | 70,541 |
+| stress legacy floor | 21,950 | 72,122 | 70,734 |
+| stress reserve facility | 22,734 | 0 | 70,541 |
+| stress shallow bids | 22,734 | 0 | 70,541 |
+| electricity shock | 46,082 | 247,956 | 72,178 |
+| efficiency fixed investment | 47,362 | 253,402 | 70,541 |
+| efficiency reinvestment | 47,125 | 265,181 | 75,296 |
+| heavier device fixed other | 46,002 | 310,724 | 138,512 |
+| lighter device fixed other | 46,002 | 310,724 | 68,335 |
+| retirement no reuse | 46,002 | 310,724 | 73,999 |
+
+::: {.content-visible when-format="html"}
+<div class="econ-lab" data-sector-replay aria-label="Compare expanded-sector research trajectories"></div>
+<script type="module" src="assets/sector-replay.mjs"></script>
+:::
+
+
+## Mining openings, price shocks and the retarget clock {#sec-opening-replay-lab}
+
+This comparison uses all of the newly executed paired initialization experiments. The input chooses the archived inherited opening or one alternative with the same physical fleet. The intervention then selects an unshocked control, an isolated price target or a joint stress. The same archived simulation rules operate after opening.
+
+| At a common 48% target | First retarget after day 15 | Work at day 180 (EH/s) |
+|---|---:|---:|
+| Inherited full utilization, price-only shock | Beyond day 180 | <1 |
+| Smooth utilization at inherited difficulty, price-only shock | 40 | 316.57 |
+| Smooth utilization at inherited difficulty, coupled stress | 59 | 558.34 |
+
+The controls use precomputed, reproduced simulations. The work and price panels use absolute daily values, and the laboratory identifies the date of the first post-shock retarget if reached. Absolute funding and operating results depend on the archived assumptions. The scenarios do not represent empirical odds.
+
+::: {.content-visible when-format="html"}
+<div class="econ-lab" data-opening-replay aria-label="Mining initialization and retarget laboratory"></div>
+<script type="module" src="assets/opening-replay.mjs"></script>
+:::

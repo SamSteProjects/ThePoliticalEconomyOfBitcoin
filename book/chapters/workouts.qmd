@@ -1,0 +1,128 @@
+# Core Scientific and Keel: insolvency and closure {#sec-workouts}
+
+## Keel’s U.S. mining exit and treasury sales {#sec-wp044-016}
+
+Keel Infrastructure’s 2026 filings provide an observed corporate transition alongside the conditional mining finance paths. The company ceased Bitcoin mining at its Washington site April 28 and at Panther Creek, Scrubgrass and Sharon in Pennsylvania June 29. It also sold the Paso Pe Bitcoin data center in Paraguay on April 21 for approximately $13 million. The U.S. closure dates and the Paraguay sale represent different transactions. Management attributes its U.S. exit to its development schedule and mining profitability conditions. The filings contain no counterfactual for either cause. [Original June quarter](evidence-access.qmd#ev-ec76782ce8fdb3) · [Original September quarter](evidence-access.qmd#ev-96aa5bd4ac79af)
+
+
+### Energy sales after a mining exit {#sec-wp044-016-01}
+
+Keel continued selling power from Panther Creek and Scrubgrass. Their disclosed 60 MW and 63 MW gross energized capacities at June and September quarter-end refer to the facilities and their electric supply potential. They do not give generator output, deliveries to an HPC tenant or incremental grid emissions. The Washington filing describes its conversion to an 18 gross MW HPC site. Keel reported no revenue-generating HPC capacity in service at September 30, 2026. The subsequent [mixed mining-equipment recycling disclosure](physical-accounting.qmd#sec-wp044-017) adds an independent disposal-route observation for part of the inherited equipment.
+
+| Continuing revenue by business, \$million | 2026 Q1 | 2026 Q2 | 2026 Q3 |
+| --- | ---: | ---: | ---: |
+| Mining | 29.893 | 25.859 | 18.915 |
+| Energy sales | 5.871 | 2.386 | 7.136 |
+| Electrical services | 0.537 | 2.006 | 1.552 |
+| Hosting | 0.691 | 0.179 | 0 |
+| Continuing turnover | 36.992 | 30.430 | 27.603 |
+
+The revenue rows reconcile both standalone quarters and year-to-date cells in the original filings, including the comparable 2025 columns. Continuing power sales increased from $2.386 million in Q2 to $7.136 million in Q3 while mining revenue fell. The continuing mining line includes ongoing operations outside the four U.S. sites. The filing attributes its Q3 mining to Canada and reports $0.048 per kWh for Bitcoin mining versus $0.051 in Q3 2025. Its nine-month average increased from $0.051 to $0.053. The periods and facilities differ across those comparisons. The filing labels give the consolidated perimeter and leave power prices and MWh by facility unknown. [Revenue reconciliation](evidence-access.qmd#ev-37d0d31e3597ce) · [Dated operating changes](evidence-access.qmd#ev-0eeb9a31a66acb)
+
+
+### Treasury and cash realization {#sec-wp044-016-02}
+
+| Report date | Opening BTC | BTC earned in continuing and discontinued operations | Other BTC received or settlement changes | BTC exchanged for cash | Sale cash, \$million | Closing quantity |
+| --- | ---: | ---: | ---: | ---: | ---: | --- |
+| May 11, Q1 | 2,060 | 466 | 7 | 64 | 4.373 | 2,469 |
+| August 10, Q2 | 2,469 | 372 | 5 | 585 | 42.971 | 2,261 |
+| November 5, Q3 | 2,261 | 259 | 0 | 2,520 | 192.236 | Nominal |
+
+The Q3 issuer line has a nominal remaining quantity and $36,000 of book value. The rounded whole-BTC reconciliation reaches zero. The closing line itself is retained as nominal. The quarter cash receipt reconciles with the year-to-date cash-flow statement, which records $239.580 million in total digital asset sale proceeds on 3,169 BTC. Q3 BTC sales of 2,520 were about 9.7 times the quarter’s production. The sale reduced the treasury stock, while the issuer also booked a $73.564 million unrealized gain and a $32.234 million realized loss on disposition measured against carrying values. The dollar rollforward reconciles both effects. Cash realization, produced BTC, valuation and remaining exposure are separately measured. [BTC and book replay](evidence-access.qmd#ev-26669005791412) · [Original March quarter](evidence-access.qmd#ev-c18dfc99cd3a71)
+
+This case adds a realized exit and treasury sale to the industrial evidence for ledger VII.05. It does not treat one corporation as an industry cohort or assign asset sales to a particular construction invoice. The operating and financing model would require additional counterparty flows, project energy use, realized HPC production and a broader comparable panel to estimate a transition rule.
+
+
+## Core Scientific’s financing and operations through Chapter 11 {#sec-wp044-020}
+
+Core Scientific's corporate reorganization preserved mining activity through bankruptcy, even as certain machines changed hands and the reorganized company later shifted some operations to high-performance computing. This is an observed example of financing and fleet adjustment alongside production. It offers a different response from Keel's exit from U.S. Bitcoin mining and the simulated interruption and restart in the earlier workout study. [Keel operating transition](workouts.qmd#sec-wp044-016), [matched workout simulations](workouts.qmd#sec-wp044-027).
+
+
+### Petition, continuation and emergence {#sec-wp044-020-01}
+
+Core Scientific and certain affiliates filed voluntary Chapter 11 petitions on December 21, 2022 in the U.S. Bankruptcy Court for the Southern District of Texas, jointly administered as case 22-90341. Its filings say the debtors continued to run their business while in possession. The initial senior secured super-priority DIP agreement was dated December 22, 2022. The replacement agreement was dated February 27, 2023 after interim approval on February 2. It allowed up to $70m in two $35m tranches and carried 10% pay-in-kind interest. The $70m is a facility limit. The Q1 2024 filing reports that the replacement facility was repaid and terminated on the plan effective date. The court entered its confirmation order on January 16, 2024. The plan became effective and the company emerged on January 23. Nasdaq listing of the new securities took effect January 24. [Petition report](evidence-access.qmd#ev-ba14e2e93e1f2a), [FY2023 filing, Note 3](evidence-access.qmd#ev-68c9dd36c7f285), [confirmation order, Exhibit 2.1 PDF page 9](evidence-access.qmd#ev-fbbdc7c522dc89), [effective-date Form 8-K](evidence-access.qmd#ev-6be03fa185c1ef), [event timeline](evidence-access.qmd#ev-189c7e0cce6a38).
+
+Continuation at company level coexisted with withdrawal of specified collateral. The issuer reports that under the February 26, 2023 NYDIG order it returned the miners securing that loan. The final shipment occurred during Q1 2023. The loan was extinguished in full and the company recorded a $20.8m debt-extinguishment gain. The gain is an accounting result, with no independently observed sales price or redeployment of that hardware in the acquired record. Other firm mining continued. [FY2024 Form 10-K, Note 3 and Note 8](evidence-access.qmd#ev-df359bbf568223).
+
+
+### Exit instruments and cash {#sec-wp044-020-02}
+
+| Reported item | USD million | Scope |
+| --- | ---: | --- |
+| First-lien exit facility | 80.000 | $20m initial cash borrowing, $20m delayed-draw commitment and $40m of rolled old convertible debt |
+| Reported initial exit facility principal | 61.200 | $20m new cash plus $40m roll-up and $1.2m capitalized upfront PIK fee |
+| New secured notes | 150.000 | Opening principal under the new indenture |
+| New secured convertible notes | 260.000 | Opening principal under the new indenture |
+| New miner equipment lender agreements | 52.947 | Reported opening principal for the electing class |
+| Four selected new debt instruments | 524.147 | Principal subtotal. Approximately $4.6m finance leases and $15m debt were separately reinstated |
+| Proceeds from common stock issuance | 55.000 | Q1 reported financing inflow linked to the rights offering |
+
+The opening notes, shares, warrants and contingent value rights provide distinct consideration. For example, the effective-date report identifies 22,399,457 issued shares for allowed general unsecured claims, at $112.465m based on plan value, plus contingent value rights. That plan value is separate from actual cash payments or eventual realization. The old shares and warrants were cancelled under the plan and new instruments were issued. The financing panel keeps the issuer's stated plan issuance counts separate from realized subscriptions or warrant exercises. Q1 discloses $41.2m of exit-credit issuance in noncash financing, matching the old principal roll-up and upfront PIK, and a separate $20m cash facility draw. [Effective-date 8-K](evidence-access.qmd#ev-6be03fa185c1ef), [FY2023 Form 10-K, Note 17](evidence-access.qmd#ev-68c9dd36c7f285), [Q1 cash flow and debt](evidence-access.qmd#ev-40efc20eada0c7), [financing panel](evidence-access.qmd#ev-82c94483e41ebc).
+
+Liabilities classified as subject to compromise fell from $1,027.313m at December 2022 to $99.335m at December 2023. The annual filing attributes the drop chiefly to claims no longer meeting that classification, with court-approved settlements contributing nominally to the reduction. Subtraction therefore supplies no measured debt paydown or realized creditor loss. It also spans a full calendar year before the January effective date. [FY2023 Form 10-K, balance sheet and Note 3](evidence-access.qmd#ev-68c9dd36c7f285).
+
+
+### Rated capacity and actual production {#sec-wp044-020-03}
+
+| Observation window | Company self-mined BTC | Self-mining rating, EH/s | Event scope |
+| --- | ---: | ---: | --- |
+| December 2022 | 1,435 | 15.7 | Petition fell within month |
+| Q1 2023 | 4,299 | 16.1 | First full quarter in bankruptcy |
+| FY2023 | 13,762 | 16.9 | In bankruptcy, before FY2024 reward halving |
+| December 2023 | 1,177 | 16.9 | Last full month before emergence |
+| January 2024 | 1,027 | 18.6 | Crosses January 23 emergence |
+| February 2024 | 893 | 18.9 | First full month after emergence |
+| March 2024 | 906 | 19.3 | Pre-halving |
+| Q1 2024 | 2,825 | 19.3 | January spans emergence, entire quarter pre-halving |
+| FY2024 | 6,595 | 19.1 | Spans January emergence and April subsidy halving |
+
+The Q1 comparison shows 34.3% lower self-mined BTC year over year while the reported rating rose 19.9%, before the April subsidy cut. The annual comparison shows 52.1% lower BTC while the ending rating rose 13.0%. FY2023 was a 6.25 BTC block-subsidy year. FY2024 crossed to 3.125 BTC at block 840,000, whose archived header timestamp is April 20 at 00:09:27 UTC. The issuer uses the U.S. calendar date April 19. The FY2024 filing cites the halving, faster network work and an operational shift toward HPC. It reports $24.4m of 2024 HPC hosting revenue after operations began at the Austin facility in Q2. These are issuer explanations and scoped observations. They do not identify causal contributions. Rated nameplate from installed, operating equipment is distinct from actual mean delivered work. Hosted miners' separately reported production belongs to the hosting scope and is excluded from self-mined BTC here. [Operating panel with source and report dates](evidence-access.qmd#ev-68ff5c471cfca3), [December 2022 Exhibit 99.1](evidence-access.qmd#ev-eb1dd92db0b9ce), [January production exhibit](evidence-access.qmd#ev-34af14ca2123e8), [March exhibit](evidence-access.qmd#ev-9aa5a677d98d15), [quarterly filing](evidence-access.qmd#ev-40efc20eada0c7), [FY2024 Form 10-K](evidence-access.qmd#ev-df359bbf568223), [header archive](evidence-access.qmd#ev-e1e2527afb712e).
+
+The strongest unresolved operating discrepancy is within the issuer's March release. Its three published whole-BTC monthly cells total 2,826, but the exhibit's quarter total and Form 10-Q both show 2,825. The March table's quarter average of 31.7 BTC/day also does not reconcile to 2,825 over the 91 days of Q1 2024, which gives 31.04. The archive retains the printed cells without assuming rounding or a changed denominator. The quarterly comparison uses the 10-Q aggregate. No daily aligned work or production is available here for isolating an effect on January 23 itself.
+
+
+### Reproduce and interpret {#sec-wp044-020-04}
+
+Run `python -B replay.py --root <research-root>` to check all 12 archived sources and regenerate the 10 dated events, 12 operating records, 21 financing rows and numeric checks. It uses Beautiful Soup and the existing bundled pypdf wheel. Run `python -B independent_replay.py` for the separate source-token, filed scope, date and numeric reconciliation. The archive uses ten direct SEC filing responses and two issuer mirrors of filed PDFs, including the signed court-confirmation exhibit. The source manifest records transport, bytes and hashes. [Archive manifest](evidence-access.qmd#ev-a0b7e264bff72a), [replay checks](evidence-access.qmd#ev-0ba5a7636e68cb), [FY2024 filing-date and acceptance clocks](https://www.sec.gov/Archives/edgar/data/1839341/0001628280-25-008302-index.htm).
+
+This case advances the observed restructuring and continued-production components of VII.05. Keel shows exit and a change of business line; Core shows company-level continuation, collateral-specific withdrawal, financing and later partial reallocation. The iteration 25 direct recovery scenario describes mining cohorts crossing a modeled service threshold after a hiatus. Corporate Chapter 11 emergence in this record does not supply an observed restart from zero work. The episodes support heterogeneous responses. Public filings do not give a representative distribution for unlisted miners or matched daily operator-level shutdown and re-entry hazards.
+
+
+## Restructuring, renewed credit and protocol stabilizers {#sec-wp044-027}
+
+This experiment adds a loan workout to the existing expanded sector model. It compares principal deferral, write-downs and renewed credit under the same price and reserve stress. It also varies how the financial response interacts with the protocol difficulty adjustment. The mechanism is a conditional simulation. The policy dates and financing parameters are design inputs, while the contractual and redemption timing evidence comes from the earlier empirical studies. [Legacy model](evidence-access.qmd#ev-8e4426fce1432d) · [Contractual cure clocks](collateral.qmd#sec-wp044-097) · [Observed redemption-access timing](runs.qmd#sec-wp044-098)
+
+
+### Matched intervention design {#sec-wp044-027-01}
+
+The common experiment starts from the inherited model and reduces opening miner deposits to $250 million and miner inventory to 2,000 BTC to make a distressed cohort observable within the horizon. The native BTC removed from miner inventory remains in other holder balances. On day 15 the price target falls to 48% of the opening level, stablecoin holders request 65% redemption, and routine new miner credit is unavailable. The price target rises to 110% of the opening level from day 80 onward. The market price still follows the original gradual and sale-sensitive adjustment. A retained sensitivity uses a 135% recovery target. All cases run for 180 days.
+
+A workout can take effect once per cohort after the offer date and only after supplier arrears have triggered the model's shutdown flag. Supplier arrears first accrue on day 15, and the workout process first observes the shutdown flag on day 16. The lender must have positive equity. Granting 21 days of principal forbearance changes scheduled cash service without canceling debt. A separate 20% haircut writes down the bank asset and matching borrower liability. The credit option adds a new bank loan and deposit, subject to positive borrower equity and a cumulative budget. It can pay outstanding modeled supplier claims and retain a $10 million target cash buffer for the cohort. A cohort becomes eligible to restart once supplier arrears clear and its deposits cover the modeled minimum. Subsequent operating economics and cash losses can stop the cohort again.
+
+The larger $250 million offer and day-88 intervention were explored after an initial $90 million run. The replay preserves the original early day-26 and late day-68 low-limit cases and adds a $90 million day-88 comparison. Those limits and dates provide sensitivity evidence. They are not estimates of how a real workout committee allocates credit. [Workouts and interventions](evidence-access.qmd#ev-1aa2ae5a7d5719) · [Deferred scheduled principal](evidence-access.qmd#ev-c613a6f203938f)
+
+
+### Timing and financial versus protocol responses {#sec-wp044-027-02}
+
+| Case | Workout offer day | Renewed miner credit, USD m | First return to half of pre-shock work | First post-shock retarget | End work, EH/s |
+|---|---:|---:|---:|---:|---:|
+| No workout | — | 0 | — | — | <0.01 |
+| Early principal forbearance | 26 | 0 | — | — | <0.01 |
+| Early haircut and credit | 26 | 35.93 | — | — | <0.01 |
+| Late haircut and credit | 88 | 216.94 | 93 | 100 | 484.86 |
+| Late credit with no haircut | 88 | 216.94 | 93 | — | <0.01 |
+| Late haircut and credit with fixed difficulty | 88 | 219.72 | — | — | <0.01 |
+| Late haircut and credit at the lower cap | 88 | 90.00 | — | — | <0.01 |
+| Late haircut and credit with a stronger price recovery | 88 | 216.94 | 91 | 98 | 482.26 |
+
+![Active mining work and supplier arrears across four matched stress paths](../figures/04-workout_paths.png)
+
+The vertical markers show the day-15 shock, day-26 offer, day-80 target recovery, day-88 offer and day-100 retarget in the standard late-workout case. The fixed-difficulty comparison holds the original difficulty from day one and has a different pre-shock operating path.
+
+The principal deferrals mechanically reduce recorded unpaid scheduled principal. The separate schedule identifies how much became temporarily non-due. The early principal-only case defers $87.06 million without clearing supplier balances or restarting mining. The early haircut and credit case uses only $35.93 million of its ceiling to cure early arrears and fund a restart attempt. All three cohorts eventually stop again in that path. Later, after assumed price recovery, the larger credit case pays $186.94 million of existing supplier arrears and reduces closing arrears to $123.70 million. The haircut transfers about $1.276 billion of carrying value from the bank's loan book to borrower net worth. It supplies no cash. Removing the haircut while keeping the same credit and price target yields a brief work recovery followed by renewed stoppage, with no retarget by day 180. Preventing the retarget also leaves work below its recovery threshold and almost entirely curtailed at the horizon. A financial bridge can therefore delay stoppage or support enough work for the next adjustment, depending on timing, cash and operating margins.
+
+In the late credit and haircut path with reserve support, the stablecoin queue peak falls from $338 million to zero while the mining path is unchanged. The backstop purchases reserves from a separate market. This experiment preserves the model's choice to leave the stablecoin intervention out of the BTC price equation. It tests intervention timing and accounting under that closure. It does not estimate the effect of an actual central-bank decision on mining activity. [All 13 path summaries](evidence-access.qmd#ev-f98a0efe43b575) · [Daily states](evidence-access.qmd#ev-37ba4d1d63bc91)
+
+The replay checks 2,340 scenario-days, the new lending and debt-writeoff postings, and matched path histories before the interventions. It verifies that four prior-model scenarios produce identical values, matrices and journals with the optional workout inactive. The bank, reserve and protocol comparisons satisfy the original VIII.02 comparative timing requirement within the declared model. Historical matching of observed individual restructurings, curtailment and re-entry remains part of the empirical calibration programme. [Replay](evidence-access.qmd#ev-e0f0fdac1a041e) · [Independent review](independent-accounts.qmd#sec-wp044-157)
+
+

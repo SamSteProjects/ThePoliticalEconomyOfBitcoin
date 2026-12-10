@@ -1,0 +1,110 @@
+# Fiscal production, external trade and mining settlement {#sec-public-external}
+
+## Competing payments using a shared balance {#sec-shared-cash-architecture}
+
+A new posting experiment places two intended transactions behind one USD 10 million deposit. The institution wishes to subscribe USD 8 million for public bonds and to fund up to USD 8 million in BTC spot settlement. Dated government procurement is funded from the subscription. The mine uses 75% of its received procurement cash to buy equipment. The fixture books production, transfer and capital acquisition on the payment date. Under matching marks and costs, settling subscriptions first yields USD 8 million procurement and USD 2 million distressed spot proceeds. Settling the spot order first gives USD 2 million procurement and USD 8 million distressed spot proceeds. The purchases correspond to 3.00 versus 0.75 EH/s of nameplate capacity. The fixture has no commissioning schedule or increase in delivered work. A pre-delivery deposit would initially be a financial claim and would require separate evidence of production and equipment transfer.
+
+The producer’s recorded sale pays stipulated wages and external inputs. With intermediate imports equal to 10% of sales and wages to 60%, the equipment producer's same-day value added in the two cases is USD 5.40 and USD 1.35 million, at current simulated prices. Production less purchased intermediates equals wages plus producer surplus. A separately recorded tax on wages and the bond proceeds less the procurement payment reconcile the public deposit. This joint fixture adds a timing dimension to the archived live fiscal procurement and stablecoin/auction coupling. It establishes a feasible distribution of cash without implying that a real authority adopts a priority or knows the affected capacities.
+
+![Allocation of the common funding balance and the nameplate capacity of equipment purchased under two settlement priorities. The fixture recognizes the purchase at payment and leaves commissioning and delivered work unspecified.](../figures/development/shared-deposit.png){#fig-final-shared-deposit}
+
+A modular live comparison requires shared account keys, a common territorial and time boundary, and settlement events using committed cash. External orders in the archive are settled in USD. They are not a national balance of payments or an FX market. Gross producer outputs, complete inventories, unrecorded distributions and foreign-currency books cannot be filled from the baseline journal. Keeping the validated fiscal service, legal workout and validation-service presentations at their defined interfaces avoids mixing mutually inconsistent opening claims or booking the same production twice.
+
+
+## Fiscal and external production accounts {#sec-wp044-093}
+
+A one-way fiscal and external services account extends the archived dynamic model. The archived control and stress journals reconcile before the extension adds procurement, labour income, household consumption, taxes, bond funding, interest and external services trade on the same daily and sector boundaries. Added stocks and payments can affect subsequent fiscal and services activity. The inherited mining, collateral, stablecoin and native BTC paths enter as fixed scenario inputs. The experiment cannot identify feedback from fiscal policy to hashrate, price or borrower solvency.
+
+
+### What can be recovered from the earlier accounts {#sec-wp044-093-01}
+
+For every recorded instrument and sector in the control and stress, rebuilding the daily stock from the last closing stock and the signed posting changes reproduces the archived balances. The mapping extracts power outlays and arrears, miner and supplier labour, ASIC sales and custody fees. Miner power bills reconcile to cash plus new power arrears. Unit BTC flows received by the external purchaser reconcile to spending at the day's model mark. Power bills, merchant cash and production are different accounting measures. A BTC sale changes asset composition, while supplies of power, hardware and custody services generate operating receipts.
+
+The stress path includes USD 95m of external BTC purchases, representing 2,442.08 BTC at the model prices. This acquisition remains outside the produced-services trade balance. In the matched control and stress, cash operating power payments sum to USD 2,343m and USD 245m. Their valued protocol-fee units sum to USD 30.44m and USD 2.07m. Their newly issued subsidy marked at the simulated price sums to USD 3,676m and USD 250m. The latter numbers are conditional valuations of gross protocol rewards, not reported miner sale receipts. They do not complete the production-account treatment of verification services. The corresponding household service use and in-kind capital transfer, with allocation across resident and nonresident holders, would be needed for a national-account imputation. The mapping preserves the quantity channels and excludes the protocol imputation from the incremental services value added.
+
+The inherited journals support a Godley-style financial stock reconstruction and a marked nonfinancial balance sheet. They do not measure the upstream intermediate goods or energy producers' own input costs, legal residency, tariffs or FX. They also lack household final demand for most goods, state-sector production, income across the economy, capital transfers, and a method for associating ultimate buyers and custodians with residence. Supplier payroll and bank expenses have simplified behavioural rules rather than measured labour demand or national transaction classifications. Adding the processes below closes a defined service sleeve with matched settlement. The sum of all modelled producer receipts would double-count intermediate inputs if presented as GDP.
+
+
+### Added fiscal closure and external counterparty {#sec-wp044-093-02}
+
+A domestic services supplier delivers a modelled homogeneous service at current nominal contract values. Domestic household spending varies with the available deposit balance, and the external counterparty buys exports subject to its cash and a bounded demand index based on the inherited price mark. Government may order a fixed amount each day and increase desired purchases when work falls relative to 720 EH/s. Public cash is kept at an illustrative daily floor through bond issuance to a domestic institutional holder. Available institutional deposits, a daily limit and an outstanding-bond ceiling constrain issuance. The service contract is scaled back at purchase time when the spending target exceeds the funded budget. A shortfall relative to desired procurement therefore represents forgone activity. It does not become a payable or a subsidy.
+
+The supplier pays for intermediate services imported from the external counterparty and wages to households at assumed fixed shares. Households transfer a wage-income tax to government. The institution receives the coupon on outstanding incremental government debt as cash and carries a matched asset with government liability. Deposits move between participants while their associated commercial-bank liability follows the ownership postings. No incremental bank deposit creation, central-bank funding, FX conversion or external debt issuance is assumed. Policy parameters are deliberately stylized. They have no estimated link to government behaviour or currency flows.
+
+For this single new sector, output equals household consumption plus public procurement plus exports. Domestic gross value added satisfies expenditure and income identities:
+
+- Expenditure equals private service consumption plus government service procurement plus service exports minus imported intermediate services.
+- Income equals gross wages plus producer operating surplus. The tax is a redistribution after wages. Its cash flow changes household and government net resources.
+- Incremental net service exports equal the negative of the change in the external party's incremental USD deposit. The equality follows from the external funding closure and excludes legacy transactions and capital flows.
+- The public deficit equals procurement plus incremental coupon payments minus tax receipts. Net new issuance less the deficit equals the change in government deposits. The series report net deficit, funding and closing exposure separately.
+
+
+### Checks and conditional outcomes {#sec-wp044-093-03}
+
+| Inherited path | Fiscal policy | Desired procurement USD m | Settled procurement USD m | Incremental services sector value added, USD m | Added net service exports USD m | Added public debt, end USD m |
+|---|---|---:|---:|---:|---:|---:|
+| Control | Matched procurement | 43.20 | 28.94 | 247.65 | −35.77 | 2.00 |
+| Control | Bounded stabilizer | 50.54 | 28.94 | 247.65 | −35.77 | 2.00 |
+| Control | Higher issue ceiling | 50.54 | 50.54 | 262.36 | −42.69 | 22.42 |
+| Stress | Matched procurement | 43.20 | 26.02 | 218.62 | −59.96 | 2.00 |
+| Stress | Bounded stabilizer | 176.80 | 26.01 | 218.62 | −59.96 | 2.00 |
+| Stress | Higher issue ceiling | 176.80 | 108.40 | 274.75 | −86.37 | 80.00 |
+
+The institution exhausts the low allowable incremental stock of bonds under both stress policies. Higher authorized planned procurement alone changes the timing of purchases slightly but does not raise cumulative delivered services here. Relaxing the bond ceiling yields more settled procurement and domestic labour income in the assumed closure. Imported intermediate demand also rises faster than the inherited path raises demand for domestic exports. With identical mining across each set of three policy cases, this is an example of conditional fiscal and import leakage accounting. It provides no empirical fiscal multiplier, causal effect or evidence for sovereign capacity to stabilize BTC.
+
+Three policies on two inherited paths produce 1,080 dynamic observations. The independent audit recalculates all stored expenditure and income identities, signed portfolio roll-forwards, combined opening and closing sector net worth, and external settlement. A wide incremental transaction matrix gives one column for each participating sector per posting type. It shows changes in financial positions. It accompanies the full inherited journals, the added services income account and the opening/closing combined balance sheet. It does not include a complete current, capital and financial national-account matrix for every agent.
+
+
+### Reproduction and status {#sec-wp044-093-04}
+
+From the package root, use the built-in Python CSV tools:
+
+```powershell
+$env:PYTHONDONTWRITEBYTECODE = '1'
+python iterations/03/fiscal/fiscal_extension.py
+python iterations/03/fiscal/audit_fiscal.py -v
+```
+
+The source inputs are the archived iteration-01 control and stress journal and balance CSVs, plus the scenario daily CSV. The outputs include an input/output SHA-256 manifest, mapped inherited flows, daily fiscal and trade accounts, matched postings, a wide transaction matrix and combined stock snapshots. All currency measures are millions of model USD. Inputs, output scopes and omissions are recorded in the methods and assumption file.
+
+V.02 now includes conditional fiscal procurement, borrowing and trade with an outside partner. V.04 now includes the combined monetary stock tables, incremental signed financial flows and a production-income reconciliation. V.06 receives an incremental public debt and coupon-flow table. V.07 receives independent archived-output checks. These items remain open for empirical validation, all-sector current and capital accounts, a legal-residency and FX bridge, and fully coupled macro-mining feedback. The fiscal and external amendment gives a reproducible demonstration of the account boundary and failure modes.
+
+
+## Coupled fiscal, trade and mining settlement {#sec-wp044-094}
+
+This extension moves government borrowing and procurement, household consumption, service exports, imports, wages and tax into the same daily cash ledger used by secured lenders, miners, households, and the stablecoin issuer. It retains the original sector accounts, equipment and energy balances, loan write-offs and difficulty mechanics. The disabled option exactly reproduces the previous simulator in all three matched scenarios. The prior fiscal supplement remains a separate one-way run. [Prior fiscal and external extension](public-external.qmd#sec-wp044-093), [prior dynamic sector ledger](sfc-core.qmd#sec-wp044-089).
+
+
+### Sequence and policy mechanism {#sec-wp044-094-01}
+
+At the start of a day, the prior day's delivered work and today's model price enter the service demand schedule. A domestic institution subscribes to bonds using its existing deposits within an issue limit and stock ceiling. Government pays coupons on prior outstanding incremental debt, buys final public services and can purchase miner availability based on prior delivered work. The government cash floor limits new commitments. The availability policy is an illustrative contract, with no observed government commitment to this activity. Household spending, service exports and imports, wages and taxes settle through the same bank. Acquisition of native BTC by the external counterparty remains an asset transaction. Expenditures on procurement are separately recorded from services value added and from modeled miner revenue.
+
+The cash movements take place before the existing stablecoin settlement and collateral auction. The miner receives its contracted payment for work already delivered. The fiscal programme subsequently affects the mining decision only through the state variables and behavioral rules of that simulation. The extra repeat-expectation specifications add half or all of the current settled rate to expected operating revenue for dispatch. They credit no additional cash and do not raise the investment hurdle directly. The work cap is $30,000 per EH/s-day of prior delivered work, applied across cohorts. All comparisons share initial balance sheets and the scenario's inputs. The three shock cases are an unchanged target, a drop to 48% of the initial price target with a stablecoin run and reduced refinancing, and a drop to 25% with the same financial stresses and smaller bid budgets. The fiscal policy parameters are stated assumptions in USD millions. [Parameters](evidence-access.qmd#ev-7d4a6d926238d5), [payment rules](evidence-access.qmd#ev-ce4ac9517b4529).
+
+
+### Executed outcomes {#sec-wp044-094-02}
+
+| Scenario and dispatch assumption | Public miner procurement, USD m | End work, EH/s | Energy, TWh | Lender write-offs, USD m |
+|---|---:|---:|---:|---:|
+| Moderate stress, fiscal off | 0.00 | ~0 | 5.55 | 25.91 |
+| Moderate stress, past-work payments with no expected repeat | 94.92 | ~0 | 5.55 | 25.91 |
+| Moderate stress, half the rate expected to repeat | 351.74 | 418.17 | 35.81 | 25.91 |
+| Moderate stress, full rate expected to repeat | 349.55 | 451.60 | 37.53 | 25.91 |
+| Deeper stress, fiscal off | 0.00 | ~0 | 5.45 | 157.93 |
+| Deeper stress, half the rate expected to repeat | 356.42 | ~0 | 12.10 | 157.93 |
+| Deeper stress, full rate expected to repeat | 350.82 | ~0 | 16.28 | 157.93 |
+
+![Modeled mining work and cumulative procurement with alternate expectations for moderate and deeper stress](../figures/22-feedback.svg)
+
+Ordinary public services change modeled production and income while leaving the BTC path unchanged under the tested defaults. The control without fiscal processing ends at 717.41 EH/s. With the work-capped payments and no repeat expectation, the control ends at 729.95 EH/s, with smaller forced coin sales. In moderate stress, the capped past-work transfers reach $94.92 million and leave the BTC trajectory unchanged. Giving the same programme a continuing expected revenue effect changes the trajectory. The two repeat cases reach 12 retargets from a single retarget without expected repeat, and remain active after the public debt ceiling binds on days 66 and 76. A fully repeating expectation raises terminal work relative to half repetition, while cumulative BTC issuance is lower by about 1,156 BTC. Different timing of delivered work and difficulty explains why endpoint and cumulative outcomes need separate measures.
+
+In deeper stress all paths converge toward zero active work by day 180. The half and full repeat cases yield three and four retargets and more cumulative energy use than the baseline's one retarget. The debt ceiling binds on days 56 and 65. Lender write-offs occur on days 15 and 16 and remain exactly the same under each dispatch rule. This identifies a difference in timing within the model. It leaves the early liquidation terms, prices and public sector behavior unvalidated. A separate unfunded or private-credit case still matters to distinguish underwriting from physical continuity. The [run summaries](evidence-access.qmd#ev-d19a3bbd1b8721) and [full daily states](evidence-access.qmd#ev-09abd8750ee7dd) retain paths with and without the additional work cap, a $25 million debt ceiling case and matched service-only comparisons.
+
+
+### Accounting verification and limits {#sec-wp044-094-03}
+
+The government deficit equals service spending, miner procurement and coupons less tax. Debt issuance less deficit equals the change in its deposit over the fiscal stage. The services sector's nominal output equals its settled sales and its surplus equals sales less imports and wages. Fiscal-stage movement in external deposits equals imports less exports. The model checks all three on each day. The independent output audit rebuilds 200,212 signed closing balances, matches 4,320 daily observations and checks deposit, reserve, public bond, loan, stablecoin and trade-credit cancellation across sectors. BTC quantities, energy and hypothetical payment timing have separate checks. The fiscal programme is bounded and all coupon obligations in the runs are paid. Public debt defaults, taxation of other sectors, cross-border bank funding, FX and comprehensive final-demand accounts remain outside the implementation. No causal or historical acceptance status follows from the accounting checks. [Independent CSV audit](evidence-access.qmd#ev-0e67de11487a9c), [exact baseline comparison](evidence-access.qmd#ev-91c45370218ef7), [initial cash-only experiment](evidence-access.qmd#ev-cab44c1b07cf66), [full-repeat intermediate run](evidence-access.qmd#ev-a70f92943a4d75).
+
+Commands from the package root are `python iterations/06/coupled-accounts/coupled_policy.py`, `python iterations/06/coupled-accounts/audit_coupled.py`, `python iterations/06/coupled-accounts/check_legacy.py` and `python iterations/06/coupled-accounts/plot_feedback.py`.
+
+

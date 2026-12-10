@@ -1,0 +1,19 @@
+name: Report a correction
+description: Flag an error in the monograph, evidence, or replication materials.
+title: "[Correction] "
+body:
+  - type: input
+    id: location
+    attributes:
+      label: Edition and location
+      description: Include the release version and chapter link, section identifier, or file.
+      placeholder: v1.0.0, chapter and section
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Proposed correction and supporting evidence
+      description: Describe the affected statement or result and provide references or reproducible details. Use public material in this form.
+    validations:
+      required: true

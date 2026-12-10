@@ -1,0 +1,127 @@
+# Global liquidity exposure, responses and forecasts {#sec-liquidity}
+
+Credit and funding series have their own reporting dates and perimeters. This part studies whether market-price associations survive those measurement limits and whether they improve forecasting on information actually available before the target return.
+
+## Equity downside exposure and dated financial conditions {#sec-zero-knot-liquidity}
+
+The additional archival diagnostic splits the benchmark movement at zero. It fits $r^{BTC}_t=\alpha+\beta_-\min(x_t,0)+\beta_+\max(x_t,0)+\gamma'z_t+u_t$. The NFCI regression includes the archived lagged BTC and equity returns in $z_t$. The same-week equity regressions omit those control terms. Two primary comparisons are fixed in advance of estimation: same-week Nasdaq returns and adjacent-origin changes in the NFCI actually available before the next week’s return. Standard errors allow serial dependence over four calendar weeks, preserving gaps rather than pulling observations together in time. A same-row IVV comparison, a split-intercept form and a later NFCI vintage assess specification boundaries. The two primary tests use Holm adjustment.
+
+| Sample | Weeks | Down slope | Up slope | Contrast [95% CI] |
+|---|---:|---:|---:|---:|
+| Nasdaq, same week | 625 | 1.085 | 0.299 | 0.785 [0.026, 1.545] |
+| IVV, same week | 625 | 1.188 | 0.279 | 0.908 [0.005, 1.812] |
+| NFCI change available at the origin, next week | 607 | 1.252 | −1.186 | 2.438 [−4.728, 9.604] |
+| Later vintage NFCI change, next week | 607 | −1.768 | −5.325 | 3.557 [−7.087, 14.202] |
+
+The intervals are pointwise. Return slopes are log percentage points of BTC per one log percentage point of benchmark return. NFCI slopes refer to 0.1 index point. The Nasdaq downside contrast is positive at the conventional pointwise threshold but the family-adjusted value is $p=0.085$. The vintage-correct NFCI asymmetry is imprecise ($p=0.504$ adjusted). The later vintage changes the sign of the estimated easing slope and leaves wide intervals. The executable cross-check constructs separate slope columns and independently computes calendar-HAC intervals. Files released with the book contain only code and aggregate diagnostics; replay of historical rows needs the original authorized inputs.
+
+Same-week covariance can reflect risk repricing or shared financial stress. A release-to-release NFCI change mixes market movements and revision information. It does not identify a policy surprise. Market liquidity affects cash obtainable on immediate execution; funding liquidity affects the availability of term or contingent financing; broad monetary liquidity concerns the supply and use of spendable balances. A large fitted same-week downside slope can coexist with weak predictive performance from information available at the preceding weekly origin. The downside slope measures conditional co-movement with an equity return. Volatility measures return dispersion, and the conventional market beta fits one common slope. The existing 459-origin benchmark ranking remains adverse to the tested lagged macro forecast. These sign comparisons retain that result and do not select a preferred transmission mechanism.
+
+
+## Macroeconomic evidence {#sec-wp044-041}
+
+
+### International credit diverged across currencies {#sec-wp044-041-01}
+
+Foreign-currency credit measures the liabilities of nonbank borrowers located outside the relevant currency area. The BIS measure includes bank loans plus funding through international debt securities, and its borrower total includes public-sector and financial entities. LBS cross-border bank credit instead describes positions booked by reporting banks across borders and includes those banks' holdings of securities. The sets overlap when a bank makes both a cross-border and foreign-currency loan. Adding them would count some credit twice. Domestic private nonfinancial credit measures household and corporate debt with different coverage. Year-over-year GLI growth compounds exchange-rate- and break-adjusted quarterly changes. Year-over-year stock growth, quarterly adjusted changes, and a credit impulse such as the change in net new credit scaled by nominal GDP answer different questions. [BIS GLI overview and methodology](https://data.bis.org/topics/GLI) · [BIS credit to the non-financial sector](https://data.bis.org/topics/TOTAL_CREDIT)
+
+| Reference quarter | USD foreign-currency credit YoY | EUR | JPY |
+|---|---:|---:|---:|
+| 2020 Q4 | 5% | 4% | 1% |
+| 2022 Q4 | −4% | 8% | 17% |
+| 2024 Q4 | 3% | 8.9% | 11% |
+| 2025 Q1 | 5% | 10% | 6% |
+| 2025 Q2 | 6% | 13% | 0% |
+| 2025 Q3 | 7% | 11% | −4% |
+| 2025 Q4 | 8.5% | 11% | −4.9% |
+| 2026 Q1 | 7.3% | 12% | — |
+
+The table uses rounded numbers transcribed from contemporaneous BIS commentary. The archive stores a source URL and date per quarter. Q4 2022 distinguishes dollar contraction from euro and yen growth, while Q4 2025 reverses the ranking between the dollar and yen. In 2026 Q2, BIS reported growth of 13% in outstanding international euro debt securities and 6.7% in dollar securities for this population. Those figures cover the securities component. Separately, within its locational banking measure, BIS reported $424 billion of euro-denominated and $383 billion of USD-denominated credit expansion during the same quarter, out of $877 billion across currencies. Those dollar amounts refer to adjusted changes in cross-border bank positions. A USD-only regression cannot establish the role of these differently defined exposures. [BIS releases for Q4 2020](https://www.bis.org/publications/202104-commentary-ibs-gli) · [Q4 2022](https://www.bis.org/publications/202304-commentary-ibs-gli) · [Q4 2025](https://www.bis.org/publications/202604-commentary-ibs-gli) · [Q2 2026](https://www.bis.org/publications/202610-commentary-ibs-gli)
+
+All nine documented releases came 117–122 days after their reference quarter ended, after the starts of quarters t+1 and t+2 and before the start of t+3. This supports q−3 as a conservative approximation for these commentary dates. It does not establish inception dates for all underlying BIS observations or reconstruct full original vintages. The date of a reported quarter is not the publication date, and the revised USD fitting series compares log changes in outstanding stocks, which differ from the adjusted annual growth rates in the table. [BIS publication archive](https://www.bis.org/publications?series%5B%5D=IBS%2FGLI)
+
+
+### Lagged predictors fit the past at four terms but lose to no change {#sec-wp044-041-02}
+
+The 622 expanded weekly input rows contained a 28-day gap from December 19, 2014 to January 16, 2015. The analysis uses 620 uninterrupted Friday observations from January 16, 2015 to November 27, 2026, with no gap-crossing lags. Returns retain the last common session date convention in v0.1, so contemporaneous relationships reflect asynchronously sampled closes. Joint Wald tests use Bartlett HAC with eight lags, common support and Holm adjustment over the three lag budgets. Delays are approximate and inputs revised. The forecast experiment uses 465 weekly targets from January 5, 2018 through November 27, 2026 and refits at each origin. The archive previously analyzed this period, so it provides a chronological pseudo-out-of-sample comparison without a new independent holdout.
+
+| Lags per series | Macro block adjusted p | BTC/Nasdaq RMSE | Expanded RMSE | Expanded MAE |
+|---|---:|---:|---:|---:|
+| 1 | 0.8273 | 8.924 | 9.221 | 6.484 |
+| 2 | 0.3153 | 8.960 | 9.396 | 6.596 |
+| 4 | 0.000614 | 9.074 | 9.717 | 6.815 |
+| Zero return benchmark | — | — | 8.793 | 6.177 |
+| Expanding mean benchmark | — | — | 8.886 | 6.272 |
+
+Errors are in log percentage points. Adding four terms per series gives evidence of in-sample conditional predictability under that specification, while worsening forecast errors against both the same-order market regression and the benchmarks. This finding qualifies any blanket reading of the original in-sample null. It does not show that dollar funding mechanically sets the BTC price. In a separate quarterly exercise, the one- and two-term offshore USD credit blocks both yielded adjusted p=1.000 on 44 targets from 2015 Q4 through 2026 Q3. That small test has weak power and concerns past credit-stock growth conditional on two market controls. It does not address surprise tightening or borrower-specific exposure. [Granger (1969)](https://doi.org/10.2307/1912791)
+
+
+### Dollar responses and calendar regimes {#sec-wp044-041-03}
+
+The low-order three-market VARs are stable in this sample, with largest companion-root moduli 0.14, 0.34 and 0.56. Adjusted 12-lag residual-whiteness p-values range from 0.78 to 0.89. Both AIC and BIC favour VAR(1) among the fitted variants. The preselected VAR(2) is shown for response comparison. Ordering equity before the dollar gives an impact estimate of −1.050 BTC log points for a one-log-point dollar innovation. Ordering the dollar first gives −1.897. Under the maintained linear projection assumption, the generalized innovation response coincides with the dollar-first case. These scenarios condition on different same-week residual components. None establishes that the movement is exogenous.
+
+![Conditional cumulative Bitcoin return responses with pointwise 95% intervals](../figures/07-btc_dollar_local_projections.svg)
+
+*Figure. Weekly local projections condition on concurrent equity movement and two lags of equity, dollar and BTC changes. Fixed samples across horizons. Pointwise intervals use Bartlett HAC and widen with horizon. These are descriptive response coefficients per one log percentage point of broad-dollar appreciation.* [Jordà (2005)](https://doi.org/10.1257/0002828053828518)
+
+The same-week association is −1.02 [−2.05, 0.02] on the full support and −1.41 [−2.67, −0.14] on the post-2019 support. Every reported interval from one to eight weeks includes zero in both samples. The post-2019 same-week result uses a pointwise interval and adjusted joint inference across horizons was not attempted. Estimated contemporaneous Nasdaq betas are 0.31, 0.85 and 0.81 for the pre-2020, 2020–21 and 2022-onward regimes. The HAC test of common slopes has p=0.249 and the test of common slopes and intercepts has p=0.300. The point estimates are compatible with greater later exposure, but they do not demonstrate a break at either imposed boundary.
+
+
+### Level-model feasibility {#sec-wp044-041-04}
+
+Weekly BTC and Nasdaq relative log levels fail to reject the ADF unit-root null with an intercept (p=0.293 and 0.889). Weekly first differences reject the unit-root null and fail to reject the KPSS stationarity null. The Nasdaq trend-KPSS p-value of 0.061 illustrates sensitivity to deterministic assumptions. The short quarterly dollar-credit series does not meet a clean integration gate: the ADF p-value for its first difference is 0.270 with four lags, while KPSS also does not reject stationarity. Competing weak tests of different null hypotheses can both remain inconclusive. Given the uncertain quarterly integration order, revised vintage, and absence of a specified equilibrium relationship linking BTC to either stock-price or dollar-credit levels, the study stops before estimating a cointegration or error-correction model. The integration check guides model selection and leaves the proposed equilibrium untested.
+
+
+### Reproduction and limits {#sec-wp044-041-05}
+
+Run from the package root using Python 3.14.0. This analysis also uses statsmodels 0.14.6, installed here. Package versions, protocol hash and frozen CSV hashes are recorded in `results.json`. No credentials are required. The source snapshots are selective transcriptions and there are no proprietary underlying FRED market levels.
+
+```sh
+python iterations/01/macro/analyze.py
+python iterations/01/macro/release_timing.py
+python iterations/01/macro/plot.py
+```
+
+The nine original commentary dates and reported figures support a limited release-timing audit and a multicurrency descriptive comparison for III.02. IV.02, IV.03 and IV.05 have new executed diagnostics. IV.04 has an executed feasibility investigation with an unresolved economic restriction. IV.06 has expanded retrospective forecast comparisons. XII.03 has a new figure backed by exact results. The tests leave the country-level private-credit decomposition, central-bank balance-sheet vintages, FX basis and other controls, and genuine real-time forecast evaluation open. A shell test of the BIS CSV host failed DNS lookup in the sandbox, and the web reader did not return data from the original workbook. The accessible contemporary commentary is an alternative for the release-date audit, with partial series coverage.
+
+
+## Rolling relationships using archived financial releases {#sec-wp044-061}
+
+With 52 consecutive calendar weeks per fit, the coefficient on the U.S. financial conditions index changes sign between the as-released and later revised versions in 38 of 358 matched windows. Across 104 weeks it changes sign in 24 of 151. The larger moving windows still leave materially different conditional estimates, and the final pointwise intervals contain zero. The vintage choice is a source of historical coefficient variation in addition to changing market conditions and sampling uncertainty.
+
+| Window | Completes and omissions | NFCI sign differences | As-released final estimate | Fixed later revision final estimate |
+| --- | ---: | ---: | ---: | ---: |
+| 52 weeks | 358 / 209 omitted | 38 | +0.69 [−6.14, +7.51] | −0.18 [−8.73, +8.38] |
+| 104 weeks | 151 / 364 omitted | 24 | +1.38 [−1.27, +4.03] | +2.32 [−0.88, +5.53] |
+
+The outcome is next-week BTC log return. Coefficients above are per 0.1 index point of NFCI, where higher values represent tighter U.S. financial conditions. The regressions include the prior BTC return, prior equity return and the weekly change in Federal Reserve assets. The final 52-week WALCL coefficient is −0.51 per one log point of asset growth [−5.27, +4.24]. Effects are fitted associations on a rolling window and cannot isolate the causal effect of policy or credit. The intervals use four-lag HAC with pointwise Student reference intervals. Adjacent estimates overlap and the sign switches are descriptive. A pointwise sign difference alone is insufficient for a break finding. [Complete coefficient file](evidence-access.qmd#ev-a908f5e2e76269) · [Coverage and results](evidence-access.qmd#ev-e6d74d1c0910ea).
+
+![Rolling NFCI coefficients from archived and later vintages with visible gaps when complete calendar windows are unavailable.](../figures/10-rolling-vintages.png)
+
+
+### Calendar and support {#sec-wp044-061-01}
+
+The two macro prefixes use the actual ALFRED files audited in iteration 04. Each BTC target ends on Friday and uses the ALFRED vintage available through the previous Friday origin. The NFCI observation refers to the Friday before that origin. The Fed levels refer to the Wednesday and preceding Wednesday. Both designs use identical outcomes and lagged market controls. The archived WALCL input also agrees across the 612 paired rows, while its estimated slope can differ because the joint NFCI regressor changes. The fixed later-revision path changes source vintages on exactly those observation dates and is a retrospective sensitivity. Neither path fills a missing date or replaces one of the dates of a scheduled window. The sum of complete and skipped windows is 567 at 52 weeks and 515 at 104 weeks. Input coverage is 612 matched out of 618 possible Friday origins, so each missing observation may omit multiple overlapping windows. [Original ALFRED release replay](liquidity.qmd#sec-wp044-062) · [Original frozen features](evidence-access.qmd#ev-7255ea74c117f7).
+
+The first complete 52-week estimate ends January 22, 2016. The first 104-week estimate ends January 20, 2017. Both finish November 27, 2026. The largest vintage change at 52 weeks equals 6.84 BTC log points per 0.1 index unit across the observed windows. At 104 weeks the largest difference is 1.58. In growing-horizon forecasts on 459 targets, earlier work found that the inclusion of either set of macro features increased held forecast error. That test and the fixed-window differences address distinct aspects of stability. The four-market rates and foreign exchange panel separately supplies global comparison and explicit limitations of its release clocks. [Historical forecast result](evidence-access.qmd#ev-16491776a38309) · [International comparison](offshore-dollar.qmd#sec-wp044-047) · [Independent method-gate audit](independent-core.qmd#sec-wp044-111) · [Independent rolling verification](independent-core.qmd#sec-wp044-112).
+
+
+## As-released financial conditions and forecast evidence {#sec-wp044-062}
+
+Each target week uses the previous Friday's actual ALFRED releases for two U.S. controls, the Chicago Fed NFCI and the Federal Reserve's weekly total asset stock. The controls refer to fixed past observation dates. Later vintages are compared on the same dates and common panel with the same expanding forecast scheme. The derived Bitcoin and Nasdaq returns are inherited from the working paper. Their historical tape is not reconstructed. Under this design the two macro features are real-time at the measurement origin. The forecast exercise remains retrospective on previously studied dates. [ALFRED](https://alfred.stlouisfed.org), [NFCI](https://fred.stlouisfed.org/series/NFCI), [WALCL](https://fred.stlouisfed.org/series/WALCL).
+
+There are 612 matched origins out of 618 potential dates and 459 common held forecasts from January 2018 through November 2026. NFCI values differ at all 612 matched observations between the actual vintage and the fixed later revision, with median absolute change 0.153 index points and maximum 0.54. WALCL levels and weekly growth agree on all of these matched dates. The size of resulting forecast errors does not automatically follow the size of statistical revisions.
+
+| Forecast | RMSE, log percentage points | MAE, log percentage points |
+|---|---:|---:|
+| Zero return | 8.690 | 6.099 |
+| Expanding mean | 8.780 | 6.201 |
+| Lagged BTC and equity | 8.815 | 6.270 |
+| Added as-released NFCI and WALCL | 9.088 | 6.396 |
+| Added fixed later NFCI and WALCL | 9.062 | 6.391 |
+
+In this common sample the use of correctly dated macro observations does not rescue the forecasting relation. The exploratory paired squared-error difference between actual- and later-vintage macro models is 0.476 with a block-resampling range from −0.444 to 1.453. This small and imprecise vintage difference is compatible with the same benchmark ranking. The study does not test a separately identified credit supply shock, the cross-country stock composition or a horizon outside the quote sample.
+
+Run 'python iterations/04/vintages/backtest.py' followed by 'python iterations/04/vintages/test_vintages.py -v' using the archived raw ALFRED responses. The test independently fits selected origins and checks every matched clock. [Frozen protocol](evidence-access.qmd#ev-2515d9e5d289cd), [model and missing-date results](evidence-access.qmd#ev-16491776a38309), [forecasts](evidence-access.qmd#ev-dba3d4f8e0516c), [original Fed release composition](bank-balance-sheets.qmd#sec-wp044-060).
+
+

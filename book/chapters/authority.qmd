@@ -1,0 +1,105 @@
+# Custody, beneficial ownership and mining-pool authority {#sec-authority}
+
+## Custody contracts and mining pool attribution {#sec-wp044-007}
+
+Twelve U.S. single-asset spot Bitcoin trusts report approximately 1.290 million BTC as of September 30, 2026. IBIT represented 62.08% of that measured cohort, and 11 of the 12 trusts name Coinbase Custody in some Bitcoin custody role. They account for 85.81% of the reported cohort BTC. The named-provider proportion describes the contractual perimeter, with an unknown allocation across providers where several are named. The cohort totals around 6.42% of the measured native supply on the same calendar date. [Dated fund register](evidence-access.qmd#ev-a7ebc9ef5ec71f) · [Reported and conditional measurements](evidence-access.qmd#ev-d0ad4ae8b08371).
+
+
+### Comparable fund positions {#sec-wp044-007-01}
+
+Use reported native Bitcoin quantities rather than shares, dollars, or sponsor-defined holdings equivalents that include non-BTC assets and liabilities. Filings display different precision and may mark positions at different points in the day. Quarter-end reported holdings are not all transferable from a custody vault at a single time. Temporary settlement, execution balances and contractual arrangements are tracked separately. The sample is the twelve named active U.S. single-asset spot trusts. It excludes leveraged or option-overlay products, futures funds, multi-asset funds, corporate treasuries, overseas listings and short exposures. A product holding another sampled trust's shares would add a separate claim on the same BTC. The Hashdex DEFI product had ended trading after August 17 and filed a termination notice in September. It does not enter the September 30 denominator. [Primary filing register](evidence-access.qmd#ev-dfe20c516c4140) · [Hashdex closure notice](https://www.sec.gov/Archives/edgar/data/1985840/000121390026084293/ea030017001ex99-1.htm) · [Hashdex termination filing](https://www.sec.gov/Archives/edgar/data/1985840/000121390026096933/ea0304221-1512g_hashdex.htm).
+
+| Ticker | BTC as displayed | Principal or co-appointed BTC custodians | Additional filing role |
+| --- | ---: | --- | --- |
+| IBIT | 801,033 | Coinbase Custody | Anchorage Digital |
+| FBTC | 183,167 | Fidelity Digital Assets | BitGo Bank & Trust |
+| GBTC | 126,987.94242991 | Coinbase Custody | Anchorage Digital |
+| BTC | 63,087.33893920 | Coinbase Custody | Anchorage Digital |
+| BITB | 37,926.1475 | Coinbase Custody | |
+| ARKB | 34,578.4206 | Coinbase Custody, BitGo Bank & Trust, BitGo New York Trust, Anchorage Digital | |
+| HODL | 14,725.70 | Gemini Trust | Coinbase Custody |
+| MSBT | 10,436.00608258 | Coinbase Custody, BNY Mellon | |
+| BRRR | 5,706 | Coinbase Custody, BitGo Trust Company, Komainu | |
+| EZBC | 5,603.6080 | Coinbase Custody | |
+| BTCO | 5,102 | Coinbase Custody | |
+| BTCW | 2,054.749 | Coinbase Custody | |
+
+FBTC describes its holdings with Fidelity and no planned transfer to the additional custodian as of the filing. IBIT likewise reports no current plan to transfer BTC to Anchorage. HODL explicitly may use either named provider. MSBT names BNY Mellon in both a Bitcoin co-custody role and distinct cash and administration roles. BTCO identifies Coinbase as the quarter-end provider and added BNY Mellon in November without changing the existing relationship. BRRR retains a legacy BitGo name in its filing. The OCC consummated record maps that name to BitGo Bank & Trust. ARKB also discloses a distinct New York legal company in the same group. The audit retains the reported labels and uses these legal and parent mappings as separate calculations. [Six independently source-checked records](evidence-access.qmd#ev-6efd704465215c) · [BTCO November agreement](https://www.sec.gov/Archives/edgar/data/1855781/000119312526458360/d159296d8k.htm) · [OCC BitGo conversion record](https://apps.occ.gov/CAS/home/details?FilingID=41LYO1wg5oje&FilingSubtypeID=1117&FilingTypeID=23).
+
+
+### Conditional provider concentration {#sec-wp044-007-02}
+
+A fund's entire position counts toward its exposure to each custodian named in the filing. These exposure perimeters overlap across custodian names. The HHI exercise assigns each reported amount only once, within its fund's selected eligible list. Where the filing gives several eligible providers and no split, its variables can range from zero to the full position. This is a conditional feasibility envelope under the stated allocation model. It leaves actual assets held outside the modeled relationships, private key controls and substitutions during settlement unmeasured.
+
+| Allocation definition | Minimum HHI | Maximum HHI |
+| --- | ---: | ---: |
+| Reported fund quantities by ticker | 4,194 | 4,194 |
+| Legal provider, restrictive base roles | 6,724 | 7,371 |
+| Legal provider, with explicitly named fallbacks included | 3,369 | 7,564 |
+| Parent provider group, with explicitly named fallbacks included | 3,403 | 7,564 |
+
+HHI is the sum of squared percentage shares. The maximum occurs at a vertex of each fund's allocation simplex. Across the all-listed legal-provider scope the replay enumerates 768 assignments of entire positions to one eligible provider for each fund. The minimum apportions across named firms and satisfies the optimality condition that positive allocations go to firms with the lowest aggregate share among each fund's eligible providers. Allowing additional custodians widens the Coinbase feasible range to approximately 50,687 to 1,107,241 BTC. The restrictive base-role case excludes providers named as additional even when the filing permits their current use, including Coinbase for HODL. This assumption narrows that modeled comparison to approximately 1,041,795 to 1,092,515 BTC. The lower and upper endpoints are different feasible portfolios. The upper bound can include assets at entities explicitly on standby in the filings. It does not estimate the probability or impact of an outage across all named funds. [Optimization witnesses and source shares](evidence-access.qmd#ev-d0ad4ae8b08371).
+
+
+### Corporate ownership claims {#sec-wp044-007-03}
+
+In a separate issuer comparison on the same reporting date, Strategy disclosed around 847,666 BTC, all unencumbered, or about 4.22% of the same-date reference native supply. MARA's 34,012 BTC economic exposure comprised 14,752 unrestricted BTC, 1,408 BTC loaned and 17,852 BTC pledged. MARA later reported repaying the loan against the pledged positions and releasing the collateral. The subsequent event does not change the September 30 rights. Corporate claims are kept outside the fund denominator. Ownership of company shares, the company's carrying position, the custodian's key control and the counterparties' claims are distinct relationships. Adding loaned BTC balances to a global total of separately reported custody exposures risks counting the same native BTC more than once. [Strategy Form 10-Q, sources of liquidity](https://www.sec.gov/Archives/edgar/data/1050446/000105044626000060/mstr-20260930.htm) · [MARA quarter-end holdings table](https://www.sec.gov/Archives/edgar/data/1507605/000150760526000026/q326shareholderletter.htm).
+
+
+### Mining pools and control layers {#sec-wp044-007-04}
+
+A later supplementary capture on December 9, 2026 freezes the provider's rolling pool labels. The provider does not include cutoff block heights or a vintage timestamp in the response. The archive only supports identified rolling windows at retrieval. They overlap and are measured in realized blocks. The calculation fixes recognized labels and assigns unknown blocks either separately to previously unseen labels or entirely to the largest recognized label as the upper sensitivity. Neither case handles misassigned known blocks or common coordination among labeled operators.
+
+| Reported window | Observed blocks | Top three labeled share | HHI sensitivity | Unknown blocks |
+| --- | ---: | ---: | ---: | ---: |
+| One week | 945 | 59.15% | 1,462–1,481 | 4 |
+| One month | 4,255 | 62.21% | 1,538–1,555 | 15 |
+| Three months | 13,199 | 62.10% | 1,533–1,547 | 37 |
+| One year | 52,301 | 59.50% | 1,515–1,524 | 84 |
+
+Foundry USA, AntPool and F2Pool are the three largest labels in every frozen window. Block attribution measures used pool labels. It does not observe mining equipment ownership or how rapidly participants could move work, and cannot settle which entity selected a transaction template at a given time. The earlier Cambridge frame observes reported operating geography under a different denominator. The observed 2026 branch episodes supply decision-specific evidence on node acceptance and work on actual competing branches. Institutional influence, voting rights, beneficial coin ownership, and provider exposure require different observation units. A cluster of coin outputs may belong to a single custodian holding coins for many customers, or to an owner holding multiple addresses. Neither the trust positions nor coin outputs establish a global household or institutional wealth distribution. [Earlier geography and attribution](institution.qmd#sec-wp044-004) · [Branch and rule episodes](institution.qmd#sec-wp044-012) · [Frozen provider snapshots](evidence-access.qmd#ev-dfe20c516c4140) · [Independent review](independent-market.qmd#sec-wp044-150).
+
+
+## Template authority and attribution for BIP-110 {#sec-wp044-008}
+
+This study measures observables for a single activation decision. The original modified BIP9 rule uses version bit 4 and 1,109 of 2,016 blocks for early lock-in. The enforcing implementation requires that signal at heights 961,632–963,647, with scheduled latest lock-in at 963,648 and activation at 965,664. The two branches share height 961,631. On August 8 its header is timestamped 19:33:48 UTC. The first split heights have header timestamps of 19:35:55 UTC on the usual Bitcoin chain and 20:12:12 UTC on the enforcing branch. The independently observed enforcing vantage rejected the former and followed the latter. Encoded timestamps are different from a node's receipt clocks. The proposing repository subsequently marked the BIP Closed. The eight observed SHA-256d enforcing blocks end at 961,639 on August 28. The original deployment did not reach scheduled lock-in on this branch. A separate released client switched proof of work at 961,640, outside this observation. This separates beginning mandatory signalling from activating the original restrictions. [Pinned pre-split specification](evidence-access.qmd#ev-71ca381cd15c1f) · [Closed specification and changelog](evidence-access.qmd#ev-901ff33f65a617) · [Independent monitoring](https://b10c.me/projects/028-bip110-monitoring-livestream/) · [Archive methods](https://bitcoin-forks.org/methods.html)
+
+
+### Block contributions and attribution {#sec-wp044-008-01}
+
+| Observed branch and window | Blocks with bit 4 / eligible observed blocks | Attributed block HHI | Largest attributed share |
+| --- | ---: | ---: | --- |
+| Main-chain mandatory window, heights 961,632–963,647 | 0 / 2,016 | 1,478.849–1,488.484 | Foundry USA 24.206%–24.405% |
+| Main-chain full closed record, heights 961,632–964,462 | 0 / 2,831 | 1,456.168–1,463.011 | Foundry USA 24.161%–24.302% |
+| Main-chain matched first eight heights | 0 / 8 | 2,500 | Foundry USA 37.5% |
+| Enforcing SHA-256d record, heights 961,632–961,639 | 8 / 8 | 10,000 | OCEAN 100% |
+
+The source attributes pools using coinbase tags and payout-address matching. HHI uses the square of each attributed pool's block share, scaled to 10,000. The lower bound treats each of the four unassigned main-chain blocks as a separate new label. The upper bound assigns all four to the largest observed label. These are bounds on unknown allocations with reported labels held fixed. They do not cover tag errors, ownership of ASICs or hidden common control. The main-chain HHI measures contributions to observed block production with zero positive signals. Positive-signal HHI on that chain is undefined. On the enforcing branch it is 10,000 conditional on the observed eight, because every block was required to signal and all carry the same routing attribution. All eight raw headers on each branch independently verify along with the common anchor. The two eight-block prefixes have identical target-implied total work, 4,380,241,326,004,068,394,471,016. Their final header times differ. The full main-chain and enforcing closing timestamps are separated by 281 seconds, and their counts do not form an exact common-clock hashrate sample. [Replay results](evidence-access.qmd#ev-f8e03bd9998d27) · [Concentration table](evidence-access.qmd#ev-3017f1bd7c6165)
+
+The archived before-window epochs report 20, 26 and 51 affirmative signals out of 2,016 blocks apiece. Even the last period is 1,058 signals below the early lock-in threshold. Its 2.530% share has a nominal 95% Wilson interval of 1.929%–3.311%. Main-chain 0/2,016 has a Wilson upper bound of 0.190%. The enforcing 8/8 has a Wilson lower bound of 67.56% if treated as a fixed-probability Bernoulli observation. For the completed records the recorded shares are exact, and the Wilson calculations illustrate finite-sample precision only. Block selection, route switching and mandatory rule acceptance defeat an interpretation of these intervals as confidence bounds on latent support or future production. The pre-window summaries have no joint coinbase-attribution rows, so positive-signal pool concentration during those epochs is unmeasured. [Prior epoch table](evidence-access.qmd#ev-b0c31a3cbd87ac)
+
+
+### Authority, denominator and recorded decisions {#sec-wp044-008-02}
+
+| Role | Observation unit or denominator | Measured authority and remaining attribution |
+| --- | --- | --- |
+| Proposal author and repository | One proposed deployment specification with its dated change history | The editors/author establish the proposal text and its Closed label. Records do not define the population of people able to alter outcomes, and a repository label has no node-enforcement authority. |
+| Block production and pool routing | Complete 2,016-block main window and eight observed enforcing SHA-256d blocks, with main-window unknown tag bounds above | Attributed block shares describe contributions under each observed branch's rules. Pool labels do not identify who actually controlled templates where miners could override them or whether routed work represented deliberate support. |
+| Advertised pool templates | Twenty-five monitored Stratum endpoints at August 28 17:14:29 UTC, with 24 classified | Only 'ocean/bip110' advertised the bit, while 'ocean/default' advertised no signal. Twenty-three observed endpoints had it off and one endpoint had unknown status. The equal-endpoint share is 1/24 among observed endpoints or 4%–8% when the unknown is bounded among all 25. The same provider appears on both sides, and endpoint counts neither weight hashrate nor measure actual submitted templates or jobs across the network. |
+| Node adoption and rejection | Named independent and archive node vantage points with matched observed headers, without a node-population denominator | The two rule paths and the local invalidity verdict are observable. The campaign labels 2,016 mandatory-window main-chain blocks rejected and 815 later rows off-branch, a different ancestry label. Publicly visible nodes, duplicate operators and private deployments are not a census of adoption or economic relevance. |
+| Markets and custody | A later individually dated exchange action, without a market-wide venue or customer balance denominator | NonKYC's own news index timestamps the BTCB2/BTC and BTCB2/USDT listing announcement to September 5 at 10:49:27.154 UTC, after the excluded BLAKE2b transition. It evidences that venue's listing choice. It measures neither its contribution during the SHA-256d window nor aggregate liquidity, client custody policy, holder releases or financial influence on activation. |
+
+The template freeze is a new original artifact. It matches the exact SHA-256 in the iteration 20 campaign manifest. The captured Stratum summary reports a seven-day lookback and is an endpoint state as of the last SHA-256d fork block. The script checks the advertised bit directly where the version is present. It does not turn the observed endpoint set into a sample of independent actors. The retail listing comes from the exchange's own archived news HTML and supplies a distinct, later access decision. A separate SafeTrade reference direct request returned HTTP 403, and the web-rendered exchange page served only as corroboration. [Endpoint freeze](evidence-access.qmd#ev-de7745ad6c97b6) · [NonKYC listing](https://nonkyc.io/post/new_listing_bitcoinblake2b_btcb2) · [New source register](evidence-access.qmd#ev-d1f8eb3dfb2eb1)
+
+
+### Disposition {#sec-wp044-008-03}
+
+This is a decision-specific extension of I.06. It establishes comparable block-contribution measures and explicit attribution bounds on a defined decision. Paired headers and the endpoint snapshot show the difference between making templates, supplying work and enforcing rules. Together with independently checked ownership perimeters, custody bounds and mining windows from iteration 30, it supports scoped Complete for the documentary original gate. It does not identify network-wide decision power. Extending the governance estimates would require at least one other activation such as SegWit with a separately frozen denominator and contemporaneous miner/template and node captures. A financial-influence study would also need named pre-decision exchange/custody policies and consistent assets, volume or users at risk. All denominators remain separate.
+
+Run from the research root. The original iteration 20 archive stays in place. The calculation writes only the two output CSVs and the JSON in the supplied stage.
+
+```text
+python <directory>/replay.py --root .
+```
+
+

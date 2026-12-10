@@ -1,0 +1,110 @@
+# ASIC procurement, hardware states and equipment finance {#sec-hardware}
+
+## Contracted ASIC batches and equipment retirement {#sec-wp044-019}
+
+The equipment study links CleanSpark’s 2024 executed purchase documents to model-specific Bitmain manuals. It distinguishes the few clearly observed operating facts from acquisition terms, aggregate equipment accounts and physical routing at end of use. It extends the [physical evidence and retirement sensitivities](physical-accounting.qmd#sec-wp044-091) and [newly disclosed mining depreciation](hardware.qmd#sec-wp044-026).
+
+
+### Eleven contracted shipping batches {#sec-wp044-019-01}
+
+| Equipment purchase | Units | Contracted nameplate, EH/s | Wall power at listed specification, MW | Purchase amount, $m |
+| --- | ---: | ---: | ---: | ---: |
+| S21 200 TH/s, January 2024 agreement | 60,000 | 12.0 | 210.0 | 193.2 after coupons |
+| S21 Pro 234 TH/s, April 2024 exercise | 100,000 | 23.4 | 351.0 | 374.4 |
+| S21 XP Immersion 300 TH/s, August 2024 agreement | 26,000 | 7.8 | 105.3 | 167.7 |
+| All three named purchases | 186,000 | 43.2 | 666.3 | 735.3 |
+
+The January schedule has three 20,000-unit batches from April to June, at $276 million before coupons. Applying the $82.8 million coupon amount gives the $193.2 million announced purchase figure. The original 100,000-unit option was revised to S21 Pro and exercised in April. The exercise notice’s narrative requests June onwards, while the appended six shipping batches start in July and end in December. Four batches list 16,667 units, two list 16,666. Each schedule row lists exactly 3.9 million TH/s, while multiplying the rounded batch quantities by 234 TH/s gives small offsetting deviations. The aggregate still equals 23.4 EH/s. August’s immersion order includes 13,000 units each in October and November. A separate maximum 15 EH/s August call option of $322.5 million is outside the order totals. Dates, device labels and the original dollar amounts are preserved independently of any later delivery or operation. [January Form 8-K](evidence-access.qmd#ev-c4b9ad3359ea33) · [April Form 8-K and option exercise](evidence-access.qmd#ev-6d2f0c3f06c4af) · [August agreement exhibit](evidence-access.qmd#ev-cac016f504c0f3) · [Shipping batch data](evidence-access.qmd#ev-380622334c4198)
+
+The FY2024 audited commitment note reconciles $542.100 million of Pro and immersion prices to $376.883 million of payments, $49.918 million of recognized accounts payable and $115.299 million of unrecorded open commitments as of September 30. The January order falls outside that two-contract balance. Recognition of a payable and timing of cash settlement do not establish which unit was delivered, energized or routed to which facility. The January 6, 2025 issuer update describes 12 MW of S21 XP Immersion equipment in the completed first phase at Jackson and 1 EH/s of S21 XP Immersion energized at Cheyenne by year-end. Its second 48 MW Jackson phase with S21 Pro equipment was still described as underway. The release establishes equipment types and operational milestones at the two sites, with no serial-number linkage to the contract batches. [FY2024 Form 10-K](evidence-access.qmd#ev-4b7e84a97b544c) · [December operating update](evidence-access.qmd#ev-ada2cee25fcd16) · [Commitment schedule](evidence-access.qmd#ev-6813e905cc21f8)
+
+
+### Device and package mass {#sec-wp044-019-02}
+
+The S21 manual lists 15.4 kg net and 17.2 kg gross. The March 2024 Pro manual lists 20 kg net and 22 kg gross. The mid-2025 Pro manual lists 18.5 kg net and 21.5 kg gross, with the same 234 TH/s and 3,510 W nominal mode among the listed variants. The immersion manual lists 16.8 kg net and 18.5 kg gross; its 300 TH/s normal mode matches the contract rate. The manual also describes a higher-energy mode, which is excluded from the aggregate power. At the contract quantities, the device mass is 3,360.8 tonnes using the early Pro specification or 3,210.8 tonnes using the later manual. Gross packed weights are 3,713.0 and 3,663.0 tonnes. These are two device-specification scenarios without production-lot weights or evidence of a revised device mix. Net device mass supplies a throughput accounting comparison. It leaves component composition, packaging treatment, replacement equipment, mass losses, reuse, dismantling and final disposal unmeasured. [Device inputs and conversions](evidence-access.qmd#ev-b7393f633f3aa4) · [Matched order totals](evidence-access.qmd#ev-94e32f1848700f)
+
+Holding nameplate work fixed at 20 EH/s, Pro equipment at 15 J/TH requires 300 MW of device wall power against 350 MW for the original 17.5 J/TH option. Holding the purchased unit count at 100,000 gives 23.4 EH/s and 351 MW for the exercised upgrade. The original option would have offered 20 EH/s and 350 MW. The two controlled comparisons show how more nameplate work can offset device-level energy efficiency in a procurement decision. Neither identifies a change in metered electricity, utilization or system-wide rebound. [Matched nameplate comparison](evidence-access.qmd#ev-2bc1865f6686d3)
+
+
+### Service withdrawal, salvage and waste {#sec-wp044-019-03}
+
+CleanSpark’s annual filing attributes its planned withdrawal of selected S19J, S19 J Pro and S19 J Pro+ units to the halving and the execution of the Pro purchase option. It reports an approximately $189 million impairment on the replacement plan and a later $7.8 million charge as the resale market weakened. Combined fixed-asset impairment reported in the audited statements was $197.041 million. The two event estimates in the notes are rounded. Effective May 1, 2024, the firm shortened book lives from five to three years, increasing FY2024 depreciation by $7.261 million. It reports selling certain withdrawn miners during the fourth quarter. Its 2025 cash-flow statement records $41.662 million proceeds on miner sales compared with $1.438 million in FY2024. The sales disclose cash recovery and a change of ownership. They give no number of devices permanently discarded or weights by destination, no demonstrated recommercialization rate, and no manufacturer bill of materials. Equipment leaving the operator’s active fleet therefore does not supply a measured e-waste flow. [FY2024 impairment and life change](evidence-access.qmd#ev-4b7e84a97b544c) · [FY2025 filing](evidence-access.qmd#ev-4d923886d336e8)
+
+The replay verifies exact purchase prices and counts, independent source measurements of nameplate and weight, the committed funding categories and observations that anchor VI.03, VI.04 and IX.G. Additional unit-level records would be required to link committed stock to installation dates, physical depreciation, remaining useful service and final materials recovery.
+
+
+## Equipment states and a Texas unlisted capacity bound {#sec-wp044-023}
+
+| Observed field | What the evidence identifies | Remaining quantity |
+| --- | --- | --- |
+| Contracted devices | CleanSpark's three contracts contain 186,000 machines ordered in 11 shipments, rated 43.2 EH/s at listed specifications. The commitment bridge separates supplier obligations from cash already paid. | Delivered units and eventual facility by serial number. [Contracts and specifications](hardware.qmd#sec-wp044-019) |
+| Installed capacity | Dorothy 1B disclosed more than 7,900 machines deployed and 817 PH/s installed at its 2023 year end, against 8,378 machines purchased and an 868 PH/s purchase estimate. | The snapshot reports installed rating. Daily work requires separate observation. [Operations and energy](electricity-markets.qmd#sec-wp044-078) |
+| Work performed | Core reported 2,825 self-mined BTC in 2024 Q1 at 19.3 EH/s of reported rated work at close, despite lower production than in 2023 Q1. Riot discloses mean delivered group work in comparable reporting periods. | BTC earned also depends on competition and reward. Rated work at close and delivered work are separate rows. [Core operating bridge](workouts.qmd#sec-wp044-020) · [Observed Riot work](evidence-access.qmd#ev-2840b0e0061117) |
+| Idle equipment | The former Stronghold stockpile was reported idle when acquired, before recycling. The January 2022 price-related curtailment also documents temporary load withdrawal while the generation facility remained available. | No comparable device roster or inactive unit-hours for the named events. [Keel batch](physical-accounting.qmd#sec-wp044-017) · [Greenidge settlement](electricity-markets.qmd#sec-wp044-080) |
+| Withdrawal versus reuse | CleanSpark reported impairment, a change in book life and subsequent cash recovery on certain used miners. Core returned specified numbers of equipment units against secured finance. | Purchaser reuse, operating life after transfer and physical depreciation. [Impairment and sale](hardware.qmd#sec-wp044-019) · [Core disposition records](evidence-access.qmd#ev-82c94483e41ebc) |
+| Scrap route | Keel reported 220 unspecified tons of a mixed retired stockpile taken in 25 pickups to its recycling partner. Depending on the ton convention the mass is 199.6–220 metric tonnes. | Exact equipment-specific weight, unit count, received material yields and residual waste. [Original disclosure and replay](physical-accounting.qmd#sec-wp044-017) |
+
+Model cohorts retain these distinctions in their capacity, utilization, retirement and asset-disposition flows. The three-year scenarios separate a falling energy intensity from earlier retirement, cash contributions and installed work. Their coefficients do not become measured attrition rates. [Cohort replay](fleet-rebound.qmd#sec-wp044-018) · [Signed equipment and recovery accounts](fleet-rebound.qmd#sec-wp044-031)
+
+
+### A conservative bound on the unlisted operating-capacity share {#sec-wp044-023-01}
+
+The Texas replication workbook contains 4,789 MW across 31 positive end-2024 entries. A named listed issuer, Riot, independently documents the 700 MW Rockdale and 400 MW Corsicana facilities identified by the sample. Within those reported sample rows and at the named facility-operator boundary, the capacity associated with unlisted facility operators can therefore lie between 0 and 3,689 MW, or between zero and 77.03% of the sample total. All unmatched rows remain eligible for the upper bound, including workbook names that may themselves be listed. Ownership of rented or hosted equipment may differ from the facility operator's listing status. The percentage measures reported capacity, with no inference about energy, delivered hashes or curtailment volumes. [Issuer original](evidence-access.qmd#ev-be2ac26ac65503) · [Facility rows](evidence-access.qmd#ev-4f3997cc98d394)
+
+Workbook site ID 13 occurs in both Dickens and Childress with 350 MW in each row. The source label names Childress, and the survey supplies a different capacity field. Retaining both rows preserves the researcher's denominator. Counting either one once gives 4,439 reported MW and an upper bound of 3,339 MW, or 75.22%. This check is an accounting sensitivity without an editorial correction to the published market result. The local replay preserves both source rows and identifies only the filing-verified listed facilities. [Results and duplicate](evidence-access.qmd#ev-8f74766af1379d) · [Market evidence](electricity-markets.qmd#sec-wp044-078) · [Replay](evidence-access.qmd#ev-645fe0ccb77c5b)
+
+
+## Miner costs, restricted cash and debt service {#sec-wp044-026}
+
+CleanSpark’s November 24, 2026 Form 10-K and MARA’s November 9, 2026 Form 10-Q share a September 30 balance-sheet date. Their flow periods and operating perimeters differ. CleanSpark reports an entire fiscal year with comparative annual columns. MARA reports quarters and nine-month cumulative data. The study extends the [miner financing covenants](collateral.qmd#sec-wp044-097) and [issuer energy measurement](issuer-evidence.qmd#sec-wp044-081) by reconciling reported mining cost, company cash, leases, project resources and debt maturities. [CleanSpark’s filing index](https://www.sec.gov/Archives/edgar/data/827876/000119312526476040/0001193125-26-476040-index.htm) · [MARA’s filing](evidence-access.qmd#ev-41d9f5804495f6)
+
+
+### Production and accounting cost {#sec-wp044-026-01}
+
+| CleanSpark owned facilities, dollars per BTC | Fiscal 2024 | Fiscal 2025 | Fiscal 2026 |
+| --- | ---: | ---: | ---: |
+| Power and non-energy utilities | 21,401 | 42,956 | 47,196 |
+| Miner depreciation including acceleration | 18,326 | 39,727 | 52,352 |
+| Direct miner financing allocation | 209 | 44 | 0 |
+| Combined direct accounting cost | 39,936 | 82,727 | 99,548 |
+| Realized mining revenue per BTC | 53,708 | 97,687 | 79,489 |
+| Revenue less power and non-energy utilities | 32,307 | 54,731 | 32,293 |
+| Revenue less combined direct cost | 13,772 | 14,960 | −20,059 |
+
+The figures exclude other corporate and capital charges, and the direct financing allocation concerns the mining segment as reported. CleanSpark’s consolidated accounts separately report $7.775 million of cash interest. The report shows a positive FY2026 margin after power and non-energy utilities and a negative margin after miner depreciation. The $0.05486/kWh implied paid rate and $0.09252/kWh realized revenue measure the same owned annual energy quantity of 6.231 billion kWh. At that annual revenue and energy quantity, the rate that would exhaust revenue after non-energy utilities is $0.09245/kWh. Including stated miner depreciation and direct financing in the same calculation reduces the rate to $0.03151/kWh. These are fixed-output accounting sensitivities. A dispatch decision requires avoidable interval costs, resale and curtailment rights and contemporaneous rewards. Replacement investment requires forward prices, production, capital and financing costs. [Owned-facility unit costs](evidence-access.qmd#ev-a736c4cc3f1d5d) · [CleanSpark 10-K, printed page 56](evidence-access.qmd#ev-d7eb151d7ba482)
+
+MARA reports 1,213 BTC at owned facilities out of 2,247 BTC produced in Q3 2026 across its stated broader perimeter. Its $48.124 million of owned energy expense gives $39,673.54 per owned BTC, which reproduces the disclosed $39,674. Using the broader output denominator would produce $21,417. The reported $71.511 million in third-party hosting and other energy costs includes items beyond the directly purchased energy of owned sites. The disclosed hash rate is energized capacity and cannot be treated as delivered work for calculating realized revenue per hash. [MARA cost-scope checks](evidence-access.qmd#ev-7ca5b5edc31628) · [MARA results and definitions](evidence-access.qmd#ev-2cd4b55664e913)
+
+
+### Operating cash and treasury conversion {#sec-wp044-026-02}
+
+| Reported cash bridge, \$million | CleanSpark FY2026 | MARA January–September 2026 |
+| --- | ---: | ---: |
+| Net cash used in operating activities | −468.400 | −642.744 |
+| Investing receipts from digital assets, including option settlement for CleanSpark | 609.208 | 1,918.741 |
+| Investing purchase or put-option payments on the matched line | −146.524 | 0 |
+| Operating cash plus both selected investing lines | −5.716 | 1,275.997 |
+| Cash interest paid | 7.775 | 26.462 |
+| Actual debt and line repayments in financing cash, excluding finance leases | 253.111 | 1,262.774 |
+
+The investing cash receipts partly reflect treasury conversion. MARA sold approximately 26,984 BTC during the nine months, about 3.9 times reported production of 6,916 BTC on the published broader unit perimeter. MARA also attributes financing flows to debt repurchases and previous credit lines, with $750 million gross in term proceeds including a $150 million refinancing. CleanSpark’s receipts and payments include separately inseparable option settlements in the cash-flow lines. The bridges compare the effect of those classifications. They do not measure recurring cash available for debt service. [Cash bridge table](evidence-access.qmd#ev-f83b6313692b7f)
+
+
+### Cash availability and matched principal buckets {#sec-wp044-026-03}
+
+At September 30 CleanSpark had $204.759 million of cash outside the balance-sheet restricted lines. Of $2,143.345 million reported as restricted, $2,139.581 million was restricted under the Sandersville financing. Cash excluding the reported restrictions was 2.19 times the $92.233 million principal and $1.336 million nominal lease payments scheduled for fiscal 2027. MARA had $946.545 million of cash excluding the $12 million reported as restricted. It reported that about 11% of its cash was held by its majority-owned Exaion subsidiary and contractually designated for Exaion operations for the next year. For MARA’s remainder-of-2026 and 2027 buckets, reported principal totals $339.661 million and nominal lease installments are $9.972 million. Stated cash covers those items 2.71 times. Excluding the approximate designated share reduces this accounting comparison to 2.41 times.
+
+MARA’s 2027 bucket includes $291.584 million of June 2031 notes with a June 4, 2027 holder put. The reported principal schedule puts the $632.540 million balance of March 2030 notes in calendar 2030. Holders can require par repurchase on December 1, 2027, outside the filing’s next twelve months and inside its broader 2027 calendar bucket. If all holders exercise with the September principal still outstanding, the two stated buckets plus nominal leases rise from $349.633 million to $982.173 million. The cash quotient falls to 0.96 times, or 0.86 times after the approximate Exaion adjustment. CleanSpark’s Form 10-K also shows a $650 million June 15, 2028 put in notes assigned to its FY2030 debt bucket. That put falls outside the FY2027 comparison. The calculations preserve the notes’ reported maturity designations and separate earlier holder rights from realized cash payments. [Holder puts](evidence-access.qmd#ev-1691ff87ed5088) · [MARA March 2030 notes indenture](https://ir.mara.com/sec-filings/all-sec-filings/content/0001493152-24-047078/0001493152-24-047078.pdf#page=98)
+
+The filing separately reports that MARA subsequently repaid $750 million of bitcoin-collateralized loans and received 17,477 BTC back. The latter repayment is neither a September stock nor one of the two early schedule buckets. Cash ratios here exclude interest, ordinary obligations, variable hosting, project commitments, transfers, and additional debt actions. They describe the specified reported items and reporting horizons. [Debt schedule](evidence-access.qmd#ev-a16ab13ce8c8a4) · [Cash and lease comparison](evidence-access.qmd#ev-74b697d097b041)
+
+![CleanSpark’s reported owned mining cost layers and revenue. A separate panel compares MARA’s reported cash with stated principal and leases with and without full December 2027 put exercise.](../figures/03-miner-financing.png)
+
+
+### Sandersville payment priority {#sec-wp044-026-04}
+
+CleanSpark’s consolidated debt principal was $4,176.910 million, which includes $2,276 million of 7.875% senior secured Sandersville project notes. The contractual rate implies $179.235 million of annual coupon at the reported principal. Payment timing starts April 1, 2027. The initial project debt-service reserve is $327 million and the initial minimum is $100 million. Restricted project proceeds finance construction and permitted uses. The company describes a separate uncapped parent completion guarantee and a rent-start condition for its expiry. The parent does not guarantee the notes. After the specified project rent commencement, the scheduled principal installment is sized to a project DSCR of 1.275 under the indenture. The notes’ first expected installments and other contingencies are disclosed by management. The stated ratio is an amortization rule, with no realized project cash coverage measured at the September date. [Project note input table](evidence-access.qmd#ev-e901c4958723d5) · [CleanSpark 10-K, debt and restrictions](evidence-access.qmd#ev-d7eb151d7ba482)
+
+These disclosures establish examples of physically matched cost and capital-specific funding assumptions. They strengthen ledger VII.02 and VII.03. Site dispatch, recurring cash available for debt service and mining-segment returns on invested capital require additional allocation and timing data. Riot's contemporaneous issuer and filing captures returned access errors in this intake, so the two-firm comparison draws its values only from the archived reports above. [Capture registry](evidence-access.qmd#ev-b6cdda2bdc65b6)
+
+

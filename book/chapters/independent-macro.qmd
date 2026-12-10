@@ -1,0 +1,353 @@
+# Monetary, policy and credit vintage replays {#sec-independent-macro}
+
+## Independent FX swap basis and BTC checks {#sec-wp044-131}
+
+The offline replay verified all frozen source hashes. It located Graph 5 through the workbook relationship table, independently decoded the worksheet cells, and matched the 57 weighted basis observations, 65 weighted forward-premium observations and 26 inferred lending positions, including the three turnover markers. It reproduced all anonymous series fields and their blanks. The BIS HTML independently dates publication to December 8, 2025 and links the workbook and graph. [BIS Quarterly Review article](https://www.bis.org/publications/qr-202512/global-fx-markets-when-hedging-takes-centre-stage) · [Graph 5 data workbook](https://www.bis.org/publications/statistics-qt2512b-data_1.xlsx).
+
+
+### Quantity, price and clock conventions {#sec-wp044-131-01}
+
+The weighted three-month basis runs February 2021–October 2025 in basis points. It is negative at all 57 dates, with a minimum of −58.4983 bp in October 2022, closest to zero at −4.0408 bp in August 2025, and −9.4360 bp in October 2025. The last observation is present in the workbook as N66:O66. Under the graph’s convention, a negative basis indicates a dollar premium in FX swaps after taking the interest rate differential into account. This price measure does not identify an exogenous shortage shock or a lender-specific loan quantity.
+
+The three-month annualized forward premium in percent spans January 2020–May 2025. All 65 weighted values are positive, from 0.4887% to 3.3867%, with 2.9436% in May 2025. It includes the rate differential. The graph lists EUR, JPY, CHF, AUD and CAD against USD for the forward-premium panel and EUR, JPY, GBP, CHF and CAD for the basis panel. The workbook columns for members have one collective header and no individual labels or published weights. The source graphic also treats the member lines collectively. Two basis member columns contain eight and seven early blanks. The weighted value remains in the range of available members in every row. These checks preserve the anonymous columns and do not assign currencies, infer weights or equate the two constituent sets. [Original BIS graph and notes](https://www.bis.org/sites/default/files/migrated/qr/publ_qtrpdf_r_qt2512/publ_qtrpdf_r_qt2512_images_chap2-gra5.jpg).
+
+The 26 quarterly net USD lending figures run from 2019 Q1 through 2025 Q2. They are inferred outstanding off-balance-sheet dollar positions to nonbanks. The BIS combines US and euro-area bank balance-sheet currency mismatches with CLS derivative positions under the stated offset assumption. The 2019 Q2, 2022 Q2 and 2025 Q2 turnover markers are $105.891bn, $122.334bn and $115.862bn, for net-net transactions with tenor of three months or longer at the selected survey points. They use a separate scale and definition from the quarterly outstanding positions. Missing quarters are left blank. Neither scope should be added directly to the LBS or GLI bank-credit balances. The ECB’s separate report identifies a roughly three-trading-day episode from March 23 to 27, 2023 when the EUR/USD swap-implied dollar rate was as much as 9 bp above the central-bank swap line rate. This is an independent stress-price comparison on a different benchmark and clock. It does not identify a member of the anonymous BIS panel. [BIS Graph 5](https://www.bis.org/publications/qr-202512/global-fx-markets-when-hedging-takes-centre-stage) · [ECB money market study](https://www.ecb.europa.eu/press/euromoneymarket/html/ecb.euromoneymarket202504.en.html).
+
+
+### Retrospective market alignment and associations {#sec-wp044-131-02}
+
+The independent code builds contiguous monthly returns from the last calendar day’s BTC marks, then fits the same simple regressions with QR and a direct Bartlett/Newey–West sandwich for three lags. It uses the finite-sample n/(n−p) covariance correction and pointwise normal critical values. It matched all 56 aligned rows and all eight coefficients and intervals, including the 51-observation common-support sensitivity. The last basis-only next-month target ends in November 2025, before chart publication. All fits are retrospective. Historical public availability of the workbook values at individual BTC forecast origins has not been shown.
+
+| Specification | Slope per +10 bp basis, log percentage points | Pointwise 95% interval | n |
+|---|---:|---:|---:|
+| Same month, basis only | −5.458 | [−11.160, 0.243] | 56 |
+| Next month, basis only | +3.145 | [−1.826, 8.116] | 56 |
+| Same month, basis only on joint support | −5.579 | [−11.386, 0.228] | 51 |
+| Next month, basis only on joint support | +2.882 | [−2.262, 8.026] | 51 |
+| Same month, joint with forward premium | −14.274 | [−20.711, −7.837] | 51 |
+| Next month, joint with forward premium | −4.273 | [−11.285, 2.739] | 51 |
+
+The paired forward-premium slopes in the joint regressions are −5.662 [−8.888, −2.437] for the same month and −4.659 [−7.793, −1.526] for the next month. The sample correlation of regressor changes is −0.712. Restricting the basis-only regressions to the joint sample preserves their inconclusive intervals. Adding the correlated forward premium changes the conditional coefficients more materially. This is a specification-dependent association. Pointwise intervals on the studied sample do not establish structural effects or standalone real-time predictive performance. [BIS data](https://www.bis.org/publications/statistics-qt2512b-data_1.xlsx).
+
+Run `python independent_replay.py <intake-directory> --market data/coinmetrics.csv` from the research root. Pass `--source <raw-directory>` if the sources and analytical CSVs are stored separately. The replay writes no files.
+
+
+## Independent Australian credit and forecast review {#sec-wp044-146}
+
+The offline replay validated every saved source hash, extracted four printed growth cells per series from 142 original Reserve Bank of Australia monthly release pages, and compared all 2,840 cells in 710 series-by-release records. Both month-on-month headings are the prior and reference months. The year-ended columns are the same month of the prior year and the current reference month. This layout matters because the current report’s previous-month value is already the vintage visible when that new report appears. The printed rates are seasonally adjusted and adjusted for breaks. The domestic reporting institutions and credit concept have their own perimeter. They are not a cross-border aggregate or a sector-level real transaction flow. [RBA financial aggregates, April 2026](https://www.rba.gov.au/statistics/frequency/fin-agg/2026/fin-agg-0426.html).
+
+Every first-to-next revision of the reference month’s monthly growth rate reproduced, giving 705 comparisons and 141 per series. Values changed in 23 total credit, 12 housing, 48 personal, 53 business and 46 broad money observations. The counts refer to the precision printed in the press release. The archive documents the 2019 Economic and Financial Statistics collection and the addition in March 2023 of parallel series excluding warehouse trust lending. The latter does not independently establish a break in the headline series.
+
+| Reference month | Visible release date used | HTML machine date |
+|---|---|---|
+| Oct 2020 | 30 Nov 2020 | 30 Oct 2020 |
+| Dec 2020 | 29 Jan 2021 | 29 Jan 2020 |
+| Dec 2021 | 31 Jan 2022 | 23 Dec 2021 |
+| Oct 2022 | 30 Nov 2022 | 31 Oct 2022 |
+| Aug 2024 | 30 Sep 2024 | 30 Aug 2024 |
+| Oct 2024 | 29 Nov 2024 | 31 Oct 2024 |
+
+The six discrepancies are present in the raw markup. Using any listed machine date would move the forecast earlier. April 2026 is a different case. Both date fields agree on June 3, while the reference heading and numeric columns both identify April. This shifts the release into June alongside the June 30 publication for the May reference month. It leaves no release in the previous calendar month and does not imply the release was a whole month later than an established scheduled date. The April forecast uses June 4 as origin and July 2 as target end. [RBA April 2026 release](https://www.rba.gov.au/statistics/frequency/fin-agg/2026/fin-agg-0426.html) · [RBA May 2026 release](https://www.rba.gov.au/statistics/frequency/fin-agg/2026/fin-agg-0526.html).
+
+
+### Fixed forecast and precedence {#sec-wp044-146-01}
+
+The review rebuilt the direct 28-day forecasts from the project’s original Coin Metrics BTC prices using independent date alignment and an SVD ridge calculation. Every actual, benchmark and two fitted forecasts matched. The Australian local release date is followed by one calendar day before the closing BTC price used as the origin. The outcome starts at that next labeled UTC-day close. The rule avoids dependence on a verified Sydney intraday release time. Each credit or money input is the difference between the new and previous monthly growth figures printed in the same report, in percentage points. It can include revisions to the previous month. It does not represent a forecast surprise.
+
+The 106 training targets end by December 29, 2023. The November 2023 reference cohort is excluded because its December 23 origin and January 20 outcome span the split. The held sample begins with a February 1, 2024 origin and ends with a November 28, 2026 target, with 34 common targets. The October 2026 reference observation itself is present but its December 29 target exceeds the December 7 cutoff. The ridge penalty and feature scaling are fixed from training alone, and the held sample has no refits.
+
+| Forecast | RMSE | MAE |
+|---|---:|---:|
+| Zero return | 13.8543 | 11.0744 |
+| Training mean | 13.6869 | 11.0966 |
+| BTC-only ridge | 13.6407 | 11.0547 |
+| BTC plus five RBA series | 14.5800 | 11.7541 |
+
+The RBA block adds .9393 RMSE against the BTC-only ridge. The paired circular four-release block interval is [.3275, 1.6652] using a fixed seed and 4,000 resamples. Its interval against the zero forecast spans zero. Adjacent held origins are 21–42 days apart. Three adjacent pairs have overlapping 28-day outcomes, including both 21-day pairs and the 27-day pair between the two June 2026 releases. Four-release resampling operates in release order and blocks are uneven on a calendar clock. There are only 34 held targets. The result supports a limited retrospective forecast comparison for the tested feature and benchmark specification. Prospective validation and structural inference remain open.
+
+From the research root, run `python iterations/37/rba-vintages/independent_replay.py iterations/37/rba-vintages --market data/coinmetrics.csv`. The script does not write files.
+
+
+## Independent central-bank original release review {#sec-wp044-148}
+
+The read-only audit validates the frozen source hashes and reproduces the Eurosystem rollforward from original HTML using an independent table parser. It checks all 25 weekly release/reference pairs and 230 stock and flow equations across 23 adjacent statement intervals. Publication was four or five calendar days after the balance date. The two selected periods are kept separate at their calendar gap. Of the 230 residuals in EUR millions, 174 are zero, 25 are −1, 29 are +1, one is −2 and one is +3. The largest residual belongs to the sum of three individually rounded liability items.
+
+The April 3, 2020 observation, published April 8, records total assets rising EUR 137.135bn, made up of EUR 97.466bn of published transactions and EUR 39.669bn of separately reported adjustments. Gold rose EUR 39.268bn entirely through the adjustment column. Monetary-policy securities rose EUR 33.975bn with EUR 41.737bn in transactions and −EUR 7.762bn in adjustment.
+
+The October 2, 2026 observation, published October 7, records total assets rising EUR 50.564bn even though published transactions were −EUR 5.954bn. Quarter-end adjustments were +EUR 56.519bn with a −EUR 1m rounding residual. Gold rose EUR 53.398bn entirely through adjustments. Monetary-policy securities fell EUR 12.514bn, including −EUR 8.008bn of transactions and −EUR 4.506bn of adjustments. The banknote, current-account and deposit-facility sum fell EUR 3.223bn. These statements show how an asset increase can accompany asset transaction runoff and a falling liability-side base proxy.
+
+The Bank of Japan account publication dates and JGB balances reproduce for all ten captures. Examples are the April 30, 2020 account published May 7, with JGBs of JPY 478.960095tn, and the November 30, 2026 account published December 2, with JGBs of JPY 506.602033tn. The separate monthly JGB transaction publications for September, October and November 2026 are dated October 7, November 9 and December 7. Their JGB stock, net flow, outright purchase and redemption cells agree with the three corresponding columns of the November report. In JPY trillions, the net flows were −15.9197, +1.2694 and +1.3246. Outright purchases were +2.3172, +2.1363 and +2.1650, while redemptions were −18.2369, −0.8669 and −0.8404. A positive monthly purchase count can coexist with net runoff. The three attempted original April 2020 transaction URLs return 404. The April 2020 account stock cannot recover the missing transactions.
+
+October 2026 broad-money annual growth is +3.6% in the Eurosystem release on November 26 and +0.9% in the Japanese release on November 11 at 08:50 local time. The Japanese November report is dated December 9, past the December 7 cutoff. The three selected Federal Reserve H.4.1 statements verify the printed Wednesday-point columns and distinct public report dates, respectively March 25/26, November 25/27 and December 2/3. The November holiday release uses a two-day gap. Wednesday reserve balances in those statements are USD 3.036073tn, 2.928659tn and 2.911233tn.
+
+The findings support separate tracking of stocks, reported transactions, separately stated adjustments, central-bank liabilities and broad money on their original clocks. The sources have different accounting conventions, reporting frequencies, institutional scope and denominators. The selected archives establish these distinctions at the observed dates. A uniform multi-country transaction shock, full historical real-time forecast panel or causal Bitcoin response would require additional data and identification.
+
+Run from the research root with `python iterations/34/central-bank-vintages/independent_replay.py --pdf-wheel iterations/06/ecb-history/pypdf-7.3.1-py3-none-any.whl`. The script uses the iteration’s source directory and its existing analytical CSVs.
+
+
+## Independent BIS cross-border credit review {#sec-wp044-149}
+
+The review checked all eight source hashes and reconstructed 41,075 unique LBS observations from the three SDMX XML responses. The counts are 19,183 for 384 global series, 21,592 for 432 selected borrower-area series, and 300 for six credit aggregate series. The samples cover 2014 Q1–2026 Q2. Eight returned series contain fewer than 50 quarterly observations. The selected aggregate arithmetic remains complete across the 50 quarters. The zipped GLI source supplies 18 relevant series and 150 matched currency-quarters, covering loans, international debt issuance and total credit in three currencies, with separate adjusted growth rates. The shorthand “international debt issuance” refers here to outstanding international debt securities issued by the relevant borrowers, with yearly adjusted growth reported separately.
+
+
+### Original release and current extract {#sec-wp044-149-01}
+
+| Q2 2026 cross-border bank measure | October release | Current XML |
+|---|---:|---:|
+| Adjusted change in all claims | +$1.3tn | +$1.272643tn |
+| Loans plus bank-held securities stock | $40.7tn | $40.733797tn |
+| Bank credit annual growth | 11% | 11.19% |
+| Adjusted bank credit increase | +$877bn | +$885.409bn |
+| Adjusted loan increase | +$560bn | +$563.285bn |
+| Adjusted increase in bank-held securities | +$317bn | +$322.124bn |
+| Adjusted emerging-market and developing economy credit increase | +$105bn | +$104.830bn |
+| Emerging-market and developing economy credit annual growth | 8.9% | 8.89% |
+
+The current bank credit flow identity reconciles as $563.285072bn plus $322.124295bn. The $8.409bn gap to the report is larger than rounding. It evidences a difference between the October 29 release and the frozen later extract. The revision path and detailed reasons remain unverified. The release also gives $424bn euro-denominated and $383bn dollar-denominated adjusted bank credit increases. The corresponding all-world credit-by-denomination aggregates were not returned in the selected XML, so those October figures have only primary-release verification. Current GLI euro and dollar international debt adjusted annual growth, 12.766% and 6.7%, agree with the report at its published precision. [BIS 29 October 2026 release](https://www.bis.org/publications/202610-commentary-ibs-gli).
+
+The emerging-market example contains a Q2 observation flagged as a break. The Q2 ordinary stock is $4.189636tn and the Q2 pre-break observation is $3.498415tn. The Q1 stock is $4.087413tn. The raw Q2-minus-Q1 stock change is +$102.223bn and the reported adjusted change is +$104.830bn. Substituting the Q2 pre-break observation for the Q2 stock gives −$588.998bn, which also differs materially from reported adjusted change. The pre-break field identifies an alternate same-quarter observation and is not a standalone recipe for reconstructing the published break- and FX-adjusted flow.
+
+
+### Overlap and what the gate supports {#sec-wp044-149-02}
+
+In current LBS, $6.484912tn of world USD-denominated cross-border loans and deposits to nonbanks minus $1.796110tn to US residents yields $4.688802tn outside the US. With the same filters the adjusted Q2 flow is +$115.825bn. For euro- and yen-denominated nonbank claims the LBS outside-area stocks are $1.635870tn and $0.167399tn in **USD-converted amounts**. The Q2 adjusted flows are +$108.433bn and +$10.232bn. Total claims and liabilities each reconcile to bank, nonbank and unallocated counterparty buckets within three thousand dollars in the recorded units. Those gross positions should stay separate.
+
+In GLI the wider USD-denominated bank loan stock is $6.940854tn, and its international debt security stock is $8.202911tn. Their sum is $15.143765tn. The $2.252052tn gap between GLI bank loans and the LBS outside-US position represents a perimeter difference. GLI expressly includes local foreign-currency loans and its methodology can use gap fills and additional sources. The gap alone does not measure a clean local-loan stock. GLI international debt securities describe issuers' outstanding debt across investor sectors. LBS securities measure reporting bank holdings. Those instruments can overlap and adding the two would double count an unknown amount. The EUR and JPY GLI stocks use native currency amounts and require explicit conversion and harmonized dates for any cross-currency level comparison. [BIS GLI methodology, section 3](https://www.bis.org/pages/statistics/gli-methodology.pdf#page=6).
+
+This verifies the narrow III.02 stock and adjusted-flow exercise, global banking counterparty sectors and selected borrower geographies, with a documented overlap limit. The ledger also asks for currency basis and dollar stress. The selected volume records do not identify a cross-currency basis, synthetic funding, or a dollar shortage. The extract pools reporting banks and omits a joint lender-country or lender-sector-by-borrower-sector funding matrix. A sparse GLI bank-versus-all-lenders dimension cannot reconstruct that matrix. The single freeze and October published commentary provide a check on selected original-release aggregates. They do not establish sequence-wide historical availability or give validated real-time predictors. The attempted joint local-foreign-currency SDMX key returned 404 and contributes no observations. The full III.02 gate remains partial on those dimensions.
+
+For offline reproduction run `python independent_replay.py <source-directory>`. It checks source bytes and printed reconciliations independently of the main replay.
+
+
+## Independent international rates and policy window review {#sec-wp044-153}
+
+The review independently rebuilt the common-date inputs and OLS forecasts from the staged agency files and package Coin Metrics data. The replay does not import the staged implementation. It also reads the primary workbooks directly and uses a separate matrix implementation of HC3. Running it with the staged results file matched the sample counts, dates, held RMSE and MAE, and all four event slopes and confidence intervals.
+
+```powershell
+python independent_replay.py --source <frozen-source-directory> --btc <coinmetrics.csv> --results <results.json>
+```
+
+
+### Coverage, clocks and units {#sec-wp044-153-01}
+
+All overlapping series start at the declared December 1, 2014 search bound. The review reconstructed 2,749 common daily records and 625 last-common observations in completed ISO weeks. The UK nominal 2Y/10Y and real 10Y curves each contribute 3,032 values through November 30, 2026. Japanese 2Y and 10Y each contribute 2,929 through the same date. ECB AAA and all-issuer nominal curve cells each contribute 3,066 through December 7. The U.S. 2Y, 10Y and 10Y real series each supply 3,005 values through December 7. The broad dollar supplies 2,994 through December 4 and each bilateral H.10 series 3,001 through December 4. BAA10Y provides 3,000 through December 7. The last complete common ISO week ends with the November 27 observation. November 30 is a valid daily row, but the last-common weekly return ending on that Monday would be truncated by source coverage. It is correctly excluded. Individual market feeds retain their own closing conventions and the panel matches calendar labels.
+
+The Treasury constant-maturity, ECB Svensson spot, UK fitted nominal and inflation-indexed spot, and Japanese government curve levels are distinct benchmark constructions. Rates and spreads are provided in percentage points before converting differences to basis points. The all-issuer minus AAA euro-area spread is a curve-composition comparison. BAA10Y is already the Moody's Baa to 10Y Treasury spread and requires no second Treasury subtraction. USD per EUR and GBP increases denote appreciation of those currencies against USD. JPY per USD increases denote a stronger USD and a weaker yen. Coin Metrics dates label the measured UTC calendar day whose close is the next midnight. [Bank of England curve methods](https://www.bankofengland.co.uk/statistics/yield-curves) · [ECB yield curves](https://www.ecb.europa.eu/stats/financial_markets_and_interest_rates/euro_area_yield_curves/html/index.en.html) · [Japan Ministry of Finance rates](https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/index.htm) · [FRED BAA10Y](https://fred.stlouisfed.org/series/BAA10Y) · [Coin Metrics PriceUSD clock](https://coverage.coinmetrics.io/asset-metrics/PriceUSD)
+
+The market predictors use differences ending two ISO weeks before the outcome endpoint. BTC persistence is a separate previous-return input, available after its own close. H.10 states that the prior business week's daily values are released at 4:15 p.m. ET on Monday or the next business day after a holiday. The Bank of England targets noon next business day for its current curve estimates, while its monthly archive updates by the second working day of the month. Lagging is a timing safeguard. These files remain delayed latest-vintage data with no historical per-observation availability log. ALFRED's first release markers for today's broad goods-and-services dollar index start in 2019 and include older back history. This history can be used when fitting at the 2021 boundary, subject to the latest-vintage caveat. The resulting retrospective calendar is a research alignment and provides no executable timestamp when holiday schedules, releases, or the last common endpoint were uncertain. Monthly NY Fed ACM estimates remain outside the predictor set, as full-sample revised model estimates cannot supply a real-time feature. [Fed H.10 schedule](https://www.federalreserve.gov/releases/h10/) · [ALFRED daily rates archive](https://alfred.stlouisfed.org/category?cid=94&ob=pv&od=desc&t=broad) · [NY Fed term premium](https://www.newyorkfed.org/research/data_indicators/term-premia-tabs)
+
+
+### Fixed-coefficient holdout {#sec-wp044-153-02}
+
+| Model | Main RMSE | Main MAE | Friday-only RMSE | Friday-only MAE |
+| --- | ---: | ---: | ---: | ---: |
+| Zero change | 7.0734 | 4.9252 | 6.9155 | 4.9981 |
+| Training mean | 7.1677 | 5.0951 | 6.9132 | 5.0682 |
+| Raw persistence | 9.8900 | 7.2658 | 9.6897 | 7.1058 |
+| Fitted BTC only | 7.1688 | 5.1145 | 6.9399 | 5.1197 |
+| Fitted BTC plus broad dollar | 7.1678 | 5.1141 | 6.9546 | 5.1416 |
+| International rates and FX | 7.9297 | 5.7935 | 8.1086 | 6.2663 |
+
+The main holdout has 256 consecutive ISO weeks from January 7, 2022 through November 27, 2026 and 363 training weeks. Its zero-change forecast has the lowest measured error. The Friday sensitivity requires four consecutive Friday endpoints, covering the target return, the previous BTC return and the endpoints of the delayed market change. It retains 243 train and 169 held weeks, and has 17 ISO-week discontinuities between adjacent retained outcomes. Its training mean is marginally better on RMSE and zero is better on MAE. The international block is worse than either in both samples. If the Friday inference uses circular eight-retained-observation resampling, these are blocks in selected-observation order and may cross calendar gaps. Its interval should carry that description, or use a block scheme that respects the actual clock. The point-score ranking is unaffected by this distinction.
+
+
+### One-year OIS event windows {#sec-wp044-153-03}
+
+The UK workbook's *surprises* tab contains release timestamps in GMT. Keeping typed Boolean MPC rows yields 97 distinct matched dates from December 4, 2014 to April 30, 2026. The source documentation specifies yield changes in percentage points, so `GBP1YOIS=` is multiplied by 100 to express basis points, with positive meaning a rise in the one-year rate. August 1, 2024 is an example with a −6.53 bp source move at 11:00 UTC. The workbook explains previous exclusions due to wrong clock times or unavailable quotes for 2020 announcements. The April 2026 revision is the vintage used.
+
+The EA Monetary Event Window combines press release and press conference and reports its 1Y OIS move directly in basis points, as the later quote less the earlier quote. The review obtained 88 distinct dates from December 4, 2014 to October 30, 2025. They include 72 numeric Excel serials and 16 day-first date strings, without imputing a publication timestamp. The workbook dates a July 2022 shift in its before/after windows. Its disclosed stale-quote correction affected a one-month rate in September 2014, outside this panel. The UK and EA windows differ by construction. [UK database and April 2026 vintage](https://www.bankofengland.co.uk/working-paper/2023/measuring-monetary-policy-in-the-uk-ukmpd) · [UK supplement, Table A.1](https://www.bankofengland.co.uk/-/media/boe/files/working-paper/2023/measuring-monetary-policy-in-the-uk-ukmpd-appendix.pdf#page=4) · [EA-MPD workbook](https://www.ecb.europa.eu/pub/pdf/annex/Dataset_EA-MPD.xlsx) · [ECB monetary-event method](https://www.ecb.europa.eu/pub/pdf/annex/Appendix_Measuring_Euro_Area_Monetary_Policy.pdf#page=8)
+
+| Region and outcome | Slope per +10 bp | HC3 95% interval |
+| --- | ---: | ---: |
+| EA, prior close to event-date close | −2.094 | [−6.781, 2.593] |
+| EA, event-date close to next close | 1.078 | [−1.688, 3.845] |
+| UK, prior close to event-date close | 0.340 | [−1.347, 2.027] |
+| UK, event-date close to next close | 0.852 | [−0.909, 2.613] |
+
+All 185 source observations have the three necessary BTC closes. Every interval spans zero. OIS changes are intraday measured market responses that can contain economic information and forward guidance. Daily BTC windows include other news, so both null and non-null descriptive associations would require further evidence for a causal monetary transmission claim.
+
+
+### August 2024 bounds {#sec-wp044-153-04}
+
+From July 30 to the July 31 announcement-day observations, USD/JPY fell 2.197 log percent and BTC 2.287 log percent. The nominal 2Y U.S.–Japan spread narrowed from 397.6 to 384.0 bp. By August 5 the cumulative moves were −6.567 and −19.716 log percent, respectively, with the spread at 362.5 bp. The August 2 spread was lower, 347.0 bp, so the spread did not narrow monotonically. The falling yen-per-dollar quotation means the yen strengthened. Adding the July 30 annual yield differential of 3.976 percentage points over six calendar days contributes only 0.0654 percentage points. The resulting −6.501 log percent on August 5 is an indicative unhedged FX rate-difference proxy for long USD and short yen. The actual short-term funding rate, position size, forward basis, haircuts, margins, and leverage terms remain unidentified.
+
+The Bank of Japan announced its move toward a 0.25% overnight call rate on July 31, effective August 1. July 31 also has a Federal Reserve meeting. The United Kingdom's MPC decision fell on August 1, and the delayed episode window incorporates the U.S. employment release of August 2. The BIS interprets the turmoil as involving multiple shocks and procyclical leverage. These overlapping events, the cross-market closing clocks and weekend BTC trading preclude isolating the Bank of Japan decision or identifying BTC-specific yen-funded holdings. [BOJ decision](https://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2024/g240731.htm) · [July 31 FOMC statement](https://www.federalreserve.gov/newsevents/pressreleases/monetary20240731a.htm) · [August 2 BLS release](https://www.bls.gov/news.release/archives/empsit_08022024.htm) · [BIS Bulletin 90](https://www.bis.org/publications/bulletin-90-market-turbulence-and-carry-trade-unwind-august-2024)
+
+
+### Rights and reproducibility {#sec-wp044-153-05}
+
+Access to source URLs does not establish redistribution rights. FRED's BAA10Y page carries Moody's explicit reproduction and redistribution restriction. The dated weekly first differences and repeated lag columns can reveal the underlying sequence when anchored to a level. Keep those row-level constructs, the raw file and any externally reconstructed licensed values in the private replay unless authorized. The Bank of England yield-curve archive refers to its website legal terms, which state personal/internal noncommercial default use subject to specifically stated exceptions. The UKMPD workbook names LSEG Tick History as underlying; the product-specific reuse rights for the workbook and detailed outputs were not established here. EA-MPD is offered by the authors for download. Its availability, like UKMPD, does not itself license onward distribution of the workbook. Use citations and published aggregate findings while separately confirming terms for any outward package. [FRED Moody's notice](https://fred.stlouisfed.org/series/BAA10Y) · [Bank of England legal terms](https://www.bankofengland.co.uk/legal/) · [ECB reuse notice](https://www.ecb.europa.eu/services/disclaimer/html/index.en.html)
+
+
+## Independent reserve facility and matched-balance review {#sec-wp044-156}
+
+The [independent replay](evidence-access.qmd#ev-9078d57386ec06) checks the archived file digests, reads the workbook's typed OOXML cells, parses original H.4.1 tables by their Wednesday heading, and checks the model's exported accounting without importing its implementation. The input workbook and release copies are read only.
+
+```powershell
+python iterations/26/reserve-elasticity/independent_replay.py
+```
+
+
+### Workbook coverage and timing {#sec-wp044-156-01}
+
+The official workbook contains 9,812 transaction records with 1,806 distinct borrower RSSD identifiers. Dates use Excel's 1900 calendar, RSSDs are numeric identifiers, ABA routing numbers are text, and advances are in U.S. dollars. The cent-rounded gross advance total is $759,593,841,689.01. It sums originations, which may be rolled or refinanced, without describing exposure at a single date. Amounts in the raw XML include binary-storage artifacts beyond cents. The sum agrees with the existing analysis at cent precision. [Federal Reserve program releases and transaction data](https://www.federalreserve.gov/financial-stability/bank-term-funding-program.htm)
+
+Advance dates range from March 13, 2023 to March 11, 2024. Every contractual term equals the calendar difference from origination to scheduled maturity. The scheduled terms range from 1 to 369 days in the workbook. Realized full repayment durations range from 1 to 368 days, with a median of 13 days. There are 7,885 early full repayments and 1,927 on maturity. None occurs on or before origination or after scheduled maturity. The last reported full repayment is March 7, 2025. The workbook definitions expressly allow partial repayments before that full repayment date. They give no interim principal balances or transaction identifier for uniquely resolving repeated rows.
+
+Across the full published fields, 64 sets contain identical records. Retaining one per set removes 93 rows and $3.52355 billion in gross advances. Equal dates, identifiers, amounts and pledge fields can correspond to separate same-day transactions. The workbook does not let the analyst distinguish these from accidental duplicates, so the primary replay preserves their multiplicity and reports collapse only as a sensitivity. At the May 3 position date, exact-row collapse reduces the proxy by $210 million.
+
+
+### Face-value proxy and observed Wednesday balances {#sec-wp044-156-02}
+
+The audit applies a half-open calendar interval from the advance date through the day before full repayment. At each observed Wednesday it sums original face amounts for the rows still in that interval. H.4.1 supplies a published Wednesday position as the final column, separate from the report's daily average and its changes. The original workbook is retrospective disclosure, so its rows do not form a contemporaneous loan-level information set.
+
+| Wednesday | H.4.1 BTFP stock | Gross unretired proxy | Classification-matched proxy | Matched excess |
+| --- | ---: | ---: | ---: | ---: |
+| March 15, 2023 | $11.943bn | $11.945bn | $11.945bn | $0.002bn |
+| March 22, 2023 | $53.669bn | $53.975bn | $53.975bn | $0.306bn |
+| April 12, 2023 | $71.837bn | $72.445bn | $72.445bn | $0.608bn |
+| May 3, 2023 | $75.778bn | $90.272bn | $76.428bn | $0.650bn |
+| June 14, 2023 | $101.969bn | $117.040bn | $103.196bn | $1.227bn |
+| September 13, 2023 | $107.993bn | $124.853bn | $111.009bn | $3.016bn |
+| January 24, 2024 | $167.768bn | $172.772bn | $172.772bn | $5.004bn |
+| September 11, 2024 | $97.667bn | $103.055bn | $103.055bn | $5.388bn |
+| March 12, 2025 | $0 | $0 | $0 | $0 |
+
+First Republic appears eight times under one RSSD. Two of its original advances remained inside the half-open interval on May 3, totaling $13.84414061978 billion at face value. The May 4 release states that First Republic's outstanding BTFP and discount-window loans moved to Other Credit Extensions after the May 1 receivership. The review kept those advances in the proxy for earlier positions. Removing the outstanding First Republic proxy on and after the May 3 observation reduces that day's discrepancy from $14.49434572435 billion to $0.65020510457 billion. The reclassification is evidence about the reported category. It does not establish either the remaining principal on each loan or how much of all Other Credit Extensions was attributable to First Republic. Interim principal payments, as-of timing and rounding limit comparison. The larger 2024 residuals cannot be assigned uniquely to those causes. [May 4 H.4.1 notice and Wednesday table](https://www.federalreserve.gov/releases/h41/20230504/)
+
+From March 15 to March 22, BTFP Wednesday stock rose $41.726 billion while total reserve balances fell $74.222 billion. The directions can differ because the Federal Reserve balance sheet has multiple simultaneous reserve-supplying and reserve-absorbing items. The comparison establishes realized facility use and realized aggregate reserve balances, without identifying an isolated effect on reserves, deposits, spending or consumer prices. BTFP offered eligible counterparties recourse funding against eligible securities valued at par, with origination caps tied to pledged collateral and penalty-free prepayment. The January 24, 2024 evening announcement applied the reserve-interest floor to new loans from January 25 according to the subsequent periodic report. The January 24 Wednesday stock therefore precedes that pricing change. New advances ceased March 11, 2024. The final report separately confirms zero outstanding as of March 31, 2025 and no Federal Reserve losses from the facility. [March 16 H.4.1](https://www.federalreserve.gov/releases/h41/20230316/) · [March 23 H.4.1](https://www.federalreserve.gov/releases/h41/20230323/) · [Initial terms](https://www.federalreserve.gov/newsevents/pressreleases/files/monetary20230312a1.pdf) · [February 2024 report to Congress](https://www.federalreserve.gov/publications/files/13-3-report-btfp-20240213.pdf) · [Final report](https://www.federalreserve.gov/publications/files/13-3-report-btfp-20250411.pdf)
+
+
+### Matched model verification {#sec-wp044-156-03}
+
+The exported daily paths cover the full 48-case design and 1,728 periods. The review independently reconstructed opening reserves of 30, spendable deposits of 100, business loans of 125, term liabilities of 35, and bank equity of 50. Using the exported stock and flow columns, The review verified every period's balances and changes in settlement base, deposit liabilities, term liabilities, business principal, emergency facility debt, unpaid redemption queue, and bank equity. Opening fiscal/eligible bonds of 30 stay fixed in the balance-sheet check. The review inferred wallet holdings from base minus reserves and checked the wallet redeposit rule separately. The review also recomputed the queue/facility peaks, withdrawal amounts, and the displayed demand-window summaries. [Daily accounting](evidence-access.qmd#ev-cd645a6440101d) · [Matched summary](evidence-access.qmd#ev-ef4a466ed89056)
+
+| Withdrawal request per period | Term maturity period | Peak queue, fixed base | Peak queue, payment-only | Peak queue, buffer support |
+| ---: | ---: | ---: | ---: | ---: |
+| 4 | 6 | 15.000 | 0 | 0 |
+| 8 | 6 | 39.000 | 15.000 | 15.000 |
+| 12 | 6 | 51.000 | 28.633 | 28.633 |
+| 4 | 13 | 4.233 | 0 | 0 |
+| 8 | 13 | 22.800 | 0 | 0 |
+| 12 | 13 | 27.924 | 2.255 | 2.255 |
+
+The table conditions on endogenous private bank lending. For example, six requests of 8 plus 21 requested from the term conversion at maturity period 6 total 69. Opening reserves of 30 and a capped facility of 24 leave a peak unpaid queue of 15 in both facility policies. The observed outcomes also depend on the redeposit rule and on the household-resource limits at higher demand. At request 8, shifting the term conversion to period 13 clears the queue under both facility policies. Payment support and reserve-buffer support can produce different private lending even when queues match because the latter can leave more reserves against deposits. Demand zero is a zero-withdrawal comparison. It retains the model's periods 4–9 confidence and interest settings.
+
+The matched scenarios establish the mechanism and its thresholds under the stated rules. There is no estimated empirical correspondence between those parameters and the BTFP loan panel, or between the scenario's payment/price rules and an actual Bitcoin settlement regime.
+
+
+## Independent dollar funding review {#sec-wp044-166}
+
+The review independently reconstructed the source release times, principal outstanding and market returns. The audit reads frozen provider files and published CSV outputs without importing the analysis module. It matches 32 source hashes, five release clocks, 25 intraday price windows and five daily comparisons. It constructs principal outstanding by adding individual active contracts directly on each date, using all 652 USD swap operations. All 183 Wednesday balances match H.4.1 within $0.5 million, the rounding tolerance of the published series. The five seven-day gross settlement and net stock windows also reproduce exactly. [Audit script](evidence-access.qmd#ev-7dff58c9c09a3b), [Wednesday reconciliation](evidence-access.qmd#ev-91663442230ef6), [event stock table](evidence-access.qmd#ev-cae3a3099e2d75).
+
+The issuer clocks were verified from the official release pages. All five times use Eastern daylight time, four hours behind UTC. The price just before the announcements is the close of the five-minute bucket starting at event time minus five minutes. The 30-minute response ends at the close of the bucket starting at event time plus 25 minutes. The two-hour response uses the bucket starting at plus 115 minutes. The pre-announcement change uses the same close-to-close convention. Coin Metrics PriceUSD measures the end of the labeled UTC day. The daily comparison includes BTC's move between the same date labels as the equity and gold funds, with a wider span and different measurement times. It is a sensitivity check for clock choice. [Release register](evidence-access.qmd#ev-c0487b16b575fc), [market return windows](evidence-access.qmd#ev-d6e9b94d1d9a6f), [Coin Metrics daily clock](https://coverage.coinmetrics.io/asset-metrics/PriceUSD).
+
+
+### Counterexamples and sensitivity {#sec-wp044-166-01}
+
+- The March 15, 2020 BTC move of +6.09 log percentage points in 30 minutes is the largest of the five announcements. The Federal Reserve cut its policy rate and announced Treasury and mortgage-backed securities purchases at the exact same minute. The five-event half-hour mean is +1.90 log points. Without this episode, it is +0.85. The mean is descriptive given shared crisis dates. [Federal Reserve FOMC release](https://www.federalreserve.gov/newsevents/pressreleases/monetary20200315a.htm).
+- The March 19, 2020 BTC return was −1.00 log point in the first 30 minutes and +14.01 on the UTC day. This is a concrete example of sign reversal across clocks. The March 20 and March 31 half-hour gains also flip sign on their respective UTC dates. [Intraday](evidence-access.qmd#ev-d6e9b94d1d9a6f), [daily comparison](evidence-access.qmd#ev-d6174c939e1fcf).
+- The March 12, 2023 comparison is at 21:00 UTC. Its two-hour window includes the United States government statement on SVB and Signature Bank at 22:15 UTC. The 2023 two-hour comparison median is +0.55 log point across all four dates and +0.16 without March 12. The corresponding announcement return is +0.79. The raw comparison stays in the archive. The March 19, 2023 announcement also shares its date with the Swiss authorities' Credit Suisse rescue. The comparator exercise has no basis for randomization inference. [Treasury, Federal Reserve and FDIC joint statement](https://www.federalreserve.gov/newsevents/pressreleases/monetary20230312b.htm), [FINMA release](https://www.finma.ch/en/news/2023/03/20230319-mm-cs-ubs/).
+- Two announcements increased the frequency of seven-day swap operations. From the prior day to the seventh calendar date the swap stock rose $145.57 billion around March 20, 2020 and $0.12 billion around March 19, 2023. The half-hour returns were +2.43 and +0.79 log points. This contrasts nominally similar policy actions with very different subsequent usage. The 2020 windows overlap each other and include subsequent draws under earlier decisions. Gross future settlements and net stocks reflect demand, settlement and maturities. The March 31, 2020 announcement concerns FIMA repo. The audited swap balance supplies contemporaneous background for that separate program. [Frequency releases for 2020](https://www.federalreserve.gov/newsevents/pressreleases/monetary20200320a.htm) and [2023](https://www.federalreserve.gov/newsevents/pressreleases/monetary20230319a.htm), [FIMA release](https://www.federalreserve.gov/newsevents/pressreleases/monetary20200331a.htm).
+
+The official-operation accounting and announcement clocks are reproducible. Isolating an external funding shock would require a measure of the unexpected funding intervention, contemporaneous funding prices, and controls for the bundled policy and credit news. The observed central-bank counterparty is not the ultimate private borrower. Settlement figures do not establish a flow from official swaps into BTC. Keep funding identification and private borrower exposures open in III.02 and IX.B. [Federal Reserve swap arrangement mechanics](https://www.federalreserve.gov/monetarypolicy/bst_swapfaqs.htm).
+
+
+## Independent UK credit release and calendar review {#sec-wp044-167}
+
+The offline replay reopens all 84 official workbooks, verifies their archived hashes and independently reads all 4,032 selected cells. It validates 747 next-release flow revisions, rebuilds the UK transaction and stock features, and reconstructs the BTC returns from the saved source prices. An independent statsmodels fit reproduces every held prediction and pooled MAE/RMSE for the 35 UK dates and 27 UK–euro-area dates. The training samples contain 48 and 32 dates respectively, with all training targets ending before the first held origin. The shared-calendar audit joins the same reference month and uses the later publication date for its return origin. Coin Metrics uses the opening date of each PriceUSD interval as the row label. The value is the close of that UTC day, so a release dated on that day precedes the forecast fixing. [Coin Metrics fixing convention](https://github.com/coinmetrics/docs-website/blob/master/market-data/market-data-faqs.md) · [Forecast design](evidence-access.qmd#ev-405cbafb24897a).
+
+
+### Scope and chronology checks {#sec-wp044-167-01}
+
+- Table B uses BI2O and B3PS for seasonally adjusted sterling outstanding consumer credit and changes. Table D uses VTXK and VTVJ for outstanding sterling lending secured on dwellings and reported changes. Table E measures approvals by value and number. Approvals are indicative of potential borrowing and omitted from the transaction feature. The workbook notes warn that Table D changes can differ from gross lending less repayments because of seasonal adjustment and coverage. The Bank separately adjusts net lending for items such as write-offs. [BoE April 2024 release and workbook](https://www.bankofengland.co.uk/statistics/money-and-credit/2024/april-2024) · [Lending definitions](https://www.bankofengland.co.uk/statistics/details/further-details-about-total-lending-to-individuals-data).
+- Table F covers private nonfinancial corporations in all currencies, reported in sterling-equivalent billions. VYVV is the Bank’s headline total, ZID5 net equity issuance, Z93T bonds, B32L commercial paper and B93K MFI loans. The workbook footnotes identify bonds and commercial paper as not seasonally adjusted because the Bank did not find significant seasonality. The headline is separately seasonally adjusted and can differ from the component sum. The reconstruction finds nonzero headline-minus-component differences in all 84 releases, with a median absolute £0.9973 billion. Table G covers bank loans to a broader population that includes public corporations, so it remains a separate comparator. The corporate component sum does not measure securitized or private nonbank credit exhaustively, and sterling-equivalent values do not identify underlying currency-specific flows. [BoE March 2024 release and workbook](https://www.bankofengland.co.uk/statistics/money-and-credit/2024/march-2024).
+- The two January rows labeled 2019 in the April 2020 workbook, Table F B12 and Table G B14, fall inside the January–April 2020 sequence. The March workbook explicitly labels January 2020 in both tables. The April January row preserves March's published £0.1549 billion bonds and £2.7312 billion paper values in F, alongside revised loan/total values. May begins with the February 2020 row in both tables. This supports interpreting January as 2020 while leaving the printed labels in the original workbook. [March 2020 release](https://www.bankofengland.co.uk/statistics/money-and-credit/2020/march-2020) · [April 2020 release](https://www.bankofengland.co.uk/statistics/money-and-credit/2020/april-2020) · [May 2020 release](https://www.bankofengland.co.uk/statistics/money-and-credit/2020/may-2020).
+
+
+### Consumer credit transition sensitivity {#sec-wp044-167-02}
+
+In April 2024 the Bank replaced the ONS collection for other specialist consumer lenders with its Form MC and amended the reporting population. The March–April 2024 files independently reproduce the revision from £1.577 billion to £1.422 billion for the March consumer flow. April's within-vintage consumer balance rises by £3.730 billion while its reported flow is £0.730 billion. The £3.000 billion difference illustrates exposure to stock–flow scope changes. It does not assign that whole difference to the new form or to one accounting adjustment. [April 2024 release and scope note](https://www.bankofengland.co.uk/statistics/money-and-credit/2024/april-2024).
+
+A second difference of outstanding balances uses the current reference month and the previous two, so the sensitivity drops April, May and June **reference months** without refitting the fixed UK model. Those rows have original forecast dates of May 31, July 1 and July 29, respectively. On the remaining 32 held dates, RMSE is 13.431860 log points for BTC-only, 13.338059 for the household stock proxy with corporate transactions, and 13.566879 for UK transactions. The point-score ordering persists. The difference remains descriptive given overlapping outcome horizons, related forecast errors, the small sample, and no dedicated uncertainty calculation for the alternative subset. Dropping the window tests whether those three scored rows drive the ranking. It cannot rule out persistent effects of the reporting-population change, forecast instability, FX or residual measurement differences between country scopes.
+
+Run `python iterations/09/uk-vintages/independent_audit.py` from the package root. The check confirms date and numerical reconstruction with release archives. It leaves intraday price execution, prospective replication, and causal identification open.
+
+
+## Independent Canadian credit review {#sec-wp044-168}
+
+
+### Official releases and series {#sec-wp044-168-01}
+
+The review verified 72 reference months (October 2020–September 2026) and all 143 chart-page hashes in the local manifest. Every article was published two calendar months after its reference month, or 47–50 days after reference month-end (median 50). The October 2020 cohort was published December 18, 2020. Its back history reflects the inaugural vintage. The third month of a quarter is benchmarked to that quarter's National Balance Sheet Accounts. The program measures outstanding debtor liabilities booked in Canada across creditor types. [Inaugural release](https://www150.statcan.gc.ca/n1/daily-quotidien/201218/dq201218c-eng.htm) · [Statistics Canada methodology and vector concordance](https://www150.statcan.gc.ca/n1/pub/13-605-x/2020001/article/00004-eng.htm)
+
+| Reference cohorts | Count | Archived release evidence |
+| --- | ---: | --- |
+| October 2020–January 2021 | 4 | Household mortgage and non-mortgage year-on-year growth in percent. |
+| February 2021–July 2022 | 18 | Monthly household mortgage stock changes in C\$bn with seasonality unspecified on the chart. July's +12.1 is reproduced in August's explicitly unadjusted chart. |
+| August 2022–April 2025 | 33 | Monthly household mortgage stock changes and PNFC hybrid borrowing, both explicitly unadjusted, plus the corporate debt-securities transaction component. Archived linked chart descriptions retain machine-readable values with one decimal in C\$bn. |
+| May 2025–September 2026 | 17 | Date, coverage and revision notes. All seventeen release articles lack numerical credit prose and chart tables. |
+
+The chart links open separate release-specific pages hosting an accessible data table and chart CSV. The articles' links to Statistics Canada tables 36-10-0639, 36-10-0640 and 36-10-0670 lead to live products. September 2026 is the latest-vintage WDS positive control for selected SA balances. The 17 metadata-only cohorts remain unavailable for the matched historical chart study, which needs a contemporaneous household month-on-month NSA stock change and the three NSA corporate borrowing components. The previous sixteen cohorts lack a complete original-date balance panel in the WDS test. [Early chart with annual growth](https://www150.statcan.gc.ca/n1/daily-quotidien/201218/cg-c001-eng.htm) · [July 2022 household chart](https://www150.statcan.gc.ca/n1/daily-quotidien/220919/cg-b001-eng.htm) · [August 2022 household chart](https://www150.statcan.gc.ca/n1/daily-quotidien/221020/cg-b001-eng.htm) · [April 2025 PNFC chart](https://www150.statcan.gc.ca/n1/daily-quotidien/250618/cg-c003-eng.htm) · [May 2025 release](https://www150.statcan.gc.ca/n1/daily-quotidien/250718/dq250718d-eng.htm) · [September 2026 release](https://www150.statcan.gc.ca/n1/daily-quotidien/261119/dq261119d-eng.htm)
+
+January 2024 illustrates the seasonal basis. The household chart gives −C\$1.2bn NSA mortgage stock change, while the article reports +C\$5.4bn SA. The PNFC chart combines NSA stock changes in non-mortgage and mortgage loans with NSA net transactions in debt securities. Its published total can differ from the sum of displayed components by rounding. Selected stock changes can include valuation, write-offs and other volume effects. The release attributes January's +C\$7.0bn change in the debt-securities stock mainly to exchange rates. June 2026 also documents a Q2 2024 reclassification of auto loans inside personal loan plans. [January 2024 mortgage chart](https://www150.statcan.gc.ca/n1/daily-quotidien/240321/cg-d001-eng.htm) · [January 2024 release](https://www150.statcan.gc.ca/n1/daily-quotidien/240321/dq240321d-eng.htm) · [June 2026 release](https://www150.statcan.gc.ca/n1/daily-quotidien/260819/dq260819e-eng.htm)
+
+The review independently extracted the current reference month and its value one release later from the same-definition NSA chart tables for 32 matched cohorts per measure. A strict sign switch requires opposite nonzero signs. All figures are in C\$bn.
+
+| Series | Nonzero revisions | Mean absolute revision | Strict sign switches | Largest absolute revision |
+| --- | ---: | ---: | ---: | --- |
+| Household mortgage stock change | 25 | 0.34375 | 0 | December 2023, +1.5 to +3.2 |
+| PNFC hybrid borrowing | 29 | 1.3125 | 4 | September 2024, +3.2 to +7.9 |
+| PNFC securities transactions | 17 | 0.5125 | 2 | April 2023, −2.0 to +2.4 |
+
+
+### CEBA and revision evidence {#sec-wp044-168-02}
+
+Finance Canada set January 18, 2024 as the normal repayment deadline for partial Canada Emergency Business Account forgiveness and March 28 for eligible applicants who sought refinancing by January 18. Statistics Canada attributed the deterioration in SA non-mortgage loan balances owed to governments to accelerated CEBA repayments. The published sequence quantifies net changes to a lender-sector loan balance. It supplies no separate cash repayment and forgiveness components. [Finance Canada programme dates](https://www.canada.ca/en/department-finance/news/2023/09/canada-emergency-business-account-government-extends-repayment-and-partial-loan-forgiveness-deadlines.html)
+
+| Reference month | First release change in SA government PNFC non-mortgage stock | Following release restatement |
+| --- | --- | --- |
+| December 2023 | −C\$4.0bn, −6.9% (February 19) | −5.9% (March 21) |
+| January 2024 | −C\$11.8bn, −21.9% (March 21) | −C\$12.2bn, −24.4% (April 18) |
+| February 2024 | −C\$5.0bn, −13.3% (April 18) | −C\$4.7bn, −12.6% (May 17) |
+| March 2024 | −C\$0.3bn, −0.9% (May 17) | — |
+
+The January PNFC hybrid total went from −C\$10.1bn in March to −C\$10.0bn in April and −C\$9.9bn in May. Its NSA securities transaction component changed from +C\$2.1bn to +C\$2.8bn. December 2024 went from −C\$7.5bn at first release to −C\$6.9bn in the April 2025 cohort. These figures reflect separate cohort-specific values and visibly different movements from some SA government loan figures. [December 2023 release](https://www150.statcan.gc.ca/n1/daily-quotidien/240219/dq240219c-eng.htm) · [February 2024 release](https://www150.statcan.gc.ca/n1/daily-quotidien/240418/dq240418b-eng.htm) · [March 2024 release](https://www150.statcan.gc.ca/n1/daily-quotidien/240517/dq240517c-eng.htm) · [January corporate chart](https://www150.statcan.gc.ca/n1/daily-quotidien/240321/cg-d003-eng.htm) · [February corporate chart](https://www150.statcan.gc.ca/n1/daily-quotidien/240418/cg-b003-eng.htm) · [March corporate chart](https://www150.statcan.gc.ca/n1/daily-quotidien/240517/cg-c003-eng.htm)
+
+
+### WDS archive test {#sec-wp044-168-03}
+
+On December 8, 2026, the review sent POST requests to `https://www150.statcan.gc.ca/t1/wds/rest/getBulkVectorDataByRange` with `Content-Type: application/json`. This is the exact body template for the first test. The remaining tests used the alternative dates in the table with time suffixes `T00:00` and `T23:59`. [WDS developer documentation](https://www.statcan.gc.ca/en/developers/wds/user-guide)
+
+```json
+{"vectorIds":["1231415625","1231415703","1231415715","1231415611","1231415697"],"startDataPointReleaseDate":"2020-12-18T00:00","endDataPointReleaseDate":"2024-03-19T23:59"}
+```
+
+All five vectors in every response returned SUCCESS. Counts are sizes of the returned vectorDataPoint arrays, in submitted vector order. The financial instruments are SA household totals, SA PNFC totals, SA government PNFC non-mortgage loans, SA household non-mortgage loans and SA PNFC securities stock, respectively.
+
+| Release-date range, inclusive | Counts by vector | Release dates among returned cells |
+| --- | --- | --- |
+| December 18, 2020–March 19, 2024 | 0, 0, 0, 0, 0 | — |
+| March 20–May 18, 2024 | 0, 0, 0, 0, 0 | — |
+| May 19, 2024–July 17, 2025 | 0, 0, 0, 0, 0 | — |
+| July 18, 2025–November 18, 2026 | 432, 432, 432, 432, 432 | March 19 or August 19, 2026, both 08:30 |
+| November 19–December 8, 2026 | 9, 9, 9, 9, 9 | November 19, 2026 at 08:30 |
+
+September 2026 reference values on its November 19 publication date are 3,304,751, 3,666,145, 50,092, 842,357 and 914,445 in C\$millions, in the same order. Table release tags change when cells are revised. The November 19 cohort revised January–August 2026, and WDS lists both earlier and recent reference periods under the same release tag. A separate GET to `/t1/wds/rest/getDataFromVectorByReferencePeriodRange?vectorIds=1231415715&startRefPeriod=2024-01-01&endReferencePeriod=2024-04-30` returned 41,931, 36,038, 35,584 and 35,593 in C\$millions, all tagged March 19, 2026. Public WDS results could support snapshotting later releases when published. The retained current cells and patchwork tags leave historical replay incomplete.
+ 
+
+### Independent forecast replication {#sec-wp044-168-04}
+
+The chart census also found an earlier PNFC hybrid in Chart 2 (April–July 2022), with seasonality unspecified. The matched forecast uses August 2022–April 2025, when both chart measures carry the explicit NSA label and give a same-release comparison against the corresponding month one year earlier. This difference handles recurring seasonality through the comparison month. The underlying loan measures remain differences of balances and the corporate securities component is a transaction series. [April 2022 corporate chart](https://www150.statcan.gc.ca/n1/daily-quotidien/220617/cg-c002-eng.htm) · [August 2022 corporate chart](https://www150.statcan.gc.ca/n1/daily-quotidien/221020/cg-b003-eng.htm)
+
+The review checked each of the 33 common reference rows against the latest of its three public release dates and recomputed both BTC returns from Coin Metrics prices at the origin and at ±28 calendar days. The Canadian release sets all 33 origins. Fourteen outcomes close before January 1, 2024. Eighteen origins start after that cutoff, from January 19, 2024 to June 18, 2025. The October 2023 reference row crosses the cutoff and is excluded. The review reproduced every prediction in the three specifications below with a separate augmented least-squares solver for ridge, using only training observations to standardize the regressors and estimate the intercept and coefficients.
+
+| Model | Held RMSE (percentage points) | Held MAE (percentage points) |
+| --- | ---: | ---: |
+| BTC + UK and euro-area measures | 13.5162 | 11.3450 |
+| BTC + UK, euro-area and Canadian measures | 16.8109 | 13.6783 |
+| All regions with Canadian debt-securities transactions substituted for the hybrid | 14.9494 | 12.8234 |
+
+Adding the two Canadian signals to the matched UK and euro-area model increases RMSE by 3.2947 points. Substituting securities transactions for the PNFC hybrid narrows the increase to 1.4332 points. The 18 held forecasts and known outcome dates limit generalization. The result concerns this information set, cohort, annual seasonal comparison, penalty and return horizon. The Canadian feature test still leaves complete later first-release forecasts and a stock-flow decomposition of Canadian loan liabilities open.
+
+

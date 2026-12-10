@@ -1,0 +1,116 @@
+# Adoption, scarcity, position data and Bitcoin’s relative value {#sec-valuation}
+
+## Release-eligible adoption, scarcity and institutional controls {#sec-wp044-055}
+
+The original III.07 gate is “Test independent proxies; avoid common trending-level correlations”. The original IV.07 gate is “Build no-lookahead covariates with verified institutional dates”. The study checks the gate language against the archive and the separately verified stablecoin evidence. It constructs a release-calendar panel and tests the recorded change in ARKB's route. There is no requirement in either quoted gate to identify a causal shock, produce a market-wide daily flow archive or show forecast superiority. [Original ledger](evidence-access.qmd#ev-5d89e3e873d56a)
+
+
+### IV.07 — scoped Complete once the clock panel is integrated and replayed {#sec-wp044-055-01}
+
+| Original control | Source-qualified dates and earliest eligible use | Remaining limit |
+| --- | --- | --- |
+| Halvings | Four original height boundaries. The post-boundary pulse first takes effect on the next full UTC day, November 29, 2012, July 10, 2016, May 12, 2020 and April 21, 2024. Three boundaries are inside the market panel. | The subsidy schedule was known in height space. The realized UTC arrival was not a known pre-event time. The pulses do not include anticipatory positioning or isolate a fee-demand shock. |
+| Institutional adoption | Three selected access events. SEC spot listing approval on January 10, 2024 enters January 12 using the conservative date rule. The July 2, 2026 Standard Chartered–Circle release has a verified 08:28:51 UTC stamp and enters July 3. The October 15 Visa–Inyo notice enters October 17. | Permission, distribution access and announced production are separately labeled. No recurring count of customers, merchant spend, institutional balances or participant take-up is supplied by these events. |
+| Stablecoins | Four original Circle gross-flow disclosures enter February 27, May 13, August 7 and November 6, 2026. The Tether October 30 attestation enters November 1 with reference-date liability stock only. The Circle March 11, 2023 reserve notice enters March 12, with no synthetic gross flow. | Rounded issuer quarterly issuance/redemption and stocks have different units and clocks. Gross USDT issuance and redemption at comparable scope are missing. Current DefiLlama historical USDT/USDC values have no historical data-ready dates, so the retrospective weekly stock covariates are excluded from this panel. |
+| ETF flows | Six original trust 10-Qs with SEC acceptance on November 5 or 6, 2026 enter November 6 or 7. Trust-route BTC and dollar quantities have distinct columns and bases. ARKB’s 2025 original enters November 15, 2025 with −16,019.3563 BTC in grouped sales. The split enters November 7, 2026 with −15,994.3563 BTC in cash redemptions and −25.0000 BTC in expense sales. | Eight registry vintage records across seven unique reports, with three distinct dates. Split cash/in-kind volume, valuation and trust-level settlements do not identify daily authorized-participant sourcing or trades. The fund holding percentage describes scope and does not measure market-flow coverage. |
+| Regulation | The Grayscale decision enters August 31, 2023 after the August 29 court date. GENIUS Act approval enters July 20, 2025, with legal effectiveness separate. SEC order 34-103571 enters July 30 from its July 29 20:05 UTC issue stamp, separate from the August 1 Federal Register publication. The CFTC pilot notice enters December 10, 2025. | The July 30 interval overlaps the 18:00 UTC FOMC decision. Conditional permission does not measure use. The dates and treatment labels do not distinguish simultaneous or expected news in returns. |
+| Crypto events | FTX’s November 11, 2022 public Chapter 11 announcement enters November 13. The Binance plea announcement of November 21, 2023 enters November 23. The joint March 12, 2023 bank protection release at 22:15 UTC enters March 13. | FTX’s issued announcement was contemporaneously public. It is not a claim that all legal entities filed on November 11. The bank release bundles several institutions and policies. Event choice is retrospective even though each encoded availability date follows the original information. |
+
+The new panel contains 28 vintage-specific registry entries, 27 with market support, and 4,724 exact adjacent BTC UTC-day intervals. The six event series count only the named releases on their first full eligible UTC day. A zero means that there is no selected release pulse on that day. Twenty-four numeric source fields appear only on their eligible disclosure date and remain blank elsewhere. These fields preserve issuer and route labels without constructing a pooled dollar/BTC flow. No outcome or future reference value enters the pulse construction. For an exact UTC release on date D the next day's opening midnight is the cutoff. A date-only record enters on D+2 to cover any spill into D+1 UTC. For a market interval labeled E, the prior BTC label is E−1 and represents the close as E begins. The pulse is a pre-interval control. A prior-only protocol may choose an additional embargo; these files do not assess a trade made at that opening or certification of the market tape.
+
+The revision test checks the two ARKB disclosures and keeps all 2026 route-specific values absent from the 2025 row. The six trust quantities cover 96.619% of an earlier **named** 12-fund holding inventory at quarter-end. The IBIT 728-row workbook and its 229 held forecasts remain a separate retrospective study. Five filing reconciliations show that the next workbook row matches the filing quantity, and the historical workbook data-ready time remains unverified even with one- and two-row lags. The staged weekly stablecoin study checks 413 labels and 153 held outcomes. Friday stock references precede the Sunday origin. They do not certify historical release, revision or adapter dates. The original disclosure-based controls above meet the literal build gate in their named scope. Neither revised market panel enters the clock-qualified controls. [Eligibility register](evidence-access.qmd#ev-44a849b9a95bf9) · [Dated controls](evidence-access.qmd#ev-e3044054d41f8e) · [Original disclosure clocks](independent-market.qmd#sec-wp044-147) · [Trust replay](independent-market.qmd#sec-wp044-132) · [IBIT scope](market-claims.qmd#sec-wp044-095)
+
+
+### III.07 — selected tests verified; original row remains open {#sec-wp044-055-02}
+
+Independent measures exist, and several use transformations that avoid comparing trending levels. The stablecoin study uses weekly changes and BTC log returns, separate USDT and USDC fits, and common held dates. The combined stock model's 6.4359 RMSE is close to the 6.4696 BTC AR and 6.4707 zero benchmarks. Its paired intervals include zero. The zero forecast wins by MAE, and the combined model worsens RMSE compared with AR in 2024 and 2025. This tests a separate circulating-stock proxy without treating it as cash funding, actual speculative demand or money entering BTC. The same distinction applies to dated ETF share changes without daily route observations. The prior study finds benchmark losses rather than an established forecast role. The independent USD/EUR purchasing-power, event-window and release-vintage credit exercises also avoid shared trending levels in their respective stated designs. [Stablecoin stage](market-claims.qmd#sec-wp044-054) · [ETF comparisons](market-claims.qmd#sec-wp044-095) · [Original credit vintages](credit-accounts.qmd#sec-wp044-066)
+
+What remains is a tested empirical comparison of independent measures of adoption, programmed issuance, technology and speculative positioning versus credit on comparable outcomes. Named BTC checkout activity and public distribution announcements distinguish actual use from access but do not supply a repeating flow at a common forecast grain. The halving code supplies known scheduled scarcity, and its dated windows coexist with fee demand and anticipated issuance. Hashrate mixes entry, profitability, installed capacity, retargeting and technology. Device nameplates, shipment terms or reported operating efficiency can supply a separate technology measure but have sparse issuer and filing scopes. CFTC BTC-equivalent leveraged-fund positioning and open interest can provide a distinct speculative-positioning proxy. It also contains hedges and gross long/short positions, so only changes at verified CFTC release clocks would be suitable and even these would not reveal participant motives. Stocks or positions must not be carried in trending levels to substitute for missing proxies.
+
+A feasible bounded test would predeclare named measures and a common frequency, hold the BTC benchmark and dates fixed, compare sequentially added lagged or release-timed feature blocks, and report the matched support, missing feature windows, and rank or uncertainty changes. Where technology, actual transaction use or publication clocks do not overlap, state the exact missing cohort and retain separate sensitivity panels. Sparse event dummies with documented timing suffice for the original IV.07 construction step. Sparse coverage does not by itself complete a deliberate proxy comparison versus credit for III.07. No separate exogeneity requirement is necessary for descriptive benchmark acceptance. [Payment study](independent-synthesis.qmd#sec-wp044-164) · [Device specifications](hardware.qmd#sec-wp044-019) · [Position evidence](market-claims.qmd#sec-wp044-030)
+
+Run from the research root with the stage or allowed installed directory containing the script. The replay reads primary-derived local inputs already independently verified by their component audits. It does not read or export the private DefiLlama archive.
+
+```text
+python <directory>/eligibility_replay.py --root .
+```
+
+
+## Independent adoption, issuance, technology and position proxies {#sec-wp044-056}
+
+On the same 150 held weeks, a weekly model adding confirmed activity, scheduled-equivalent issuance, implementation release dates and leveraged-fund positioning to the BTC-and-credit benchmark raises RMSE from 6.4873 to 8.7142 log percentage points. All four one-at-a-time additions score worse than BTC with credit. The result holds even when the issuance measure is removed or normalized to its scheduled weekly block count. The source-defined proxies discriminate among observed data schedules but provide no evidence of forecast improvement in this sample.
+
+
+### Measures and sample {#sec-wp044-056-01}
+
+| Channel | Separate source and transformation | Measurement limit |
+| --- | --- | --- |
+| Credit | Latest first-release RBA domestic total-credit monthly growth change in percentage points. Keep its reference month and the conservative date-only publication cutoff. | An Australian credit control, not a global nominal origination aggregate. |
+| Adoption/activity | Log change in the Blockchain.com confirmed transaction count between two complete seven-day windows ending seven and fourteen days before origin. The feed supplies 6,532 usable dated chart observations through December 8, 2026 and supports exact calendar joins in the marked sample. | Includes nonpayment uses, transfers with no beneficial ownership change and shared scaling effects. User counts and paid merchant adoption remain unknown. |
+| Scarcity | Sum the nominal subsidy maximum at the original regime's BTC per block times reported daily blocks. Divide the lagged week's sum by the prior published BTC supply. Drop the week containing the mixed-subsidy April 20, 2024 boundary. | The ratio includes realized block production and the supply denominator. It is no estimate of float or an independent surprise. Accumulating provider daily bins from May 2020 does not reproduce an exact header-date April 2024 split. The week with uncertain mixed subsidy is excluded. |
+| Technology | Binary indicator for a first stable major Bitcoin Core release recorded by the official upstream repository in the four completed weeks ending seven days before origin. The stable calendar matches the official index and uses each GitHub publish clock. It retains 11 release families from 22 through 32. | Release availability does not establish adoption, network activation, fleet efficiency or technological productivity. Corrected 24.0.1 and 32.1 are the first stable entries visible in their respective public family feeds. |
+| Speculative positioning | Signed weekly change in aggregate CME standardized plus micro BTC-equivalent leveraged-fund net futures, using futures-only CFTC reports and position dates at least nine days before origin. Separate sensitivity substitutes log open-interest growth. | Position changes may reflect hedges, rolls and basis trades. They leave individual financing and directional motives unobserved. The dates are reference labels and do not certify original unrevised historical availability. |
+
+Inputs can be present before a forecast by reference-date construction without having a provable point-in-time availability clock. Credit and software releases have primary release evidence. The frozen activity chart, CFTC series and base BTC tape are historical reconstructions. This is a chronological exploratory retrospective comparison for III.07. The IV.07 panel separately restricts controls to source-qualified disclosures. [Frozen design](evidence-access.qmd#ev-f49ddc92445a56) · [Source manifest](evidence-access.qmd#ev-3b502fa3a0d74c) · [RBA first-release review](independent-macro.qmd#sec-wp044-146) · [CFTC position-scope review](market-claims.qmd#sec-wp044-030)
+
+The common panel has 282 observations. It trains on 132 outcomes dated through December 31, 2023, and holds 150 through December 6, 2026. The strict fit drops the training endpoint that shares the first held origin. It retains 131 training observations and the same held dates. The exact CFTC predecessor check drops July 16 and 23, 2023 origins because of the July holiday reporting cadence. The April 28, 2024 origin uses a week containing the halving and is excluded. The missing November 13–15, 2025 chart observations remove two more origins with overlapping lagged count windows. No count is filled. There are two gaps between retained held observations. Technology pulses cover 18 training weeks and 25 held weeks. Eleven recorded releases therefore act as a sparse event indicator, not 43 separate independent releases. [Core release calendar](evidence-access.qmd#ev-2fa597fff1d662) · [Matched panel](evidence-access.qmd#ev-664cca3e04708e)
+
+
+### Benchmark scores {#sec-wp044-056-02}
+
+| Fixed model | Held RMSE | Held MAE |
+| --- | ---: | ---: |
+| Zero return | 6.5243 | 4.8311 |
+| Monthly credit alone | 6.5379 | 4.8671 |
+| Prior BTC return | 6.4777 | 4.8330 |
+| Prior BTC and credit | 6.4873 | 4.8576 |
+| BTC and credit plus transaction activity | 6.5054 | 4.8740 |
+| BTC and credit plus scheduled-equivalent issuance | 8.9991 | 7.4086 |
+| BTC and credit plus technology release pulse | 6.7871 | 5.0036 |
+| BTC and credit plus leveraged positions | 6.6155 | 4.9164 |
+| All four independent additions | 8.7142 | 7.0501 |
+| All four with open interest as the position proxy | 9.0840 | 7.3591 |
+| Exploratory joint fit excluding issuance | 6.9702 | 5.1281 |
+| Exploratory joint fit using within-schedule block-pace deviation | 6.8587 | 5.0454 |
+
+The eight-retained-observation paired block interval for full-minus-BTC-and-credit RMSE is +1.392 to +2.988. Against zero it is +1.344 to +2.963, and against credit-only it is +1.299 to +2.973. These intervals hold the estimated predictions fixed, resample in retained-observation order and can cross calendar gaps. They do not represent uncertainty over the availability of the sources, source definitions, controls or models. The strict embargo leaves the same conclusion. In the main comparison the full model underperforms BTC with credit in every held year. [Score and paired resampling outputs](evidence-access.qmd#ev-2f19b2d2b0cd70) · [Held predictions](evidence-access.qmd#ev-27af87c26ccdf8)
+
+The most consequential design limitation is issuance support. **133 of 150 held observations fall below the entire training range** of the issuance ratio. Training had only the pre-halving regime, and the unrestricted linear model extrapolates to a new level when the subsidy halves. Only 17 held observations stay inside the training issuance support. The exploratory full RMSE on those 17 is 6.9965 against 6.6659 for BTC with credit. Dropping issuance or using the within-schedule 1,008-block pace deviation on the full matched sample reduces the penalty but leaves the joint model worse than the BTC-and-credit benchmark. The deviation removes the mechanical subsidy shift and no longer measures a change in scarcity. The score does not identify a causal consequence of programmed scarcity.
+
+
+### Disposition {#sec-wp044-056-03}
+
+The original III.07 gate, **“Test independent proxies; avoid common trending-level correlations”**, is now met within this named program of proxy tests once reconciled into the research release. The inputs and their transformations are observed independently of the BTC outcome in the sense of data construction. They may share market or network causes. The joined comparison uses growth, first differences, event indicators and a normalized issuance flow against a delayed credit control and a return target. It does not infer fundamental demand, total transaction adoption, a technology shock or generalized future effects. Direct measured payment retention, installed/certified technology uptake, participant directional exposures, and coverage beyond domestic Australian credit are separate possible extensions. [Original gate](evidence-access.qmd#ev-5d89e3e873d56a)
+
+The raw public chart and upstream captures are local evidence. The manifest fixes their digests and the exact project inputs. The study does not import or copy the private stablecoin vendor series. Redistribution rights for the freshly captured data were not established in this study. Run from the research root after supplying the script directory.
+
+```text
+python <directory>/replay.py --root .
+python <directory>/independent_score_check.py
+```
+
+
+## Long-run relative valuation and error-correction feasibility {#sec-wp044-073}
+
+This test considers a strong digital-gold claim with an observable implication. If a steady number of troy ounces of gold provides the long-run value of one BTC at monthly averages, the log ratio should fluctuate around a stable level. We also estimate the less restrictive cointegrating relation with an unknown gold coefficient. The question concerns nonstationary nominal asset levels and a specified equilibrium restriction. It does not replace tests of short-horizon hedge performance or establish gold's own response to inflation. [Engle and Granger](https://doi.org/10.2307/1913236).
+
+The dataset has 143 matched months from January 2015 through November 2026. Gold is a World Bank monthly London benchmark in USD per troy ounce. BTC is the monthly mean of all daily Coin Metrics USD reference prices in the frozen release. Both are calendar averages, with different underlying exchange calendars and fixing windows. The common currency removes a conversion choice. It does not synchronize transactions or remove structural changes in relative asset demand. [World Bank commodity prices](https://www.worldbank.org/en/research/commodity-markets), [Coin Metrics community data](https://docs.coinmetrics.io/resources/coin-metrics-community-data).
+
+[Monthly Bitcoin price relative to gold, in log units rebased to January 2015](evidence-access.qmd#wp-figure-13)
+
+In the full sample with an intercept and three lags, the augmented Dickey–Fuller tests on log prices give p=0.237 for BTC and p=0.970 for gold. The first differences give p below 0.001 for each. Full-sample KPSS rejects level stationarity at the tabulated 1% boundary and does not reject stationarity for the first differences at the upper 10% table boundary. These tests are consistent with separate unit roots over this specific sample. The fixed spread results vary after changing the start date or lag structure.
+
+| Window | Intercept ADF, 3 lags | Intercept KPSS, 3 lags | Free-relation Engle–Granger, 3 lags |
+|---|---:|---:|---:|
+| 2015–2026, 143 months | 0.143 | ≤0.01 | 0.424 |
+| Pre-2021 calibration, 72 months | 0.662 | ≤0.01 | 0.652 |
+| Since 2017, 119 months | 0.024 | ≤0.01 | 0.051 |
+| Since 2020, 83 months | 0.036 | 0.013 | 0.152 |
+
+Table entries are p-values with opposing nulls for ADF and KPSS. Six lags and intercept-only specification on the 2020-onward window yield a more supportive result (ADF 0.0058, KPSS 0.0535, Engle–Granger 0.0338). That agreement disappears under the trend specification or after extending the window. The finding is descriptive and conditional on a later window; it cannot qualify the model at the 2021 decision boundary. The pre-2021 sample rejects stationary relative valuation under the KPSS test and does not reject a unit root. The locked test therefore stops before fitting an error-correction forecast. This decision preserves the adverse evidence and avoids transferring a selected later window back into the calibration sample. More complex break models or another economic restriction remain possible on an appropriately reserved future sample.
+
+Run 'python iterations/04/long-run-spread/relative_value.py', 'python iterations/04/long-run-spread/audit_spread.py' and 'python iterations/04/long-run-spread/plot_spread.py' from the extraction root. The script resolves the named worksheet from the original public workbook. The results retain the full test matrix, exact price snapshot hashes and forecast gate. The independent scalar audit reconstructs the four principal ADF and KPSS statistics. [Protocol](evidence-access.qmd#ev-7146670749c6b5), [aligned observations](evidence-access.qmd#ev-a19e49ca7a5128), [complete statistical output](evidence-access.qmd#ev-f32fe5a60329a2).
+
+A post-result source sensitivity uses the last calendar date of each month carrying both a Coin Metrics reference and the BlackRock IAU NAV. The share expense and quote clock make IAU a different gold vehicle. Its full-sample intercept ADF/KPSS/Engle–Granger p-values with three lags are 0.158, ≤0.01 and 0.430. Even under the supportive six-lag, since-2020 specification, the free-relation test rises from 0.034 with monthly gold averages to 0.096 using month-end NAV. No error-correction relation qualifies using the pre-2021 sample. This sensitivity reuses the previous test matrix, with its distinct data basis recorded. [Alternative aligned observations](evidence-access.qmd#ev-5fd6907b370690), [alternative result](evidence-access.qmd#ev-3d6080a25a27ce).
+
+

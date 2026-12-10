@@ -1,0 +1,13 @@
+# Authorship, assistance and review {#sec-edition-disclosure}
+
+This AI-assisted, independently published working monograph carries the SamSteProjects byline and awaits external academic review. The author set the research objective and analytical framework, specified the acceptance conditions and requested preservation of the working paper, methods, results and unsuccessful tests across editions. This statement assigns no individual execution history beyond the documented record.
+
+OpenAI Codex assisted with literature and evidence synthesis, research implementation, code and test development, empirical replication, numerical experiments, manuscript preparation, editorial checks and verification. Separate AI-assisted reviewer passes applied monetary, statistical, industrial, ecological, accounting and editorial perspectives. Independence in the computational companion refers to separate implementations, inputs or checks where described in the method. The review is internal and does not constitute external academic peer review.
+
+The frozen working-paper ledger retains all original acceptance decisions. The later model additions and release revisions have distinct version records. Corrections for a public edition should identify the edition, chapter, section and affected claim or artifact so changes can be traced. The author approved this edition for public distribution. Source-specific terms continue to apply.
+
+## Citation and corrections {#sec-citation-corrections}
+
+Cite this edition as SamSteProjects, *The Political Economy of Bitcoin: Money, Mining and Financial Fragility*, first public working edition, version 1.0.0. Identify the archived study or code version when reproducing a specific result.
+
+[Report a correction](https://github.com/SamSteProjects/ThePoliticalEconomyOfBitcoin/issues/new?template=correction.yml) with the edition, chapter anchor or study identifier, supporting evidence and the calculation or inference affected. The public publication record will retain each dated correction and link it to the superseding edition. See the [evidence-access chapter](evidence-access.qmd#sec-evidence-access) for source and reuse information.

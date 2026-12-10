@@ -1,0 +1,87 @@
+# Archived study reproduction procedures {#sec-archived-reproduction}
+
+The methods below run against the original study files and the scope specified in each chapter. Paths are relative to the archived research project. For the separate public simulations and bounded source-panel methods, use the [evidence access notes](evidence-access.qmd#sec-evidence-access).
+
+## Ledger implications and replay {#sec-archive-procedure-01}
+
+[Study findings](bank-balance-sheets.qmd#sec-wp044-049-04).
+
+Study directory in the archived project is `iterations/74/btfp-bank-panel`.
+
+Run `python replay.py` from the study directory. This generates borrower scope, bank panel, excludes/attrition, baseline size bands, matches, cohort and matched comparisons. It verifies the Fed workbook hash, disclosed borrower and row counts, FDIC raw response hashes, full expected API counts and stable indices, statement keys, date labels, asset signs, valid stock numerics, crosswalk quarantine, and the two failed charter checks. FDIC capture details are in `source/fdic_source_manifest.json`. The Fed workbook matches the release-staged iteration 26 file and is retained in the local stage.
+
+Run `python independent_audit.py` after replay. The separate calculator reads the original FDIC statements and the preserved pair assignments, reconciles all 23,348 observed bank-quarter rows to the source stocks, recomputes First Republic's four stock changes by CERT, and verifies 80 published matched gaps with decimal arithmetic. It tests the stock selection and matched change arithmetic given the preserved pair membership. The main replay checks the linkage, cohort assignment and size matching.
+
+## Independent checks and scope {#sec-archive-procedure-02}
+
+[Study findings](clearing.qmd#sec-wp044-033-03).
+
+Study directory in the archived project is `iterations/48/bid-concentration`.
+
+Run the staged `python -B replay.py --root <research-root>`. It regenerates `concentration_daily.csv`, `concentration_summary.csv` and `coverage.json` next to the staged script. The prior generator inputs are the preserved iteration-02 `deterministic_settings.csv` and `deterministic_daily.csv`, and the calculations reuse iteration-01's expanded sector simulator and its opt-in day callback added in iteration 25.
+
+## Multicountry private credit and forecast comparison {#sec-archive-procedure-03}
+
+[Study findings](credit-accounts.qmd#sec-wp044-071).
+
+Study directory in the archived project is `iterations/03/credit`.
+
+Run 'python credit_forecasts.py' from the study directory. The two raw vintages, exact query keys and input hashes are in [provenance](evidence-access.qmd#ev-031b82b8d1a668). All target, training-size and reference-quarter cells are in [forecasts](evidence-access.qmd#ev-284c73deaa0622), with [paired scores](evidence-access.qmd#ev-075c93c415b8b7) and [regional features](evidence-access.qmd#ev-90677ae31c111e). For actual credit-flow estimates, obtain timed financing accounts with revaluations and other volume changes. For borrowers' international funding, retain lender-country, borrower-sector, instrument and currency detail, with consolidation documented.
+
+## Monetary-system experiments {#sec-archive-procedure-04}
+
+[Study findings](credit-regimes.qmd#sec-wp044-099).
+
+Run python iterations/01/sectors/monetary_extension.py from the project root after the sector outputs folder exists. The parallel outputs are outputs/monetary_matrices.csv and outputs/monetary_summary.csv. The model checks the base, loan and term-claim roll-forwards and bank equity, and the independent CSV audit recalculates the relevant positions, real output and comparative invariants. Item IX.I remains implemented and empirically unvalidated. Evidence of actual behavioural parameters and credible general-equilibrium closures remains necessary.
+
+## Public electricity telemetry and site attribution {#sec-archive-procedure-05}
+
+[Study findings](electricity-markets.qmd#sec-wp044-083).
+
+Run 'python iterations/04/power-source-audit/audit_ercot.py'. The [audit record](evidence-access.qmd#ev-d80c8f28b03dc9) contains the exact download links, archive member, chronology and counts. The report directory and sampled daily ZIP are kept privately with the research package.
+
+## Implications for the models {#sec-archive-procedure-06}
+
+[Study findings](electricity-markets.qmd#sec-wp044-090-03).
+
+Run `python iterations/27/greenidge-energy/replay.py` and `python iterations/27/greenidge-energy/plot.py` from the package root. [Source manifest](evidence-access.qmd#ev-70c37427636d30) · [Independent methodological review](independent-industry.qmd#sec-wp044-155).
+
+## Conditional long-horizon paths {#sec-archive-procedure-07}
+
+[Study findings](fees.qmd#sec-wp044-100-01).
+
+Study directory in the archived project is `iterations/02/fees`.
+
+Run `python analyze_blocks.py`, `python fee_paths.py`, `python audit_paths.py`, and `python fee_figures.py` from the study directory. Raw batch URL and SHA-256 are embedded in every row. `python fetch_blocks.py` optionally refreshes any missing batch. The audit independently reconstructs 6,124 persisted segments, including retarget factors and elapsed time. Raw data redistribution is subject to provider terms. [Mempool data source](https://mempool.space).
+
+## Conditional fee-only paths {#sec-archive-procedure-08}
+
+[Study findings](fees.qmd#sec-wp044-101-03).
+
+Run `python iterations/07/fee-econometrics/analyze.py`, `python iterations/07/fee-econometrics/fee_scenarios.py`, `python iterations/07/fee-econometrics/audit_fees.py` and `python iterations/07/fee-econometrics/plot_fee_response.py` from the handover root.
+
+## Independent daily fee sources {#sec-archive-procedure-09}
+
+[Study findings](fees.qmd#sec-wp044-102).
+
+To replay from the package root after building the block panel, run `python iterations/07/obm-daily/compare_daily.py`. The four source series are captured from the publisher's repository at commit `5369683`. The [dataset citation](https://github.com/diegorllanos/open-bitcoin-metrics/blob/main/CITATION.cff) records the CC BY 4.0 data license.
+
+## Held results {#sec-archive-procedure-10}
+
+[Study findings](fees.qmd#sec-wp044-104-02).
+
+Run `python iterations/14/receipt-coverage/replay.py` from the package root after the iteration 07 block and iteration 08 model replays. Retrieval with `fetch.py` is optional for offline reproduction. The saved HTML pages preserve the original paginated results, which change as new blocks arrive.
+
+## Reproduction and acceptance {#sec-archive-procedure-11}
+
+[Study findings](fleet-rebound.qmd#sec-wp044-018-03).
+
+Study directory in the archived project is `iterations/51/efficiency-turnover`.
+
+Run `python -B replay.py --root <research-root>` from the study directory. It produces 28 paths, 30,660 scenario-days, 15,330 daily paired contrasts and 42 horizon rows plus settings. Run `python -B independent_replay.py` alongside the outputs for a CSV-only check of both device vintages, mass and fuel stocks, integer subsidy/fee accounting, fixed-difficulty blocks, the fixed-work arithmetic and summary energy, work and financed expansion totals. The replay reuses the earlier research parameter file, protocol functions and covered manual source cells. It does not modify any archived source or result.
+
+## Completed Bitcoin payments and merchant settlement {#sec-archive-procedure-12}
+
+[Study findings](history.qmd#sec-wp044-006-02).
+
+Run `python iterations/15/payment-use/analyze.py` for the calculations and `python iterations/15/payment-use/plot.py` for the figure. Both work from the 19 archived public sources. The derived outputs report aggregates without respondent identifiers. [Data provenance](evidence-access.qmd#ev-c3dad1e317a244).

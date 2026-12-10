@@ -1,0 +1,61 @@
+.quarto-title h1, main h1, main h2 { color: var(--book-ink); letter-spacing: -.025em; }
+main p, main li, main blockquote { font-family: Georgia, "Times New Roman", serif; font-size: 1.075rem; line-height: 1.69; }
+main h2 { margin-top: 2.2rem; }
+main a { text-underline-offset: .16em; }
+.quarto-sidebar .sidebar-item, #TOC { font-family: system-ui, sans-serif; }
+:focus-visible { outline: 3px solid var(--book-accent); outline-offset: 3px; }
+.edition-line { text-transform: uppercase; font: 650 .8rem/1.4 system-ui; letter-spacing: .09em; color: var(--book-accent); }
+.book-hero { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(9rem, .8fr); gap: clamp(1rem, 4vw, 3rem); align-items: center; margin: 1.75rem 0 2.25rem; }
+.book-hero img { width: 100%; max-width: 19rem; border: 1px solid var(--book-line); }
+.book-hero .book-blurb { font-size: clamp(1.2rem, 2vw, 1.55rem); line-height: 1.5; }
+.read-link { display: inline-block; padding: .62rem 1.03rem; border: 1px solid currentColor; border-radius: .2rem; font: 650 .93rem/1.3 system-ui; }
+.figure-caption { color: inherit; line-height: 1.55; }
+.table-responsive { overflow-x: auto; }
+.econ-lab { border: 1px solid var(--book-line); background: var(--book-panel); padding: 1rem; margin-block: 1.25rem; }
+.econ-lab fieldset { display: grid; gap: .6rem; border: 0; padding: 0; }
+.econ-lab label { display: grid; grid-template-columns: 1fr minmax(5rem, 8rem); align-items: center; gap: .65rem; }
+.econ-lab output { display: block; padding-top: .75rem; white-space: pre-line; }
+@media (max-width: 560px) { .book-hero { grid-template-columns: 1fr; } .book-hero img { max-width: 11rem; } main p, main li { font-size: 1.01rem; } }
+
+main { min-width: 0; }
+#refs { overflow-wrap: anywhere; }
+
+@media (max-width: 560px) {
+  .quarto-figure:has(img[src*="illustrations/"]:not([src*="cover"])), .quarto-figure:has(img[src*="figures/data/"]) { overflow-x: auto; }
+  .quarto-figure img[src*="illustrations/"]:not([src*="cover"]), .quarto-figure img[src*="figures/data/"] { min-width: 480px; }
+  .quarto-figure figcaption { white-space: normal; }
+}
+
+main a[href]:not(.anchorjs-link) { text-decoration: underline; }
+body.quarto-dark figcaption, body.quarto-dark .header-section-number,
+body.quarto-dark .quarto-title-breadcrumbs .chapter-number,
+body.quarto-dark .quarto-title-breadcrumbs .chapter-title { color: #cad6d6; }
+
+@media (max-width: 767px) {
+  main table {
+    display: block;
+    max-width: 100%;
+    overflow-x: auto;
+  }
+}
+
+@media (max-width: 767px) {
+  main,
+  main a,
+  main :not(pre) > code {
+    overflow-wrap: anywhere;
+  }
+  main :not(pre) > code {
+    white-space: normal;
+  }
+  main p:has(mjx-container),
+  main .math.display {
+    display: block;
+    max-width: 100%;
+    overflow-x: auto;
+  }
+  .quarto-title-breadcrumbs .breadcrumb-item {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+}

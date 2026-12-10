@@ -1,0 +1,176 @@
+# Central banks, balance sheets and funding facilities {#sec-bank-balance-sheets}
+
+## Protocol anchors and nominal or market general-government debt {#sec-wp044-044}
+
+The original model opening mixes dated protocol and valuation data with scenario inputs for equipment, sectors and balance sheets. This study reproduces the protocol inputs from the preserved sources and records comparable operating and financial observations alongside their reference windows. It adds a sovereign benchmark from the December 2026 BIS bulk release. The archive does not overwrite the original anchors or replace the model economy with a national balance sheet.
+
+
+### Eight opening parameters {#sec-wp044-044-01}
+
+The last market-price value in the original file is $47,362.3273 for December 8, 2026. That label has no network work, block count, fees or observed issuance attached. December 7 is the last complete network reference day. The trailing seven-day reported-work calculation yields 988.1002 EH/s. Pooling thirty days of fees and blocks yields 0.025874 BTC per observed block. The measured work proxy reflects previous puzzle difficulty and block arrivals. It is used as opening installed capacity by the model under an explicit assumption rather than as a recorded inventory of devices.
+
+The latest block used at the opening is header 979,330, at 20:37:31 UTC on December 8. Recomputing its hash verifies the encoded target, which matches the epoch-opening target. From the two archived header records, the opening state is 1,570 block gaps and 11.6390 calendar days into the epoch. The issuance summation gives 20,122,909.375 scheduled BTC through that height, including genesis. The provider's December 7 supply figure is 20,122,432.338 BTC on its earlier reference day under its own definition. Comparing the two does not measure inaccessible keys or coin supply when private reports were published. [Protocol anchor calculations](evidence-access.qmd#ev-16f9ea4db3f84e) · [Original source dictionary](evidence-access.qmd#ev-849eecda586a93)
+
+
+### Gross consolidated general government {#sec-wp044-044-02}
+
+The BIS documentation dated December 7, 2026 defines the target measure as currency and deposits, loans and debt securities, consolidated inside general government. Gross means that holdings of public assets are not subtracted. National series carry different source exceptions, and historical portions can use interpolated or extrapolated inputs. General government typically includes multiple levels of government and social security, and differs from the public corporate sector. GDP ratios divide end-quarter debt by GDP over the four quarters ending on that date. BIS provides regional ratios with market exchange rate and purchasing-power-parity conventions. This extract uses source unit 770 and excludes the separate PPP ratio field. China's nominal series is a stated exception with unconsolidated, broader instruments and interpolated IMF WEO inputs. The bulk release includes GDP and U.S.-dollar valuation measures from 1999 through 2026 Q2 in the selected supports. The extract retains 5,594 populated cells, including domestic currency where present; coverage varies by economy and valuation. [BIS general-government methods](evidence-access.qmd#ev-c72af2b58d0e53) · [BIS source extract](evidence-access.qmd#ev-41ad4f7938c092) · [Quarterly source panel](evidence-access.qmd#ev-ce274433758d72)
+
+| Source population | 2026 Q2 nominal, USD tn | Market, USD tn | Nominal GDP ratio | Market GDP ratio |
+| --- | ---: | ---: | ---: | ---: |
+| All reporting economies | 105.829 | 104.777 | 94.5% | 93.5% |
+| Advanced economies | 72.748 | 68.777 | 102.3% | 96.7% |
+| Emerging-market cohort | 33.081 | — | 80.8% | — |
+| United States | 36.665 | 34.668 | 115.4% | 109.1% |
+| Euro area | 16.450 | 15.964 | 88.7% | 86.1% |
+| Japan | 8.008 | 7.191 | 191.7% | 172.2% |
+| United Kingdom | 4.209 | 3.586 | 102.7% | 87.5% |
+
+The nominal U.S.-dollar advanced and emerging cohort amounts sum to the inclusive nominal total in the latest quarter. The source supplies no market-value series for the emerging aggregate. No market value was reconstructed from this nominal comparison. Differences between market and nominal debt include valuation and source scope. Differences over time in U.S. dollar stocks also include exchange-rate translation and other changes. These aggregate debt amounts give a fiscal size and valuation reference rather than cash issuances, debt service or the appropriate level for the study's modeled public debt. Source attribution is BIS total credit statistics. [Latest sovereign observations](evidence-access.qmd#ev-e6835a1a6db2e5)
+
+
+### Operating and institutional comparison {#sec-wp044-044-03}
+
+The comparison records the two observed equipment specifications for the 2024 options, CleanSpark’s FY2026 owned-facility electricity and capital charges, disclosed cash and dated debt terms, the 2025 Greenidge direct-use quantity, the global cross-border bank credit stock in its reference quarter, and a separately timed Eurosystem M3 growth report. Values keep their own units, scope and date. The project's opening $6.4 billion miner debt, $14 million per EH/s capex cost, 10% physical retirement rate and 1.10 site power usage effectiveness are illustrative assumptions. Company-specific benchmarks bound possible magnitudes without supplying a global observation or estimate for those parameters. [Scope comparisons](evidence-access.qmd#ev-e56e4c7649c3e4) · [Mining cost and cash evidence](hardware.qmd#sec-wp044-026) · [Equipment contract scope](hardware.qmd#sec-wp044-019)
+
+A historical fit needs observed operator or geography-specific equipment stocks, investments, tariffs, unrestricted liquidity and complete debt exposure at the same horizons. The output is a versioned reconstruction of the input clock and named benchmarks. It does not constitute a new calibrated joint forecast. Missing series and any alternative rates stay separate from the original scenario definitions. [Reproducer](evidence-access.qmd#ev-d1ecd888cad5a1)
+
+
+## BTFP access and observed charter balance sheets {#sec-wp044-049}
+
+The retrospective linkage measures 302 domestic bank or thrift charters that first drew on the Bank Term Funding Program by March 31, 2023. These banks' reported deposits contracted by the equivalent of 2.255% of their December 2022 assets in Q1. Excluding First Republic reduces that contraction to 0.445%. Matched-peer loan and cash comparisons change materially when the largest banks are removed. These results validate a measurement bridge from facility use to subsequent **observed** balance sheets. They leave the causal credit response and reserve-to-loan elasticity open.
+
+
+### Reporting and borrower boundaries {#sec-wp044-049-01}
+
+The Fed final Section 11(s) disclosure contains 9,812 advance records and 1,806 borrower RSSDs through March 11, 2024. Borrower cohort uses the minimum advance date across all rows for an RSSD; exact duplicate advance rows have no effect on a first date. The size of an advance, the observed change in a stock, and a balance outstanding are distinct. This study uses cohort membership and balance-sheet stocks. The final borrower release and current revised FDIC filings are retrospective research inputs. Report dates identify balance-sheet measurement dates. Labels such as “no disclosed draw” use the completed program ledger and were unavailable in March 2023. No finding is a real-time trade, forecast or bank-specific information set. [Fed program page and final disclosure](https://www.federalreserve.gov/financial-stability/bank-term-funding-program.htm).
+
+The FDIC BankFind financials returned complete API result pages for September and December 2022 and March, June and September 2023 from the same November 19, 2026 financial index. The live financial records give FDIC CERT. The December 4, 2026 BankFind institutions census links CERT to the provider's positive FED_RSSD where available, including inactive records. Join to the Fed loan's RSSD directly after this crosswalk. There is no name-based join and no holding company aggregation. Include BankFind bank and thrift classes N, NM, SM, SI, SB and SL. Exclude nondeposit NC and foreign branch OI rows, and preserve them in the exclusions file. Classes describe the charter perimeter. The source stocks are reported in USD thousands. ASSET is total assets, DEP total deposits, LNLSNET net loans and leases, and CHBAL cash and due from depository institutions. CHBAL is broader than balances at the Federal Reserve and cannot isolate BTFP reserves or settlement use. [FDIC API documentation](https://api.fdic.gov/banks/docs), [FDIC financial dictionary](https://api.fdic.gov/banks/docs/risview_properties.yaml), [FFIEC institution categories](https://www.ffiec.gov/npw/Help/InstitutionTypes).
+
+| Period end | BankFind census | Linked in-scope bank or thrift RSSDs |
+|---|---:|---:|
+| 2022-09-30 | 4,813 | 4,737 |
+| 2022-12-31 | 4,773 | 4,698 |
+| 2023-03-31 | 4,740 | 4,666 |
+| 2023-06-30 | 4,714 | 4,639 |
+| 2023-09-30 | 4,686 | 4,608 |
+
+All four raw stock fields are populated in the census. The **current** CERT–RSSD lookup assigns a common RSSD to two different historical charter records for each of three cases. Quarantine each implicated CERT across every period rather than splice histories. These six certificates are 8110/16471 (Spring Hill/Kendall), 12054/57083 (Emigrant/Plus International), and 16022/32541 (New York Community/Flagstar). This also keeps the later-disclosed Flagstar RSSD outside the domestic cohort calculation. Historical statement names and current institution names are both retained in a diagnostic when normalized names differ. Abbreviations, legitimate name changes and possible residual crosswalk changes all contribute. Quarter-native FFIEC IDRSSD extraction could directly verify these exceptions and the residual mapping. [FFIEC Emigrant profile with earlier certificate](https://www.ffiec.gov/npw/Institution/Profile/137915?dt=20120101), [FFIEC Emigrant profile with later certificate](https://www.ffiec.gov/npw/Institution/Profile/137915), [FDIC document describing the Spring Hill/Kendall merger](https://crapes.fdic.gov/publish/2025/8110_250818.PDF), [Federal Reserve bank merger application reproducing Flagstar FSB Call Report IDs](https://www.federalreserve.gov/foia/files/ny-community-bancorp-flagstar-bancorp-combined-application-20210519.pdf).
+
+The December cohort counts are 302 March first draws, 516 April–June first draws, 182 July–September first draws, 326 later first draws, and 3,372 bank or thrift RSSDs with no disclosed program advance. They account for 4,698 baseline charter records. The full Fed list adds 82 March borrower names identifiable as credit unions and two foreign branch names. Those borrowers stay outside the bank comparison. Across the full program, 470 unmatched RSSDs are explicitly identifiable by “CREDIT UNION”, “CU” or “FCU” in the source name. The borrower file preserves other names and statuses, including abbreviations and trade names that fail that rule. These name flags are a lower bound. Absence from the bank panel has multiple causes and never serves alone as credit-union classification.
+
+
+### Cohort and matched comparisons {#sec-wp044-049-02}
+
+The cohort change for each stock equals the sum of each available bank's changes from December 2022 divided by the same banks' summed December assets. The output reports charter counts and the fraction of frozen baseline assets carried by observed members. Missing quarters never enter as zero and successor charters never inherit predecessor observations. Dollar expenditures, securitizations, acquisition flows and unadjusted originations are unobserved in these stock changes. The September 2022 comparison measures the starting differences relative to December for an adjacent pre-program quarter.
+
+The matched comparison uses the nearest log December assets among domestic banks or thrifts with no disclosed advance at any point. Matching uses replacement, a factor-of-two asset caliper, lower RSSD to break exact size ties, and December values alone for ranking. Every treated bank's December assets weight both legs of its pair. Each leg's stock change is divided by that bank's own December assets. The displayed gap subtracts the peer mean from the recipient mean in percentage points. Every matched comparison is paired complete-case for its date. The results include equal-pair weights, every-size baseline, excluding First Republic, fixed pairs appearing all five dates, and a supplemental comparator restricting both legs to December assets below $100bn. The optional size bands are based on December assets of $100m, $300m, $1bn, $3bn, $10bn, $30bn and $100bn.
+
+| Date | Complete pairs of 302 | Deposits gap | Net loans gap | Total assets gap | Cash and due gap |
+|---|---:|---:|---:|---:|---:|
+| 2022-09-30 vs 2022-12-31 | 302 | +1.581 | +6.900 | +3.858 | −4.818 |
+| 2023-03-31 vs 2022-12-31 | 291 | −0.747 | +2.593 | +2.479 | −3.658 |
+| 2023-06-30 vs 2022-12-31 | 289 | +2.347 | +3.089 | +4.849 | −1.908 |
+| 2023-09-30 vs 2022-12-31 | 285 | +2.672 | +2.682 | +5.511 | −1.931 |
+
+The September 2022 row displays September minus December, so the net-loan gap over the preceding quarter in forward time is −6.900 percentage points. Among pairs in which both banks start below $100bn, Q1–Q3 net-loan gaps change to +1.009, −0.325 and −0.640, while cash gaps change to +1.334, +1.403 and +1.286. Size alone leaves differences in funding mix, deposit pressure, pledgeable collateral, securities losses, acquisition activity and credit demand. Even the direction of quarterly cash and some loan results depends on panel composition. An increase in net loans outstanding combines originations, repayments, portfolio transfers and other changes. The comparison supports descriptive movement in bank credit stocks.
+
+
+### First Republic, Silicon Valley Bank and attrition {#sec-wp044-049-03}
+
+First Republic is RSSD 4114567 / CERT 59017. December 2022 to March 2023 deposits fell $71.963bn, net loans rose $6.425bn, total assets rose $20.305bn, and cash and due rose $8.876bn. First Republic appears in the Fed's March cohort and its own March financial statement. It accounts for 5.42% of March-cohort December assets and goes missing in June and September after its May 1 closure and transfer of deposits and substantially all assets to JPMorgan Chase Bank. The Federal Reserve assigned outstanding First Republic BTFP and discount-window lending to “Other credit extensions” after closure, a separate reporting change. First Republic's assigned size-only peer is old Silicon Valley Bank, whose March 10 failure leaves its March statement unavailable. Fifth Third also uses the same Silicon Valley comparison. The matched Q1 estimate already excludes both recipient pairs while the raw Q1 borrower cohort includes First Republic. In the broader raw cohort, 301/302 March banks remain in June and 300/302 in September, covering 94.58% of December cohort assets. The broad no-disclosed-draw cohort drops from 3,372 to 3,339 in March, 3,311 in June and 3,280 in September. Some losses are mergers and other events besides failure. The bank-quarter misses and frozen weights are included for inspection. [FDIC First Republic closure and transfer](https://content.govdelivery.com/accounts/USFDIC/bulletins/3580652), [FDIC Silicon Valley Bank and 2023 resolutions](https://www.fdic.gov/about/financial-reports/reports/2023annualreport/2023-arfinal.pdf), [Fed First Republic statistical reclassification](https://www.federalreserve.gov/feeds/h41.html).
+
+
+### Ledger implications and replay {#sec-wp044-049-04}
+
+For IX.B this establishes the documented bridge from an identified reserve-facility advance to a charter's observed balance-sheet history. For XI.02 it establishes a real comparison panel with a defined charter perimeter, pre-period weights, first-draw cohorts, visible failures and contemporaneous stock dates. Identifying a causal effect of reserve provision on private bank credit remains open. Observable pre-program moves, the size sensitivity and attrition all caution against a causal reading. A narrower follow-up would join quarter-native FFIEC identifiers, refine peer matching on pre-funding liabilities and collateral exposure, document mergers and failed charters in the outcome definition, and use a predetermined, independently defensible funding or eligibility shock if the research question is causal.
+
+[Archived reproduction procedure](archived-reproduction.qmd#sec-archive-procedure-01).
+
+
+[Bank-quarter records](evidence-access.qmd#ev-33b5209f18db01) · [Matched outcome comparisons](evidence-access.qmd#ev-bdab78118b91ff) · [FDIC source receipts](evidence-access.qmd#ev-876783a3a04dd3).
+
+
+## Central-bank stocks and reported transactions on original release dates {#sec-wp044-058}
+
+This study compares the Federal Reserve, Eurosystem and Bank of Japan on their own publication dates and in their reporting currencies. It extends the [original three-bank comparison](bank-balance-sheets.qmd#sec-wp044-060) and the [Federal Reserve BTFP reconstruction](credit-regimes.qmd#sec-wp044-048). The two Eurosystem blocks were selected to show the 2020 pandemic expansion and the recent portfolio runoff. Their different valuation and transaction contributions are measured within each block.
+
+
+### Eurosystem transactions and quarter-end adjustments {#sec-wp044-058-01}
+
+The 25 archived statements and their contemporaneous commentaries cover every Friday from March 6 through May 29, 2020 and from September 11 through November 27, 2026. The reference date is the balance-sheet date. The release calendar comes from the original publication headings and includes Wednesday exceptions. Nine direct categories plus a constructed monetary base give 230 adjacent-week checks. Each change in the ending stock is reconciled to the ending week's announced transactions, separately reported quarter-end adjustments, and a residual no larger than €3 million in absolute value. The measured base sums banknotes, credit institutions' current accounts, and the deposit facility. The ECB's user guide describes quarter-end adjustments as a separately presented reporting category that can encompass changes besides asset revaluation. [ECB weekly financial statement guide](https://www.ecb.europa.eu/pub/pdf/other/wfs-userguide.en.html)
+
+| Interval and measure | Stock change, €bn | Reported transactions, €bn | Quarter-end adjustments, €bn |
+| --- | ---: | ---: | ---: |
+| March 6–May 29, 2020, total assets | 893.856 | 854.187 | 39.669 |
+| March 6–May 29, 2020, refinancing loans | 381.105 | 381.107 | 0 |
+| March 6–May 29, 2020, monetary-policy securities | 345.194 | 352.955 | −7.762 |
+| March 6–May 29, 2020, measured monetary base | 437.162 | 437.161 | 0 |
+| September 11–November 27, 2026, total assets | 6.243 | −50.276 | 56.519 |
+| September 11–November 27, 2026, refinancing loans | 30.712 | 30.712 | 0 |
+| September 11–November 27, 2026, monetary-policy securities | −114.406 | −109.900 | −4.506 |
+| September 11–November 27, 2026, measured monetary base | −114.846 | −114.848 | 0 |
+
+The 2020 pandemic emergency purchase programme (PEPP) balance first appears in the selected releases with €30.2 billion at April 3 and reaches €234.7 billion at May 29. A March 27 statement with zero holdings reflects the settlement accounting and its reference date. The 2026 PEPP book stock falls from €1,283.9 billion to €1,248.7 billion. The weekly commentaries show redemptions and quarter-end portfolio adjustments, with zero reported purchases during the measured runoff. A €53.398 billion gold quarter-end adjustment explains most of the difference between the 2026 total asset change and reported transactions. [Original release and capture registry](evidence-access.qmd#ev-710a26e22ca952)
+
+
+### Bank of Japan accounts and JGB transactions {#sec-wp044-058-02}
+
+Ten original end-of-month statements cover February–June 2020 and July–November 2026. The September through November 2026 JGB transaction figures come from the November purchase and redemption report, published December 7. The stock in each month independently matches the corresponding Accounts release within the transaction report's unit of ¥100 million. In 2020 from February through June, total assets rose from ¥584.921 trillion to ¥648.946 trillion, current deposits from ¥401.841 trillion to ¥447.020 trillion, and ETF book holdings from ¥28.872 trillion to ¥32.758 trillion. JGB book holdings fell from ¥479.764 trillion to ¥478.854 trillion. Total assets fell from ¥644.296 trillion in July 2026 to ¥627.463 trillion in November. The 2020 month-end accounts alone cannot classify JGB stock changes by type of flow. [Bank of Japan transaction statistics guide](evidence-access.qmd#ev-86050685d35fa6)
+
+| 2026 reference month | JGB stock, ¥tn | Outright purchases, ¥tn | Redemptions, ¥tn | Net transactions, ¥tn |
+| --- | ---: | ---: | ---: | ---: |
+| September | 504.0080 | 2.3172 | −18.2369 | −15.9197 |
+| October | 505.2774 | 2.1363 | −0.8669 | 1.2694 |
+| November | 506.6020 | 2.1650 | −0.8404 | 1.3246 |
+
+
+### Federal Reserve releases and the broad-money clock {#sec-wp044-058-03}
+
+Three original H.4.1 releases identify their Wednesday reference points. Between March 25 and December 2, 2026, outright securities rose from $6,374.092 billion to $6,468.808 billion, with Treasuries rising from $4,375.064 billion to $4,596.870 billion and mortgage-backed securities falling from $1,996.680 billion to $1,869.590 billion. The December 3 release reported December 2 reserve balances of $2,911.233 billion and currency in circulation of $2,518.890 billion. H.4.1 Reserve Bank credit has a distinct measurement scope from the consolidated central-bank assets presented above. These matched point stocks preserve the Federal Reserve instrument mix. The separate dated BTFP study establishes the narrow facility transaction perimeter. [Federal Reserve H.4.1 release of December 3](https://www.federalreserve.gov/releases/h41/20261203/)
+
+The ECB reported October euro-area M3 up 3.6% year over year on November 26, 2026. The Bank of Japan reported October M3 up 0.9% on November 11. These release-time growth rates concern broad money held by their defined sectors. Central-bank total assets and these broad-money rates measure different balance sheets. The November Japanese release was published December 9 and falls outside the December 7 information cutoff. Its source is preserved with that exclusion recorded. [ECB October monetary developments](evidence-access.qmd#ev-22c24e65130cce) [Bank of Japan October money stock release](evidence-access.qmd#ev-5faca7e27224e5)
+
+
+### Result and extension limits {#sec-wp044-058-04}
+
+Across the measured windows, credit lending, security holdings and currency revaluations can move independently. The 2026 Eurosystem asset headline would reverse the sign of the reported transaction contribution if used as a transaction proxy. The release-calendar evidence supports the distinctions specified by ledger III.03 and builds on the prior Fed work. Continuous historical publication vintages, matched and comparable instrument flows outside these windows, and harmonized sector balance sheets remain open. The selected windows establish accounting and availability. They provide no estimated effect on Bitcoin prices or on broad-money transmission.
+
+
+## Central-bank accounting comparison {#sec-wp044-059}
+
+The annual comparison uses published Federal Reserve, Eurosystem and Bank of Japan sources from 2019–2025. The numbers are end-year accounting stocks in each institution's domestic currency. Native-currency changes avoid summing currencies at arbitrary exchange rates. Cross-country amounts remain on different valuation and consolidation bases. Eurosystem policy securities are a narrower exposure measure than Eurosystem total assets. [Source table with dates, series and units](evidence-access.qmd#ev-83f39de4b87f53), [reproducible changes](evidence-access.qmd#ev-a1fcb99d49c903).
+
+| Year | Fed total assets | Eurosystem total assets | Eurosystem policy securities | Bank of Japan total assets |
+|---|---:|---:|---:|---:|
+| 2020 | +76.31% | +49.37% | +40.37% | +22.60% |
+| 2022 | −2.14% | −7.16% | +4.75% | −2.74% |
+| 2023 | −8.56% | −13.38% | −4.92% | +6.54% |
+| 2025 | −2.61% | −2.16% | −12.56% | −9.39% |
+
+In 2022, the Eurosystem's total assets contracted while its monetary policy securities book grew. In 2023, its assets and the Fed's both contracted while the Bank of Japan's expanded. Such divergent paths rule out using one balance sheet as an accounting equivalent for all three. An annual stock change can combine acquisition, maturity, valuation, collateral arrangements and balance-sheet consolidation. This comparison cannot serve as a contemporaneous QE-flow measure or a predictor for market returns. Quarterly and high-frequency empirical tests need publication-date vintages, transaction decomposition and an identified surprise.
+
+The separate macro chapter includes the original BIS commentary dates for nine quarters. Their 117–122 day delays support using the third quarter after observation for an approximate chronology, across those releases only. For global private lending, credit-stock changes and the credit impulse differ. The latter conventionally includes the year-on-year change in newly extended credit relative to output under a specified flow boundary. Neither a changing valuation of an outstanding stock nor an increase in the debt-to-GDP ratio recovers that measure without supporting data. [Macro inference and BIS release timing](liquidity.qmd#sec-wp044-041).
+
+Replay from the extraction root with 'python iterations/01/macro/central_bank_balance.py'.
+
+
+## Federal Reserve asset composition through selected disruptions {#sec-wp044-060}
+
+
+### Original balance-sheet releases distinguish lending from securities purchases {#sec-wp044-060-01}
+
+The H.4.1 column for the change since the preceding Wednesday is used throughout. March 2020 uses the consolidated statement then numbered Table 4. The other dates use Table 5. These are book and face-value positions under the release definitions. They measure changes in outstanding instruments with accounting conventions for inflation compensation, settlement timing, and amortized premiums and discounts. The residual includes all other assets and premiums. The four rows are selected institutional episodes, rather than an identified causal sample.
+
+| H.4.1 report date | Total assets change | Securities held outright | Repos | Loans | Remaining assets change |
+|---|---:|---:|---:|---:|---:|
+| 2020-03-18 | 356.301 | 112.570 | 199.570 | 28.213 | 15.948 |
+| 2022-06-01 | 0.769 | 1.362 | 0 | −0.454 | −0.139 |
+| 2022-09-28 | −21.235 | −18.800 | 0.001 | −0.566 | −1.870 |
+| 2023-03-15 | 297.017 | −8.321 | 0 | 302.939 | 2.399 |
+
+Amounts are billions of U.S. dollars. Of the $356.301 billion balance-sheet increase at the March 2020 observation, $199.570 billion came from repo balances, larger than the $112.570 billion increase in securities held outright. One first-week reading at the June 2022 start of the runoff still reported rising securities, in line with settlement and maturity timing. By September 28, outright securities had fallen by $108.219 billion since June 1. In March 2023 loans increased by $302.939 billion in a week while outright securities fell by $8.321 billion. That episode's end-date BTFP stock was $11.943 billion of $318.148 billion in consolidated loans. Primary credit stood at $152.853 billion and other credit extensions at $142.800 billion. Assigning all loan growth to BTFP would misstate the facilities in use. The values from Table 1 are point-in-time Wednesday facility balances. They should not be combined with weekly averages or treated as disbursement flows. [March 2020 H.4.1](https://www.federalreserve.gov/releases/h41/20200319/) · [June 2022 H.4.1](https://www.federalreserve.gov/releases/h41/20220602/) · [September 2022 H.4.1](https://www.federalreserve.gov/releases/h41/20220929/) · [March 2023 H.4.1](https://www.federalreserve.gov/releases/h41/20230316/) · [Runoff policy timing](https://www.federalreserve.gov/econres/notes/feds-notes/who-buys-treasuries-when-the-fed-reduces-its-holdings-20240614.html).
+
+A rise in reported Federal Reserve total assets can therefore occur alongside lower securities holdings and ongoing runoff. WALCL is used as a size and broad instrument-mixture proxy in the forecast. A causal QE analysis needs identified intervention timing and separately measured transactions and accounting changes. Entries and arithmetic are in [h41_releases.csv](evidence-access.qmd#ev-0fa980a9599606) and [h41_reconciliation.json](evidence-access.qmd#ev-bea9b23454f24a).
+
+

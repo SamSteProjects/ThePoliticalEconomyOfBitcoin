@@ -1,0 +1,78 @@
+name: Validate and publish the approved monograph
+
+on:
+  pull_request:
+    paths: ['book/**', 'scripts/check_rc_site.py', '.github/workflows/publication.yml']
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: Deploy the author-approved release from main
+        type: boolean
+        required: true
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: monograph-pages-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: quarto-dev/quarto-actions/setup@v2
+        with:
+          version: '1.11.9'
+      - name: Render all three editions
+        working-directory: book
+        run: quarto render
+      - name: Check repository-subpath links and edition downloads
+        run: python3 scripts/check_rc_site.py book/_book
+      - name: Check the EPUB
+        shell: bash
+        run: |
+          curl --fail --location --retry 3 https://github.com/w3c/epubcheck/releases/download/v5.4.0/epubcheck-5.4.0.zip -o "$RUNNER_TEMP/epubcheck.zip"
+          unzip -q "$RUNNER_TEMP/epubcheck.zip" -d "$RUNNER_TEMP"
+          java -jar "$RUNNER_TEMP/epubcheck-5.4.0/epubcheck.jar" book/_book/the-political-economy-of-bitcoin-monograph.epub
+      - name: Record hashes of both downloads
+        working-directory: book/_book
+        run: sha256sum the-political-economy-of-bitcoin-monograph.{pdf,epub} > edition-sha256.txt
+      - uses: actions/configure-pages@v5
+        if: github.event_name == 'workflow_dispatch' && inputs.publish && github.ref == 'refs/heads/main' && vars.BOOK_PUBLICATION_APPROVED_SHA == github.sha
+      - uses: actions/upload-pages-artifact@v4
+        if: github.event_name == 'workflow_dispatch' && inputs.publish && github.ref == 'refs/heads/main' && vars.BOOK_PUBLICATION_APPROVED_SHA == github.sha
+        with:
+          path: book/_book
+
+  deploy:
+    if: github.event_name == 'workflow_dispatch' && inputs.publish && github.ref == 'refs/heads/main' && vars.BOOK_PUBLICATION_APPROVED_SHA == github.sha
+    needs: build
+    runs-on: ubuntu-24.04
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: pages
+      - name: Verify live HTML and downloadable editions
+        env:
+          PAGES_URL: ${{ steps.pages.outputs.page_url }}
+        shell: bash
+        run: |
+          root="${PAGES_URL%/}"
+          curl --fail --silent --show-error --retry 6 --retry-all-errors "$root/" -o index.html
+          grep -Fq 'The Political Economy of Bitcoin' index.html
+          curl --fail --silent --show-error --retry 3 "$root/edition-sha256.txt" -o edition-sha256.txt
+          for format in pdf epub; do
+            edition="the-political-economy-of-bitcoin-monograph.$format"
+            curl --fail --silent --show-error --retry 3 "$root/$edition" -o "$edition"
+          done
+          sha256sum --check edition-sha256.txt

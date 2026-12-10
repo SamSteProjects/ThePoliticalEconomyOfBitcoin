@@ -1,0 +1,14 @@
+color:
+  palette:
+    navy: "#192a3c"
+    teal: "#246e72"
+    copper: "#9e5035"
+    cream: "#faf7ef"
+    light-teal: "#d3e4df"
+  foreground: navy
+  background: cream
+  primary: teal
+  secondary: copper
+  light: light-teal
+  dark: navy
+  link: teal

@@ -1,0 +1,767 @@
+# Evidence access and redistribution {#sec-evidence-access}
+
+The file register records archived evidence supporting the study text. Access to a provider does not establish reuse rights or availability of the same historical vintage.
+
+The HTML edition contains [third-party software and font notices](../third-party-notices.txt). This edition records source-specific terms. The author approved release of the original manuscript and eligible companion materials. This publication grants no new reuse license.
+
+## Figure reproduction instructions
+
+### credit-impulse-comparison.png {#wp-figure-08}
+
+The book preserves the US and UK comparison, discrepancy counts and formula. The figure plots consecutive values of provider series and compiled measures. Recreate the matched impulses from the named Financial Accounts and Bank of England releases using the published stock-to-flow method. Review the exact source product terms before republishing the graph.
+
+### credit_vintages.svg {#wp-figure-12}
+
+The study retains matched forecast losses and stock-to-flow diagnostics. The monthly UK plot may reveal sample values from official vintages. Recreate the study from original Bank of England releases and the named euro-area release archive, preserving both publication and reference periods.
+
+### dollar_funding.svg {#wp-figure-11}
+
+The chapter table preserves the event estimates and window timings. The figure combines Federal Reserve positions and standardized market observations. Obtain the swap series from the Federal Reserve and an authorized set of matched market bars to reproduce the stated event windows.
+
+### relative_price.svg {#wp-figure-13}
+
+The curve is a transformed price panel. The manuscript keeps its sample definition, reported changes and monetary interpretation. Recreate from authorized BTC and gold histories at identical month-end times and rebase the log ratio to January 2015.
+
+### holdout_release_clocks.svg {#wp-figure-14}
+
+The dated operating-release study retains the known-before-use input clock and matched errors. Replay the held examples from the named issuer reports and the separately identified network benchmark, using the original observed and release time distinction.
+
+### greenidge-settlement.png {#wp-figure-16}
+
+The Greenidge study retains its measurements, sign conventions and comparisons. The original figure plots signed NYISO settlement records alongside EPA hourly generation. Rebuild from the identified settlement records and EPA input at their common local/UTC interval boundary before applying a provider-specific review.
+
+### greenidge-electricity.png {#wp-figure-19}
+
+The Greenidge chapter reports the agency-based totals and ratios separately from wholesale prices. Reproduce the annual reconciliation using EIA Form 923 and the matched hourly comparison using EPA generation and NYISO published prices. This chapter does not distribute the underlying combined hourly series.
+
+### traded_usdc.svg {#wp-figure-23}
+
+The figure includes consecutive transformed Bitstamp market observations. The chapter documents the event times, peak and trough estimates, settlement gates and venue. Use an authorized minute-level trade series and the stated pre- and post-event window to reconstruct the market path.
+
+### fee_windows_and_work.svg {#wp-figure-24}
+
+The original chart joins an observed fee distribution and simulated work by subsidy regime. The fees chapter retains both methods and tables. Compare the separate scenario paths in the simulation bundle and use the chapter’s interval, units and sample eligibility rules to reproduce the historical fee distribution from authorized Bitcoin block data.
+
+## Independently portable scenario output
+
+### all_sector_accounts.zip {#ev-8976d8f83ac685}
+
+Download the [expanded-sector simulation bundle](../downloads/expanded-sector-replication.zip) from the HTML edition. Its reference ZIP and standalone replay cover all 13 original scenarios.
+
+## Authorized historical panel reconstruction {#sec-authorized-empirical-replay}
+
+The [historical panel methods bundle](../downloads/authorized-empirical-methods.zip) contains the archived transformation scripts, a public event design and acquisition steps for the original market and ALFRED panels. Its expected hashes identify the historical inputs used by the asymmetry test. The methods can be paired with separately authorized source records. Availability of the exact input versions depends on the provider and archive.
+
+## Provider source receipts
+
+The named provider links come from a matching archived declaration or an exact source receipt.
+
+- [`iterations/60/validation-services/source/bpm7-white-cover.pdf`]{#ev-137b2c4e02350e} · [www.imf.org](https://www.imf.org/-/media/files/data/statistics/bpm6/draft-bpm7-wcv.pdf)
+- [`iterations/60/validation-services/source/imf-f18.pdf`]{#ev-5ebb9703a9867b} · [www.imf.org](https://www.imf.org/-/media/files/data/statistics/bpm6/approved-guidance-notes/f18-the-recording-of-fungible-crypto-assets-in-macroeconomic-statisticsapproved-final-version.pdf)
+- [`iterations/60/validation-services/source/un-compilation-guidance.pdf`]{#ev-97deba057f2296} · [unstats.un.org](https://unstats.un.org/unsd/nationalaccount/aeg/2025/M28/M28_9_Crypto_Assets.pdf)
+- [`iterations/20/pow-coordination/source/march-discussion.json`]{#ev-25337132c103f2} · [bnoc.xyz](https://bnoc.xyz/t/two-block-reorg-at-height-941880/97.json)
+- [`iterations/17/bitcoin-chronology/source/segwit-block-header.hex`]{#ev-9ba64eebcd1c43} · [mempool.space](https://mempool.space/api/block/0000000000000000001c8018d9cb3b742ef25114f27563e3fc4a1902167f9893/header)
+- [`iterations/17/bitcoin-chronology/source/ftx-confirmation-order.pdf`]{#ev-0d80f271a9f614} · [document.epiq11.com](https://document.epiq11.com/document/getdocumentbycode/?docId=4422733&projectCode=FTX) · [www.heise.de](https://www.heise.de/downloads/18/4/6/8/5/5/6/2/e8742d32-358e-45b3-986a-1e328d2b18ff.pdf)
+- [`iterations/64/governance-control/source/bip-0110.mediawiki`]{#ev-71ca381cd15c1f} · [raw.githubusercontent.com](https://raw.githubusercontent.com/bitcoin/bips/ff39733e70a237d3472af68ddf68441e6ecbab51/bip-0110.mediawiki)
+- [`iterations/64/governance-control/source/bip-0110-closed.mediawiki`]{#ev-901ff33f65a617} · [raw.githubusercontent.com](https://raw.githubusercontent.com/bitcoin/bips/master/bip-0110.mediawiki)
+- [`iterations/64/governance-control/source/intent.json`]{#ev-de7745ad6c97b6} · [bitcoin-forks.org](https://bitcoin-forks.org/archive/split/intent.json)
+- [`iterations/37/rba-vintages/source/rba-2026-10.html`]{#ev-974053c33acea5} · [www.rba.gov.au](https://www.rba.gov.au/statistics/frequency/fin-agg/2026/fin-agg-1026.html)
+- [`iterations/37/rba-vintages/source/rba-2019-07.html`]{#ev-858c0dc8cc5a2b} · [www.rba.gov.au](https://www.rba.gov.au/statistics/frequency/fin-agg/2019/fin-agg-0719.html)
+- [`iterations/37/rba-vintages/source/rba-2023-03.html`]{#ev-d9fd5a6beb2c65} · [www.rba.gov.au](https://www.rba.gov.au/statistics/frequency/fin-agg/2023/fin-agg-0323.html)
+- [`iterations/53/sovereign-anchor/source/bis-government-method.pdf`]{#ev-c72af2b58d0e53} · [www.bis.org](https://www.bis.org/pages/statistics/credit-government-documentation.pdf)
+- [`iterations/34/central-bank-vintages/source/boj-transactions-guide.pdf`]{#ev-86050685d35fa6} · [www.boj.or.jp](https://www.boj.or.jp/en/statistics/outline/exp/data/exmbt01.pdf)
+- [`iterations/34/central-bank-vintages/source/ecb-money-202610.html`]{#ev-22c24e65130cce} · [www.ecb.europa.eu](https://www.ecb.europa.eu/press/stats/md/html/ecb.md2610~4bad1d63b5.en.html)
+- [`iterations/34/central-bank-vintages/source/boj-money-stock202610.pdf`]{#ev-5faca7e27224e5} · [www.boj.or.jp](https://www.boj.or.jp/en/statistics/money/ms/ms2610.pdf)
+- [`iterations/43/fx-basis/source/bis-fx-2025.html`]{#ev-258934538c5015} · [www.bis.org](https://www.bis.org/publications/qr-202512/global-fx-markets-when-hedging-takes-centre-stage)
+- [`iterations/43/fx-basis/source/bis-fx-graph5.jpg`]{#ev-104d145ad673bf} · [www.bis.org](https://www.bis.org/sites/default/files/migrated/qr/publ_qtrpdf_r_qt2512/publ_qtrpdf_r_qt2512_images_chap2-gra5.jpg)
+- [`iterations/43/fx-basis/source/ecb-mm-2024.html`]{#ev-6c8bbde3416804} · [www.ecb.europa.eu](https://www.ecb.europa.eu/press/euromoneymarket/html/ecb.euromoneymarket202504.en.html)
+- [`iterations/33/cross-border-credit/source/bis-release-2026q2.html`]{#ev-dd2a7cdd72df56} · [www.bis.org](https://www.bis.org/publications/202610-commentary-ibs-gli)
+- [`iterations/33/cross-border-credit/source/lbs-dataflow.xml`]{#ev-97e44f09f77501} · [stats.bis.org](https://stats.bis.org/api/v1/dataflow/BIS/WS_LBS_D_PUB/1.0?references=all)
+- [`iterations/29/international-rates/source/us-yields-fx.zip`]{#ev-99b1a6ececf6a2} · [fred.stlouisfed.org](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2%2CDGS10%2CDFII10%2CDTWEXBGS%2CDEXUSEU%2CDEXUSUK%2CDEXJPUS%2CDFF%2CDGS3MO%2CT10Y2Y&cosd=2014-12-01&coed=2026-12-07)
+- [`iterations/29/international-rates/source/boe-curve-method.html`]{#ev-6b70093da05ca2} · [www.bankofengland.co.uk](https://www.bankofengland.co.uk/statistics/yield-curves)
+- [`iterations/29/international-rates/source/mof-curve-method.html`]{#ev-2abddb2f613150} · [www.mof.go.jp](https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/qa.htm)
+- [`iterations/29/international-rates/source/ecb-policy-appendix.pdf`]{#ev-872a040be50b2b} · [www.ecb.europa.eu](https://www.ecb.europa.eu/pub/pdf/annex/Appendix_Measuring_Euro_Area_Monetary_Policy.pdf)
+- [`iterations/29/international-rates/source/boe-policy-appendix.pdf`]{#ev-0d86800159065b} · [www.bankofengland.co.uk](https://www.bankofengland.co.uk/-/media/boe/files/working-paper/2023/measuring-monetary-policy-in-the-uk-ukmpd-appendix.pdf)
+- [`iterations/29/international-rates/source/boj-july2024.html`]{#ev-5e9b57a96928ba} · [www.boj.or.jp](https://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2024/g240731.htm)
+- [`iterations/29/international-rates/source/bis-aug2024.html`]{#ev-8b982071e69a92} · [www.bis.org](https://www.bis.org/publications/qr-202409/carry-off-carry-on)
+- [`iterations/21/derivative-exposures/source/tff-notes.pdf`]{#ev-6f818276d0833c} · [www.cftc.gov](https://www.cftc.gov/sites/default/files/idc/groups/public/%40commitmentsoftraders/documents/file/tfmexplanatorynotes.pdf)
+- [`iterations/21/derivative-exposures/source/offset-rule.pdf`]{#ev-79503aa775b573} · [www.cftc.gov](https://www.cftc.gov/filings/orgrules/rules08192618509.pdf)
+- [`iterations/21/derivative-exposures/source/nano-listing.pdf`]{#ev-fefbd8ba7657e3} · [www.cftc.gov](https://www.cftc.gov/sites/default/files/filings/ptc/25/06/ptc06262524818.pdf)
+- [`iterations/21/derivative-exposures/source/nano-expiry-removal.pdf`]{#ev-3e1cf1e7484c7b} · [www.cftc.gov](https://www.cftc.gov/filings/orgrules/rules0617266784.pdf)
+- [`iterations/56/trust-baskets/source/BITB-PDF.raw`]{#ev-23369b1353eee7} · [s3.us-east-1.amazonaws.com](https://s3.us-east-1.amazonaws.com/static.bitwiseinvestments.com/BITB/BITB-Bitwise-Bitcoin-ETF-Form-10Q-Q3-2026.pdf)
+- [`iterations/35/disclosure-clocks/source/arkb-q3-2026.pdf`]{#ev-6e7928bce1669e} · [cdn.21shares.com](https://cdn.21shares.com/uploads/product_documents/10-Q/ARKB_10-Q_Sep26.pdf)
+- [`iterations/30/custody-concentration/source/GBTC-filing.pdf`]{#ev-ebc7c0c5c6fb2e} · [dnhj6igwtb6pj.cloudfront.net](https://dnhj6igwtb6pj.cloudfront.net/1/1a072d99-7b1f-437d-9a3f-10a845ad602b)
+- [`iterations/35/disclosure-clocks/source/tether-q3-2026.pdf`]{#ev-87e6f0783f99e9} · [assets.ctfassets.net](https://assets.ctfassets.net/vyse88cgwfbl/7nQYtcoP9GxIUFSyro2dGK/8d0521470b9e99c8c0831019cabea4ee/ISAE_3000R_-_Opinion_Tether_International_Financial_Figure_30-09-2026.pdf)
+- [`iterations/35/disclosure-clocks/source/tether-q3-2026.html`]{#ev-4d237204dc8d43} · [tether.io](https://tether.io/news/tether-generates-1-5-billion-in-q3-net-operating-profit-as-reserve-buffer-doubles-to-almost-8-billion/)
+- [`iterations/35/disclosure-clocks/source/arkb-q3-2025.pdf`]{#ev-f286829d73f402} · [cdn.21shares.com](https://cdn.21shares.com/uploads/current-documents/products/ARKB/ARKB_10-Q_Sept25.pdf)
+- [`iterations/35/disclosure-clocks/source/fed-20250730.html`]{#ev-b311b7afa1d418} · [www.federalreserve.gov](https://www.federalreserve.gov/newsevents/pressreleases/monetary20250730a.htm)
+- [`iterations/39/asic-capital/source/clsk-jan2024-8k.pdf`]{#ev-c4b9ad3359ea33} · [d18rn0p25nwr6d.cloudfront.net](https://d18rn0p25nwr6d.cloudfront.net/CIK-0000827876/5fb03686-1133-4f92-a607-87bb1ccd2c2c.pdf)
+- [`iterations/39/asic-capital/source/clsk-apr2024-8k.pdf`]{#ev-6d2f0c3f06c4af} · [d18rn0p25nwr6d.cloudfront.net](https://d18rn0p25nwr6d.cloudfront.net/CIK-0000827876/d83c4978-61d0-42f2-ad03-3ed795a1e029.pdf)
+- [`iterations/39/asic-capital/source/clsk-jun2024-10q.pdf`]{#ev-cac016f504c0f3} · [d18rn0p25nwr6d.cloudfront.net](https://d18rn0p25nwr6d.cloudfront.net/CIK-0000827876/510ff340-46ef-4519-977a-672b92347599.pdf)
+- [`iterations/39/asic-capital/source/clsk-2024-10k.pdf`]{#ev-4b7e84a97b544c} · [pdf.dfcfw.com](https://pdf.dfcfw.com/pdf/H2_AN202501231642468753_1.pdf)
+- [`iterations/39/asic-capital/source/clsk-dec2024-release.html`]{#ev-ada2cee25fcd16} · [www.prnewswire.com](https://www.prnewswire.com/news-releases/cleanspark-releases-december-2024-bitcoin-mining-update-302342700.html)
+- [`iterations/39/asic-capital/source/clsk-fy2025.html`]{#ev-4d923886d336e8} · [d18rn0p25nwr6d.cloudfront.net](https://d18rn0p25nwr6d.cloudfront.net/CIK-0000827876/86da4190-c8e0-4fb1-bc7a-f44214282df9.html)
+- [`iterations/36/miner-financing/source/mara-q3-2026-quarterly.html`]{#ev-41d9f5804495f6} · [ir.mara.com](https://ir.mara.com/sec-filings/all-sec-filings/content/0001507605-26-000028/mara-20260930.htm)
+- [`iterations/36/miner-financing/source/clsk-10k-2026.pdf`]{#ev-d7eb151d7ba482} · [d18rn0p25nwr6d.cloudfront.net](https://d18rn0p25nwr6d.cloudfront.net/CIK-0000827876/bf933d17-8741-403a-8fd7-1924fac029ca.pdf)
+- [`iterations/36/miner-financing/source/mara-q3-2026-letter.html`]{#ev-2cd4b55664e913} · [ir.mara.com](https://ir.mara.com/sec-filings/all-sec-filings/content/0001507605-26-000026/q326shareholderletter.htm)
+- [`iterations/41/keel-transition/source/keel-q2-en.html`]{#ev-ec76782ce8fdb3} · [ir.keelinfra.com](https://ir.keelinfra.com/node/12456/html)
+- [`iterations/41/keel-transition/source/keel-q3-en.html`]{#ev-96aa5bd4ac79af} · [ir.keelinfra.com](https://ir.keelinfra.com/node/12541/html)
+- [`iterations/41/keel-transition/source/keel-q1-2026-original.html`]{#ev-c18dfc99cd3a71} · [ir.keelinfra.com](https://ir.keelinfra.com/node/12176/html)
+- [`iterations/40/material-flows/source/keel-recycling.html`]{#ev-e3b6cdaa617a70} · [www.keelinfra.com](https://www.keelinfra.com/news/bitcoin-mining-e-waste-recycling-220-tons-landfill)
+- [`iterations/40/material-flows/source/keel-q3-2026.pdf`]{#ev-082a3d2e6516be} · [ir.keelinfra.com](https://ir.keelinfra.com/fr/static-files/2d37d8a8-27cc-44a2-a901-0b7b087fa92d)
+- [`iterations/40/material-flows/source/ontario-eca.pdf`]{#ev-d7b970e29b0766} · [ero.ontario.ca](https://ero.ontario.ca/public/2026-06/Approved%20ECA%20NUMBER%200325-8F8HLY%20May%2029%2C2026.pdf)
+- [`iterations/40/material-flows/source/ers-toronto-cert.pdf`]{#ev-e1718b896b65c3} · [cdn.prod.website-files.com](https://cdn.prod.website-files.com/678fccc27886ae2c92e97cf7/6a3d824e48987f59c10c1ecc_ERS-AmtivoCertificate-252912-R2v3.pdf)
+- [`iterations/40/material-flows/source/s9-lca.pdf`]{#ev-546aa0fd0310d3} · [arxiv.org](https://arxiv.org/pdf/2401.17512v2)
+- [`iterations/40/material-flows/source/s9-foreground.pdf`]{#ev-fdf4bb6dc595f0} · [arxiv.org](https://arxiv.org/src/2401.17512v2/anc/SuppInfo-2-Foreground-modeling.pdf)
+- [`iterations/40/material-flows/source/s9-inventory.xlsx`]{#ev-8df737a3b198f0} · [arxiv.org](https://arxiv.org/src/2401.17512v2/anc/SuppInfo-1-Life-Cycle-Inventory.xlsx)
+- [`iterations/40/material-flows/source/s9-results.xlsx`]{#ev-6964e657a3cc63} · [arxiv.org](https://arxiv.org/src/2401.17512v2/anc/SuppInfo-3-Data-figures.xlsx)
+- [`iterations/68/texas-power-evidence/source/zenodo/output/honestdid_breakdown.csv`]{#ev-239a6371fc52b1} · [zenodo.org](https://zenodo.org/api/records/21597533/files/Flexibility_Illusion_Gill_Stinner_Tyrell_Replication_R.zip/content)
+- [`iterations/68/texas-power-evidence/source/zenodo/output/curtailment_eventstudy_summary.csv`]{#ev-1fda8686552a9d} · [zenodo.org](https://zenodo.org/api/records/21597533/files/Flexibility_Illusion_Gill_Stinner_Tyrell_Replication_R.zip/content)
+- [`iterations/50/greenidge-settlement/source/pudl.html`]{#ev-44a72d82266023} · [docs.catalyst.coop](https://docs.catalyst.coop/pudl/en/stable/data_access.html)
+- [`iterations/50/greenidge-settlement/source/ferc-da-rt.pdf`]{#ev-90fd736137a8b0} · [www.ferc.gov](https://www.ferc.gov/sites/default/files/2020-05/real-time.pdf)
+- [`iterations/27/greenidge-energy/source/ny-permit-review.pdf`]{#ev-0e28ea0cd13c02} · [extapps.dec.ny.gov](https://extapps.dec.ny.gov/docs/permits_ej_operations_pdf/greenidgeprr.pdf)
+- [`iterations/27/greenidge-energy/source/nyiso-gold-book-2026.pdf`]{#ev-ee95906ac56e59} · [www.nysrc.org](https://www.nysrc.org/wp-content/uploads/2026/11/I.3-R2-2026-Load-and-Capacity-Data-Report.pdf)
+- [`iterations/27/greenidge-energy/source/epa-power-data-guide.pdf`]{#ev-44a9ae48a1719e} · [www.epa.gov](https://www.epa.gov/system/files/documents/2022-07/CAMD%27s%20Power%20Sector%20Emissions%20Data%20Guide%20-%2007182022.pdf)
+- [`iterations/26/reserve-elasticity/source/btfp-initial-terms.pdf`]{#ev-904f5f8c7f0169} · [www.federalreserve.gov](https://www.federalreserve.gov/newsevents/pressreleases/files/monetary20230312a1.pdf)
+- [`iterations/26/reserve-elasticity/source/btfp-loans.xlsx`]{#ev-5bf5c46ec382dd} · [www.federalreserve.gov](https://www.federalreserve.gov/publications/files/section-11s-btfp-transaction-specific-disclosures-03-12-25.xlsx)
+- [`iterations/26/reserve-elasticity/source/btfp-final-report.pdf`]{#ev-fa42e0cc3cbd53} · [www.federalreserve.gov](https://www.federalreserve.gov/publications/files/13-3-report-btfp-20250411.pdf)
+- [`iterations/26/reserve-elasticity/source/h41-20230504.html`]{#ev-35aec6e360dc17} · [www.federalreserve.gov](https://www.federalreserve.gov/releases/h41/20230504/)
+- [`iterations/26/reserve-elasticity/source/btfp-fed-study.html`]{#ev-2a76e6468caeb0} · [www.federalreserve.gov](https://www.federalreserve.gov/econres/feds/the-federal-reserves-response-to-the-2023-banking-turmoil-the-bank-term-funding-program.htm)
+- [`iterations/22/liquidation-tape/source/mapper-binance.ts`]{#ev-8cfd9bba1a9f48} · [raw.githubusercontent.com](https://raw.githubusercontent.com/tardis-dev/tardis-node/master/src/mappers/binance.ts)
+- [`iterations/22/liquidation-tape/source/mapper-bybit.ts`]{#ev-ce0ae4ae85b07a} · [raw.githubusercontent.com](https://raw.githubusercontent.com/tardis-dev/tardis-node/master/src/mappers/bybit.ts)
+- [`iterations/24/clearing-waterfall/source/pfmi.html`]{#ev-6c15231db11fc7} · [www.bis.org](https://www.bis.org/committees/cpmi/pfmi/overview)
+- [`iterations/23/bank-crypto-exposures/source/osfi-disclosure-curl.html`]{#ev-46457ed4931d9d} · [www.osfi-bsif.gc.ca](https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/pillar-3-disclosure-guidelines-crypto-asset-exposures-letter)
+- [`iterations/23/bank-crypto-exposures/source/bmo-q4.pdf`]{#ev-7cd779efb831dc} · [www.bmo.com](https://www.bmo.com/ir/qtrinfo/1/2026-q4/RegSuppQ426-en.pdf)
+- [`iterations/23/bank-crypto-exposures/source/cibc-q4.pdf`]{#ev-a075e74c157e5c} · [www.cibc.com](https://www.cibc.com/content/dam/cibc-public-assets/about-cibc/investor-relations/pdfs/quarterly-results/2026/q426disclosure-en.pdf)
+- [`iterations/23/bank-crypto-exposures/source/national-q4.pdf`]{#ev-d826c694e374c5} · [www.nbc.ca](https://www.nbc.ca/content/dam/bnc/a-propos-de-nous/relations-investisseurs/resultats-trimestriels/2026/suppack-regulatory-capital-q4-2026.pdf)
+- [`iterations/23/bank-crypto-exposures/source/scotia-q4.pdf`]{#ev-171c526e71a292} · [www.scotiabank.com](https://www.scotiabank.com/content/dam/scotiabank/corporate/quarterly-reports/2026/q4/Q426_Supplementary_Regulatory_Capital_Disclosures-EN.pdf)
+- [`iterations/23/bank-crypto-exposures/source/td-q4.pdf`]{#ev-5ed047eaed208d} · [www.td.com](https://www.td.com/content/dam/tdcom/canada/about-td/pdf/quarterly-results/2026/q4/2026-q4-supp-regulatory-disc-en.pdf)
+- [`iterations/23/bank-crypto-exposures/source/rbc-q4.pdf`]{#ev-b2ab8950a003bd} · [www.rbc.com](https://www.rbc.com/investor-relations/_assets-custom/pdf/2026q4pillar3.pdf)
+- [`iterations/23/bank-crypto-exposures/source/osfi-consultation.html`]{#ev-298ec5c2c207cc} · [www.osfi-bsif.gc.ca](https://www.osfi-bsif.gc.ca/en/consultations/consultation-summaries/what-we-heard-consultation-draft-amendments-pillar-3-disclosure-guidelines-crypto-asset-exposures)
+- [`iterations/78/credit-closure/source/celsius-examiner-d1956.pdf`]{#ev-fda480652a0907} · [www.jenner.com](https://www.jenner.com/a/web/aag4HeVaPPyEsfWyTp9N5G/4SaB6v/celsius-final-report-shoba-pillay.pdf)
+- [`iterations/78/credit-closure/source/earn-opinion-d1822.pdf`]{#ev-ff934591ff37a3} · [www.govinfo.gov](https://www.govinfo.gov/content/pkg/USCOURTS-nysb-1_22-bk-10964/pdf/USCOURTS-nysb-1_22-bk-10964-7.pdf)
+- [`iterations/53/sovereign-anchor/source/bis-total-credit.zip`]{#ev-84863e4dfe1d8b} · [data.bis.org](https://data.bis.org/static/bulk/WS_TC_csv_flat.zip)
+- [`iterations/23/bank-crypto-exposures/source/osfi-treatment-2026-curl.html`]{#ev-a2bfe98b5c4f3e} · [www.osfi-bsif.gc.ca](https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/capital-liquidity-treatment-crypto-asset-exposures-banking-guideline-2026)
+- [`iterations/21/derivative-exposures/source/offset-notice.html`]{#ev-d0b5c38d01b810} · [www.cmegroup.com](https://www.cmegroup.com/notices/clearing/2026/08/26-278.html)
+- [`iterations/21/derivative-exposures/source/futures-coverage.json`]{#ev-89cf3d1ee85f21} · [publicreporting.cftc.gov](https://publicreporting.cftc.gov/resource/gpe5-46if.json?%24where=report_date_as_yyyy_mm_dd+between+%272024-01-01T00%3A00%3A00%27+and+%272026-12-01T00%3A00%3A00%27+AND+upper%28market_and_exchange_names%29+like+%27%25BITCOIN%25%27&%24select=cftc_contract_market_code%2Cmarket_and_exchange_names%2Ccount%28%2A%29+as+rows%2Cmin%28report_date_as_yyyy_mm_dd%29+as+start%2Cmax%28report_date_as_yyyy_mm_dd%29+as+end&%24group=cftc_contract_market_code%2Cmarket_and_exchange_names&%24order=cftc_contract_market_code&%24limit=500)
+- [`iterations/21/derivative-exposures/source/combined-coverage.json`]{#ev-b9c518dacc0e7b} · [publicreporting.cftc.gov](https://publicreporting.cftc.gov/resource/yw9f-hn96.json?%24where=report_date_as_yyyy_mm_dd+between+%272024-01-01T00%3A00%3A00%27+and+%272026-12-01T00%3A00%3A00%27+AND+upper%28market_and_exchange_names%29+like+%27%25BITCOIN%25%27&%24select=cftc_contract_market_code%2Cmarket_and_exchange_names%2Ccount%28%2A%29+as+rows%2Cmin%28report_date_as_yyyy_mm_dd%29+as+start%2Cmax%28report_date_as_yyyy_mm_dd%29+as+end&%24group=cftc_contract_market_code%2Cmarket_and_exchange_names&%24order=cftc_contract_market_code&%24limit=500)
+- [`iterations/21/derivative-exposures/source/nano-product.html`]{#ev-31e24a5d738cc8} · [help.coinbase.com](https://help.coinbase.com/en/derivatives/perpetual-style-futures/contract-specifications)
+
+## Records retained in the research archive
+
+These records support the named study sections. The original materials remain in the research archive while file-level access or reuse is open.
+
+- [`continuation/RESEARCH_LEDGER.csv`]{#ev-aaedab0b231628} · wp044-003, wp044-106
+- [`continuation/CHECKPOINT.md`]{#ev-c836439402c1fd} · wp044-003
+- [`iterations/60/validation-services/bpm7_worked_example.csv`]{#ev-fe9f05a27c975d} · wp044-009-02
+- [`iterations/60/validation-services/validation_service_entries.csv.gz`]{#ev-9c61fe2f873bff} · wp044-009-02
+- [`iterations/60/validation-services/validation_services_daily.csv`]{#ev-c9febe2eea09ad} · wp044-009-02
+- [`iterations/60/validation-services/validation_services_summary.csv`]{#ev-385f75f29a8995} · wp044-009-02
+- [`iterations/60/validation-services/replay.py`]{#ev-14f7031932ff8c} · wp044-009-02
+- [`iterations/01/institutions/halving_records.csv`]{#ev-5b21897a701799} · wp044-010
+- [`iterations/01/institutions/verify_issuance.py`]{#ev-30ce8b803d51b8} · wp044-010
+- [`iterations/01/institutions/issuance_results.json`]{#ev-dc3f1d95a64c8b} · wp044-010
+- [`iterations/18/utxo-supply/utxo_reconciliation.csv`]{#ev-fbb42d649cab22} · wp044-011-01
+- [`iterations/18/utxo-supply/source/source_manifest.json`]{#ev-e2d32501dd8ceb} · wp044-011-01
+- [`iterations/18/utxo-supply/source/header-979100.hex`]{#ev-32d60aaa81bef8} · wp044-011-01, wp044-110-01
+- [`iterations/01/sectors/sector_model.py`]{#ev-ba8d707f774b8e} · wp044-011-02, wp044-117-03, wp044-098-02, wp044-110-02, wp044-157-01, wp044-158-03
+- [`iterations/18/utxo-supply/accessibility_scenarios.csv`]{#ev-ee7a013e69f184} · wp044-011-02, wp044-110-02
+- [`iterations/18/utxo-supply/replay.py`]{#ev-276eae0a85e913} · wp044-011-02
+- [`iterations/20/pow-coordination/archive_coverage.csv`]{#ev-f21f32f9f4489c} · wp044-012-01
+- [`iterations/20/pow-coordination/source/source_manifest.json`]{#ev-eb315045628498} · wp044-012-01
+- [`iterations/20/pow-coordination/paired_branches.csv`]{#ev-5af509f5c796f3} · wp044-012-01
+- [`iterations/20/pow-coordination/omission_cases.csv`]{#ev-637054a3a1c3e1} · wp044-012-02
+- [`iterations/20/pow-coordination/replay.py`]{#ev-cf48efcd9b6108} · wp044-012-02
+- [`iterations/04/retarget-history/headers.csv`]{#ev-e1e2527afb712e} · wp044-087, wp044-020-03
+- [`iterations/04/retarget-history/epoch_results.csv`]{#ev-027ebdac443348} · wp044-087, wp044-117-02
+- [`iterations/04/retarget-history/verification.json`]{#ev-33e1e47e0cf5e8} · wp044-087
+- [`iterations/02/institutions/chronology.csv`]{#ev-6743281b4373de} · wp044-005
+- [`iterations/17/bitcoin-chronology/chronology.csv`]{#ev-f385b1265cc1a9} · wp044-005
+- [`iterations/17/bitcoin-chronology/results.json`]{#ev-46e79a782d6878} · wp044-005
+- [`iterations/17/bitcoin-chronology/source_manifest.json`]{#ev-877d422facd3c2} · wp044-005-03
+- [`iterations/15/payment-use/cross_sections.csv`]{#ev-3207d5f03d5752} · wp044-006-01
+- [`iterations/15/payment-use/results.json`]{#ev-0d6ad199f4e870} · wp044-006-01, wp044-006-02
+- [`iterations/15/payment-use/transitions.csv`]{#ev-98bf9bd281ef45} · wp044-006-01
+- [`iterations/15/payment-use/source_manifest.json`]{#ev-c3dad1e317a244} · wp044-006-02
+- [`iterations/30/custody-concentration/funds.csv`]{#ev-a7ebc9ef5ec71f} · wp044-007
+- [`iterations/30/custody-concentration/results.json`]{#ev-d0ad4ae8b08371} · wp044-007, wp044-007-02
+- [`iterations/30/custody-concentration/source/source_manifest.json`]{#ev-dfe20c516c4140} · wp044-007-01, wp044-007-04
+- [`iterations/30/custody-concentration/source/sept-2026-six-funds.json`]{#ev-6efd704465215c} · wp044-007-01
+- [`iterations/64/governance-control/governance_results.json`]{#ev-f8e03bd9998d27} · wp044-008-01
+- [`iterations/64/governance-control/pool_concentration.csv`]{#ev-3017f1bd7c6165} · wp044-008-01
+- [`iterations/64/governance-control/prior_epochs.csv`]{#ev-b0c31a3cbd87ac} · wp044-008-01
+- [`iterations/64/governance-control/source/source_manifest.json`]{#ev-d1f8eb3dfb2eb1} · wp044-008-02
+- [`FEE_BUDGET_NOTE.md`]{#ev-c16d0237034a5a} · wp044-038, wp044-105-01, wp044-152
+- [`iterations/65/debt-transactions/as_published_four_quarter_impulses.csv.gz`]{#ev-6a40d1152c0524} · wp044-045-02
+- [`iterations/65/debt-transactions/as_published_impulse_summary.csv.gz`]{#ev-0fb31a388e31f2} · wp044-045-02
+- [`iterations/65/debt-transactions/ecb_debt_reconciliation.csv`]{#ev-bcf10b34b40085} · wp044-045-04
+- [`iterations/65/debt-transactions/ecb_digest.json`]{#ev-a3b715bf170c68} · wp044-045-04
+- [`iterations/65/debt-transactions/source/ecb_retrieval.csv`]{#ev-aaec067c74e3f8} · wp044-045-04
+- [`iterations/65/debt-transactions/quarterly_reconciliation.csv`]{#ev-8abbde3f53564c} · wp044-045-05
+- [`iterations/65/debt-transactions/four_quarter_impulses.csv`]{#ev-319c5e6601de4a} · wp044-045-05
+- [`iterations/65/debt-transactions/impulse_summary.csv`]{#ev-24cb1a20b3225f} · wp044-045-05
+- [`iterations/65/debt-transactions/us_fed_timing_bridge.csv`]{#ev-3c02f0d85125d3} · wp044-045-05
+- [`iterations/65/debt-transactions/counterpart_scope.csv`]{#ev-a55395bfa55b19} · wp044-045-05
+- [`iterations/65/debt-transactions/replay.py`]{#ev-cffc346898b067} · wp044-045-05
+- [`iterations/65/debt-transactions/independent_replay.py`]{#ev-cb2c86f2e1d849} · wp044-045-05
+- [`iterations/65/debt-transactions/source/panel_retrieval.csv`]{#ev-462a64937a4bc6} · wp044-045-05
+- [`iterations/65/debt-transactions/source/extra_retrieval.csv`]{#ev-a8779636d73002} · wp044-045-05
+- [`iterations/65/debt-transactions/source/official_release_retrieval.csv`]{#ev-59276b2bc5f3b5} · wp044-045-05
+- [`iterations/04/vintages/z1_credit_panel.csv`]{#ev-a1501049570ffd} · wp044-066
+- [`iterations/04/vintages/z1_claims.csv`]{#ev-78a27837ef5345} · wp044-066
+- [`iterations/03/credit/provenance.json`]{#ev-031b82b8d1a668} · wp044-071
+- [`iterations/03/credit/forecast_cells.csv`]{#ev-284c73deaa0622} · wp044-071
+- [`iterations/03/credit/forecast_scores.csv`]{#ev-075c93c415b8b7} · wp044-071
+- [`iterations/03/credit/country_sector_features.csv`]{#ev-90677ae31c111e} · wp044-071
+- [`iterations/37/rba-vintages/release_cells.csv`]{#ev-4275f54eab9e95} · wp044-051-01
+- [`iterations/37/rba-vintages/first_to_next.csv`]{#ev-40e1fa28b110f9} · wp044-051-01
+- [`iterations/37/rba-vintages/held_forecasts.csv`]{#ev-908674fe5178d5} · wp044-051-02
+- [`iterations/37/rba-vintages/results.json`]{#ev-712e5c0d32df00} · wp044-051-02
+- [`continuation/ecb_credit_cells.csv`]{#ev-198efa9e5575a1} · wp044-067
+- [`continuation/ecb_credit_vintage_comparison.csv`]{#ev-8220e06afcfc83} · wp044-067
+- [`continuation/review_ecb_credit.py`]{#ev-05e315115bb120} · wp044-067
+- [`iterations/06/ecb-history/api_trial.json`]{#ev-182ee7d64fd472} · wp044-068-01
+- [`iterations/06/ecb-history/source_manifest.json`]{#ev-f2bf26b9e42820} · wp044-068-01
+- [`iterations/06/ecb-history/credit_vintages.csv`]{#ev-00ca9e738c3d1a} · wp044-068-01
+- [`iterations/06/ecb-history/forecast_panel.csv`]{#ev-b06a3f69aa85cb} · wp044-068-01
+- [`iterations/06/ecb-history/DESIGN.md`]{#ev-5707c8e20644d6} · wp044-068-02
+- [`iterations/06/ecb-history/held_predictions.csv`]{#ev-5e669148dc81dd} · wp044-068-02
+- [`iterations/06/ecb-history/held_predictions_prior.csv`]{#ev-830517c4dcd9fb} · wp044-068-02
+- [`iterations/06/ecb-history/results.json`]{#ev-c0bdb6a33a0269} · wp044-068-02
+- [`iterations/09/uk-vintages/source_manifest.json`]{#ev-ee1fa18b8dfe9a} · wp044-069
+- [`iterations/09/uk-vintages/credit_vintages.csv`]{#ev-288392e48f0a2d} · wp044-069
+- [`iterations/09/uk-vintages/DESIGN.md`]{#ev-405cbafb24897a} · wp044-069, wp044-167
+- [`iterations/09/uk-vintages/results.json`]{#ev-dcbe77c5a05886} · wp044-069, wp044-069-01, wp044-069-02
+- [`iterations/09/uk-vintages/workbook.py`]{#ev-fd1ab01dfc80a9} · wp044-069-01
+- [`iterations/09/uk-vintages/corporate_finance_reconciliation.csv`]{#ev-a3ea3fe4549bb7} · wp044-069-01
+- [`iterations/09/uk-vintages/next_release_revisions.csv`]{#ev-e32c6a8c8f5985} · wp044-069-01
+- [`iterations/09/uk-vintages/stock_flow_comparison.csv`]{#ev-0ebbacbe662fa4} · wp044-069-01
+- [`iterations/09/uk-vintages/held_uk.csv`]{#ev-f242f4e8a58a71} · wp044-069-02
+- [`iterations/09/uk-vintages/held_common.csv`]{#ev-7300ebe5d02750} · wp044-069-02
+- [`iterations/13/canada-credit/releases.json`]{#ev-ce09e335d68349} · wp044-070
+- [`iterations/13/canada-credit/charts.json`]{#ev-37e41594bec9d2} · wp044-070
+- [`iterations/13/canada-credit/original_chart_cells.csv`]{#ev-1720f3b5c60f01} · wp044-070
+- [`iterations/13/canada-credit/next_release_revisions.csv`]{#ev-40f2fbf91dd057} · wp044-070-01
+- [`iterations/13/canada-credit/DESIGN.md`]{#ev-8215dbb5c81977} · wp044-070-02
+- [`iterations/13/canada-credit/common_origin_panel.csv`]{#ev-8fcd0b5f05f8ef} · wp044-070-02
+- [`iterations/13/canada-credit/held_forecasts.csv`]{#ev-0f72d9248d1c5c} · wp044-070-02
+- [`iterations/13/canada-credit/results.json`]{#ev-c13925b165076c} · wp044-070-02
+- [`iterations/53/sovereign-anchor/protocol_anchor.csv`]{#ev-16f9ea4db3f84e} · wp044-044-01, wp044-138-02
+- [`DATA.md`]{#ev-849eecda586a93} · wp044-044-01, wp044-138-02, wp044-115
+- [`iterations/53/sovereign-anchor/source/source_manifest.json`]{#ev-41ad4f7938c092} · wp044-044-02, wp044-138-01
+- [`iterations/53/sovereign-anchor/sovereign_quarterly.csv`]{#ev-ce274433758d72} · wp044-044-02
+- [`iterations/53/sovereign-anchor/sovereign_latest.csv`]{#ev-e6835a1a6db2e5} · wp044-044-02, wp044-138-01
+- [`iterations/53/sovereign-anchor/calibration_evidence.csv`]{#ev-e56e4c7649c3e4} · wp044-044-03, wp044-138-02
+- [`iterations/53/sovereign-anchor/replay.py`]{#ev-d1ecd888cad5a1} · wp044-044-03
+- [`iterations/74/btfp-bank-panel/bank_panel.csv`]{#ev-33b5209f18db01} · wp044-049-04
+- [`iterations/74/btfp-bank-panel/matched_changes.csv`]{#ev-bdab78118b91ff} · wp044-049-04
+- [`iterations/74/btfp-bank-panel/source/fdic_source_manifest.json`]{#ev-876783a3a04dd3} · wp044-049-04
+- [`iterations/34/central-bank-vintages/source/source_manifest.json`]{#ev-710a26e22ca952} · wp044-058-01
+- [`iterations/01/macro/central_bank_annual.csv`]{#ev-83f39de4b87f53} · wp044-059
+- [`iterations/01/macro/central_bank_annual_changes.csv`]{#ev-a1fcb99d49c903} · wp044-059
+- [`iterations/04/vintages/h41_releases.csv`]{#ev-0fa980a9599606} · wp044-060-01
+- [`iterations/04/vintages/h41_reconciliation.json`]{#ev-bea9b23454f24a} · wp044-060-01
+- [`iterations/43/fx-basis/basis_3m_monthly.csv`]{#ev-1fda63cad8ad2b} · wp044-042-01
+- [`iterations/43/fx-basis/forward_3m_monthly.csv`]{#ev-d66b7712f223a0} · wp044-042-01
+- [`iterations/43/fx-basis/offbalance_lending.csv`]{#ev-04d3a9c49d78fc} · wp044-042-01
+- [`iterations/43/fx-basis/monthly_market_alignment.csv`]{#ev-8653a2fddf47e1} · wp044-042-02
+- [`iterations/43/fx-basis/descriptive_associations.csv`]{#ev-a7b7ed9097ac23} · wp044-042-02
+- [`iterations/33/cross-border-credit/results.json`]{#ev-218beae61fd8e7} · wp044-046
+- [`iterations/33/cross-border-credit/borrowers.csv`]{#ev-3ed9df281aae53} · wp044-046-01
+- [`iterations/33/cross-border-credit/gli_outside_area.csv`]{#ev-da91ae4204415a} · wp044-046-01
+- [`iterations/33/cross-border-credit/source/source_manifest.json`]{#ev-0708cfecd21cfc} · wp044-046-02, wp044-046-03
+- [`iterations/33/cross-border-credit/global_claims_and_liabilities.csv`]{#ev-e644179e68dd7d} · wp044-046-02
+- [`iterations/33/cross-border-credit/crossborder_scopes.csv`]{#ev-31da65942a4aab} · wp044-046-03
+- [`iterations/29/international-rates/results.json`]{#ev-5a155368364cd5} · wp044-047, wp044-047-02, wp044-047-03
+- [`iterations/29/international-rates/PROTOCOL.md`]{#ev-4fd2f905c0ef3f} · wp044-047-01
+- [`iterations/29/international-rates/weekly.csv`]{#ev-13d08d5434d81c} · wp044-047-01
+- [`iterations/29/international-rates/holdout.csv`]{#ev-51a1742ebed190} · wp044-047-03
+- [`iterations/29/international-rates/policy_events.csv`]{#ev-0829ef5cd02e64} · wp044-047-04
+- [`iterations/29/international-rates/yen_episode.csv`]{#ev-9e448bc3e94086} · wp044-047-04
+- [`iterations/29/international-rates/RIGHTS.md`]{#ev-a5501add43e710} · wp044-047-04, wp044-126
+- [`iterations/29/international-rates/source/source_manifest.json`]{#ev-43987b7af133f0} · wp044-047-04
+- [`iterations/05/dollar-funding/funding_event_stocks.csv`]{#ev-cae3a3099e2d75} · wp044-065, wp044-166
+- [`iterations/05/dollar-funding/funding_counterparties.csv`]{#ev-5226413640022f} · wp044-065
+- [`iterations/05/dollar-funding/wednesday_reconciliation.csv`]{#ev-91663442230ef6} · wp044-065, wp044-166
+- [`iterations/05/dollar-funding/intraday_event_returns.csv`]{#ev-d6e9b94d1d9a6f} · wp044-065, wp044-166, wp044-166-01
+- [`iterations/05/dollar-funding/daily_market_sensitivity.csv`]{#ev-d6174c939e1fcf} · wp044-065, wp044-166-01
+- [`iterations/05/dollar-funding/DESIGN.md`]{#ev-7b29ae07797a07} · wp044-065
+- [`iterations/05/dollar-funding/events.csv`]{#ev-c0487b16b575fc} · wp044-065, wp044-166
+- [`iterations/05/dollar-funding/source_manifest.json`]{#ev-9c40051a58b97a} · wp044-065
+- [`iterations/21/derivative-exposures/source/source_manifest.json`]{#ev-0dcad7760e136b} · wp044-030-01, wp044-161
+- [`iterations/21/derivative-exposures/positions_by_product.csv`]{#ev-f58bddf9be8edf} · wp044-030-01
+- [`iterations/21/derivative-exposures/positions_btc_equivalent.csv`]{#ev-3f4a65454eaf59} · wp044-030-01
+- [`iterations/21/derivative-exposures/offset_week_context.csv`]{#ev-96c1df86f77724} · wp044-030-01
+- [`iterations/21/derivative-exposures/coinbase_nano_futures.csv`]{#ev-4a0cad38a2e36f} · wp044-030-02
+- [`iterations/21/derivative-exposures/settlement_sensitivity.csv`]{#ev-846ff17ebdab35} · wp044-030-03
+- [`iterations/21/derivative-exposures/replay.py`]{#ev-0b2953fbace5e7} · wp044-030-03
+- [`iterations/56/trust-baskets/basket_facts.csv`]{#ev-c4cc1acedbfe94} · wp044-052
+- [`iterations/56/trust-baskets/trust_basket_comparisons.csv`]{#ev-a88ab81cd717fd} · wp044-052-01
+- [`iterations/56/trust-baskets/source/source_manifest.json`]{#ev-9b3cd680e89afc} · wp044-052-02, wp044-132-02
+- [`iterations/56/trust-baskets/source/filing_clocks.json`]{#ev-6fd66badf527c3} · wp044-052-02, wp044-132-02
+- [`iterations/56/trust-baskets/replay.py`]{#ev-185739b3ac0526} · wp044-052-02
+- [`iterations/67/strategy-financing/quarterly_sale_clocks.csv`]{#ev-c5a1b944f66ee1} · wp044-053-03
+- [`iterations/67/strategy-financing/filing_timing.json`]{#ev-43e3e7b6cc9bac} · wp044-053-03
+- [`iterations/67/strategy-financing/issuer_quarter_cash.csv`]{#ev-9bcc6d4b95e1cc} · wp044-053-03
+- [`iterations/67/strategy-financing/issuer_annual_cash.csv`]{#ev-68c34c0526bd08} · wp044-053-03
+- [`iterations/67/strategy-financing/source_cashflow_cells.csv`]{#ev-9bde8f83fa01e8} · wp044-053-03
+- [`iterations/67/strategy-financing/financing_classification.csv`]{#ev-17dc052e98b9f7} · wp044-053-03
+- [`iterations/67/strategy-financing/independent_replay.py`]{#ev-8696bacb308cf2} · wp044-053-03
+- [`iterations/67/strategy-financing/held_conditional_purchase_rules.csv`]{#ev-2d44fa542a4eb4} · wp044-053-03
+- [`iterations/62/stablecoin-supply/DESIGN.md`]{#ev-1f4d3c01531170} · wp044-054
+- [`iterations/62/stablecoin-supply/results.json`]{#ev-1abca62d32d6bb} · wp044-054
+- [`iterations/62/stablecoin-supply/independent_audit.py`]{#ev-2c94e920cb5762} · wp044-054
+- [`iterations/62/stablecoin-supply/vendor_manifest.json`]{#ev-2455aac004e0d4} · wp044-054-01
+- [`iterations/62/stablecoin-supply/circle_comparison.csv`]{#ev-0f45822c6afe63} · wp044-054-02
+- [`iterations/35/disclosure-clocks/source/source_manifest.json`]{#ev-a68af57e772a9d} · wp044-057-01, wp044-057-03
+- [`iterations/35/disclosure-clocks/circle_quarters.csv`]{#ev-5f28509516fd58} · wp044-057-01
+- [`iterations/35/disclosure-clocks/source/sec_clock_observations.json`]{#ev-84d1f815750d6d} · wp044-057-02
+- [`iterations/35/disclosure-clocks/arkb_basket_flows.csv`]{#ev-a13babfa7926a0} · wp044-057-02, wp044-117-04
+- [`iterations/35/disclosure-clocks/dated_events.csv`]{#ev-f15d0fb35bfc88} · wp044-057-03
+- [`iterations/05/etp-source/filing_flows.csv`]{#ev-921e3d306b3d69} · wp044-095, wp044-165
+- [`iterations/05/etp-source/ibit_daily.csv`]{#ev-11acfdad67fb28} · wp044-095-01
+- [`iterations/05/etp-source/missing_share_dates.csv`]{#ev-60babab4e19372} · wp044-095-01
+- [`iterations/05/etp-source/filing_reconciliation.csv`]{#ev-af96c33a2f44cd} · wp044-095-01, wp044-165
+- [`iterations/05/etp-source/filing_date_sensitivity.csv`]{#ev-a2fc8fd0293ce6} · wp044-095-01, wp044-165
+- [`iterations/05/etp-source/source_manifest.json`]{#ev-8a36a93941c39a} · wp044-095-01
+- [`iterations/05/etp-source/DESIGN.md`]{#ev-8483c97c1e87e2} · wp044-095-02
+- [`iterations/05/etp-source/results.json`]{#ev-a32eabc1026bc0} · wp044-095-02
+- [`iterations/05/etp-source/holdout_scores.csv`]{#ev-e9c4bf21634e28} · wp044-095-02, wp044-165
+- [`iterations/05/etp-source/initial-fit/results.json`]{#ev-c8cf37bd69c3b3} · wp044-095-02
+- [`iterations/32/rolling-vintages/rolling.csv`]{#ev-a908f5e2e76269} · wp044-061
+- [`iterations/32/rolling-vintages/results.json`]{#ev-e6d74d1c0910ea} · wp044-061
+- [`iterations/04/vintages/matched_features.csv`]{#ev-7255ea74c117f7} · wp044-061-01
+- [`iterations/04/vintages/results.json`]{#ev-16491776a38309} · wp044-061-01, wp044-062
+- [`iterations/04/vintages/PROTOCOL.md`]{#ev-2515d9e5d289cd} · wp044-062
+- [`iterations/04/vintages/forecasts.csv`]{#ev-dba3d4f8e0516c} · wp044-062
+- [`continuation/review_inflation.py`]{#ev-0febcbd9123e44} · wp044-063
+- [`continuation/inflation_events_review.csv`]{#ev-f53072fa908064} · wp044-063
+- [`continuation/inflation_window_review.json`]{#ev-9b433a8e52f208} · wp044-063
+- [`iterations/05/inflation-news/matched_windows.csv`]{#ev-1a5707200af6ce} · wp044-064
+- [`iterations/05/inflation-news/robustness_results.json`]{#ev-271d8b2fd6abbd} · wp044-064
+- [`iterations/05/inflation-news/break_path.csv`]{#ev-f770e0e89d91c7} · wp044-064-01
+- [`iterations/04/cross-assets/events.csv`]{#ev-7e77c5896b1997} · wp044-072-02
+- [`iterations/04/cross-assets/crypto_event_returns.csv`]{#ev-0d26faa1fd190e} · wp044-072-02
+- [`iterations/04/cross-assets/fund_monthly_reconciliation.csv`]{#ev-39e276bef84b5c} · wp044-072-03
+- [`iterations/04/cross-assets/source_manifest.json`]{#ev-4a92f24aa1c0af} · wp044-072-03
+- [`iterations/04/cross-assets/agency_manifest.json`]{#ev-f4b5effcf1f83a} · wp044-072-03
+- [`iterations/04/cross-assets/input_hashes.json`]{#ev-14e4e4f1545db8} · wp044-072-03
+- [`RESEARCH_LEDGER.md`]{#ev-5d89e3e873d56a} · wp044-055, wp044-056-03, wp044-105-03, wp044-110-02, wp044-120, wp044-134, wp044-135-01, wp044-136, wp044-162-04, wp044-151-01, wp044-152
+- [`iterations/71/adoption-controls/eligibility_register.csv`]{#ev-44a849b9a95bf9} · wp044-055-01
+- [`iterations/71/adoption-controls/dated_control_pulses.csv`]{#ev-e3044054d41f8e} · wp044-055-01
+- [`iterations/81/proxy-comparison/DESIGN.md`]{#ev-f49ddc92445a56} · wp044-056-01
+- [`iterations/81/proxy-comparison/source/manifest.json`]{#ev-3b502fa3a0d74c} · wp044-056-01
+- [`iterations/81/proxy-comparison/core_major_release_calendar.csv`]{#ev-2fa597fff1d662} · wp044-056-01
+- [`iterations/81/proxy-comparison/weekly_proxies.csv`]{#ev-664cca3e04708e} · wp044-056-01
+- [`iterations/81/proxy-comparison/results.json`]{#ev-2f19b2d2b0cd70} · wp044-056-02
+- [`iterations/81/proxy-comparison/held_predictions.csv`]{#ev-27af87c26ccdf8} · wp044-056-02
+- [`iterations/04/long-run-spread/PROTOCOL.md`]{#ev-7146670749c6b5} · wp044-073
+- [`iterations/04/long-run-spread/monthly_prices.csv`]{#ev-a19e49ca7a5128} · wp044-073
+- [`iterations/04/long-run-spread/spread_results.json`]{#ev-f32fe5a60329a2} · wp044-073
+- [`iterations/04/long-run-spread/monthly_iau_sensitivity.csv`]{#ev-5fd6907b370690} · wp044-073
+- [`iterations/04/long-run-spread/iau_sensitivity.json`]{#ev-3d6080a25a27ce} · wp044-073
+- [`iterations/54/cost-dispersion/issuer_cost_observations.csv`]{#ev-662a5cbabc169f} · wp044-025, wp044-121, wp044-139
+- [`iterations/54/cost-dispersion/issuer_cost_dispersion.csv`]{#ev-febf7a2b2cbc16} · wp044-025, wp044-139
+- [`iterations/54/cost-dispersion/replay.py`]{#ev-65b578f4588dd9} · wp044-025
+- [`iterations/82/matched-mining/joint_structural_scores.csv`]{#ev-d75200cfe1f75b} · wp044-040-05
+- [`iterations/82/matched-mining/joint_structural_daily.csv`]{#ev-2e6d868b1a4309} · wp044-040-05
+- [`iterations/82/matched-mining/joint_structural_manifest.json`]{#ev-d688e603a645d1} · wp044-040-05
+- [`iterations/82/matched-mining/competitive_matched_comparator.csv`]{#ev-71473d0bc3cf41} · wp044-040-05
+- [`iterations/82/matched-mining/source/manifest.json`]{#ev-90ad9b6cdf00e1} · wp044-040-05
+- [`iterations/82/matched-mining/cleanspark_equipment_source_cells.csv`]{#ev-470fb5838eac95} · wp044-040-05
+- [`iterations/01/miners/sec_filings.csv`]{#ev-c3f06836b6060e} · wp044-074
+- [`iterations/01/miners/filing_facts.csv`]{#ev-761b73d443e8a6} · wp044-074, wp044-139
+- [`iterations/01/miners/miner_quarters.csv`]{#ev-5fd7bf5c942a76} · wp044-074
+- [`iterations/01/miners/coverage.csv`]{#ev-7dc3e4c87cc59a} · wp044-074
+- [`iterations/04/operating-releases/parsed_releases.csv`]{#ev-98ab91eb3750b4} · wp044-076
+- [`iterations/04/operating-releases/operating_facts.csv`]{#ev-a3eb7f88f7f3f0} · wp044-076
+- [`iterations/04/operating-releases/PROTOCOL.md`]{#ev-8bd7ff12177a53} · wp044-076
+- [`iterations/04/operating-releases/release_filing_bridge.csv`]{#ev-9e91c7e72ee0c5} · wp044-076-01
+- [`iterations/04/operating-releases/forecast_cells.csv`]{#ev-f2e0cfd17aec15} · wp044-076-01
+- [`iterations/04/operating-releases/paired_scores.csv`]{#ev-c5e09d3cf566c8} · wp044-076-01
+- [`iterations/04/operating-releases/historical_translation.csv`]{#ev-644fc17c6794a9} · wp044-076-02
+- [`iterations/04/operating-releases/translation_scores.csv`]{#ev-e4c0a83ef0f303} · wp044-076-02
+- [`iterations/04/operating-releases/dispatch_cells.csv`]{#ev-f8c073eb507671} · wp044-076-03
+- [`iterations/04/operating-releases/dispatch_calibration.csv`]{#ev-87f4666c4ae7e8} · wp044-076-03
+- [`iterations/04/operating-releases/dispatch_origins.csv`]{#ev-01b073b270cef0} · wp044-076-03
+- [`iterations/04/operating-releases/marapool_history.json`]{#ev-b2848651b960b3} · wp044-076-04
+- [`iterations/04/operating-releases/mara_pool_quarter_bridge.csv`]{#ev-30d77993f2f0d4} · wp044-076-04
+- [`iterations/04/operating-releases/mara_pool_forecast_cells.csv`]{#ev-c7ea81708a2dc5} · wp044-076-04
+- [`iterations/04/operating-releases/mara_pool_forecast_scores.csv`]{#ev-5c95c9ea141e55} · wp044-076-04
+- [`iterations/39/asic-capital/shipping_schedules.csv`]{#ev-380622334c4198} · wp044-019-01
+- [`iterations/39/asic-capital/cash_commitments.csv`]{#ev-6813e905cc21f8} · wp044-019-01
+- [`iterations/39/asic-capital/fleet_specs.csv`]{#ev-b7393f633f3aa4} · wp044-019-02
+- [`iterations/39/asic-capital/mix_totals.csv`]{#ev-94e32f1848700f} · wp044-019-02
+- [`iterations/39/asic-capital/nameplate_comparison.csv`]{#ev-2bc1865f6686d3} · wp044-019-02, wp044-018-01, wp044-117-02
+- [`iterations/10/miner-q3/site_filing_facts.csv`]{#ev-2840b0e0061117} · wp044-023, wp044-081-01, wp044-117-02
+- [`iterations/63/miner-reorganization/financing_panel.csv`]{#ev-82c94483e41ebc} · wp044-023, wp044-020-02
+- [`iterations/80/fleet-disposition/source/riot-fy2024-10k.htm`]{#ev-be2ac26ac65503} · wp044-023-01
+- [`iterations/80/fleet-disposition/texas_listed_capacity_bounds.csv`]{#ev-4f3997cc98d394} · wp044-023-01
+- [`iterations/80/fleet-disposition/results.json`]{#ev-8f74766af1379d} · wp044-023-01
+- [`iterations/80/fleet-disposition/replay.py`]{#ev-645fe0ccb77c5b} · wp044-023-01
+- [`iterations/36/miner-financing/clsk_owned_costs.csv`]{#ev-a736c4cc3f1d5d} · wp044-026-01
+- [`iterations/36/miner-financing/mara_owned_costs.csv`]{#ev-7ca5b5edc31628} · wp044-026-01
+- [`iterations/36/miner-financing/consolidated_cash_bridges.csv`]{#ev-f83b6313692b7f} · wp044-026-02
+- [`iterations/36/miner-financing/holder_puts.csv`]{#ev-1691ff87ed5088} · wp044-026-03
+- [`iterations/36/miner-financing/maturity_buckets.csv`]{#ev-a16ab13ce8c8a4} · wp044-026-03
+- [`iterations/36/miner-financing/cash_coverage_comparisons.csv`]{#ev-74b697d097b041} · wp044-026-03
+- [`iterations/36/miner-financing/sandersville_project_notes.csv`]{#ev-e901c4958723d5} · wp044-026-04
+- [`iterations/36/miner-financing/source/source_manifest.json`]{#ev-b6cdda2bdc65b6} · wp044-026-04
+- [`iterations/72/cash-service/primary_source_manifest.json`]{#ev-a674f0ab7fe24a} · wp044-021-04
+- [`iterations/72/cash-service/independent_source_audit.py`]{#ev-125fc0d8510e8f} · wp044-021-04
+- [`iterations/79/cleanspark-roic-dscr/annual_returns_coverage.csv`]{#ev-80080049fcbc90} · wp044-022-02
+- [`iterations/79/cleanspark-roic-dscr/source_cells.csv`]{#ev-b29126dc14cba4} · wp044-022-02
+- [`iterations/79/cleanspark-roic-dscr/source_register.csv`]{#ev-607157e66ae240} · wp044-022-02
+- [`iterations/84/riot-roic-dscr/riot_annual_returns_coverage.csv`]{#ev-1d192e1b228d4a} · wp044-024
+- [`iterations/84/riot-roic-dscr/source_cells.csv`]{#ev-e6242598d454a4} · wp044-024
+- [`iterations/10/miner-q3/DESIGN.md`]{#ev-5f6b4ade4d88f5} · wp044-081
+- [`iterations/10/miner-q3/site_forecasts.csv`]{#ev-1f6c903aba4d1d} · wp044-081
+- [`iterations/10/miner-q3/energy_forecasts.csv`]{#ev-525f00e40c3e7b} · wp044-081
+- [`iterations/10/miner-q3/cleanspark_forecasts.csv`]{#ev-c9cc89cd869b81} · wp044-081
+- [`iterations/10/miner-q3/corporate_sums.csv`]{#ev-f0b082d4d34517} · wp044-081-01
+- [`iterations/10/miner-q3/site_origins.csv`]{#ev-3b0bda24ab746b} · wp044-081-01
+- [`iterations/10/miner-q3/q4_work_bounds.csv`]{#ev-a141159af0b2a3} · wp044-081-01
+- [`iterations/10/miner-q3/site_scores.csv`]{#ev-6c4918654341ea} · wp044-081-01
+- [`iterations/10/miner-q3/electricity_vintages.csv`]{#ev-b5dd3ae8cfb3cd} · wp044-081-02
+- [`iterations/10/miner-q3/electricity_cumulative_checks.csv`]{#ev-d549462b50be0b} · wp044-081-02
+- [`iterations/10/miner-q3/conditional_invoice_power.csv`]{#ev-40634a21ab40da} · wp044-081-02
+- [`iterations/10/miner-q3/energy_scores.csv`]{#ev-9df5ec5e7dd277} · wp044-081-02
+- [`iterations/10/miner-q3/cleanspark_quarter_work.csv`]{#ev-4eca9f655c4c6b} · wp044-081-03
+- [`iterations/10/miner-q3/cleanspark_scores.csv`]{#ev-75fedc24abd07f} · wp044-081-03
+- [`continuation/ercot_contract_cases.csv`]{#ev-8a7459e83838ab} · wp044-085
+- [`continuation/ercot_contract_bounds.csv`]{#ev-fd5957934ed45a} · wp044-085
+- [`iterations/11/rockdale-history/fixed_block_bounds.csv`]{#ev-aef142dc3c9e73} · wp044-086
+- [`iterations/11/rockdale-history/letter_energy.csv`]{#ev-4b46fbf8cf5708} · wp044-086-01
+- [`iterations/11/rockdale-history/self_mining_scope_sensitivity.csv`]{#ev-8cbaddd594e333} · wp044-086-02
+- [`iterations/11/rockdale-history/source_manifest.json`]{#ev-2e210c15319c81} · wp044-086-02
+- [`iterations/11/rockdale-history/audit_bounds.py`]{#ev-5f023517911014} · wp044-086-02
+- [`iterations/41/keel-transition/continuing_revenue_mix.csv`]{#ev-37d0d31e3597ce} · wp044-016-01
+- [`iterations/41/keel-transition/dated_operating_changes.csv`]{#ev-0eeb9a31a66acb} · wp044-016-01
+- [`iterations/41/keel-transition/btc_treasury_rollforward.csv`]{#ev-26669005791412} · wp044-016-02
+- [`iterations/63/miner-reorganization/source/petition_8k.html`]{#ev-ba14e2e93e1f2a} · wp044-020-01
+- [`iterations/63/miner-reorganization/source/fy2023_10k.html`]{#ev-68c9dd36c7f285} · wp044-020-01, wp044-020-02
+- [`iterations/63/miner-reorganization/source/confirmation_8k.pdf`]{#ev-fbbdc7c522dc89} · wp044-020-01
+- [`iterations/63/miner-reorganization/source/effective_8k.html`]{#ev-6be03fa185c1ef} · wp044-020-01, wp044-020-02
+- [`iterations/63/miner-reorganization/event_timeline.csv`]{#ev-189c7e0cce6a38} · wp044-020-01
+- [`iterations/63/miner-reorganization/source/fy2024_10k.html`]{#ev-df359bbf568223} · wp044-020-01, wp044-020-03
+- [`iterations/63/miner-reorganization/source/q12024_10q.html`]{#ev-40efc20eada0c7} · wp044-020-02, wp044-020-03
+- [`iterations/63/miner-reorganization/operating_panel.csv`]{#ev-68ff5c471cfca3} · wp044-020-03
+- [`iterations/63/miner-reorganization/source/production_dec2022.pdf`]{#ev-eb1dd92db0b9ce} · wp044-020-03
+- [`iterations/63/miner-reorganization/source/production_jan2024.html`]{#ev-34af14ca2123e8} · wp044-020-03
+- [`iterations/63/miner-reorganization/source/production_mar2024.html`]{#ev-9aa5a677d98d15} · wp044-020-03
+- [`iterations/63/miner-reorganization/source/manifest.json`]{#ev-a0b7e264bff72a} · wp044-020-04
+- [`iterations/63/miner-reorganization/checks.json`]{#ev-0ba5a7636e68cb} · wp044-020-04
+- [`iterations/25/restructuring/sector_model_before_workout.py`]{#ev-8e4426fce1432d} · wp044-027, wp044-157-01
+- [`iterations/25/restructuring/workout_events.csv`]{#ev-1aa2ae5a7d5719} · wp044-027-01, wp044-157-01
+- [`iterations/25/restructuring/scheduled_principal_deferrals.csv`]{#ev-c613a6f203938f} · wp044-027-01, wp044-157-01
+- [`iterations/25/restructuring/workout_summary.csv`]{#ev-f98a0efe43b575} · wp044-027-02, wp044-157-02
+- [`iterations/25/restructuring/workout_daily.csv`]{#ev-37ba4d1d63bc91} · wp044-027-02, wp044-157-01
+- [`iterations/25/restructuring/replay.py`]{#ev-e0f0fdac1a041e} · wp044-027-02
+- [`iterations/40/material-flows/keel_reported_routing.csv`]{#ev-7728eaf392f39f} · wp044-017-01
+- [`iterations/40/material-flows/s9_selected_inventory.csv`]{#ev-6ddca52b2dd904} · wp044-017-02
+- [`iterations/40/material-flows/production_impacts.csv`]{#ev-949e4a4610b40c} · wp044-017-02
+- [`iterations/40/material-flows/production_share_scenarios.csv`]{#ev-487b03197758fb} · wp044-017-02
+- [`iterations/27/greenidge-energy/source/source_manifest.json`]{#ev-70c37427636d30} · wp044-077, wp044-090-01, wp044-090-02, wp044-090-03, wp044-155
+- [`iterations/61/thermal-validation/technical_parameters.json`]{#ev-79688667eff2c7} · wp044-077
+- [`iterations/61/thermal-validation/held_thermal_scores.csv`]{#ev-20f5f76d381805} · wp044-077
+- [`iterations/61/thermal-validation/held_plant_hourly.csv`]{#ev-0e452ff6f70f41} · wp044-077
+- [`iterations/61/thermal-validation/replay.py`]{#ev-d46a56ff4a8621} · wp044-077
+- [`iterations/61/thermal-validation/independent_replay.py`]{#ev-3ebfe029f0a896} · wp044-077
+- [`iterations/75/primary-energy/observed_unit_capacities.csv`]{#ev-ee5516af9ff47e} · wp044-079
+- [`iterations/75/primary-energy/annual_power_accounts.csv`]{#ev-ecdd0a1ec4e0da} · wp044-079
+- [`iterations/75/primary-energy/monthly_power_accounts.csv`]{#ev-2f81220d46c0e7} · wp044-079
+- [`iterations/75/primary-energy/import_cap_sensitivity.csv`]{#ev-c83c53f3358c78} · wp044-079-01
+- [`iterations/75/primary-energy/public_docket_members.csv`]{#ev-fd3b3fa7b878e7} · wp044-079-01
+- [`iterations/68/texas-power-evidence/dorothy_power_coverage.csv`]{#ev-ab274472a9b44b} · wp044-079-01, wp044-078-02
+- [`iterations/75/primary-energy/source_manifest.json`]{#ev-5b15b32bb5e297} · wp044-079-01
+- [`iterations/75/primary-energy/puct_source_manifest.json`]{#ev-7efdd76ad656ea} · wp044-079-01
+- [`iterations/75/primary-energy/underlying_monthly_fuel_rows.csv`]{#ev-e94021d2e63450} · wp044-079-01
+- [`iterations/75/primary-energy/independent_replay.py`]{#ev-3ef1e352a35e77} · wp044-079-01
+- [`iterations/04/physical-evidence/method_summary.json`]{#ev-5007cb9386735c} · wp044-091-06
+- [`iterations/04/physical-evidence/metered_quarters.csv`]{#ev-7f272e681c8375} · wp044-091-06
+- [`iterations/04/physical-evidence/average_grid_cases.csv`]{#ev-09ea90c798a84a} · wp044-091-06
+- [`iterations/04/physical-evidence/marginal_load_cases.csv`]{#ev-2bc46f78787294} · wp044-091-06
+- [`iterations/04/physical-evidence/survey_retirement_sensitivity.csv`]{#ev-56e6f5c2be70fc} · wp044-091-06
+- [`iterations/04/physical-evidence/predecessor_routing_sensitivity.csv`]{#ev-b5ec09fe5ba88b} · wp044-091-06
+- [`iterations/68/texas-power-evidence/event_time_effects.csv`]{#ev-8c53d0f397fda3} · wp044-078-01
+- [`iterations/68/texas-power-evidence/independent_replay.py`]{#ev-18fda7cbab53b5} · wp044-078-01
+- [`iterations/68/texas-power-evidence/dorothy_replay.py`]{#ev-a86a257594c26a} · wp044-078-02
+- [`iterations/68/texas-power-evidence/zenodo_member_manifest.json`]{#ev-bc504b42ac9b13} · wp044-078-03
+- [`iterations/68/texas-power-evidence/replay.py`]{#ev-d61e06b462687d} · wp044-078-03
+- [`iterations/68/texas-power-evidence/county_robustness.csv`]{#ev-44d8af536d7da9} · wp044-078-03
+- [`iterations/68/texas-power-evidence/power_evidence_digest.json`]{#ev-997c2f9f90afbf} · wp044-078-03
+- [`iterations/68/texas-power-evidence/site_source_manifest.json`]{#ev-7cbf9d9633392f} · wp044-078-03
+- [`iterations/50/greenidge-settlement/source/source_manifest.json`]{#ev-a65cd09585a9cf} · wp044-080, wp044-154-03
+- [`iterations/50/greenidge-settlement/quarterly_coverage.csv`]{#ev-87623e17c7d4a6} · wp044-080-01, wp044-154-01
+- [`iterations/50/greenidge-settlement/price_clock_reconciliation.csv`]{#ev-2d41cea3706595} · wp044-080-01, wp044-154-02
+- [`iterations/50/greenidge-settlement/annual_settlement.csv`]{#ev-e6b675583ac3f8} · wp044-080-02, wp044-154-01
+- [`iterations/50/greenidge-settlement/non_energy_products.csv`]{#ev-3bf1344bacf9f5} · wp044-080-02
+- [`iterations/50/greenidge-settlement/january_daily_settlement.csv`]{#ev-1253e93d8fba02} · wp044-080-02, wp044-154-02
+- [`iterations/50/greenidge-settlement/january_hourly.csv`]{#ev-0679355683e3dd} · wp044-080-02
+- [`iterations/50/greenidge-settlement/replay.py`]{#ev-90e8f7da9769de} · wp044-080-02
+- [`iterations/04/power-source-audit/source_audit.json`]{#ev-d80c8f28b03dc9} · wp044-083
+- [`continuation/review_ercot_crosswalk.py`]{#ev-42226577014a42} · wp044-084
+- [`continuation/ercot_dme_crosswalk_review.json`]{#ev-fc2be2119fb3c4} · wp044-084
+- [`iterations/27/greenidge-energy/annual_reconciliation.csv`]{#ev-d090a3e23efc1e} · wp044-090-01, wp044-155, wp044-151-02
+- [`iterations/27/greenidge-energy/source/epa-annual-2022.json`]{#ev-8591fb3c61761a} · wp044-090-01, wp044-155
+- [`iterations/27/greenidge-energy/source/epa-annual-2025.json`]{#ev-97befcaa35fa26} · wp044-090-01, wp044-155
+- [`iterations/27/greenidge-energy/january_daily.csv`]{#ev-49f20ee4675a52} · wp044-090-02
+- [`iterations/27/greenidge-energy/results.json`]{#ev-ab195a93515e38} · wp044-090-02
+- [`iterations/46/capital-recovery/capital_rollforward.csv`]{#ev-b913d7e1136ddf} · wp044-031, wp044-117-02
+- [`iterations/46/capital-recovery/capital_gross_postings.csv`]{#ev-59e43750cadaa0} · wp044-031
+- [`iterations/46/capital-recovery/recovery_summaries.csv`]{#ev-b2237c2ae37268} · wp044-031
+- [`iterations/46/capital-recovery/replay.py`]{#ev-3730f3834477e8} · wp044-031
+- [`iterations/44/expanded-accounts/account_export_summary.csv`]{#ev-8f1f7c88074731} · wp044-035
+- [`iterations/44/expanded-accounts/coverage.json`]{#ev-e715b096083f09} · wp044-035
+- [`iterations/44/expanded-accounts/replay.py`]{#ev-16e22a2a3ac9ea} · wp044-035
+- [`iterations/19/core-transition/opening_bridge.csv`]{#ev-34a98b13f3e932} · wp044-036-01, wp044-163-02
+- [`iterations/19/core-transition/aligned_day_one.csv`]{#ev-8d685d4369f63b} · wp044-036-02, wp044-163-03
+- [`iterations/19/core-transition/aligned_operating_path.csv`]{#ev-cd0b0b00a7cf9e} · wp044-036-02, wp044-163-03
+- [`iterations/19/core-transition/daily_rollforward.csv`]{#ev-7aaf2967a4fcc8} · wp044-036-02, wp044-163-03
+- [`iterations/19/core-transition/replay.py`]{#ev-3b63a5d9957543} · wp044-036-02
+- [`iterations/52/transaction-matrix/transaction_matrix.csv`]{#ev-ae1d212ee627e4} · wp044-034, wp044-117-01
+- [`iterations/52/transaction-matrix/nontransaction_changes.csv`]{#ev-dcce9e69fbf6c9} · wp044-034
+- [`iterations/52/transaction-matrix/sector_transaction_checks.csv`]{#ev-efb9f9d3e4d707} · wp044-034
+- [`iterations/52/transaction-matrix/equity_rollforward.csv`]{#ev-8452f61583fb63} · wp044-034
+- [`iterations/52/transaction-matrix/replay.py`]{#ev-9d6d6c50eda969} · wp044-034
+- [`iterations/01/sectors/outputs/control_balances.csv`]{#ev-b01474054a0a95} · wp044-107-01
+- [`iterations/01/sectors/outputs/stress_balances.csv`]{#ev-01b4ab9aae28f5} · wp044-107-01
+- [`iterations/01/sectors/outputs/control_journal.csv`]{#ev-15c85bb4f9c3f6} · wp044-107-01
+- [`iterations/01/sectors/outputs/stress_journal.csv`]{#ev-fa4f21921ade66} · wp044-107-01
+- [`iterations/01/sectors/outputs/monetary_matrices.csv`]{#ev-3f753abb9fee33} · wp044-107-01
+- [`iterations/01/sectors/audit_sector_outputs.py`]{#ev-493da9518094f5} · wp044-107-01
+- [`iterations/03/fiscal/audit_fiscal.py`]{#ev-c01a666ea398c6} · wp044-107-01
+- [`continuation/DATA_DICTIONARY.md`]{#ev-8f8369110af37f} · wp044-107-03, wp044-126
+- [`continuation/REPRODUCE.md`]{#ev-4d281c893dda7b} · wp044-107-03, wp044-126
+- [`iterations/52/transaction-matrix/independent_replay.py`]{#ev-242fd602624a57} · wp044-117-01
+- [`iterations/44/expanded-accounts/independent_replay.py`]{#ev-3a0c064124cca9} · wp044-117-01
+- [`iterations/03/fiscal/outputs/fiscal_transaction_matrix.csv`]{#ev-867f486f7d5c56} · wp044-117-01
+- [`iterations/06/coupled-accounts/coupled_policy.py`]{#ev-ce4ac9517b4529} · wp044-117-01, wp044-094-01
+- [`iterations/06/coupled-accounts/daily.csv`]{#ev-09abd8750ee7dd} · wp044-117-01, wp044-094-02
+- [`iterations/06/coupled-accounts/audit_coupled.py`]{#ev-0e67de11487a9c} · wp044-117-01, wp044-094-03, wp044-178
+- [`iterations/01/sectors/epoch_equilibrium.py`]{#ev-b5b1e8e362f9a5} · wp044-117-02
+- [`iterations/01/sectors/outputs/epoch_equilibrium.csv`]{#ev-13c02d67d76443} · wp044-117-02
+- [`iterations/51/efficiency-turnover/paired_power_daily.csv`]{#ev-a51e8c93295b51} · wp044-117-02
+- [`iterations/51/efficiency-turnover/horizon_summary.csv`]{#ev-83f61c91539112} · wp044-117-02
+- [`iterations/51/efficiency-turnover/replay.py`]{#ev-9a5e9528ad3864} · wp044-117-02
+- [`iterations/51/efficiency-turnover/independent_replay.py`]{#ev-4b1fc522963337} · wp044-117-02
+- [`iterations/47/second-link/cascade_cases.csv`]{#ev-c28c8f48bab4cf} · wp044-117-03, wp044-032-01
+- [`iterations/24/clearing-waterfall/clearing_intervals.csv`]{#ev-a9eea87be03969} · wp044-117-03, wp044-028-02, wp044-158-01
+- [`iterations/24/clearing-waterfall/clearing_journal.csv`]{#ev-b9e35f5169d5e2} · wp044-117-03, wp044-028-02, wp044-158-01
+- [`iterations/24/clearing-waterfall/independent_replay.py`]{#ev-fd1008fde3c0e2} · wp044-117-03, wp044-158-01
+- [`iterations/47/second-link/cascade_postings.csv`]{#ev-7fe485d2117b29} · wp044-117-03, wp044-032-01
+- [`iterations/47/second-link/independent_replay.py`]{#ev-2521cd3021702b} · wp044-117-03
+- [`iterations/48/bid-concentration/concentration_summary.csv`]{#ev-b99bea3452b16d} · wp044-117-03
+- [`iterations/45/displayed-depth/snapshots_at_origins.csv`]{#ev-ffc8ae444490d2} · wp044-117-03, wp044-013-01
+- [`iterations/34/central-bank-vintages/eurosystem_rollforward.csv`]{#ev-c3ff518a7cc520} · wp044-117-04
+- [`iterations/14/receipt-coverage/independent_audit.py`]{#ev-5a7da47ab55216} · wp044-117-04, wp044-177
+- [`iterations/01/macro/analyze.py`]{#ev-c9994ea6a3109e} · wp044-117-04
+- [`iterations/01/macro/results.json`]{#ev-dd469e6afba06d} · wp044-117-04
+- [`iterations/01/macro/btc_dollar_local_projections.svg`]{#ev-9691effcb2e0cf} · wp044-117-04
+- [`iterations/26/reserve-elasticity/source/source_manifest.json`]{#ev-c5192151befa45} · wp044-048
+- [`iterations/26/reserve-elasticity/btfp_workbook_summary.csv`]{#ev-0f83a7191e764e} · wp044-048-01
+- [`iterations/26/reserve-elasticity/btfp_point_in_time.csv`]{#ev-1feaa27e76e764} · wp044-048-01
+- [`iterations/26/reserve-elasticity/reserve_model.py`]{#ev-c554293bff7243} · wp044-048-02, wp044-152-01
+- [`iterations/26/reserve-elasticity/reserve_threshold_summary.csv`]{#ev-ef4a466ed89056} · wp044-048-02, wp044-156-03
+- [`iterations/26/reserve-elasticity/reserve_threshold_daily.csv`]{#ev-cd645a6440101d} · wp044-048-02, wp044-156-03
+- [`iterations/26/reserve-elasticity/empirical.py`]{#ev-2962e5a40ec4fb} · wp044-048-02
+- [`iterations/06/coupled-accounts/parameters.json`]{#ev-7d4a6d926238d5} · wp044-094-01
+- [`iterations/06/coupled-accounts/summary.csv`]{#ev-d19a3bbd1b8721} · wp044-094-02
+- [`iterations/06/coupled-accounts/check_legacy.py`]{#ev-91c45370218ef7} · wp044-094-03, wp044-178
+- [`iterations/06/coupled-accounts/initial-scenarios.zip`]{#ev-cab44c1b07cf66} · wp044-094-03
+- [`iterations/06/coupled-accounts/full-repeat-sensitivity.zip`]{#ev-a70f92943a4d75} · wp044-094-03
+- [`iterations/38/holder-put/case_summary-initial-grid.csv`]{#ev-dca02ec6b0821a} · wp044-015-01
+- [`iterations/38/holder-put/case_summary.csv`]{#ev-56b04bbeb9e2b0} · wp044-015-02
+- [`iterations/38/holder-put/event_paths.csv`]{#ev-4318e084e027f6} · wp044-015-02
+- [`iterations/16/collateral-terms/source/clsk-two-prime-2025.pdf`]{#ev-2b4b3fb1624e42} · wp044-097-01, wp044-173-01
+- [`iterations/16/collateral-terms/results.json`]{#ev-b5749643efc603} · wp044-097-01, wp044-097-03, wp044-173
+- [`iterations/16/collateral-terms/principal_coverage.csv`]{#ev-de3825f52ae631} · wp044-097-01, wp044-173
+- [`iterations/16/collateral-terms/coinbase_hourly.csv`]{#ev-1a205890bccec1} · wp044-097-01, wp044-173-02
+- [`iterations/16/collateral-terms/source/riot-coinbase-2026.html`]{#ev-58498ed47ead5b} · wp044-097-02
+- [`iterations/16/collateral-terms/six_confirmation_spans.csv`]{#ev-2ea5bbd3735672} · wp044-097-03, wp044-173-02
+- [`iterations/16/collateral-terms/intake.json`]{#ev-b404a160935d9d} · wp044-097-03
+- [`iterations/16/collateral-terms/exhibit_intake.json`]{#ev-e8ecb1538107c7} · wp044-097-03
+- [`iterations/45/displayed-depth/source/source_manifest.json`]{#ev-5000eb2aec9d2a} · wp044-013
+- [`iterations/45/displayed-depth/raw_coverage.csv`]{#ev-589e55a7c900b8} · wp044-013-01
+- [`iterations/45/displayed-depth/displayed_depth_summary.csv`]{#ev-1ad0b3c15ec9c1} · wp044-013-01
+- [`iterations/45/displayed-depth/following_liquidation_comparison.csv`]{#ev-6898c29b1ee0e6} · wp044-013-02
+- [`iterations/22/liquidation-tape/source/source_manifest.json`]{#ev-7aaad2c5e76135} · wp044-014
+- [`iterations/22/liquidation-tape/liquidation_message_coverage.csv`]{#ev-bbed2bf87ac555} · wp044-014-01
+- [`iterations/22/liquidation-tape/open_interest_clock_checks.csv`]{#ev-0ff7cefbfa0c4b} · wp044-014-02
+- [`iterations/22/liquidation-tape/five_minute_panel.csv`]{#ev-9455f13a591b13} · wp044-014-02, wp044-136-02
+- [`iterations/22/liquidation-tape/classification_and_returns.csv`]{#ev-690fda9330e473} · wp044-014-03
+- [`iterations/22/liquidation-tape/held_forecast_scores.csv`]{#ev-a204ed852e1026} · wp044-014-03, wp044-158-03
+- [`iterations/22/liquidation-tape/replay.py`]{#ev-0a751a92f937fc} · wp044-014-03
+- [`iterations/24/clearing-waterfall/source/source_manifest.json`]{#ev-70e2a8e41310ba} · wp044-028-01, wp044-158-02
+- [`iterations/24/clearing-waterfall/replay.py`]{#ev-9dac47763bb7e5} · wp044-028-03
+- [`iterations/23/bank-crypto-exposures/published_cells.csv`]{#ev-6c5a759b9e77d5} · wp044-029, wp044-159-01
+- [`iterations/23/bank-crypto-exposures/bank_capital_scales.csv`]{#ev-2b7c4b6e429bb7} · wp044-029-01
+- [`iterations/23/bank-crypto-exposures/disclosure_totals.csv`]{#ev-24fd7820222d85} · wp044-029-01
+- [`iterations/23/bank-crypto-exposures/conditional_directional_scales.csv`]{#ev-0b6bd20fb7b505} · wp044-029-02
+- [`iterations/23/bank-crypto-exposures/replay.py`]{#ev-0b935ffc70e1f2} · wp044-029-02
+- [`iterations/47/second-link/replay.py`]{#ev-008484071938cf} · wp044-032-01
+- [`iterations/78/credit-closure/btc_liquidity_panel.csv`]{#ev-3e2f5c104d8baa} · wp044-050
+- [`iterations/78/credit-closure/source_manifest.json`]{#ev-5661ce78914b6b} · wp044-050
+- [`iterations/78/credit-closure/replay.py`]{#ev-62d943e4ae49c6} · wp044-050
+- [`iterations/12/usdc-weekend/DESIGN.md`]{#ev-1f6ff55c1f10aa} · wp044-098
+- [`iterations/12/usdc-weekend/results.json`]{#ev-b7533ee78f4cfc} · wp044-098
+- [`iterations/12/usdc-weekend/source_candles.csv`]{#ev-1fe14ae170c8db} · wp044-098-01, wp044-174-04
+- [`iterations/12/usdc-weekend/source_manifest.json`]{#ev-122d7032ce4051} · wp044-098-01
+- [`iterations/12/usdc-weekend/event_windows.csv`]{#ev-1cb12c2cbdac69} · wp044-098-01, wp044-174-04
+- [`iterations/12/usdc-weekend/cash_accessibility.csv`]{#ev-e4740c66a8f0c9} · wp044-098-02
+- [`iterations/12/usdc-weekend/settlement_timing_cases.csv`]{#ev-8ee3e9adcad933} · wp044-098-02
+- [`iterations/12/usdc-weekend/audit.py`]{#ev-679f712f722ecb} · wp044-098-02
+- [`iterations/12/usdc-weekend/prior_model_differences.json`]{#ev-a22dd0886a6658} · wp044-098-02
+- [`parameters.json`]{#ev-5251b212b880ef} · wp044-043
+- [`iterations/77/anchor-coverage/all_anchor_fields.csv`]{#ev-a9b53a0f87a53a} · wp044-043
+- [`iterations/77/anchor-coverage/observed_cohort_ranges.csv`]{#ev-2cc1791c0fd700} · wp044-043
+- [`iterations/77/anchor-coverage/replay.py`]{#ev-00692ebca2510e} · wp044-043
+- [`iterations/69/stress-balance-audit/stress_balance_index.csv`]{#ev-83856b776675da} · wp044-122
+- [`iterations/69/stress-balance-audit/stress_event_coverage.csv`]{#ev-0424cbee40ad8a} · wp044-122
+- [`iterations/69/stress-balance-audit/stress_balance_coverage.json`]{#ev-dd02e2a4cffef6} · wp044-122
+- [`iterations/69/stress-balance-audit/all_stress_balance_cases.zip`]{#ev-a4512fdb1ec2ed} · wp044-122
+- [`iterations/69/stress-balance-audit/independent_replay.py`]{#ev-f93c9c38616dbf} · wp044-122
+- [`iterations/69/stress-balance-audit/replay.py`]{#ev-cfc7b4340027f4} · wp044-122
+- [`iterations/07/fee-econometrics/DESIGN.md`]{#ev-580b1a854c4f0b} · wp044-101
+- [`iterations/07/fee-econometrics/results.json`]{#ev-c65ad4d4785fb5} · wp044-101
+- [`iterations/07/fee-econometrics/source_manifest.json`]{#ev-157ddb6c02ac37} · wp044-101-01, wp044-175
+- [`iterations/07/fee-econometrics/gap_manifest.json`]{#ev-ab544c74531315} · wp044-101-01, wp044-175
+- [`iterations/07/fee-econometrics/all_block_observations.csv`]{#ev-a95116784cdfab} · wp044-101-01
+- [`iterations/07/fee-econometrics/delay_bins.csv`]{#ev-cac0ca56b96396} · wp044-101-01
+- [`iterations/07/fee-econometrics/held_predictions.csv`]{#ev-b5aaf0ab58326d} · wp044-101-02
+- [`iterations/07/fee-econometrics/held_ex_ante_all.csv`]{#ev-43f54c2a854a72} · wp044-101-02
+- [`iterations/07/fee-econometrics/fee_scenarios.py`]{#ev-83bf8023b3d9e4} · wp044-101-03
+- [`iterations/07/fee-econometrics/path_summary.csv`]{#ev-6e00b4311eda38} · wp044-101-03, wp044-175, wp044-151-02
+- [`iterations/07/fee-econometrics/paths.csv`]{#ev-a0e978a57b6f3a} · wp044-101-03, wp044-175
+- [`iterations/07/fee-econometrics/audit_fees.py`]{#ev-e42c57d1bc299b} · wp044-101-03, wp044-175
+- [`iterations/07/obm-daily/block_panel_reconciliation.csv`]{#ev-c6fe9d8ffdaa34} · wp044-102
+- [`iterations/07/obm-daily/daily_comparison.csv`]{#ev-fddbd18d44e5d5} · wp044-102
+- [`iterations/07/obm-daily/source_manifest.json`]{#ev-b6dee06e61dda9} · wp044-102
+- [`iterations/07/obm-daily/audit_summary.json`]{#ev-416d1a9e71fe8f} · wp044-102
+- [`iterations/07/obm-daily/yearly_fee_share.csv`]{#ev-20739dbe0820fb} · wp044-102
+- [`iterations/08/mempool-forecast/DESIGN.md`]{#ev-c4ef1646449ae7} · wp044-103
+- [`iterations/08/mempool-forecast/results.json`]{#ev-81bed614d8114d} · wp044-103, wp044-103-02, wp044-176
+- [`iterations/08/mempool-forecast/held_5s.csv`]{#ev-84d6e1c8c04596} · wp044-103
+- [`iterations/08/mempool-forecast/held_60s.csv`]{#ev-7e8b4097b97cec} · wp044-103
+- [`iterations/08/mempool-forecast/source_manifest.json`]{#ev-a86ede3fbcf263} · wp044-103-01, wp044-176
+- [`iterations/08/mempool-forecast/asof_5s.csv`]{#ev-9409cb73e64b58} · wp044-103-01
+- [`iterations/08/mempool-forecast/daily_coverage.csv`]{#ev-f85d12443f733a} · wp044-103-01
+- [`iterations/14/receipt-coverage/DESIGN.md`]{#ev-b7a00535f05ac6} · wp044-104
+- [`iterations/14/receipt-coverage/source_manifest.json`]{#ev-acb140a9937fe7} · wp044-104-01, wp044-177
+- [`iterations/14/receipt-coverage/daily_coverage.csv`]{#ev-d5b560f3bc58b5} · wp044-104-01, wp044-177
+- [`iterations/14/receipt-coverage/block_receipts.csv`]{#ev-938b6b401c413e} · wp044-104-01
+- [`iterations/14/receipt-coverage/held_5s.csv`]{#ev-b715d8f2eba0bf} · wp044-104-01, wp044-177
+- [`iterations/14/receipt-coverage/held_60s.csv`]{#ev-650a6f62c5faeb} · wp044-104-01, wp044-177
+- [`iterations/14/receipt-coverage/results.json`]{#ev-917838e3b7a85a} · wp044-104-02
+- [`iterations/18/utxo-supply/independent_replay.py`]{#ev-dcbd251333ae7a} · wp044-110
+- [`iterations/18/utxo-supply/source/header-978129.hex`]{#ev-da8cc6500cd001} · wp044-110-01
+- [`continuation/PAPER-v0.39.md`]{#ev-045171baa500ae} · wp044-120
+- [`iterations/66/original-gate-evidence/check_miner_panels.py`]{#ev-75aacae3ac3d70} · wp044-121
+- [`iterations/66/original-gate-evidence/miner_panel_checks.json`]{#ev-7fd7925dc020cc} · wp044-121
+- [`iterations/83/final-methods-audit/all_78_original_gates.csv`]{#ev-ce89178b672c5e} · wp044-133
+- [`continuation/RESEARCH_LEDGER.md`]{#ev-dd3b3a83aef617} · wp044-134, wp044-136
+- [`iterations/83/final-methods-audit/V044_DRAFT_RECHECK.md`]{#ev-420035e645fff0} · wp044-134
+- [`iterations/83/final-methods-audit/compare_release.py`]{#ev-9240842e23ff6c} · wp044-134
+- [`iterations/83/final-methods-audit/fresh_replay.ps1`]{#ev-62424fc5321c5c} · wp044-134
+- [`continuation/snapshots/v0.37/REPRODUCE.md`]{#ev-35428c2bb24cb0} · wp044-135-01
+- [`RESEARCH-CHARTER.md`]{#ev-39927e2066dead} · wp044-136
+- [`continuation/PAPER-v0.35.md`]{#ev-d11cd37ca705ae} · wp044-136
+- [`iterations/02/stress/outputs/deterministic_summary.csv`]{#ev-39c20e02b1f057} · wp044-136-01
+- [`iterations/01/sectors/outputs/monetary_summary.csv`]{#ev-3b6415b55ddcb5} · wp044-136-03
+- [`iterations/05/inflation-news`]{#ev-24d8608fd6d474} · wp044-136-04
+- [`RESEARCH_LEDGER.csv`]{#ev-f0adcc4284b524} · wp044-157, wp044-158, wp044-159-03
+- [`continuation/snapshots/v0.23/RESEARCH_SHA256SUMS`]{#ev-2f2ad816183e3f} · wp044-157-01
+- [`iterations/25/restructuring/independent_replay.py`]{#ev-3480e3c5dac6e7} · wp044-157-01
+- [`iterations/20/pow-coordination/independent_replay.py`]{#ev-fc9e329db9d165} · wp044-162
+- [`iterations/06/coupled-accounts/review_coupling.py`]{#ev-fcb941b748fce4} · wp044-178
+- [`iterations/30/custody-concentration/independent_replay.py`]{#ev-ce1eff9909c37b} · wp044-150, wp044-151-02
+- [`iterations/01/sectors/outputs/sector_daily.csv`]{#ev-e9ac1dd69409a1} · wp044-158-03
+- [`iterations/22/liquidation-tape/independent_replay.py`]{#ev-3768849c8847d2} · wp044-160
+- [`iterations/05/etp-source/holdout_scores_without_launch.csv`]{#ev-2758e3a8cdf599} · wp044-165
+- [`iterations/05/etp-source/audit_ibit.py`]{#ev-702ad77c7fd7c2} · wp044-165
+- [`iterations/26/reserve-elasticity/independent_replay.py`]{#ev-9078d57386ec06} · wp044-156
+- [`iterations/05/dollar-funding/audit_funding.py`]{#ev-7dff58c9c09a3b} · wp044-166
+- [`iterations/27/greenidge-energy/replay.py`]{#ev-4b7623c0121680} · wp044-155
+- [`iterations/27/greenidge-energy/crosscheck.py`]{#ev-c99c67df8731de} · wp044-155
+- [`iterations/01/miners/PROTOCOL.md`]{#ev-962ba15bf72826} · wp044-170-04
+- [`iterations/10/miner-q3/independent_audit.py`]{#ev-432aa382091059} · wp044-170-07
+- [`iterations/16/collateral-terms/independent_audit.py`]{#ev-b84f2ce55d8981} · wp044-173
+- [`iterations/07/fee-econometrics/paired_score_check.py`]{#ev-14c351a992adb1} · wp044-175
+- [`iterations/07/fee-econometrics/conditional_score_intervals.json`]{#ev-802acc51a1b749} · wp044-175
+- [`iterations/08/mempool-forecast/independent_audit.py`]{#ev-8d03f1cd8cf4f2} · wp044-176
+- [`PAPER.md`]{#ev-c7ca946f9fce4d} · wp044-151-01
+- [`PERSISTENT-OBJECTIVE.md`]{#ev-4120d2a06a5d52} · wp044-152
+- [`continuation/PAPER.md`]{#ev-30cec0c350a2e8} · wp044-152
+- [`iterations/49/source-rights/policy_rules.csv`]{#ev-e0148d31a9ac3e} · wp044-115
+- [`iterations/49/source-rights/policy_capture_status.csv`]{#ev-6b3f513401346f} · wp044-115
+- [`iterations/49/source-rights/rights_by_declaration.csv`]{#ev-2d260ce9266179} · wp044-115
+- [`iterations/49/source-rights/rights_by_host.csv`]{#ev-97238a62d74ec5} · wp044-115
+- [`retrieve.py`]{#ev-b08d41d6e1da62} · wp044-115
+- [`iterations/49/source-rights/replay.py`]{#ev-16f293a283e0b6} · wp044-115
+- [`iterations/59/field-provenance/definitions.csv`]{#ev-f3ced8e312c59a} · wp044-119
+- [`iterations/59/field-provenance/variable_provenance.csv`]{#ev-fef3cb9b224044} · wp044-119
+- [`iterations/59/field-provenance/table_provenance.csv`]{#ev-3767a8efea3bbd} · wp044-119
+- [`iterations/59/field-provenance/module_source_crosswalk.csv`]{#ev-9c84a4442b0a43} · wp044-119
+- [`iterations/59/field-provenance/coverage.json`]{#ev-b5706e529545c4} · wp044-119
+- [`iterations/59/field-provenance/replay.py`]{#ev-be6c5d821728a9} · wp044-119
+- [`iterations/59/field-provenance/independent_replay.py`]{#ev-bc938106710c02} · wp044-119
+- [`iterations/70/clean-replay/fresh_replay_v042.json`]{#ev-ffa81951b9bf02} · wp044-123
+- [`iterations/70/clean-replay/fresh_replay_v041.json`]{#ev-54c43527ef6e08} · wp044-123
+- [`iterations/76/release-rights/release_use_inventory.csv`]{#ev-795e0de9027f9a} · wp044-124
+- [`iterations/76/release-rights/source_manifest.json`]{#ev-3393baa409aa67} · wp044-124
+- [`iterations/73/runtime-provenance/runtime_variable_registry.csv`]{#ev-d739f6620bf11a} · wp044-125
+- [`iterations/73/runtime-provenance/producer_input_links.csv`]{#ev-897a7fc696b2c3} · wp044-125
+- [`iterations/73/runtime-provenance/observed_upstream_sources.csv`]{#ev-5b23cdfcfde9fd} · wp044-125
+- [`iterations/73/runtime-provenance/registry_coverage.json`]{#ev-c7af0b563e1b24} · wp044-125
+- [`iterations/73/runtime-provenance/v043_clean_replay.json`]{#ev-f552f4ac68b0f5} · wp044-125
+- [`iterations/73/runtime-provenance/v043_normalized_receipts.json.gz`]{#ev-83f672e15adb99} · wp044-125
+- [`iterations/73/runtime-provenance/v044_supplemental_receipts.json.gz`]{#ev-800dc5e63be3b2} · wp044-125
+- [`iterations/73/runtime-provenance/sitecustomize.py`]{#ev-23b7e3b2b14755} · wp044-125
+- [`iterations/73/runtime-provenance/build_runtime_registry.py`]{#ev-5799f6d1d171f8} · wp044-125
+- [`iterations/73/runtime-provenance/verify_registry.py`]{#ev-a502d13ac052d4} · wp044-125
+- [`iterations/42/evidence-index/coverage.json`]{#ev-a223f52ae3f2c4} · wp044-126
+- [`iterations/42/evidence-index/analytical_tables.csv`]{#ev-19780a670eb55d} · wp044-126
+- [`iterations/42/evidence-index/analytical_fields.csv`]{#ev-a727b93138c5f6} · wp044-126
+- [`iterations/42/evidence-index/source_manifest_index.csv`]{#ev-cf9cc5d10fdbf5} · wp044-126
+- [`iterations/42/evidence-index/declared_source_urls.csv`]{#ev-fba3785d67efbc} · wp044-126
+- [`The-Political-Economy-of-Bitcoin.html`]{#ev-27b83b70e54919} · wp044-181
+- [`continuation/The-Political-Economy-of-Bitcoin-v0.2.html`]{#ev-a6c3c767296661} · wp044-181
+- [`continuation/The-Political-Economy-of-Bitcoin-v0.3.html`]{#ev-9abba71518d619} · wp044-181
+- [`continuation/The-Political-Economy-of-Bitcoin-v0.4.html`]{#ev-0b9eee012edf61} · wp044-181
+- [`continuation/The-Political-Economy-of-Bitcoin-v0.5.html`]{#ev-647c24170e8434} · wp044-181
+- [`continuation/The-Political-Economy-of-Bitcoin-v0.6.html`]{#ev-ea3cdbc0d14105} · wp044-181
+- [`continuation/The-Political-Economy-of-Bitcoin-v0.7.html`]{#ev-52239600a35316} · wp044-181
+- [`continuation/The-Political-Economy-of-Bitcoin-v0.8.html`]{#ev-90911f7a5cd82d} · wp044-181
+- [`continuation/The-Political-Economy-of-Bitcoin-v0.9.html`]{#ev-eb2d5dc4442c47} · wp044-181
+- [`continuation/The-Political-Economy-of-Bitcoin-v0.10.html`]{#ev-27abdf7bb99023} · wp044-181
+- [`continuation/The-Political-Economy-of-Bitcoin-v0.11.html`]{#ev-ed48ca87ee8227} · wp044-181
+- [`continuation/The-Political-Economy-of-Bitcoin-v0.12.html`]{#ev-8694211f1eb1ce} · wp044-181
+- [`continuation/The-Political-Economy-of-Bitcoin-v0.13.html`]{#ev-4b4fe1352deff4} · wp044-181
+- [`continuation/The-Political-Economy-of-Bitcoin-v0.14.html`]{#ev-fc2e4811cd09a7} · wp044-181
+- [`continuation/The-Political-Economy-of-Bitcoin-v0.15.html`]{#ev-7e8f480f2a2b97} · wp044-181
+- [`continuation/The-Political-Economy-of-Bitcoin-v0.16.html`]{#ev-fc413fb6bb24e3} · wp044-181
+- [`continuation/The-Political-Economy-of-Bitcoin-v0.17.html`]{#ev-8e4da9ce0b751d} · wp044-181
+- [`continuation/The-Political-Economy-of-Bitcoin-v0.18.html`]{#ev-7a73583f896e7d} · wp044-181
+- [`continuation/The-Political-Economy-of-Bitcoin-v0.19.html`]{#ev-90349d33498f6f} · wp044-181
+- [`continuation/The-Political-Economy-of-Bitcoin-v0.20.html`]{#ev-4c17f906fb6ec5} · wp044-181
+- [`continuation/The-Political-Economy-of-Bitcoin-v0.21.html`]{#ev-00e1b7907f2a7c} · wp044-181
+- [`continuation/The-Political-Economy-of-Bitcoin-v0.22.html`]{#ev-060f8df2355314} · wp044-181
+- [`continuation/The-Political-Economy-of-Bitcoin-v0.23.html`]{#ev-79a5b003ec12ed} · wp044-181
+- [`continuation/The-Political-Economy-of-Bitcoin-v0.24.html`]{#ev-0a88a48ece403c} · wp044-181
+- [`continuation/The-Political-Economy-of-Bitcoin-v0.25.html`]{#ev-84d60f6c7d2afe} · wp044-181
+- [`continuation/The-Political-Economy-of-Bitcoin-v0.26.html`]{#ev-1144eaa7cb0df2} · wp044-181
+- [`continuation/The-Political-Economy-of-Bitcoin-v0.27.html`]{#ev-084ab177c09ac6} · wp044-181
+- [`continuation/The-Political-Economy-of-Bitcoin-v0.28.html`]{#ev-d264d5db8158d9} · wp044-181
+- [`continuation/The-Political-Economy-of-Bitcoin-v0.29.html`]{#ev-5d28ec76b59432} · wp044-181
+- [`continuation/The-Political-Economy-of-Bitcoin-v0.30.html`]{#ev-b7733b80ffc3f3} · wp044-181
+- [`continuation/The-Political-Economy-of-Bitcoin-v0.31.html`]{#ev-0e47a9541aae90} · wp044-181
+- [`continuation/The-Political-Economy-of-Bitcoin-v0.32.html`]{#ev-50a3c0cfb729c3} · wp044-181
+- [`continuation/The-Political-Economy-of-Bitcoin-v0.33.html`]{#ev-7a770eefcf8562} · wp044-181
+- [`continuation/The-Political-Economy-of-Bitcoin-v0.34.html`]{#ev-9d7975ec621bea} · wp044-181
+- [`continuation/The-Political-Economy-of-Bitcoin-v0.35.html`]{#ev-0125ea3c13cfd0} · wp044-181
+- [`continuation/The-Political-Economy-of-Bitcoin-v0.36.html`]{#ev-43ffffe6f93e19} · wp044-181
+- [`continuation/The-Political-Economy-of-Bitcoin-v0.37.html`]{#ev-1ef170a0ac0ec5} · wp044-181
+- [`continuation/The-Political-Economy-of-Bitcoin-v0.38.html`]{#ev-1debcc7a43078b} · wp044-181
+- [`continuation/The-Political-Economy-of-Bitcoin-v0.39.html`]{#ev-8d8fb0cd6ee412} · wp044-181
+- [`continuation/The-Political-Economy-of-Bitcoin-v0.40.html`]{#ev-85fbe69e65c634} · wp044-181
+- [`continuation/The-Political-Economy-of-Bitcoin-v0.41.html`]{#ev-d582372a9bca0a} · wp044-181

@@ -1,0 +1,172 @@
+# Credit vintages in the euro area, UK, Canada and Australia {#sec-credit-countries}
+
+## Australian financial aggregates on original release dates {#sec-wp044-051}
+
+The Reserve Bank of Australia archive provides 142 monthly Financial Aggregates releases from January 2015 through October 2026. The five consistent measures are total credit, housing credit, personal credit, credit to businesses and broad money. This extends the original [UK](credit-countries.qmd#sec-wp044-069) and [Canadian](credit-countries.qmd#sec-wp044-070) release-clock studies. Australian credit measures cover credit supplied by institutions operating domestically. They exclude cross-border or non-intermediated lending. The publisher adjusts growth for seasonality and identified statistical breaks. Reported credit levels and the published growth rates have different break treatment. The forecasts therefore use changes in the printed monthly growth rates from the same issue, as percentage-point proxies for acceleration. These are neither monetary net transactions nor a GDP-scaled aggregate credit impulse. [October 2026 Financial Aggregates](evidence-access.qmd#ev-974053c33acea5)
+
+
+### Original report clocks and revisions {#sec-wp044-051-01}
+
+The extract retains four cells per instrument and release, comprising growth for the previous and current month and year-ended growth for the same calendar month in successive years. The release month uses the reference date in the issue heading. The availability date uses the visible release date printed by the publisher. Six machine-readable HTML dates conflict with the displayed dates. Those attributes survive in the data and are excluded from the forecast clock. The April 2026 reference month was released June 3, 2026 and its origin follows that date. All 710 instrument-release rows preserve the exact report path and selection. [All original release cells](evidence-access.qmd#ev-4275f54eab9e95)
+
+| Reference month | Displayed release | HTML datetime attribute |
+| --- | --- | --- |
+| October 2020 | 2020-11-30 | 2020-10-30 |
+| December 2020 | 2021-01-29 | 2020-01-29 |
+| December 2021 | 2022-01-31 | 2021-12-23 |
+| October 2022 | 2022-11-30 | 2022-10-31 |
+| August 2024 | 2024-09-30 | 2024-08-30 |
+| October 2024 | 2024-11-29 | 2024-10-31 |
+
+The next issue reports the previous month's monthly growth again. In 705 exact pairs across the five series, 182 values change. Of the 141 comparable original monthly values for each series, the next publication revises 23 for total credit, 12 housing, 48 personal, 53 business and 46 broad money. The largest observed changes in the business and personal measures are 0.3 percentage points. For example, March 2022 business credit growth changes from 0.3% to 0.6% and August 2019 personal credit growth from −0.2% to −0.5%. None of the 705 pairs reverses directly from positive to negative or vice versa at the published precision. From July 2019 the releases incorporate the Economic and Financial Statistics collection. March 2023 introduced additional series excluding warehouse-trust lending. The data retain the reported headline business measure throughout and preserve the release notes about those changes. [Revisions by release pair](evidence-access.qmd#ev-40e1fa28b110f9) · [July 2019 framework](evidence-access.qmd#ev-858c0dc8cc5a2b) · [March 2023 release](evidence-access.qmd#ev-d9fd5a6beb2c65)
+
+The latest issue records October 2026 year-ended growth of 8.1% in total credit, 6.7% in housing, 5.1% in personal and 10.9% in business credit. Broad money grew 5.8%. The monthly changes for total and business credit slowed by 0.2 percentage points from the revised September values in the October issue. The result describes domestic credit growth in this publication perimeter, with the wider stock and flow comparisons still under separate countries' definitions.
+
+
+### Fixed 28-day BTC forecasts {#sec-wp044-051-02}
+
+The origin is the UTC date after the visible Australian release date. The target is the following 28-day change in the archived Coin Metrics BTC dollar price, in log percentage points. The base uses the preceding 28-day BTC change. The expanded model adds the five release-specific growth accelerations. Train-only centering and scale, constant ridge penalty of four, and a fixed January 2024 holdout start follow the structure of prior monthly designs. The 106 training outcomes end before January 1, 2024. The 34 held origins begin February 1, 2024 and the final outcome ends November 28, 2026. A historical mean and zero change supply simpler benchmarks. All four specifications score identical held dates.
+
+| Forecast | RMSE, log points | MAE, log points |
+| --- | ---: | ---: |
+| Zero return | 13.854 | 11.074 |
+| Historical mean | 13.687 | 11.097 |
+| Previous BTC return | 13.641 | 11.055 |
+| Previous BTC return and Australian growth changes | 14.580 | 11.754 |
+
+The augmented model increases RMSE by 0.939 log points relative to its BTC-only benchmark. The paired, circular four-observation block interval from 4,000 resamples is [0.328, 1.665]. That interval describes fixed predictions conditional on the small, ordered holdout and the selected sample. The calendar spacing and partly overlapping outcome windows constrain the interpretation. The augmented model's error difference against zero has a paired interval that includes zero. These results add one domestic publication scope and one monthly return exercise. They leave cross-country lender coverage, stock-flow harmonization and causal global credit transmission open. [Forecast-by-origin data](evidence-access.qmd#ev-908674fe5178d5) · [Estimates and clock diagnostics](evidence-access.qmd#ev-712e5c0d32df00)
+
+
+## Euro-area loan transactions in original releases {#sec-wp044-067}
+
+Eight ECB monetary-development annexes preserve the first-published numbers for February–May 2020 and February–May 2023 plus the two preceding months shown in each release. Table 4 gives 32 end-of-month positions and 96 flow observations as they appeared on the release dates. The four rows span households and non-financial corporations and distinguish the MFI balance-sheet scope from adjusted lending. The standard monthly flow already removes changes due to valuation, reclassification, write-downs and other non-transaction changes. The additional adjustment covers loan sales, securitisation and notional cash-pooling effects. All amounts are seasonally adjusted EUR billions as displayed. [ECB release archive](https://www.ecb.europa.eu/press/stats/md/html/index.en.html), [March 2020 annex](https://www.ecb.europa.eu/press/pdf/md/ecb.md2003_annex~3e411bdbb2.en.pdf#page=4), [March 2023 annex](https://www.ecb.europa.eu/pub/pdf/annex/ecb.md2303_annex.en.pdf#page=4).
+
+| Reference month and sector | First reported MFI transaction flow | Later flow within sampled releases | Difference of two first-reported levels | First additionally adjusted flow |
+|---|---:|---:|---:|---:|
+| March 2020 households | −11 | −12 | −16 | −4 |
+| March 2020 non-financial corporations | +115 | +119 | +110 | +118 |
+| March 2023 households | +8 | +8 | +6 | +5 |
+| March 2023 non-financial corporations | −2 | −2 | −9 | +6 |
+| May 2023 households | −35 | — | −36 | −3 |
+
+In the first public reading of March 2020, NFC transaction flows accelerated from €6 billion in February to €115 billion in March. The parallel household flow moved from +€23 billion to −€11 billion. The next two monthly annexes show €119 billion NFC flow and −€12 billion household flow for the same March. For March 2023, the additionally adjusted corporate flow is +€6 billion while the MFI transaction is −€2 billion. The two initial stock publications imply a −€9 billion change. In May 2023 the household MFI transaction is −€35 billion and the adjusted loan flow is −€3 billion. This comparison distinguishes revisions, measured transactions and instrument scope. The difference of independently published levels includes vintage inconsistencies and nontransaction adjustments, whose individual contributions cannot be recovered from the rounded table. [May 2020 annex](https://www.ecb.europa.eu/press/pdf/md/ecb.md2005_annex~e7fbf94867.en.pdf#page=4), [May 2023 annex](https://www.ecb.europa.eu/press/pdf/md/ecb.md2305_annex~d48cf580a7.en.pdf#page=4).
+
+The [page 4 source cells](evidence-access.qmd#ev-198efa9e5575a1) and [derived vintages](evidence-access.qmd#ev-8220e06afcfc83) keep exact release dates and windows. The [independent replay](evidence-access.qmd#ev-05e315115bb120) verifies all eight original annex hashes and the archive, reconstructs month lags, and computes level and flow discrepancies. The new observations qualify ledger III.01 for two euro-area banking episodes. Full release histories by country, credit supplied outside the MFI perimeter, GDP vintages and credit–BTC regressions remain open. MFI loan transactions here are a distinct perimeter from the quarterly U.S. Financial Accounts and revised BIS all-lender credit.
+
+
+## Euro-area release vintages and forecast comparison {#sec-wp044-068}
+
+The 2025 BTC holdout gives an RMSE of **11.58 log percentage points** for the zero-return benchmark and **12.24** for a model that adds the as-released household and corporate lending impulses to trailing BTC return. The trailing-return model alone scores **12.01**. The ordering is descriptive for twelve release origins, and does not substantiate a general result about credit or BTC prices.
+
+| Forecast using the information on the release date | 2025 RMSE | Earlier common holdout RMSE |
+|---|---:|---:|
+| Zero return | 11.58 | 12.98 |
+| Training mean | 11.96 | 15.20 |
+| Trailing BTC return | 12.01 | 14.51 |
+| Trailing BTC return with adjusted loan flows | 12.24 | 14.16 |
+| Trailing BTC return with bank-book transactions | — | 13.98 |
+| Trailing BTC return with bank-book stock acceleration | — | 14.31 |
+
+
+### Releases and source break {#sec-wp044-068-01}
+
+The months run from January 2021 through January 2026, the last annex providing an additional vintage for December 2025. Across 61 original first-release annexes, page 4 supplies 594 household and corporate flow cells. Each annex displays the current reference month and the two preceding months. The ECB changed its Table 4 for March 2024. Since then, household and corporate rows are published there on the transfer- and cash-pooling-adjusted basis. The prior format separately reported the MFI book rows. Both rows are retained where available. Later overlap readings are deliberately kept out of forecasts. In the 60 comparable adjusted-loan vintages, 36 household and 44 corporate flows changed between the first and last observed month of the short revision window. Maximum absolute changes were €4 billion and €13 billion, respectively. Overlapping annexes can combine routine revisions with changes in definitions, coverage or source rounding. [ECB publications](https://www.ecb.europa.eu/press/stats/md/html/index.en.html), [old annex format](https://www.ecb.europa.eu/press/pdf/md/ecb.md2402_annex~89db835077.en.pdf#page=4), [new annex format](https://www.ecb.europa.eu/pub/pdf/annex/ecb.md2403_annex.en.pdf#page=4), [loan adjustment rationale](https://data.ecb.europa.eu/blog/blog-posts/new-data-bank-lending-households-and-non-financial-corporations).
+
+The GDP denominator is the latest completed published nominal quarter in the ALFRED snapshot dated one full calendar day before each credit release. The underlying Eurostat series uses the euro area of changing composition and gives quarter amounts in millions of euros. The numerator is each sector's month-to-month change in its reported loan transaction flow within a single annex. It is scaled by available quarter GDP divided by three. The old-format comparison uses original MFI transactions and, separately, second differences of three first-published positions. The positions can differ because of accounting adjustments and revisions. Each metric and information date is recorded. The 2026 ECB current API responses requested with history each returned one value per observation and no expired vintage rows in this sample. They were saved as [source trials](evidence-access.qmd#ev-182ee7d64fd472) and excluded from the forecast joins. [Nominal GDP archive](https://alfred.stlouisfed.org/series?seid=CPMNACSCAB1GQEA), [source manifest](evidence-access.qmd#ev-f2bf26b9e42820), [all annex cells](evidence-access.qmd#ev-00ca9e738c3d1a), [as-of forecast inputs](evidence-access.qmd#ev-b06a3f69aa85cb).
+
+
+### Fixed forecast clocks {#sec-wp044-068-02}
+
+The forecast starts from the labeled UTC close on the release date and is scored on the following 28-calendar-day BTC log return. Training consists of 44 matched observations whose targets close before January 2025. Training excludes the first two reference months to retain a common source panel with the stock-based design. The twelve held origins run from January 2 to November 27, 2025. The separate earlier comparison uses 20 training outcomes closed before January 2023 and 15 held common dates ending March 28, 2024. In that earlier period, adding bank-book transactions reduces RMSE relative to the trailing return model, while zero return remains lower. The dating does not remove common news and cannot identify dollar funding shocks or nonbank credit transmission. Overlapping outcomes and small held samples further limit inference. [Design and format amendment](evidence-access.qmd#ev-5707c8e20644d6), [2025 predictions](evidence-access.qmd#ev-5e669148dc81dd), [old-format predictions](evidence-access.qmd#ev-830517c4dcd9fb), [full scores](evidence-access.qmd#ev-c0bdb6a33a0269).
+
+The parser reads the archived annexes with the locally saved pypdf wheel. The independent audit compares 48 matching cells with the earlier direct transcription, verifies 59 as-of GDP values and re-estimates both forecasts from the preserved panel. From the package root run `python iterations/06/ecb-history/analyze.py` and `python iterations/06/ecb-history/audit_ecb.py`.
+
+
+## UK credit release vintages and shared UK–euro-area forecast {#sec-wp044-069}
+
+The Bank of England archive supplies 84 dated releases, from the November 2019 reference month through October 2026. It yields 4,032 populated observations across 12 series and four reference periods per workbook. First lags are materially relevant. Every first-published consumer and mortgage flow with a next-month comparison changed in that next workbook. The held-out forecast finds no consistent gain from the UK transaction measures, and adding the UK and euro-area measures together raises error on their shared dates. [Archived release index and hashes](evidence-access.qmd#ev-ee1fa18b8dfe9a), [dated vintage cells](evidence-access.qmd#ev-288392e48f0a2d), [fixed design](evidence-access.qmd#ev-405cbafb24897a), [results](evidence-access.qmd#ev-dcbe77c5a05886).
+
+
+### Coverage and revisions {#sec-wp044-069-01}
+
+The reference month is the economic period. The publication date comes from the original release page and ranges from January 3, 2020 through November 30, 2026. The same workbook gives the current month and three earlier observations. Extraction follows the Bank's series codes across spreadsheet coordinate changes and retains cell addresses and original numeric encodings. Publication timestamps within each date are unnecessary for the end-of-day forecast. Dated files are publisher archives retrieved retrospectively. Their current hashes identify captured bytes and do not independently establish whether a file was ever replaced after initial publication. [Bank of England Money and Credit](https://www.bankofengland.co.uk/statistics), [offline workbook reader](evidence-access.qmd#ev-fd1ab01dfc80a9).
+
+The household test adds reported sterling consumer net lending and sterling net lending secured on dwellings. Contemporary changes in outstanding stocks are a separate comparison. The Bank adjusts reported net lending for items such as write-offs, so transactions and stock changes need not coincide. Table J gives another published household measure with broader monetary-statistics coverage. On the corporate side, Table F separately reports net equity issues, bonds, commercial paper and loans from monetary financial institutions for private nonfinancial corporations. The debt component sum combines bonds, paper and loans. The bonds and paper components are not seasonally adjusted. The official all-in total includes equity and can differ from the sum because of seasonal adjustment. It differed in all 84 releases by a median absolute £0.997 billion. Table G's wider bank-lending series includes public as well as private nonfinancial businesses and is kept separate. [Lending definitions](https://www.bankofengland.co.uk/statistics/details/further-details-about-total-lending-to-individuals-data), [Bank's description of the tables](https://www.bankofengland.co.uk/statistics/money-and-credit/2024/april-2024), [corporate reconciliation](evidence-access.qmd#ev-a3ea3fe4549bb7).
+
+| Published net flow | Changed at next release | Median absolute next-release difference, £bn | Largest absolute difference, £bn |
+|---|---:|---:|---:|
+| Consumer credit | 83 / 83 | 0.061 | 0.594 |
+| Lending secured on dwellings | 83 / 83 | 0.103 | 0.853 |
+| Broad household lending, Table J | 83 / 83 | 0.231 | 2.014 |
+| Private nonfinancial corporate MFI loans | 82 / 83 | 0.136 | 0.940 |
+| Broader bank lending to nonfinancial businesses | 83 / 83 | 0.178 | 2.124 |
+
+Reported consumer net lending for March 2024 changed from £1.577 billion to £1.422 billion in the next release. April 2024 introduced the Bank's specialist-lender return in place of the previous ONS collection and amended the reporting population. In the April workbook, the April consumer credit stock rose £3.730 billion from its March value while the reported net flow was £0.730 billion. Across the entire archive, using the contemporaneous stock difference would change the measured sign in 12 consumer, four secured-lending and one broad household month. These comparisons measure the discrepancies but do not assign every discrepancy to a specific write-off, reclassification or reporting change. The forecast retains the April release and provides a score with that row removed. [April release](https://www.bankofengland.co.uk/statistics/money-and-credit/2024/april-2024), [next-release revisions](evidence-access.qmd#ev-e32c6a8c8f5985), [stock and flow comparison](evidence-access.qmd#ev-0ebbacbe662fa4).
+
+Two legacy cells in the April 2020 workbook, Table F B12 and Table G B14, label the first row's year as 2019. The March workbook explicitly labels its January row 2020. That row has the same bond and commercial-paper figures as the disputed row, and the May workbook starts its sequence in February 2020. The original year remains in the April workbook and in the recorded warnings. [March 2020 release](https://www.bankofengland.co.uk/statistics/money-and-credit/2020/march-2020), [April 2020 release](https://www.bankofengland.co.uk/statistics/money-and-credit/2020/april-2020), [date-label warnings](evidence-access.qmd#ev-dcbe77c5a05886).
+
+
+### Held-out forecast at publication {#sec-wp044-069-02}
+
+The target is the 28-day BTC/USD log return from the UTC end-of-day fixing on the release date. All training targets end by December 27, 2023. The UK model has 48 training origins and 35 held origins from January 4, 2024 through October 29, 2026. The last archived UK release, November 30, 2026, lacks its 28-day outcome in the saved price data and is retained as an unscored origin. The joint model has 32 training and 27 held origins through March 2, 2026. It waits for both jurisdictions' releases for each shared month. The UK flow changes are scaled by prior-month household lending stocks or expressed in GBP billions for the corporate series. The ECB impulses use their existing vintage GDP denominators. Each enters as its own predictor. [Daily fixing convention](https://github.com/coinmetrics/docs-website/blob/master/asset-metrics/market/priceusd.md), [euro-area source reconstruction](credit-countries.qmd#sec-wp044-068), [UK predictions](evidence-access.qmd#ev-f242f4e8a58a71), [shared predictions](evidence-access.qmd#ev-7300ebe5d02750).
+
+| Forecast | UK-only RMSE | UK-only MAE | Shared-date RMSE | Shared-date MAE |
+|---|---:|---:|---:|---:|
+| Zero | 13.174 | 10.696 | 12.814 | 10.239 |
+| Training mean | 13.237 | 10.764 | 13.010 | 10.401 |
+| BTC trailing return | 13.136 | 10.719 | 13.133 | 10.411 |
+| BTC and UK transactions | 13.282 | 11.017 | 13.424 | 10.956 |
+| BTC and UK household stock proxy, with corporate transactions | 13.100 | 10.737 | — | — |
+| BTC and euro-area transactions | — | — | 13.627 | 10.750 |
+| BTC and both jurisdictions' transactions | — | — | 14.051 | 11.133 |
+
+Errors are in log percentage points. The paired three-origin bootstrap gives an RMSE difference of [−0.250, +0.502] for adding UK transactions to the BTC-only UK forecast. The UK stock-based model's difference is [−0.428, +0.306]. Dropping the April 2024 reference release leaves the stock model's small RMSE advantage uncertain. On shared dates, zero has the lowest pooled error on both measures. The addition of both credit systems increases pooled RMSE by 0.918 points against BTC-only, with a paired interval [−0.442, +2.167]. The joint transaction model has higher RMSE than BTC-only both in 2024 and in the covered 2025–26 portion. The shared-date zero benchmark is beaten on 2025–26 RMSE by the training mean and BTC-only, while it retains lower MAE. These are small, overlapping-outcome forecast samples. The paired intervals describe model comparisons on those origins, with no adjustment for multiple comparisons. [Forecast specifications and interval estimates](evidence-access.qmd#ev-dcbe77c5a05886).
+
+[UK consumer credit stock-to-flow discrepancies by month and the held forecast errors on shared UK and euro-area dates](evidence-access.qmd#wp-figure-12)
+
+The exercise broadens release-vintage evidence across two jurisdictions. It does not identify causal effects of credit on BTC, and the current vintages cannot isolate FX and reclassifications across all country scopes. The forecast targets were chronologically held from model fitting. Some outcome months had already appeared in prior programme studies on other specifications. A larger and prospectively reserved cross-country application needs additional sources with comparable origination flows and explicit sector definitions.
+
+The independent audit dropped the April–June 2024 reference months to allow for the survey change entering a second difference through lagged balances. On the 32 remaining observations and with the original fits, the stock proxy's RMSE was 13.338 and the BTC-only RMSE was 13.432. The transaction model's RMSE was 13.567. This sensitivity describes the point estimates on a reduced sample. [Independent review](independent-macro.qmd#sec-wp044-167).
+
+Replay `python iterations/09/uk-vintages/analyze.py` from the package root after the euro-area reconstruction. Then run `python iterations/09/uk-vintages/plot_credit.py` and `python iterations/09/uk-vintages/independent_audit.py`. Original source refresh is optional and uses `python iterations/09/uk-vintages/fetch.py`.
+
+
+## Canadian as-released credit and three-region forecasts {#sec-wp044-070}
+
+Statistics Canada's official release chain preserves 72 monthly articles and 143 linked chart pages. The chart tables supply 12,997 dated cells. Comparable, explicitly unadjusted household mortgage and private nonfinancial corporate borrowing figures are available from August 2022 through April 2025. The next 17 releases retain their dates and definitions but no linked numerical charts. The newest database readings cannot supply those first-release vintages. [Release register](evidence-access.qmd#ev-ce09e335d68349), [linked chart register](evidence-access.qmd#ev-37e41594bec9d2), [extracted chart values](evidence-access.qmd#ev-1720f3b5c60f01), [independent source review](independent-macro.qmd#sec-wp044-168).
+
+
+### Scope and revisions {#sec-wp044-070-01}
+
+The archive dates span October 2020 to September 2026. The monthly releases are dated 47–50 days after the reference month ends. The linked chart pages contain figures for the current reference month and earlier months as published in that release. Earlier figures for the same reference month can change from release to release. Mortgage charts change their presentation from a 12-month growth rate to a monthly dollar change in February 2021. The title for corporation borrowing first appears in April 2022. The study's comparisons use the continuous August 2022 onward subset in which both primary charts explicitly identify an unadjusted basis. The earlier series remain archived. [Statistics Canada release practices](https://www.statcan.gc.ca/o1/en/about), [January 2024 mortgage chart](https://www150.statcan.gc.ca/n1/daily-quotidien/240321/cg-d001-eng.htm), [January 2024 corporate chart](https://www150.statcan.gc.ca/n1/daily-quotidien/240321/cg-d003-eng.htm).
+
+The mortgage chart measures changes in outstanding household mortgage debt. The corporate borrowing chart adds two changes in outstanding loans to net transactions in debt securities. The resulting sum combines different measures, and the net securities component is preserved on its own. The seasonally adjusted article can give different figures from the chart. In January 2024, mortgage debt rose C\$5.4 billion in the adjusted prose while the unadjusted chart showed a C\$1.2 billion decline. As the Canada Emergency Business Account repayment deadline passed, the government non-mortgage loan decline cited in January's article was C\$11.8 billion and February's article revised January to C\$12.2 billion. The unadjusted January corporate borrowing indicator was −C\$10.1 billion in its own release and −C\$10.0 billion in the next. The accompanying text attributes the rise in the value of debt securities liabilities mostly to exchange rates. These distinctions limit the interpretation of loan-stock changes as new credit extended. [January release](https://www150.statcan.gc.ca/n1/daily-quotidien/240321/dq240321d-eng.htm), [February release](https://www150.statcan.gc.ca/n1/daily-quotidien/240418/dq240418b-eng.htm).
+
+| Unadjusted published measure | Next-release changes | Median absolute change, C\$bn | Maximum absolute change, C\$bn |
+|---|---:|---:|---:|
+| Monthly change in household mortgage debt | 25 of 32 | 0.2 | 1.7 |
+| Corporate borrowing, loans and securities | 29 of 32 | 0.7 | 4.7 |
+| Corporate net transactions in debt securities | 17 of 32 | 0.1 | 4.4 |
+
+The current Web Data Service passed a latest-date control, but tested release-date queries for March and April 2024 did not reconstruct the CEBA-relevant government loan history at its original timestamps. The Canadian release dates from May 2025 to September 2026 remain absent from the comparable numerical panel. [Revisions file](evidence-access.qmd#ev-40f2fbf91dd057), [official September 2026 release](https://www150.statcan.gc.ca/n1/daily-quotidien/261119/dq261119d-eng.htm), [latest-date validation and archive exclusions](independent-macro.qmd#sec-wp044-168).
+
+
+### Forecasts on the last of three release dates {#sec-wp044-070-02}
+
+The common BTC return forecast starts at the UTC end-of-day fixing on the latest of the Canadian, UK and euro-area releases for a common reference period. Canada determines that date for all 33 candidate origins. The same charts provide both the current flow measure and its corresponding month from a year earlier. Their difference adjusts for recurring seasonality only through that arithmetic. The UK and euro-area features are the preceding study's respective transaction and GDP-normalized measures. Every regression uses a fixed ridge penalty of 4 on standardized inputs, fitted using 14 observations with targets that finish before 2024. A boundary observation spans the cutoff and is excluded. Eighteen held forecasts start from January 19, 2024 through June 18, 2025, when April Canadian figures were published. [Design](evidence-access.qmd#ev-8215dbb5c81977), [common origins and signals](evidence-access.qmd#ev-8fcd0b5f05f8ef), [held forecasts](evidence-access.qmd#ev-0f72d9248d1c5c).
+
+| Forecast at the last common release | RMSE | MAE |
+|---|---:|---:|
+| Zero | 13.343 | 9.836 |
+| Training mean | 12.197 | 10.313 |
+| BTC trailing return | 11.850 | 9.407 |
+| BTC with UK and euro-area features | 13.516 | 11.345 |
+| BTC with Canadian mortgage and corporate features | 16.194 | 13.735 |
+| BTC with all regional features | 16.811 | 13.678 |
+| All regional features, using Canadian net debt-securities transactions in place of the corporate hybrid | 14.949 | 12.823 |
+
+Errors are measured in 28-day log percentage points. Adding both Canadian measures to the UK and euro-area model raises RMSE by 3.295 points on these matched dates. The descriptive paired three-origin bootstrap interval is [1.296, 5.572]. The interval for the net-securities substitution is [−1.411, 4.778]. The simplest BTC-only forecast has the lowest pooled RMSE and MAE. These fixed-model comparisons are conditional on a short training and evaluation sample and dates whose market outcomes may be familiar from prior analyses. The price forecast is measured at Canada's later release clock. It does not isolate an announcement response or test real-time forecasts after the numerical release archive ends. [Full model results and resampling details](evidence-access.qmd#ev-c13925b165076c).
+
+Replay `python iterations/13/canada-credit/analyze.py` after the UK and euro-area panels.
+
+

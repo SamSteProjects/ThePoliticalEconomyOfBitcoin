@@ -1,0 +1,9 @@
+/.quarto/
+**/*.quarto_ipynb
+/_book/
+/site_libs/
+/*.html
+/chapters/*.html
+/index.typ
+/*.pdf
+/*.epub

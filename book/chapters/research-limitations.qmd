@@ -1,0 +1,136 @@
+# Research Limitations, Unresolved Questions and Conditions for Falsification {#sec-research-limitations}
+
+The tests below specify the evidence that could change a bounded conclusion. Each applies to the study population, date and measurement perimeter stated in the relevant chapter. The [original 78 gates](research-gates.qmd#sec-research-gates) retain their recorded status and evidentiary scope.
+
+## Historical rebound and reverse causality (VI.06)
+
+**What the research establishes.** The fixed-work identity, observed boundary comparisons and conditional paths show how efficiency, use and equipment could interact.
+
+**What remains open and why it matters.** The historical elasticity, causal direction and size of any rebound remain unresolved. Revenue, electricity prices and fleet composition can all respond together.
+
+**Evidence needed.** Synchronized facility and generation meters, computational work, effective tariffs, curtailment, equipment commissioning and retirement, plus independently timed price or efficiency variation.
+
+**Finding that could change the conclusion.** With a predeclared population and horizon, a precisely measured fall in electricity near the fixed-work benchmark despite allowing a work response would weaken substantial rebound. Larger induced work and metered electricity would challenge stronger claims of proportional savings.
+
+## Global beneficial ownership
+
+**What the research establishes.** Named custody, trust and other disclosed positions support comparisons within their reporting perimeters.
+
+**What remains open and why it matters.** The underlying owners and overlapping positions across custody layers remain incomplete. Attributing consolidated control from a custody role would distort measured concentration.
+
+**Evidence needed.** Legally obtainable, dated beneficial-owner and intermediary links with look-through, duplication checks and consistent asset scope.
+
+**Finding that could change the conclusion.** A representative linked panel showing materially different concentration or direction would displace the result for any expanded ownership perimeter.
+
+## Actual governance authority
+
+**What the research establishes.** The archive maps distinct roles in custody, pool operation, software and rule enforcement and records particular institutional events.
+
+**What remains open and why it matters.** Ultimate authority over rule changes and durable user exit remains unmeasured. Decision rights change across decisions and services.
+
+**Evidence needed.** Matched records of rule proposals, deployment, node acceptance, pool and custodian choices, and feasible user exit.
+
+**Finding that could change the conclusion.** Consistent implementation of contested changes by a single actor despite credible exit or rejection would weaken the proposed distinction among decision rights.
+
+## Private financial exposure and cash gaps
+
+**What the research establishes.** Reported positions and matched collateral experiments distinguish marked coverage, executable proceeds and cash at a due date.
+
+**What remains open and why it matters.** Global net exposure and actual recoveries remain unknown. Gross balances can overstate or understate loss when enforceable netting, hedges or priority differ.
+
+**Evidence needed.** Dated position-level claims, encumbrances, margin, executable bids, netting sets and cash settlement records.
+
+**Finding that could change the conclusion.** A pre-specified set of cash ladders showing losses independent of executable recovery under comparable shocks would weaken the proposed settlement channel in that setting.
+
+## Historical borrower-to-trade transmission
+
+**What the research establishes.** Dated disclosures and signed transactions identify selected financing and settlement flows. Tested weekly macro forecasts fare poorly against simple benchmarks.
+
+**What remains open and why it matters.** Which marginal loans produced particular trades and price effects remains open. Common risk repricing can produce the observed co-movement.
+
+**Evidence needed.** Loan-level disbursements joined to trading and settlement and to independently timed changes in credit availability.
+
+**Finding that could change the conclusion.** A release-aware design establishing stable incremental forecasting gains would displace the adverse ranking for that design. Matched credit shocks with no detected trade or settlement response would weaken the proposed funding channel at the tested scale.
+
+## Asset exposure and volatility
+
+**What the research establishes.** The same-week Nasdaq fits suggest sample-specific downside asymmetry with weak family-adjusted evidence. The actual-vintage financial-conditions slope contrast is imprecise.
+
+**What remains open and why it matters.** Behaviour across regimes and causal transmission from monetary, funding or market liquidity remain open. Return dispersion and co-movement measure different features of price risk.
+
+**Evidence needed.** Predeclared held samples, comparable trading clocks, unrevised releases and independently measured liquidity by channel.
+
+**Finding that could change the conclusion.** Held windows with a precisely estimated symmetric or reversed slope would weaken the asymmetry claim. Externally timed channel shocks that explain co-movement would sharpen its interpretation.
+
+## Industrial cost distributions
+
+**What the research establishes.** Disclosed issuers and selected facilities illustrate different power, financing, capital and utilization costs.
+
+**What remains open and why it matters.** Global marginal costs, ownership links and delivered-work supply are incomplete. Sample disclosure and survivorship affect extrapolation.
+
+**Evidence needed.** Representative plant-level cost, contract, equipment and work histories, including inactive operators and the option value of alternative site use.
+
+**Finding that could change the conclusion.** Audited responses inconsistent with the ranking of avoidable costs at comparable sites would weaken this dispatch interpretation.
+
+## Future subsidy-free network conditions
+
+**What the research establishes.** Reward schedules are defined and conditional experiments show the importance of fee demand, inherited difficulty and incumbent capacity.
+
+**What remains open and why it matters.** Future fee demand, reallocation, costs, confirmations and economic security remain unknown. Positive competitive work and acceptable service are separate conditions.
+
+**Evidence needed.** Observed low-subsidy episodes or comparably identified reward changes, service tolerances, dynamic costs, and independent confirmation and security outcomes.
+
+**Finding that could change the conclusion.** Credible observations of timely service and resilient work through comparable low-revenue conditions would weaken the adverse transition cases as guides to those settings. Persistent misses exceeding the predeclared limit would weaken the corresponding service-sufficiency claim.
+
+## Emergency mining coordination
+
+**What the research establishes.** Conditional budgets and a threshold contribution model describe feasible support and coordination failures.
+
+**What remains open and why it matters.** The identity, authority, incentives, available cash and commitments of potential sponsors remain unverified. A full-horizon expected net deficit differs from spendable reserves.
+
+**Evidence needed.** Enforceable precommitments, eligible funding, verified work, incremental loss estimates and payout and maturity timing.
+
+**Finding that could change the conclusion.** Repeated independently verified collective support by parties with sufficient incentives and cash would weaken the coordination-failure hypothesis for comparable conditions.
+
+## Model initialization
+
+**What the research establishes.** The archived and matched initializations give different first-retarget and work paths despite broadly similar controls.
+
+**What remains open and why it matters.** The relevant real-world opening state is uncertain. Steady-state calibration can hide unused capacity and progress through an inherited epoch.
+
+**Evidence needed.** Dated observations of fleet, utilization, difficulty, epoch age, reserves and contractual liabilities before the shock.
+
+**Finding that could change the conclusion.** Independently calibrated openings that reliably give the same threshold outcomes under relevant disturbances would weaken the importance of the modeled initialization effects.
+
+## Behavioural closures
+
+**What the research establishes.** Explicit price, dispatch, finance and queue rules produce separable conditional comparisons.
+
+**What remains open and why it matters.** Parameters and state responses can vary across firms, expectations and regimes. Closed model identities alone cannot establish these responses.
+
+**Evidence needed.** Matched holdout episodes that measure operational, borrowing and execution responses at the model's time scale.
+
+**Finding that could change the conclusion.** A justified alternative closure that reverses a finding within its intended parameter and timing range would narrow or overturn that finding.
+
+## Numerical resolution
+
+**What the research establishes.** Funded paths can retain repeated retargets across tested steps while terminal work moves substantially.
+
+**What remains open and why it matters.** Threshold timing and terminal work have limited precision under the tested update sequence.
+
+**Evidence needed.** Finer resolution and alternative event-driven implementations with decision timing preserved.
+
+**Finding that could change the conclusion.** Failure of the repeated-retarget comparison under a verified finer-step model would weaken robustness at that margin. Agreement across resolutions would justify tighter numerical claims.
+
+## Data coverage and redistribution
+
+**What the research establishes.** The evidence register separates source scope, authorized local checks, results and distributable artifacts.
+
+**What remains open and why it matters.** Missing records and restrictions limit independent public replication of particular empirical joins. A reproducible public fixture has a different purpose from source-panel validation.
+
+**Evidence needed.** Lawful access to documented releases, consistent historical vintages and source terms covering the intended use.
+
+**Finding that could change the conclusion.** Replication with authorized, scope-matched original inputs that materially changes a result would require revising the relevant claim.
+
+
+See [the electrical-accounting evidence](electricity-markets.qmd#sec-electricity-markets), [the fleet scenarios](fleet-rebound.qmd#sec-fleet-rebound), [the market diagnostics](liquidity.qmd#sec-liquidity), [the opening-state comparisons](stress.qmd#sec-stress), [the mining finance model](fees.qmd#sec-fees) and [the evidence-access guidance](evidence-access.qmd#sec-evidence-access).

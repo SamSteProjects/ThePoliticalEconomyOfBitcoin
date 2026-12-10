@@ -1,0 +1,95 @@
+---
+nocite: '@*'
+---
+
+# Bitcoin in the economic literature {#sec-literature-review}
+
+Bitcoin couples a public settlement protocol, a traded asset and an industrial process. A paper can make progress by holding two of these objects fixed and studying the third. This monograph studies the points at which that separation stops working. A loan collateralized by bitcoin can transmit a change in the asset price into an obligation to sell. A miner can make an operating decision in response to the resulting price while still owing a fixed payment in dollars. A network retarget can then change the rate at which the remaining miners convert effort into expected revenue. The connections require separate evidence at each step.
+
+## Payment adoption, settlement and denomination
+
+@nakamoto2008 describes an arrangement for ordering transactions and making conflicting transaction histories costly to extend. The protocol answers a specific settlement question. It provides a record that validating nodes can verify even though they have no common ledger operator. The economic question is which obligations people choose to settle this way. If a customer pays the bitcoin equivalent of a quoted ten-dollar bill and the merchant receives ten dollars from a processor, the network may supply settlement services while the dollar remains the unit in which the sale is agreed, the inventory is valued and taxes are due. Counting the settlement as evidence about all three monetary functions would confound those decisions.
+
+@alvarez2022 study El Salvador’s legal-tender and wallet introduction using survey and transaction evidence. Their design exposes a distinction that a price or a ledger series cannot resolve on its own. A subsidized initial download, a completed payment and persistent use without a subsidy are different outcomes. The statutory and institutional record supplies a separate layer of evidence [@imf2025]. The national experience helps test whether access and legal recognition generate recurring payments in that setting. A national wallet intervention does not identify what private, transnational users would do in different payment markets or what would happen to the prices of local contracts under a different denomination regime.
+
+@makarov2021 show why wallet addresses and raw transaction volumes require interpretation. A single entity can control many addresses and one custody address can represent many beneficial interests. Address clustering provides evidence about entities under a particular attribution method. The inferred graph cannot reveal every off-chain ownership transfer or identify the voting, liquidation or withdrawal rights under a custody contract. The institution and custody chapters therefore follow three separate objects through time: a ledger output, the entity able to spend it and the person entitled to the proceeds.
+
+## Asset pricing and financial intermediation
+
+@biais2023 develop an equilibrium account of Bitcoin valuation in which the benefits of use and expectations about future value matter jointly. That framework gives a reason to treat transaction services and market price as potentially connected without making the price an adoption statistic. Anticipated future usability may raise the current price even when measured current payment use is flat. Scarcity specifies how much is issued under the protocol and provides no standalone demand schedule. Identification requires a measure of services or demand that is informative after accounting for simultaneous changes in price and liquidity.
+
+The empirical factor exercise in @liu2021 studies which exposures help explain cryptocurrency returns in its sample. The arbitrage evidence in @makarov2020 documents price dispersion across trading locations and links it to constraints on arbitrage. A return regression on one market series can therefore combine heterogeneous trading mechanisms. During stress, the largest movement in a composite price may reflect financing conditions in a local venue while exchanges with different settlement or funding constraints experience another path. In this book, the reduced-form exposure to equity returns, the exposure to dollar appreciation and the response to dated policy news are distinct objects. Each uses its own window and controls, and none is automatically a structural monetary-policy coefficient.
+
+@garratt2023 develop a crypto multiplier in which flows from a small share of the asset can have a large effect on total marked value. Market capitalization revalues every outstanding unit at a marginal price while cash proceeds depend on the bids presented for the units actually sold. This is also the distinction that makes the collateral experiments economically consequential. In the experiments a borrower’s marked position can be positive when bids available before the contractual deadline are insufficient to settle the debt. An individual market-capitalization movement cannot reveal sale proceeds, financing terms or the ordering of cash claims. The fragility chapters therefore record cleared proceeds, arrears and residual positions separately.
+
+## Creditor balance sheets and monetary regimes
+
+@keynes1936 analyzes monetary assets through yields, carrying costs and the advantage of being liquid under uncertainty. Applying this comparison requires a definition of the state in which a claim can be spent or sold. A quoted return on a bitcoin holding, a promise to deliver bitcoin at a later date and an uninsured deposit with a redemption restriction have different liquidity properties. @mcleay2014 explain how bank credit in a modern economy generates a matching deposit and how repayment can extinguish it. A fixed native issuance rule and endogenous private credit can consequently coexist in the same financial environment. Their quantities belong on different balance sheets.
+
+The temporal accounting discipline follows @godley2007. Counterparties and financial instruments are named before adding behavioral closure. Balance changes are then split into gross transactions, revaluation, write-offs and any explicit residual. @fisher1933 links efforts at liquidation to a feedback through prices and debt burdens. @minsky1992 emphasizes the difference between meeting obligations from cash inflows and depending on refinancing or revaluation. @keen1995 develops a dynamic formulation in which debt interacts with business conditions. The model chapters apply that tradition by allowing a quoted collateral value, a cash settlement deadline and a funding queue to evolve separately. It is the simulation’s specification of those contracts and feedback rules that produces the stress paths. The underlying ledger checks remain true under alternative behavioral rules.
+
+The monetary schools make different testable claims. @mises1912 asks how a monetary object acquires exchange value through historical use and yesterday’s purchasing power. @hayek1976 and @hayek1978 ask how participants might discipline currency providers by choosing among alternatives. For Bitcoin, the test must state whether competition occurs among base assets, custodians or denominations of contracts. @friedman1956 treats money demand as part of a portfolio problem. An inference from the Bitcoin issuance path to goods-price stability additionally requires evidence on the demand for BTC-denominated balances, velocity, output and the prevalence of BTC-denominated contracts. The chapters on institutions use @coase1937, @north1990 and @ostrom2009 to consider which costs and governance functions are handled by markets, firms or shared rules. @marx1867 and @marx1894 motivate a separate analysis of the organization of industry, ownership of productive assets and the division of financial returns. The firm studies use procurement and contract evidence to connect those questions to observable arrangements.
+
+## Industrial competition, security and ecological accounting
+
+Production-cost research, including @hayes2017, motivates a comparison between mining revenues and costs. The replacement cost of a fleet, the marginal cost of running a deployed machine for an hour and the cash expense of servicing its lender answer distinct questions. Competitive entry can link expected revenues and investment at the margin while incumbent firms continue to operate with different acquisition prices or electricity contracts. The industry chapters use cost and dispatch curves to examine the direction and timing of adjustment. An observed association between price and an estimated cost series alone cannot establish which variable led the adjustment.
+
+@budish2018 compares recurring incentives for honest participation with possible one-time gains from an attack. @carlsten2016 study the consequences when fees dominate the block reward, including how a fee-rich block can change the incentive to mine the next block or attempt to replace the previous one. For this monograph the shared implication is that a secure fee regime cannot be inferred solely from a yearly average of revenue. The expected number of blocks, the distribution of fees across blocks, the arrivals of transactions, competing uses of effort, and the time to the next retarget all matter in the specified experiments. Average revenue is an accounting total. Long-run security remains a conditional judgment about incentives, operating costs and adversary opportunities.
+
+@georgescu1971 distinguishes flows transformed during production from funds that deliver services through time. A deployed miner is a fund with a service life. Electricity, fuel and replacement components are flows and cannot be read from installed nameplate power without an operating boundary. @dafermos2017 bring the physical flow-fund account together with monetary stocks and flows. The method allows the monograph to compare trajectories in which the same financing change alters investment, installed equipment, use and waste on different time scales. @neumuller2025 supplies a mining-industry survey boundary, @guidi2025 a geographically explicit generation and environmental burden analysis, and @devries2021 a model-based estimate of obsolete equipment. Their measures do not share a common sampling frame. Electricity, emissions and equipment waste are separately governed by dispatch, generation technology, hardware service life and the assumed disposal boundary.
+
+@gill2026 estimate changes in wholesale prices around Texas mine entry. Here the object is a change in market prices under particular pre-trend and weighting assumptions. The archived replication data make it possible to compare county and settlement-point weights [@stinner2026dataset]. An electricity price response to mining entry can be informative about local market conditions while leaving the distinct response of a mine to a change in machine efficiency open.
+
+VI.06 asks whether improvements in efficiency historically induced enough additional work to offset electricity savings. A modeled response demonstrates how the mechanism could operate. It cannot determine the historical counterfactual. Price, equipment delivery, changing grid access, geographic composition and retirement can all move alongside the measured efficiency of the fleet. The ecological and companion chapters distinguish the electricity-use identity from the empirical variation needed to estimate a rebound elasticity.
+
+## Institutional records and benchmark data {#sec-institutional-bibliography}
+
+Knapp's account of monetary acceptance [@knapp1905] provides a theoretical point of comparison with official treatment of Bitcoin. The study of that treatment uses the relevant United States tax memorandum [@irs2021] and the securities order for spot products [@sec2024] for their separate legal and institutional questions. The Texas study uses a docket under control 57046 [@puct57046] to identify a source and access boundary. The gold comparisons distinguish the USGS mineral commodity publication [@usgs2026] from the World Gold Council supply account [@wgc2026]. These documents have different reporting purposes and periods.
+
+## What the combined approach adds
+
+Each strand identifies a mechanism under its own evidence and assumptions. The integrated models make their boundaries explicit. Credit creation can be varied without changing the protocol issuance rule. Operating costs can rise independently of a collateral mark. Hardware can remain installed while its utilization and financing capacity change. The same reserves and credit identities hold in paths where the empirical coefficient linking Bitcoin and dollar funding proves unstable. This makes the cross-chapter comparison informative when mechanisms disagree and helps specify the records needed for stronger empirical discrimination. The technical companion preserves the contemporaneous specifications, rejected proxies, timing checks and data limitations that constrain those inferences.
+
+## Contribution audit {#sec-contribution-audit}
+
+The categories refer to what this edition adds to its own research programme. They make no claim of priority in the literature.
+
+### Fixed settlement base and elastic finance — application and accounting construction
+
+**Established work and its application.** Bank loan–deposit creation and disciplined balance-sheet matrices are established [@mcleay2014; @godley2007]. Native issuance follows the protocol [@nakamoto2008].
+
+**Construction or result.** The signed accounts hold the native rule fixed while varying the access and maturity of funding and the cash sequence of obligations. The common-opening counterexamples test whether scarcity alone guarantees inelastic private finance. [Accounts](sfc-core.qmd#sec-sfc-core) · [Credit regimes](credit-regimes.qmd#sec-credit-regimes)
+
+### Operating equilibrium and reaching the next target — extension, mathematical result and conditional counterexample
+
+**Established work and its application.** Competitive mining models link expected earnings, free entry and network work [@prat2021]. Incentive and fee research links rewards, waiting and security [@budish2018; @huberman2021; @carlsten2016].
+
+**Construction or result.** Separate positive crossings, local stability of a stated approximation, deterministic arrival at the next target and conditional Poisson completion. The analytical expected-clock comparison and matched openings show how a market with profitable operation after retarget can fail to reach it in a specific dynamic path. [Opening scenarios](stress.qmd#sec-matched-opening-replay) · [Derivation](fees.qmd#sec-formal-reachability)
+
+### Collateral and dates — extension and numerical result
+
+**Established work and its application.** Debt-deflation, refinancing and the sensitivity of marked capitalization to flows have established precedents [@fisher1933; @minsky1992; @garratt2023].
+
+**Construction or result.** Couple unsettled bids and contractual due dates to a work-dependent settlement clock and a signed credit ledger. The conditional cases show when a positive mark can coexist with arrears or a loss. [Coupled paths](stress.qmd#sec-coupled-settlement-stress) · [Local feedback](clearing.qmd#sec-cash-mark-local-stability)
+
+### Emergency support and long transitions — conditional mathematical and numerical exercise
+
+**Established work and its application.** Fixed costs and installed capital affect the response to lower block rewards [@garratt2023fixed]. Fee distributions and time-to-service affect economic viability [@huberman2021; @carlsten2016].
+
+**Construction or result.** Compare minimum-finance work commitments, threshold sponsorship and capacity survival under explicit reserve and deadline limits. Follow finite support and successive reward transitions under several fee and terminal assumptions. Report the supported numerical margins and the sensitivity of terminal work separately. [Coordination](fees.qmd#sec-network-support-economics) · [Long transitions](fees.qmd#sec-multi-halving-paths)
+
+### Biophysical and financial accounts — application, reproduction and counterexample
+
+**Established work and its application.** Apply the flow–fund and monetary–physical accounting approaches [@georgescu1971; @dafermos2017]. Reproduce a named Texas market estimate from its documented data [@gill2026; @stinner2026dataset].
+
+**Construction or result.** Join fuel, delivered electricity, capacity, financing, equipment acquisition and retirement while preserving stock and cash boundaries. Contrast the fixed-work engineering benchmark with conditional industry response. Historical causal rebound remains open. [Physical accounts](physical-accounting.qmd#sec-physical-accounting) · [Fleet](fleet-rebound.qmd#sec-fleet-rebound)
+
+### Equity exposure and financial conditions — empirical diagnostic and archived replication
+
+**Established work and its application.** Factor evidence and heterogeneous venue constraints motivate distinct exposure and transmission measures [@liu2021; @makarov2020].
+
+**Construction or result.** Use a zero-knot same-week equity fit and adjacent actual-vintage financial conditions, with calendar-HAC uncertainty and a two-test family. Preserve adverse held forecast rankings and the distinction from causal shocks. [Empirical results](liquidity.qmd#sec-zero-knot-liquidity)
+
+
+::: {#refs}
+:::

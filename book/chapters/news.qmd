@@ -1,0 +1,87 @@
+# Inflation, asset stress and policy announcement windows {#sec-news}
+
+## Bitcoin around scheduled U.S. inflation announcements {#sec-wp044-063}
+
+The check uses 140 CPI announcements from February 2015 to November 2026, the last available headline and core nowcasts dated before each release, and 140 saved Coinbase one-minute price responses. The event timestamp is 8:30 a.m. Eastern, with its UTC equivalent derived using the U.S. daylight-saving calendar. The first release comes from the Cleveland Fed's historical chart. Four BLS archive checks confirm the 8:30 a.m. embargo and rounded headline and core values on February 26, 2015, June 10 and September 13, 2022, and November 10, 2026. The surprise is measured in percentage points relative to this particular public forecast. It does not measure a complete market consensus. [Cleveland Fed release history and method](https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting), [BLS February 2015 archive](https://www.bls.gov/news.release/archives/cpi_02262015.htm), [BLS September 2022 archive](https://www.bls.gov/news.release/archives/cpi_09132022.htm), [BLS June 2022 archive](https://www.bls.gov/news.release/archives/cpi_06102022.htm), [BLS November 2026 archive](https://www.bls.gov/news.release/archives/cpi_11102026.htm).
+
+| Return window | Headline forecast error alone | Headline with core forecast error included |
+|---|---:|---:|
+| Ten minutes before release | +0.101 [−0.294, +0.496] | +0.341 [−0.353, +1.036] |
+| Five minutes after release | −2.422 [−3.826, −1.018] | −2.808 [−4.994, −0.623] |
+| Thirty minutes after release | −3.248 [−5.495, −1.002] | −4.145 [−7.867, −0.422] |
+| Coin Metrics labeled UTC day | −5.645 [−10.703, −0.586] | See full results |
+
+Entries are BTC log percentage-point coefficients per one percentage point of upside headline forecast error, with pointwise HC3 intervals. For example, a 0.1 percentage point higher headline surprise corresponds to about −0.325 log points in the first 30 minutes in the univariate full sample. Pre-2020 and 2020-onward fits differ. The univariate 30-minute coefficients are −1.78 and −3.51, respectively. The preannouncement check on the full sample does not distinguish the response from zero. The core term in the joint regressions has intervals spanning zero in both postannouncement windows. When the first-release actuals are rounded to the public one-decimal display before forming both errors, the joint 30-minute headline estimate is −3.510 [−7.114, +0.093]. This weakens the joint evidence at that horizon. The daily BTC regression uses a broader composite source and a longer window containing other information.
+
+The replay matches candle timestamp plus one minute to the close clock. A close from the last minute completed before the release is the base for all postannouncement windows. All 141 raw pricing and Cleveland chart files referenced by the analysis pass checksum verification. The [review code](evidence-access.qmd#ev-0febcbd9123e44) shares the event register parser and independently reconstructs price windows and regressions. The [dated input and outcome table](evidence-access.qmd#ev-f53072fa908064) preserves the info set for every release. The [full output](evidence-access.qmd#ev-9b433a8e52f208) records exact window results, headline and core joint fits, rounded public figures and calendar regimes. Simultaneous news and changes in expected monetary policy remain possible channels even at short horizons.
+
+
+## CPI announcement robustness and break search {#sec-wp044-064}
+
+The response of BTC to a headline CPI surprise is more negative in the first ten minutes after release than in the preceding ten minutes. When the core surprise is included, the paired change is −3.131 log percentage points per one percentage point of headline surprise, with a 95% interval of [−6.266, +0.004]. Rounding the CPI actuals to the published one-decimal format moves the upper bound to +0.169. The result depends on both the controls and measurement of inflation news. [Input and outcome panel](evidence-access.qmd#ev-1a5707200af6ce), [full estimates](evidence-access.qmd#ev-271d8b2fd6abbd).
+
+| Equal-length window | Headline surprise alone | Headline with core surprise included |
+|---|---:|---:|
+| Ten minutes before release | +0.101 [−0.298, +0.500] | +0.341 [−0.359, +1.042] |
+| Ten minutes after release | −2.377 [−4.027, −0.726] | −2.789 [−5.484, −0.095] |
+| Postannouncement minus preannouncement return | −2.477 [−4.395, −0.559] | −3.131 [−6.266, +0.004] |
+| Paired difference using rounded public actuals | −2.441 [−4.280, −0.602] | −2.653 [−5.475, +0.169] |
+
+All regressions use the same 140 announcements and pointwise 95% HC3 Student-t intervals. For the paired comparison, each event contributes one post-minus-pre return. This retains the dependence of the adjacent returns, which share the price at the end of the last complete minute before the release. The paired joint coefficient has p = .0503. The headline-only coefficient has p = .0117. The treatment variable is a forecast error relative to the Cleveland Fed model, whose news content can differ from market consensus. Simultaneous economic releases and expectations about monetary policy could contribute to the observed prices. [Underlying headline response and data provenance](news.qmd#sec-wp044-063).
+
+
+### Unknown break in the 30-minute headline response {#sec-wp044-064-01}
+
+A separate, exploratory slope-stability test compares the 30-minute return regression before and after each possible release-date split with at least 36 observations on either side. The strongest split places the February 10, 2022 announcement first in the later segment. The earlier 84 observations have a slope of −0.196, and the later 56 have a slope of −7.698. The observed maximum absolute slope-change statistic is 3.982. The search-adjusted wild-bootstrap p-value is .0025 over 69 eligible dates. The simulated 95th percentile of the maximum is 3.013.
+
+The statistic divides the difference in slopes by the square root of the two independent-segment HC3 variance estimates. Each of 3,999 Rademacher wild-bootstrap draws imposes a single intercept and slope, adjusts residuals for leverage using HC2, and repeats the full split search. The p-value uses the finite-replication correction. Rejection provides evidence of instability conditional on this proxy, sample and 30-minute window. The maximizing date is an estimate and has no associated causal interpretation. The bootstrap assumes independent event residuals after conditioning on the announcement forecast error. Gradual changes, differential measurement of market expectations or evolving market structure can produce similar patterns. The search adjustment covers the candidate dates for the stated specification. [Full split profile](evidence-access.qmd#ev-f770e0e89d91c7).
+
+The window replay checks hashes for the Cleveland Fed chart and each saved Coinbase response. Independent statsmodels fits verify all 69 observed split statistics and the paired coefficient and interval. The audit also confirms all 140 release times convert to 8:30 a.m. Eastern, that forecasts precede the associated release, and that shutdown months with no standard comparison remain excluded. Both scripts run offline from the handover root.
+
+    python -B iterations/05/inflation-news/window_robustness.py
+    python -B iterations/05/inflation-news/audit_robustness.py
+
+
+## Cross-asset stress and monetary news {#sec-wp044-072}
+
+Bitcoin fell by a mean 4.92 log percentage points in the 39 observed weeks when the S&P 500 fund lost at least 3 log points. Gold fund NAV fell by a mean 0.13 log points in the same weeks. The paired BTC-minus-gold gap was −4.79 log points, with a 95% block-bootstrap interval of [−7.83, −1.55]. The broader bottom-decile threshold gave a similar gap of −4.13 [−6.40, −1.70]. These comparisons concern equity sell-offs observed in the sample. They do not infer how BTC would respond to a different crisis.
+
+| Benchmark | Weekly BTC correlation | BTC slope, 95% interval | Common weeks |
+|---|---:|---:|---:|
+| Nasdaq Composite price | 0.217 | 0.706 [0.430, 0.982] | 625 |
+| S&P 500 fund NAV return | 0.200 | 0.771 [0.449, 1.093] | 625 |
+| Global equity fund NAV return | 0.223 | 0.901 [0.539, 1.262] | 625 |
+| US Treasury fund NAV return | −0.024 | −0.333 [−1.499, 0.833] | 625 |
+| Investment-grade USD corporate bond fund NAV return | 0.071 | 0.550 [−0.227, 1.328] | 625 |
+| Gold trust NAV return | 0.084 | 0.362 [−0.057, 0.782] | 625 |
+| Silver trust NAV return | 0.118 | 0.245 [0.093, 0.397] | 625 |
+| Brent spot price, pair-specific calendar | 0.097 | 0.146 [−0.006, 0.298] | 625 |
+
+The dates run from the week ending December 12, 2014 to the week ending November 27, 2026. The weekly S&P fund slope was 0.36 [−0.38, 1.09] in 2015–2019 and 0.94 [0.48, 1.40] from 2022 onward. The windows show how the estimates vary. A coefficient comparison alone does not establish a structural break. BTC had a monthly correlation of 0.044 with seasonally adjusted US housing price appreciation (141 months). Housing is a smoothed repeat-sales price index and excludes rents, leverage, fees and maintenance. It uses its economic reference month and has no real-time trading interpretation. Brent is a USD spot price series and excludes storage, roll and collateral returns. [FRED Nasdaq Composite](https://fred.stlouisfed.org/series/NASDAQCOM) · [EIA Brent](https://www.eia.gov/dnav/pet/hist/rbrted.htm) · [FHFA purchase-only indexes](https://www.fhfa.gov/data/house-price-index#mpo)
+
+
+### Purchasing power {#sec-wp044-072-01}
+
+At a one-month horizon, BTC had a positive real return in 56.4% of the US CPI months and 56.3% of the euro-area HICP months. It did not display a statistically reliable positive association with realized inflation in either currency. Its nominal return slopes per one log point of inflation were −3.98 [−17.69, 9.73] in USD and +0.93 [−4.77, 6.63] in EUR. At the overlapping 12-month horizon the slope was negative in both currencies. The USD interval reached zero and the EUR estimate was −15.93 [−22.65, −9.21]. A positive annual real return in most observed windows can coexist with weak protection when inflation rises. These are contemporaneous realized comparisons. Overlapping returns, time-varying volatility and price-index vintages limit inference. No inflation announcement surprise is identified. The October 2025 US CPI-U observation is absent in the downloaded series. Tests use exact month lags and drop the affected endpoints. The FRED European series covers its named 19-country aggregate, a different coverage convention from the ECB changing-composition series. Nominal EUR asset levels divide USD values by USD per EUR at the last common observation in each month. [BLS CPI-U via FRED](https://fred.stlouisfed.org/series/CPIAUCNS) · [Euro-area 19-country HICP via FRED](https://fred.stlouisfed.org/series/CP0000EZ19M086NEST) · [USD per EUR via FRED](https://fred.stlouisfed.org/series/DEXUSEU)
+
+
+### Event robustness {#sec-wp044-072-02}
+
+A 10 basis point positive surprise in the SF Fed monetary-event factor was associated with −1.92 log points of same-date Coin Metrics BTC return [−3.77, −0.07]. On the identical 100 event dates, the Coinbase series gave −1.45 [−3.25, +0.35]. The Coin Metrics two-session estimate was −1.48 [−4.13, +1.18]. The result is sensitive to the price source and outcome horizon. The factor measures high-frequency policy news and is normalized to its impact on the one-year Treasury yield. The daily BTC windows also contain price changes outside the announcement window. They cannot isolate a pure inflation or dollar-funding shock. Event returns are based on common observed dates. One of 101 source dates had no common daily NAV observation and was omitted. [SF Fed USMPD](https://www.frbsf.org/research-and-insights/data-and-indicators/us-monetary-policy-event-study-database/) · [Working paper](https://doi.org/10.24148/wp2025-30)
+
+The seven source-linked crypto dates include three halvings, the FTX petitions, the Grayscale ruling, the Binance announcement and the US spot BTC ETP approval. Excluding those weeks lifts the S&P fund slope from 0.77 to 0.82. Across the intervals from the previous observed session through two common sessions after each halving, BTC log returns were −1.02, −5.59 and +0.67. This is evidence about those intervals. The dates were anticipated in part and some weekends contain unrelated news. The approval-week split retains positive S&P fund slopes before and after approval (0.76 and 0.83). No creation-redemption flow or distinct treatment effect is identified. [Dated events and original sources](evidence-access.qmd#ev-7e77c5896b1997) · [Event windows](evidence-access.qmd#ev-0d26faa1fd190e)
+
+
+### Data and timing checks {#sec-wp044-072-03}
+
+The IVV, ACWI, GOVT and LQD benchmarks are fund NAV plus reinvested ex-distributions. IAU and SLV are fee-bearing gold and silver NAV proxies. IVV, ACWI and LQD include the specific holdings and fund treatment of dividends or coupons. They differ from their gross benchmark indexes. Chain linking uses the issuer's historical NAV and ex-dividend values. For IVV, ACWI, GOVT, LQD and IAU, the maximum absolute monthly discrepancy against each issuer performance tab was 0.045 percentage point over the overlapping months. In SLV the June 2021 row conflicts materially, daily NAV gives −6.79% and the issuer monthly performance table gives +4.14%. The calculation retains the NAV path. Omitting that month changes the BTC–SLV monthly correlation from 0.145 to 0.144. [Fund reconciliation](evidence-access.qmd#ev-39e276bef84b5c) · [IVV](https://www.ishares.com/us/products/239726/ishares-core-sp-500-etf) · [ACWI](https://www.ishares.com/us/products/239600/) · [GOVT](https://www.ishares.com/us/products/239468/ishares-u-s-treasury-bond-etf-govt) · [LQD](https://www.ishares.com/us/products/239566/ishares-iboxx-investment-grade-corporate-bond-etf-lqd) · [IAU](https://www.ishares.com/us/products/239561/ishares-gold-trust-iau) · [SLV](https://www.ishares.com/us/products/239855/ishares-silver-trust-slv)
+
+Main BTC prices are frozen Coin Metrics PriceUSD, measured at end of the labeled UTC day. Weekly dates are the last common labeled trading date for the core instruments. Daily price clocks still differ, particularly for gold, Brent, FX and spot BTC. No weekend value is forward-filled. Coinbase is a source sensitivity. Its eight missing weekly returns leave the main Coin Metrics dates unchanged. Weekly slopes have four-lag HAC intervals. Stress intervals use 5,000 matched, circular eight-week block draws with thresholds fixed. Twelve-month slopes use 12-lag HAC. Policy event slopes use HC3. All intervals are pointwise. [Coin Metrics measurement clock](https://coverage.coinmetrics.io/asset-metrics/PriceUSD) · [Coinbase daily via FRED](https://fred.stlouisfed.org/series/CBBTCUSD)
+
+The module advances III.05 and III.06 with comparable fund return benchmarks, cross-currency realized purchasing power, and high-frequency policy news matched to daily returns. It advances IV.07 with dated halving, exchange and regulatory sensitivities. Remaining tests include timed inflation surprises, dollar funding shocks, issuer-wide ETP flows, stablecoin flows and sharper event timestamps. The six fund workbooks are public issuer responses copied into the local research cache. Check issuer and data-provider terms before redistribution. Exact acquisition URLs and hashes are in the [primary source register](evidence-access.qmd#ev-4a92f24aa1c0af), [agency register](evidence-access.qmd#ev-f4b5effcf1f83a), and [input hashes](evidence-access.qmd#ev-14e4e4f1545db8). Use the captured inputs for offline reproduction from the handover root.
+
+    python -B iterations/04/cross-assets/build_panel.py
+    python -B iterations/04/cross-assets/analyze.py
+    python -B iterations/04/cross-assets/audit.py
+
+

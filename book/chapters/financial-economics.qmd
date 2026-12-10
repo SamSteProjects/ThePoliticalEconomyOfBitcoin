@@ -1,0 +1,46 @@
+# Mainstream financial economics {#sec-financial-economics}
+
+## Pricing service flows, funding risk and market access
+
+A benchmark for an asset with a one-period resale payoff and service benefit is
+
+$$
+P_t = E_t[m_{t+1}(P_{t+1}+s_{t+1})],
+$$
+
+where $m_{t+1}$ is a stochastic discount factor and $s_{t+1}$ represents services in the same numeraire and for the specified holder. This is a stylized valuation relation. Service benefits can be substantial to a user with constrained settlement access even when the coin pays no contractual coupon. Price can also change as market participants revise the discount placed on payoffs in bad states or their estimate of future demand. @biais2023 supply an equilibrium treatment of expectations and transaction benefits. The exercise in Part IV observes prices and market proxies, with incomplete observation of the services available to specific users.
+
+### Why covariance and predictability answer different questions
+
+Suppose daily returns satisfy $r_t=\alpha+\beta r_{m,t}+u_t$. The fitted $\beta$ describes covariance with the selected market factor divided by that factor’s variance. If the same factor moves with an unobserved funding shock, the coefficient can reflect both exposures. Forecast evaluation poses a different question by estimating relationships using data actually available at each origin. A strong response to contemporaneous macro news can coexist with poor improvement over a naive forecast using yesterday’s inputs. @liu2021 offer a returns benchmark. The liquidity chapters document vintage controls, alternative comparators and the difference between responses measured around announcements and consequences attributed to a monetary intervention.
+
+An arbitrage example makes funding concrete. A trader able to buy at 100 on one venue sees another price of 102. Locked collateral, delayed withdrawals or uncertain fill can leave the trade exposed to a changing second price. The two nominal quotes therefore provide an upper bound of 2 before fees and carry rather than a realized gain. @makarov2020 document the relevance of segmentation across markets. The effect can become larger when intermediaries withdraw financing, which makes it difficult to infer common discounting from one composite quote. @garratt2023 separately formalize why marginal flows can produce larger changes in marked wealth. The fragility case studies carry the proceeds, mark and settlement dates as distinct variables.
+
+## Asset demand and financial constraints across venues {#sec-financial-pricing-closures}
+
+Write a finite-horizon decomposition for the tradable claim $i$. Its value is the present expectation of its net monetary services $s_{i,t}$ and terminal exchange proceeds after access costs. With stochastic discount factors $m_{t,t+j}$, one representation is
+
+$$
+p_{i,t}=E_t\left[\sum_{j=1}^{J}m_{t,t+j}s_{i,t+j}+m_{t,t+J}p_{i,t+J}\right].
+$$
+
+The decomposition puts the demand for services, return compensation and residual resale expectation on different terms. The latter two can generate similar contemporaneous covariance with the market. Services can be conditional on software, intermediation and local payment alternatives. A custodial account, an exchange-traded claim and a coin available for final native settlement therefore have potentially different $s$ even if tracking errors are small. Expectations of future exchange value and coordination may sustain value in an equilibrium with uncertain service uptake. [@biais2023]
+
+A financing friction changes that comparison. With eligible collateral quantity $q$, a haircut $h$ and mark $p$, a simple limit is $b\le(1-h)pq$. More valuable eligible collateral increases borrowing capacity only if lenders have funding. A price quote can move before sales actually settle, and identical quotes can coexist with different exercise and withdrawal rights. Cross-venue price gaps and the effects of arbitrage constraints in the archived studies are consistent with segmentation. The credit channel shares the same primitive scarcity and risk exposures but adds a sequence of financing decisions capable of state-dependent amplification. [@makarov2020; @garratt2023]
+
+One competing explanation attributes much of the time-varying downside exposure to common changes in discounting and risk tolerance. Another attributes it to deteriorating capacity for dealer intermediation. A test of a specific service term could exploit independently timed loss or restoration of access, condition on common risk and compare eligible with ineligible claims before the markets have otherwise changed. A precise absence of relative price or use adjustment after substantial service variation would weaken that service mechanism. A trade-level observation that price changes precede margin changes can distinguish a subset of reverse feedback hypotheses, but covariance cannot settle the attribution.
+
+The executed zero-knot Nasdaq test reports descriptive asymmetric exposure with weak family-adjusted evidence, while the adjacent-release NFCI comparison has wide intervals. The adverse 459-origin forecast ranking stands. These results require explicit distinctions between static pricing fit, actual pricing mechanism and tradable out-of-sample prediction.
+
+
+## 3. Mainstream financial economics {#sec-wp044-037-03}
+
+**Pricing a transferable service.** Write a stylized one-period relationship as P(t) = E(t)[m(t+1) × (P(t+1) + U(t+1))]. The stochastic discount factor m prices risk, and U is the dollar-equivalent net settlement convenience an owner receives during the holding period. U is a service benefit and carries no payor's contractual liability. A convenience value can come from rapid cross-border settlement, portable custody or access to a network others accept. Operational risk, fees and volatility lower its value to some users. Under a terminal condition that rules out an unvalued residual, price equals discounted expected net services. If resale beliefs or bubble dynamics are explicitly allowed, the same current price can also contain a component priced through expected resale. Observed prices alone do not identify the split. Biais and coauthors give an overlapping-generations model calibrated with transaction benefits and costs. Their model highlights the role of future prices for users who will trade again. [Biais et al. 2023](https://doi.org/10.1111/jofi.13206).
+
+**Risk, efficiency and demand.** A positive equity beta can reflect risk bearing, changing expected adoption or funding constraints shared with equities. A beta fitted with realized same-week returns describes exposure. A known-in-advance predictor must improve a next-period forecast against no price change, or meet a different risk-adjusted pricing or asset-allocation criterion fixed in advance. Market efficiency is a joint claim with a pricing model and trading costs. Cross-venue premiums can reflect impediments to moving fiat or collateral, counterparty risk and timing. Historical crypto-specific momentum or attention findings merit independent re-tests under the contemporary market structure. Keep the unit of observation at the economic exposure level, align quotes by information availability, account for costs and include failed venues where source coverage permits. The no-change wins in v0.1's benchmark and the contemporaneous equity association can both hold. [Makarov and Schoar 2020](https://doi.org/10.1016/j.jfineco.2019.07.001) · [Liu and Tsyvinski 2021](https://doi.org/10.1093/rfs/hhaa113).
+
+**Mining entry and price formation.** At given difficulty, the miner's revenue per hash follows the dollar value of subsidy and fee receipts per expected unit of work. Short-run shutdown depends on incremental costs and the value of alternatives for already contracted power. Long-run entry requires covering replacement, financing and scarce sites. Feedback runs through aggregate work and retargeting. Hayes's cost-based valuation makes a useful candidate for comparison, but break-even at a given difficulty identifies precisely which rig can operate at a specified price. Because difficulty and cohort composition respond to price, inverting that inequality does not identify the spot asset price. The accompanying competitive model implements separate capped and expandable cost schedules. Scarce site rents can persist even when a marginal entrant earns normal returns. [Hayes 2017](https://doi.org/10.1016/j.tele.2016.05.005) · [Budish 2018](https://doi.org/10.3386/w24717).
+
+**Discriminating test.** Use payment-service or custody-access changes plausibly independent of BTC price, record margin users' realized transaction benefits and compare to an explicitly specified risk benchmark. For mining, test unit-level dispatch and entry against forward expected margins and archived capacity plans, allowing for permit lags and credit. An unanticipated cost shock that reliably reprices BTC before expected usage or risk changes, recurs across unrelated energy markets and is strong after separate quantity responses would add evidence for a cost-to-price channel. Across these regressions, use a cost denominator independent of the outcome. Cost per BTC formed using contemporaneous global difficulty and industry profitability can otherwise make the price-cost correspondence mechanical.
+
+

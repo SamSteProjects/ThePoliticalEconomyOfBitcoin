@@ -1,0 +1,16 @@
+# The Political Economy of Bitcoin
+
+**First public working edition · Version 1.0.0**
+
+An AI-assisted, independently published working monograph awaiting external academic review.
+
+Bitcoin fixes the rules for issuing its native settlement asset. The credit, trading, energy and industrial arrangements that surround it change with prices, balance sheets and institutions. This monograph traces how those arrangements affect the ability to pay, produce, and carry transactions through stress.
+
+- [Executive summary and abstract](chapters/scope.qmd#sec-wp044-001)
+- [Summary for general readers](chapters/reader-summary.qmd#sec-reader-summary)
+- [Research limitations and tests that could overturn results](chapters/research-limitations.qmd#sec-research-limitations)
+- [Economic laboratories](labs.qmd#sec-laboratories) and the [research requirements](chapters/research-gates.qmd#sec-research-gates)
+- [Authorship, research assistance and review](chapters/edition-disclosure.qmd#sec-edition-disclosure)
+- [Report a correction](https://github.com/SamSteProjects/ThePoliticalEconomyOfBitcoin/issues/new?template=correction.yml) · [Versioned release](https://github.com/SamSteProjects/ThePoliticalEconomyOfBitcoin/releases/tag/v1.0.0)
+
+The [expanded-sector bundle](downloads/expanded-sector-replication.zip) contains the original scenario simulation and figure replication materials. The [final-development bundle](downloads/final-development-replication.zip) contains the later implementations and scenario results. The [historical methods bundle](downloads/authorized-empirical-methods.zip) documents how to rerun the source-panel checks using separately authorized inputs.

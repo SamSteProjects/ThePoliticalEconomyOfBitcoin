@@ -1,0 +1,269 @@
+# Trusts, stablecoins, treasuries and derivatives {#sec-market-claims}
+
+## Reported derivatives positions and settlement exposure {#sec-wp044-030}
+
+The Commodity Futures Trading Commission's Traders in Financial Futures reports give weekly aggregate positions by contract market and trader category. The archived records cover standard CME Bitcoin futures from April 10, 2018, and CME Micro Bitcoin futures from May 4, 2021, through positions dated December 1, 2026. The two CME series can be compared in BTC-equivalent units using 5 BTC per standard contract and 0.1 BTC per micro contract. The data are date-stamped position snapshots from the current public archive. The proof-of-work research cutoff remains December 7, 2026. [CFTC futures-only dataset](https://publicreporting.cftc.gov/Commitments-of-Traders/TFF-Futures-Only/gpe5-46if) · [CME contract terms](https://www.cmegroup.com/articles/faqs/frequently-asked-questions-cryptocurrency-futures.html)
+
+
+### Position reconciliation {#sec-wp044-030-01}
+
+The two CME CFTC datasets contain 1,488 product-date-report records. Their common standard/micro window contains 292 dates for each report type. The replay also checks 144 futures-only records for two 0.01 BTC Coinbase Derivatives products from July 22, 2025 through December 1, 2026. We matched 360 published open-interest and trader-position cells against the separately archived weekly report pages. The date comparison uses the position timestamp in each report. [Source archive and digests](evidence-access.qmd#ev-0dcad7760e136b) · [Product-level positions](evidence-access.qmd#ev-f58bddf9be8edf) · [Comparable CME totals](evidence-access.qmd#ev-3f4a65454eaf59)
+
+A futures position has one long and one short. Each reportable category's spreading positions enter both sides. Adding reportable and nonreportable positions reproduces published open interest on each side. All futures-only rows reconcile through the individual categories. The combined reports express options as delta-adjusted futures equivalents. In 380 of the 744 combined rows, rounded category values differ from the published reportable total by up to two contracts on a side. The replay preserves those source cells and discloses the residual where signed categories are added. The combined and futures-only series overlap. Their difference is an increment in reported delta-adjusted open interest, with both reports subject to their own aggregation and rounding. It cannot isolate option counts, maturity, strike or nonlinear payoff. [CFTC combined dataset](https://publicreporting.cftc.gov/Commitments-of-Traders/TFF-Combined/yw9f-hn96/about_data) · [CFTC trader definitions](evidence-access.qmd#ev-6f818276d0833c)
+
+| Position date | CME futures open interest, BTC equivalent | CME futures and options open interest, BTC equivalent | CME leveraged funds net futures, BTC equivalent |
+|---|---:|---:|---:|
+| September 8, 2026 | 108,932.9 | 111,421.4 | -40,000.6 |
+| September 15, 2026 | 107,610.5 | 109,959.6 | -32,618.2 |
+| November 24, 2026 | 85,817.8 | 89,203.0 | -4,975.9 |
+| December 1, 2026 | 84,049.4 | 85,656.3 | -4,516.1 |
+
+At the final snapshot, dealers and asset managers were net long 6,075.2 and 4,612.7 BTC equivalent, respectively, in the two CME contracts. The leveraged-fund category was net short 4,516.1 BTC equivalent, the smallest net short within its 292 co-covered dates. Its largest net short was 117,843.1 BTC equivalent on December 17, 2024, when the futures-only open-interest series reached 218,722.5 BTC equivalent. The aggregates leave each trader's spot, ETP, options, offshore, and financing legs unobserved. A short futures position may coexist with a hedge, a basis trade, or directional exposure.
+
+CME made same-expiry cross-size offsets eligible from the September 14, 2026 trade date. The filing specifies 50 micro futures for one standard future. Gross contracts and open interest can behave differently from signed BTC-equivalent positions when clearing members exercise offsets on eligible opposite positions. This archive does not identify exercise volumes. Around the effective date, CME futures open interest fell 1,322.4 BTC equivalent and leveraged funds' signed position rose 7,382.4 BTC equivalent. Of 149 other exact seven-day comparisons since January 2024, 136 had at least as large an absolute move in open interest and 27 had at least as large an absolute move in leveraged net positions. Those ranks describe the event in its sample and leave the causal effect of the rule unidentified. [CME clearing notice](https://www.cmegroup.com/notices/clearing/2026/08/26-278.html) · [Filed offset rule](evidence-access.qmd#ev-79503aa775b573) · [Comparison](evidence-access.qmd#ev-96c1df86f77724)
+
+
+### Dated and funding-rate contracts {#sec-wp044-030-02}
+
+The December 1 Coinbase Derivatives observation records 111,129 open nano dated contracts and 202,631 open nano funding-rate contracts, equivalent to 1,111.29 BTC and 2,026.31 BTC on one side. Their clearing scope and timing differ from CME, so the positions remain in a separate venue table. The latter contract was originally certified with a five-year maturity and periodic funding. The June 17, 2026 exchange filing removed its expiration while retaining its funding, margining and settlement procedures. The CFTC market name still includes the earlier product description. The public CFTC discovery result contains a separate Bitcoin Cash code, which is outside the BTC panel. It also leaves products and venues absent from these reports unmeasured, including CME Bitcoin Friday futures, offshore perpetuals and private swaps. [Original nano contract filing](evidence-access.qmd#ev-fefbd8ba7657e3) · [Expiry amendment](evidence-access.qmd#ev-3e1cf1e7484c7b) · [Exchange specifications](https://help.coinbase.com/en/derivatives/perpetual-style-futures/contract-specifications) · [Coinbase positions](evidence-access.qmd#ev-4a0cad38a2e36f)
+
+
+### Cash-settlement sensitivity and identification {#sec-wp044-030-03}
+
+As an accounting sensitivity the replay applies parallel futures-price shocks of plus or minus 10% of the same-calendar-day reference spot price to the reported CME futures-only positions. It preserves the observed quantities and uses a flat USD change across expiries for both products. The December 1 spot reference was $59,596.64. On an illustrative 10% upward move, the leveraged category's reported gross long exposure gains $188.9 million and gross short exposure loses $215.8 million, yielding a net $26.9 million loss. The gross legs include spreads and may offset in the same account. On a downward move under the same assumptions the signs reverse. These are linear mark changes under a hypothetical price path. Actual settlement follows contract marks, timing, account netting, collateral and clearing arrangements. [Scenario table](evidence-access.qmd#ev-846ff17ebdab35)
+
+The results measure the scale of reported derivative positions and the cash-settlement channel in a defined perimeter. The weekly aggregates do not supply actual margin calls, liquidations, collateral eligibility, intraday liquidity, bilateral funding positions or a mapping to held spot or ETF shares. Those inputs are still needed for empirical acceptance of derivative-liquidation and systemic-risk mechanisms in VIII.03 and VIII.04. I.07 gains a dated derivatives inventory and exposure evidence. [Offline replay](evidence-access.qmd#ev-0b2953fbace5e7) · [Independent audit](independent-market.qmd#sec-wp044-161)
+
+
+## Basket and cash settlement across six spot Bitcoin trusts {#sec-wp044-052}
+
+The study holds the reporting period fixed at the nine months ending September 30, 2026. It recovers observed basket routes, operating cash settlements and net BTC transfers where the filings distinguish them. The six named trusts held 1,246,779.85 BTC at quarter-end, 96.62% of the 1,290,407.91 BTC in the earlier 12-trust sample. This percentage describes closing quantity in a named cohort. It does not measure the cohort’s share of all issuance, all institutional holdings or underlying market trading. [Quarter-end custody sample](authority.qmd#sec-wp044-007) · [Fund facts](evidence-access.qmd#ev-c4cc1acedbfe94)
+
+
+### Cash settlement and transfers {#sec-wp044-052-01}
+
+| Trust | Cash route net, USD m | In-kind route net, USD m | Net BTC through cash route | Net BTC through in-kind route |
+| --- | ---: | ---: | ---: | ---: |
+| IBIT | −4,615.601 | +7,766.292 | — | — |
+| FBTC | −1,002.265 | −126.435 | — | — |
+| BITB | −124.978 | +102.989 | −1,868.3396 | +1,384.5275 |
+| ARKB | −185.281 | −39.791 | −2,473.6018 | −661.8925 |
+
+IBIT and FBTC report operating cash amounts from payments for BTC and proceeds from BTC sold. IBIT’s reported operating sale proceeds include $107.321 million sold for expenses, reconcilable from its separate investment roll-forward. Excluding that amount brings its basket-related net cash purchase figure to −$4.508 billion on the asset side. Cash share financing still has its own reported settlement amount. IBIT’s net share capital still increased by $3.287 billion, supported by valuation of the net in-kind BTC flow. FBTC’s cash amounts also tie to creation and redemption in its financing section. Its separate sponsor compensation is a reported BTC transfer. The two operating statement comparisons show approximately $5.618 billion more sale proceeds than purchase payments combined. They do not account for the independent execution of the participants in the in-kind route. [IBIT filed statement](https://www.sec.gov/Archives/edgar/data/1980994/000143774926035539/ibit20260930_10q.htm) · [FBTC filed statement](https://www.sec.gov/Archives/edgar/data/1852317/000119312526451451/ck0001852317-20260930.htm)
+
+BITB and ARKB give the route-specific quantity and dollar values in their asset roll-forwards. Those dollar cells are on the disclosed asset account basis, while the operating cash statements for IBIT and FBTC have their own settlement basis. Both physical quantities reconcile after expenses. BITB has net in-kind receipts but still reduces holdings by 541.8993 BTC. ARKB reduces them by 3,190.9252 BTC over nine months while its independently verified third quarter shows positive net cash-route additions. The difference illustrates why a filing horizon and route matter when constructing adoption covariates. [BITB original Form 10-Q on issuer host](evidence-access.qmd#ev-23369b1353eee7) · [ARKB original filing](evidence-access.qmd#ev-6e7928bce1669e) · [ARKB quarterly reconciliation](market-claims.qmd#sec-wp044-057)
+
+The two Grayscale trusts disclose BTC contributed and redeemed at the trust boundary. The Mini Trust permits both order types through its participants. GBTC’s agreement specifies cash orders only as of the filing date. The joint trust-boundary figures preserve actual BTC delivery and redemptions across the nine months. The stated effective order permissions do not supply a historical route for every transaction. GBTC reports a net basket movement of −36,965.88265571 BTC. The Mini Trust reports +14,673.35247177 BTC. Together the two separate trust balances therefore report a net 22,292.53018394 BTC leaving through basket settlements before expenses. A transfer directly from one trust to the other is not identifiable from these aggregate figures. [GBTC original report](evidence-access.qmd#ev-ebc7c0c5c6fb2e) · [Mini Trust Form 10-Q](https://www.sec.gov/Archives/edgar/data/2015034/000201503426000010/btc-20260930.htm) · [Six-trust comparison](evidence-access.qmd#ev-a88ab81cd717fd)
+
+
+### Publication clock and reproducibility {#sec-wp044-052-02}
+
+Two filings were accepted November 5 and four November 6, 2026. The first full UTC days after those acceptances are November 6 and 7. The quarterly statements assign no daily market trade timestamps or date-level in-kind fractions. Source cells for Bitwise, ARKB and GBTC reproduce from saved PDFs. IBIT reuses the exact original XBRL reproduction. Fidelity and the Mini Trust use small numeric extracts from official rendered filings. Additional IBIT quantities and the expense-sale amount use a rendered Note 2D check beside the saved XBRL amounts. The direct requests for those SEC pages returned HTTP 403 and their local responses are retained distinctly. The clock metadata retains each original SEC index. [Source and transport inventory](evidence-access.qmd#ev-9b3cd680e89afc) · [Acceptance timestamps](evidence-access.qmd#ev-6fd66badf527c3) · [Offline recomputation](evidence-access.qmd#ev-185739b3ac0526)
+
+The observed cash and in-kind routes can move in opposite directions across the same reporting period. In-kind BTC acquisition and disposal by authorized participants, daily settlement times, stablecoin funding and aggregate market impact remain outside this disclosure. The contrast broadens the adoption controls beyond a single issuer at a defensible reporting grain.
+
+
+## Strategy’s securities financing and Bitcoin purchases {#sec-wp044-053}
+
+Strategy’s public filings show an observable channel from securities issuance to institutional Bitcoin demand. The company described its net proceeds from convertible debt, preferred stock and common stock as funding BTC purchases in named periods. Its consolidated cash statements establish how much it raised, paid for Bitcoin and applied to other uses. In the third quarter of 2026, Strategy raised **$5.407 billion** from new common and preferred stock net of issuance costs and spent **$588.093 million** on Bitcoin. Bitcoin sale receipts totaled **$390.725 million** on the cash-flow clock. Net BTC cash purchasing was therefore **$197.368 million**, equivalent to **3.65%** of new securities proceeds in that quarter.
+
+| Period | New debt after issuance costs | New common stock after issuance costs | New preferred stock after issuance costs | Gross cash purchases of BTC |
+| --- | ---: | ---: | ---: | ---: |
+| 2020 year | $0.635bn | $0.000bn | $0.000bn | $1.125bn |
+| 2023 year | $0.000bn | $2.020bn | $0.000bn | $1.902bn |
+| 2024 year | $6.133bn | $16.330bn | $0.000bn | $22.073bn |
+| 2025 year | $2.016bn | $16.247bn | $6.915bn | $22.467bn |
+| 2026 Q2 | $0.000bn | $2.943bn | $5.453bn | $6.421bn |
+| 2026 Q3 | $0.000bn | $5.407bn | Less than $0.001bn in costs | $0.588bn |
+
+
+### Same-filing financing paths {#sec-wp044-053-01}
+
+The [2020 annual report](https://www.sec.gov/Archives/edgar/data/1050446/000156459021005783/mstr-10k_20201231.htm) records $425 million in first three-quarter BTC purchases before the year-end convertible offering. The fourth quarter produced another $700 million of purchases. The $650 million face issue yielded $635.375 million in cash after issuance costs. The cash-flow statement’s initial debt and equity classification allocates the proceeds of one convertible instrument. It does not record two separate funding issues. Sales under employee options are reported in other financing and excluded from the new public common-stock proceeds.
+
+The [2024 annual report](https://www.sec.gov/Archives/edgar/data/1050446/000095017025021814/mstr-20241231.htm) and [2025 annual report](https://www.sec.gov/Archives/edgar/data/1050446/000105044626000020/mstr-20251231.htm) distinguish the funding of named purchases using new notes, common and preferred issuance and excess cash. The reported funding mix becomes primarily equity. The $2.016 billion of 2025 net debt issuance includes other secured borrowing as well as the new convertible. Its full amount does not necessarily finance BTC.
+
+The [2026 Q3 filing](https://www.sec.gov/Archives/edgar/data/1050446/000105044626000060/mstr-20260930.htm) identifies common stock proceeds as the principal source of that quarter’s BTC purchases. In the same quarter, the company paid **$1.342 billion** to repurchase preferred stock and **$419.123 million** in preferred dividends. Other net investment outflows were **$2.665 billion**, mostly purchases of short-term investments after netting company receipts. Cash, equivalents and restricted cash rose **$789.443 million**. Public filings identify group-level financing and some allocations. They provide no trade-by-trade tracing of financing cash or required purchases per dollar of proceeds.
+
+
+### Held conditional cash-allocation comparison {#sec-wp044-053-02}
+
+All five rules see contemporaneously realized financing as a conditional input. The test does not give a forecaster those realized quarterly amounts in advance. The fixed split uses data before 2024 for one proportional rule and scores every subsequent quarter through September 2026.
+
+| Conditional gross purchase rule | Mean absolute error, 11 held quarters |
+| --- | ---: |
+| Zero purchases | $5.345bn |
+| One dollar per dollar of newly created debt, net of issuance fees | $4.605bn |
+| One dollar per dollar of new debt and public equity proceeds | $0.934bn |
+| Positive net financing cash flow after financing payments | $0.528bn |
+| New debt and public equity scaled by prior median purchase-to-proceeds ratio | $1.255bn |
+
+The broad new financing rule substantially improves on debt alone during the move toward equity. Even the rule using net financing overstates the large Q3 2026 funding period by **$3.060 billion**. This conditional discrepancy identifies a cash allocation margin after issuance, distinct from whether the firm could raise capital in the first place. It leaves the price effect and the response to exogenous financing shocks unidentified.
+
+
+### Trading details and cash settlement {#sec-wp044-053-03}
+
+The [2026 Q2 filing](https://www.sec.gov/Archives/edgar/data/1050446/000105044626000044/mstr-20260630.htm) reports $83.205 million of digital asset sales for the quarter and $41.038 million of first-half cash-flow receipts from those sales. The subsequent Q3 filing reports $348.558 million of sale activity for the quarter and an incremental $390.725 million in cash proceeds. The respective differences of **−$42.167 million** and **+$42.167 million** exactly offset over nine months. The [disclosed quantities and cash clocks](evidence-access.qmd#ev-c5a1b944f66ee1) preserve 1,395 and 5,552 BTC sold in the respective quarters. The mismatch is consistent with differences in recognition and cash receipt, and the filings do not specify the full day-level settlement path. The separate description of execution-partner trade credit concerns purchases and allows BTC to move before cash settlement under some agreements. There is no outstanding amount under those arrangements at either observed quarter close.
+
+The [filing and publication inventory](evidence-access.qmd#ev-43e3e7b6cc9bac) covers Jan 2020 to Sep 2026 without skipped quarters. Calendar-quarter flows after March are first differences of year-to-date statements from their period’s own original filings. The [quarterly cash bridges](evidence-access.qmd#ev-9bcc6d4b95e1cc) and [annual statements](evidence-access.qmd#ev-68c34c0526bd08) preserve 27 opening-to-closing cash movements, the [1,026 exact table lines](evidence-access.qmd#ev-9bde8f83fa01e8) and [269 financing scope classifications](evidence-access.qmd#ev-17dc052e98b9f7). The [structured facts audit](evidence-access.qmd#ev-8696bacb308cf2) matched 165 accession-, year- and date-specific SEC observations and recalculated the [conditional error comparison](evidence-access.qmd#ev-2d44fa542a4eb4) from the published numbers.
+
+
+## USDT and USDC circulation and held BTC returns {#sec-wp044-054}
+
+Adding both lagged stablecoin circulating-stock changes to the BTC autoregression reduces pooled root mean squared error from 6.4696 to 6.4359 log percentage points over 153 held weekly outcomes. The zero forecast scores 6.4707. It has lower mean absolute error than all fitted models. The stock variables worsen the joint model's RMSE relative to the BTC autoregression in 2024 and 2025. They improve it in 2026, when the joint model barely beats the zero benchmark by this metric. Fixed historical results give no stable improvement across years or loss functions.
+
+| Prediction | Held RMSE | Held MAE |
+| --- | ---: | ---: |
+| Zero return | 6.4707 | 4.7790 |
+| Training mean | 6.5248 | 4.8846 |
+| Prior BTC return | 6.4696 | 4.8783 |
+| Prior BTC and USDT stock growth | 6.4652 | 4.8731 |
+| Prior BTC and USDC stock growth | 6.4397 | 4.8538 |
+| Prior BTC and separate USDT and USDC stock growth | 6.4359 | 4.8499 |
+
+| Held calendar year | Targets | Zero RMSE | Prior BTC RMSE | Prior BTC with both stock changes RMSE |
+| --- | ---: | ---: | ---: | ---: |
+| 2024 | 52 | 6.9939 | 6.7825 | 6.7928 |
+| 2025 | 52 | 5.1834 | 5.3192 | 5.3360 |
+| 2026 through December 6 | 49 | 7.0931 | 7.2006 | 7.0819 |
+
+Coefficients use 260 weeks, ending with the December 31, 2023 outcome in the main fit. The last training endpoint is the price observation at the first held origin. With the last training outcome dropped, the held joint RMSE is 6.4372 and the order of the best and worst models on pooled RMSE and MAE is unchanged. The extra fit avoids having training information finalized at the first held origin. An exploratory dependent-error sensitivity resamples paired weekly errors in circular groups and leaves the fit fixed. Eight-week groups give a 95% interval of [−0.2006, +0.1175] for joint-minus-zero RMSE and [−0.1089, +0.0395] for joint-minus-AR RMSE. Four-week results also span zero. These are conditional pointwise intervals under a chosen block design. They leave uncertainty about future windows and model specification. [Frozen design](evidence-access.qmd#ev-1f4d3c01531170) · [Held results](evidence-access.qmd#ev-1abca62d32d6bb) · [Independent replay](evidence-access.qmd#ev-2c94e920cb5762).
+
+
+### What the stocks measure {#sec-wp044-054-01}
+
+The public provider assigns id 1 to Tether USDT and id 2 to Circle USDC. The captured response differs from the brief schema summary in the documentation. Its historical asset-level values occur in `tokens[].circulating.peggedUSD`. The replay checks the provider's identity, symbol and peg field. Quantities stay in USD-peg units. There is no price-marking multiplication, cross-asset sum, or manual aggregation of chain balances. The API supplies no complete historical release, revision, adapter coverage or vintage metadata. Each endpoint is a current reconstruction. Its net stock changes can reflect issuance, redemption, bridge treatment, additional chain coverage, revisions, and measurement conventions. The archive cannot attribute changes to particular owners, exchanges or BTC purchases. [DefiLlama official endpoint guidance](https://github.com/DefiLlama/api-docs/blob/main/llms-free.txt) · [Source register and private capture hashes](evidence-access.qmd#ev-2455aac004e0d4).
+
+The USDT response has 3,299 consecutive UTC date labels beginning November 29, 2017. The USDC response has 3,013 beginning September 11, 2018. Both responses end at December 10, 2026. The local saves occurred shortly after 01:32 UTC that day. The current labeled dates can include incomplete UTC days. The stress comparison only uses completed weeks ending by December 6. Within the forecast sample no missing weekly cells required dropping or filling. The source label for both stock endpoints is Friday in UTC. Its late-date value is separated by two date labels from the origin Sunday end-of-day BTC price. The outcome is the next Sunday's BTC USD end-of-day mark relative to the origin and begins after all predictor reference dates. The Friday label and the additional calendar separation address label alignment only. The provider's historical data-ready time is unverified. This is a retrospective chronological score with a revised source vintage. [Coin Metrics PriceUSD clock](https://coverage.coinmetrics.io/asset-metrics/PriceUSD).
+
+
+### Reconciliation to Circle's own USDC disclosure {#sec-wp044-054-02}
+
+Circle's original Q2 statement gives $73.3 billion in circulation and its Q3 statement gives $73.9 billion. The resulting displayed stock change is +$0.6 billion. The vendor UTC labels June 30 and September 30 show 73.78346 and 74.59124 billion peg units, an increase of 0.80778 billion. Moving both reference points back one day yields +1.04128 billion and forward one day yields +0.66872 billion. The forward shift narrows the difference. It does not reconcile both levels or establish a uniform date mapping. On the displayed issuer data the exact-date gap between reported and vendor changes is 0.20778 billion. Since the issuer reports only one decimal place, ordinary endpoint rounding could explain up to 0.10 billion in the reported change, which does not cover the exact-date discrepancy even before uncertainty about different perimeters. The same-date provider and issuer stock changes are of the same sign and different size. [Issuer's archived data and date treatment](market-claims.qmd#sec-wp044-057) · [All four quarter comparisons](evidence-access.qmd#ev-0f45822c6afe63).
+
+The issuer also publishes $104 billion of gross minting and $104 billion of gross redemptions in that quarter, rounded to whole billions. That gross activity exceeds the scale of the stock change. Neither source's changes measure transfers into BTC, purchases of BTC, ownership motives, or the separate reserve or investor cash flows. This experiment adds a qualified circulating-stock covariate and its failed generalization to III.07 and IV.07. It supplies dated prior-to-horizon inputs for future alternative demand and credit tests. It gives no shock design, structural market-flow claim or real-time performance estimate.
+
+
+### Reproducibility and source rights {#sec-wp044-054-03}
+
+In this directory run `python -B replay.py --project-root <handover-root>` and then `python -B independent_audit.py --project-root <handover-root>`. The independent check recomputes all 413 exact joins and uses a separate least-squares implementation for the 153 held predictions of each specification. It reopens the original Circle Q2 and Q3 releases and repeats the vendor endpoint comparison. The `source` directory and all extracted row-level material are private research inputs. DefiLlama's terms provide a limited personal, non-commercial license and expressly restrict republication. The two raw captures and row-level extracts should stay in this private stage. Keep attribution and terms with any local use and resolve permissions before redistributing. [DefiLlama terms, clauses 7 and 8](https://defillama.com/terms).
+
+
+## Stablecoin, fund and institutional disclosure clocks {#sec-wp044-057}
+
+The study extends the [single-fund IBIT evidence](market-claims.qmd#sec-wp044-095), the [March 2023 USDC episode](runs.qmd#sec-wp044-098) and the [econometric acceptance audit](independent-core.qmd#sec-wp044-111). It asks what investors could have observed about gross issuance and redemption, fund creation routes, and named institutional events. All quarter figures are issuer-defined and are kept on their actual release clocks.
+
+
+### USDC issuance and reported circulation {#sec-wp044-057-01}
+
+| USDC reference quarter | Original release | Issued, \$bn | Redeemed, \$bn | Net from displayed values, \$bn | Change in circulation, \$bn |
+| --- | --- | ---: | ---: | ---: | ---: |
+| 2025 Q4 | 2026-02-25 | 82.4 | 80.9 | 1.5 | 1.6 |
+| 2026 Q1 | 2026-05-11 | 73 | 72 | 1 | 1.7 |
+| 2026 Q2 | 2026-08-05 | 83 | 87 | −4 | −3.7 |
+| 2026 Q3 | 2026-11-04 | 104 | 104 | 0 | 0.6 |
+
+The lags from quarter end to these disclosures are 56, 41, 36 and 35 days. Mint and redemption figures in Q4 2025 are rounded to tenths of a billion. The 2026 releases show them in whole billions. Their reported difference has an interval of up to ±$1 billion under ordinary rounding, which accommodates the reported circulation changes. In 2026 Q3 the issuer reported about $208 billion of gross minting and redemption across the two legs, while circulation rose $0.6 billion. These are distinct from onchain transfers and from purchases of Bitcoin. The clock table delays a date-only New York release until the second succeeding UTC date so its whole labeled UTC day starts after the verified local date. [Issuer release archive and capture statuses](evidence-access.qmd#ev-a68af57e772a9d) · [Extracted quarterly data](evidence-access.qmd#ev-5f28509516fd58)
+
+Tether's October 30 release and BDO report cover a September 30 point. The company reports $191.451 billion in reserves and $183.496 billion in liabilities, of which $183.470 billion relates to issued digital tokens, and the resulting $7.955 billion surplus. The report does not give comparable quarter gross issuance and redemption flows. The footnote's contractual redemption total minus the amount reported as issued but held by the company outside the treasury is $183,469,101,187, which falls $686,074 short of the reported issued-token liability. The two lines are retained as disclosed. The point-in-time assurance perimeter excludes the supplemental notes. [Original Tether assurance and report](evidence-access.qmd#ev-87e6f0783f99e9) · [Issuer announcement](evidence-access.qmd#ev-4d237204dc8d43)
+
+
+### ARKB creation and redemption routes {#sec-wp044-057-02}
+
+The 2025 Q3 filing was accepted November 14, 2025 at 15:40:59 New York time. It groups bitcoin sold across share redemptions and expenses in its quantity table. The subsequent 2026 Q3 filing, accepted November 6, 2026 at 16:06:07 New York time, re-presents the comparable 2025 quantity table with those routes separated. The measured 16,019.3563 BTC originally reported as sold reconciles exactly to 15,994.3563 for redemption and 25.0000 for expenses in the later disclosure. The additional route detail retains its verified 2026 availability date in the study. [2025 original report](evidence-access.qmd#ev-f286829d73f402) · [2026 original report](evidence-access.qmd#ev-6e7928bce1669e) · [Verified SEC metadata](evidence-access.qmd#ev-84d1f815750d6d)
+
+| ARKB Q3 reporting comparison | 2025 figures in 2026 comparison, BTC | 2026 reported, BTC |
+| --- | ---: | ---: |
+| Opening BTC | 46,722.8267 | 32,178.2280 |
+| Net cash basket transactions | −2,169.7185 | 2,435.6778 |
+| Net in-kind basket transactions | 0 | −16.6543 |
+| Expense sales | −25.0000 | −18.8309 |
+| Ending BTC | 44,528.1082 | 34,578.4206 |
+
+The 2026 Q3 gross flows include purchases of 11,392.7290 BTC for cash contributions and sales of 8,957.0512 BTC for cash redemptions. The same report shows 828.9703 BTC in contribution transfers and 845.6246 BTC in in-kind redemption transfers. The fair values in the fund note and the actual owner-to-owner trading volumes have distinct scopes. In-kind transfers can move coins into or out of fund custody without an issuer cash trade, while authorized participants' sourcing and hedging trades remain unobserved. IBIT previously showed a different mix in its nine-month 2026 filing, with positive net share capital and negative net BTC purchases for cash. ARKB shows positive net issuer cash basket purchases in its Q3 even though the net in-kind basket quantity is negative. The differing fund, period and currency units preclude adding these measures directly. [ARKB route data](evidence-access.qmd#ev-a13babfa7926a0) · [IBIT transactions](market-claims.qmd#sec-wp044-095)
+
+
+### Dated event comparisons {#sec-wp044-057-03}
+
+Five public events distinguish the legal act, SEC order, CFTC pilot announcement, and two production or distribution announcements. These are the named public dates, regardless of whether managers or markets anticipated them. The SEC order covers eight specifically named U.S. bitcoin ETPs alongside other covered products. The SEC issue time was 16:05 New York time on July 29, 2025, five minutes after the standard stock close. The Federal Register copy appeared August 1. The CFTC December 2025 pilot marks an initial announcement and conditional regulatory scope. The Standard Chartered announcement and Inyo partner notice mark distribution or production availability without reporting daily realized user volumes. [Original legal and institutional captures](evidence-access.qmd#ev-a68af57e772a9d)
+
+| Public event | Date | BTC log return on date, % | BTC on next date, % | BTC on first eligible full UTC day, % |
+| --- | --- | ---: | ---: | ---: |
+| GENIUS Act approval | 2025-07-18 | −1.300 | −0.042 | −0.513 |
+| SEC in-kind order | 2025-07-29 | −0.128 | −0.118 | −0.118 |
+| CFTC collateral pilot announcement | 2025-12-08 | 0.670 | 2.328 | −0.764 |
+| Standard Chartered and Circle launch | 2026-07-02 | 2.259 | 1.817 | 1.817 |
+| Visa Direct and Inyo production announcement | 2026-10-15 | 0.755 | −0.706 | −0.331 |
+
+The first eligible full UTC day is the next day for exact UTC publication times, and the second day for date-only records. BTC prices are Coin Metrics end-of-day UTC references. The gold and U.S. equity NAV benchmarks have their own clock and missing non-trading dates are left blank. The next-day SEC event window includes the July 30 Federal Reserve decision at 18:00 UTC. That overlap and the difference between daily labels and publication timestamps preclude an isolated market-response estimate. No intraday response or statistical treatment effect is inferred from these five comparisons. [Daily event and benchmark results](evidence-access.qmd#ev-f15d0fb35bfc88) · [Federal Reserve July 30 decision](evidence-access.qmd#ev-b311b7afa1d418)
+
+
+### Acceptance scope {#sec-wp044-057-04}
+
+Ledger IV.07 gains selected publisher-verified event and filing covariates and explicitly reconciled routes from two funds. The ARKB backfill shows why a database of later reports can give an information set analysts could not have had at the time. The observed issuers do not establish market-wide daily ETP basket flows, a comparable global series for stablecoin issuance and redemptions, or continuously measured institutional uptake. The contemporary aggregate ETP history retrieved from Farside returned an access-denial response and contributes no local observations. Even a later aggregate snapshot would still need its publication and revision clocks established before forecast use. Contemporaneous shocks and anticipatory pricing remain relevant to the adoption test.
+
+
+## Issuer share flows, custody and cash transactions {#sec-wp044-095}
+
+In the first nine months of 2026, IBIT's recorded net share transactions were **+$3.287 billion**. Net delivery of BTC in kind into the trust was **+$7.766 billion**, while recorded cash financing from share issuance and redemption was **−$4.508 billion**. The remaining **+$28.4 million** reflected unsettled subscription receivables. In the operating cash-flow lines, BTC cash purchases less sale proceeds were **−$4.616 billion**. Sales include expense-related activity. The accounting thus gives a named case where growth in trust share capital and net BTC received coexist with negative net operating cash purchases. It provides no estimate of how authorized participants obtained or disposed of the in-kind BTC. [IBIT September 2026 financial statements](https://www.sec.gov/Archives/edgar/data/1980994/000143774926035539/ibit20260930_10q.htm), [recorded source cells](evidence-access.qmd#ev-921e3d306b3d69).
+
+| Nine months through September 2026 | USD billion |
+|---|---:|
+| Share contributions | 19.842 |
+| Share distributions | 16.555 |
+| BTC delivered in kind for issuance | 15.296 |
+| BTC delivered in kind for redemption | 7.529 |
+| Net capital share transactions | +3.287 |
+| Net in-kind component | +7.766 |
+| Net share financing cash | −4.508 |
+| Capital shares receivable | +0.028 |
+
+The cash, receivable and in-kind amounts reconcile exactly to the filed share transactions. In-kind BTC represented 77.1% of reported share contributions and 45.5% of share distributions. Gross creation and redemption were 465.32 million shares and 409.24 million shares, respectively. Daily net share change cannot capture offsetting transactions within the same date. The [SEC's dated authorization](https://www.sec.gov/newsroom/press-releases/2025-101-sec-permits-kind-creations-redemptions-crypto-etps) marks legal eligibility. The filed financial statements establish actual use at a coarser time scale.
+
+
+### Daily shares and clock discrepancy {#sec-wp044-095-01}
+
+The historical iShares workbook yields 728 dated share observations through November 30, 2026, all observed changes in 40,000-share multiples. It has two NAV rows during the March 2024 holiday without share counts. Those dates are excluded without filling. The inferred net share-value component equals the daily share change multiplied by the date's NAV. Issuer shares times NAV reconcile algebraically to that component plus the revaluation on prior shares. The quantity and accounting components are exact within the file's six-decimal NAV rounding. Units valued at daily NAV are an estimate of economic size. The workbook supplies neither cash trading volumes nor daily in-kind fractions. [Issuer product and document](https://www.ishares.com/us/products/333011/ishares-bitcoin-trust-etf), [dated shares](evidence-access.qmd#ev-11acfdad67fb28), [unfilled date records](evidence-access.qmd#ev-60babab4e19372).
+
+At the five checked quarter-ends, the workbook's same-date share count differed from the filed figure by −3.08 million to +2.00 million shares. In all five cases, the next workbook row exactly matches the filed share figure. The SEC accounting note reconciles different **valuation** clocks in principle. Financial statements price BTC using the principal market near 11:59 p.m. ET, while the trust generally uses its 4 p.m. index and releases ordinary NAV later. The share alignment corroborates a one-observation date difference at these checks. Its generality and precise daily time of public availability remain uncertified. The source qualification also tested two old holdings requests. Both returned HTML in place of dated raw holding files. The workbook itself supplied the verifiable series. [Filing reconciliation](evidence-access.qmd#ev-af96c33a2f44cd), [adjacent-date sensitivity](evidence-access.qmd#ev-a2fc8fd0293ce6), [raw source manifest](evidence-access.qmd#ev-8a36a93941c39a).
+
+
+### BTC associations and held-out benchmark {#sec-wp044-095-02}
+
+With same-date IVV and IAU controls, the full-sample relationship of BTC return with same-date IBIT share growth is −0.0067 log points per one percentage point of share growth. The sign flips to +0.305 [0.128, 0.481] when January 2024 launch observations are excluded. The launch sample includes a +1,050% share expansion on January 12 from a low base. Moving the next workbook observation onto the current BTC date is a retrospective date-alignment check. Excluding the launch month, its slope is +0.403 [0.215, 0.591]. After the July 2025 SEC authorization date, the same-date slope is +1.483 [0.665, 2.301] and the following-row slope is +2.194 [1.278, 3.110]. The estimates reflect different subperiods, settlement lags and underlying market behavior. They neither isolate whether return movements precede the underlying transaction decision nor establish an effect of the authorization. Confidence intervals are pointwise HAC with five lags.
+
+The fixed training interval ends December 31, 2025. The held period has 229 common sessions through November 2026. Both share models use lagged workbook rows. Training without the launch month improves the one-row share model relative to AR, but zero return still has lower RMSE and MAE in all runs. Two-row lag and log share-growth sensitivities retain this ranking. Certified historical intraday release times would be needed to make a stronger real-time forecasting claim. BTC and fund NAV use different clocks on the same date. Market scope is one trust and one held calendar period.
+
+| Model | 2026 held-out RMSE | RMSE training without launch month |
+|---|---:|---:|
+| Zero return | 2.7390 | 2.7390 |
+| Training mean | 2.7499 | 2.7522 |
+| BTC AR | 2.7597 | 2.7630 |
+| AR plus one-row lagged share growth | 2.7598 | 2.7503 |
+| AR plus two-row lagged share growth | 2.7606 | 2.7590 |
+
+This extension advances the institutional adoption and ETP flow controls in III.07 and IV.07, and documents a cash-versus-in-kind channel for VIII.03. Market-wide issuance, stablecoin flow, holder overlap and actual BTC execution footprints remain open. The [design](evidence-access.qmd#ev-8483c97c1e87e2) records the original choices, [results](evidence-access.qmd#ev-a32eabc1026bc0) contain the full specifications, and [held predictions](evidence-access.qmd#ev-e9c4bf21634e28) retain input dates. Run `python iterations/05/etp-source/analyze.py` against the preserved sources. The [initial fit](evidence-access.qmd#ev-c8cf37bd69c3b3) predates launch and date-alignment sensitivities.
+
+
+## Disclosed stablecoin and corporate exposure {#sec-wp044-096}
+
+This dated balance-sheet exercise covers Tether's fiat-token reserve entity, Circle's USDC reserve disclosure, and the first dated put on Strategy's currently observed note schedule at September 30, 2026. It keeps corporate-held tokens, token circulation, and legally separate customer reserves explicit. Public statements give position totals and instrument categories. They do not identify who ultimately bears all credit, funding, or liquidation risks. [Tether issuer assurance report](https://assets.ctfassets.net/vyse88cgwfbl/7nQYtcoP9GxIUFSyro2dGK/8d0521470b9e99c8c0831019cabea4ee/ISAE_3000R_-_Opinion_Tether_International_Financial_Figure_30-09-2026.pdf), [Circle filing on November 4](https://www.sec.gov/Archives/edgar/data/1876042/000187604226000311/0001876042-26-000311-index.htm), [Strategy filing on November 2](https://www.sec.gov/Archives/edgar/data/1050446/000105044626000060/0001050446-26-000060-index.htm).
+
+The redemption comparison assumes a same-horizon par cash demand of 5%, 10%, 25% or 50% of the named token measure. The second column subtracts available bank cash. The third also permits full realization of the stated issuer asset at carrying value, overnight reverse repo for Tether or shares of the Reserve Fund for Circle. These are conditional accessibility cases with bank cash available, no concurrent changes in reserve values and no help from new issuance or financing. Circle's circulation includes an approximately $1 billion corporate-held position. Its denominator is an operational scenario scale, not its total GAAP on-demand obligations.
+
+| Issuer and selected scenario | Demand beyond cash, USD billion | Demand beyond cash plus named instrument, USD billion |
+|---|---:|---:|
+| Circle 10% | 0 | 0 |
+| Circle 25% | 8.74 | 0 |
+| Circle 50% | 27.21 | 0 |
+| Tether 10% | 18.33 | 8.81 |
+| Tether 25% | 45.85 | 36.33 |
+| Tether 50% | 91.71 | 82.20 |
+
+The remaining gap can draw on maturities, Treasury sales or financing, depending on timing and market conditions. Circle's money-fund share and the fund's assets cannot both count as reserves. Tether's reverse repo receivable and its associated securities collateral cannot both be counted as same-horizon liquidity. The scenarios bound the draw required from other sources under the specified accessibility cases. They do not determine Treasury sales, settlement delays at intermediaries or market impact.
+
+A distinct marking experiment puts a 90% decline in the fair value of Tether's disclosed native BTC against its starting reported reserve excess. With other prices and liabilities fixed, it implies a $7.53 billion loss and $424 million reserve excess. The stress does not cover correlated gold, equity or credit exposures. It deliberately uses the headline issuer liability and total reserve figures. Strategy held about 847,666 BTC and $5.91 billion of cash and instruments maturing within a year. Applying the same 90% shock to its own $70.824 billion disclosed BTC carrying mark gives a $63.742 billion asset loss. This change does not turn its outstanding convertibles into spot margin calls. The 2028 notes' September 2027 holder put covers about $1.01 billion of principal. Actual liquidity requires a schedule that also incorporates any conditional conversion, interest, preferred dividends, other uses and further funding. [Strategy 10-Q, note terms and liquidity](https://www.sec.gov/Archives/edgar/data/1050446/000105044626000060/mstr-20260930.htm).
+
+Run the script 'python exposure_bounds.py' here. Inputs are transcribed under 'filing_exposures.csv' with scope and vintage. Outputs preserve all scenario cells and titles. The bounds support a balance-sheet mechanism and a dollar scale for selected issuers. Measuring systemic spillovers still requires maturity timing, bilateral exposures, their overlap and actual execution depth.
+
+

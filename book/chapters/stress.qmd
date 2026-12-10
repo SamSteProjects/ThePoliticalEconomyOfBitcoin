@@ -1,0 +1,151 @@
+# Financing, price stress and conditional trajectories {#sec-stress}
+
+## Reading a coupled price and industrial trajectory
+
+The deterministic comparisons begin with a common fleet, a common block-clock state and a fixed set of balance-sheet positions. The stress case changes several assumptions, including the price target and the extent of refinancing and redemption pressure. Its difference from control is a joint contrast. The no-sales-feedback, fixed-difficulty, and alternative floor cases in the preserved experiments help isolate particular rules while holding the remaining simulation conditions fixed.
+
+![Facility electricity falls sharply under stress while installed hardware changes more gradually in the archived scenarios. The dotted line marks the specified shock day.](../figures/learning/expanded-trajectories.png){#fig-expanded-trajectory}
+
+Read the two panels together. Operating effort can adjust at once when expected revenue falls below electricity and other avoidable costs. Installed capacity changes through retirement, newly delivered equipment and scrapping, which run on different clocks. Fixed contractual debt obligations can persist through both adjustments. The model therefore allows an operational collapse and a relatively gradual physical adjustment to coexist. A single profitability number would hide the distinction.
+
+When a scenario reaches far fewer scheduled blocks after the shock, subsequent work and difficulty need to be read jointly. Daily expected block arrivals depend on computational work relative to difficulty. A difficulty update depends on progress into its scheduled epoch. A fall in work can delay crossing the next threshold, which prolongs the period with inherited difficulty. The results identify a mechanism inside the specified clock and cost closure. They supply neither the historical probability of a price shock nor a threshold at which a real-world adversary would act.
+
+
+## What opening conditions change under the same shock {#sec-matched-opening-replay}
+
+The first comparison retains the existing expanded simulator, installs the same 988.10 EH/s of physical capacity and uses the original smooth dispatch rule after opening in every case. It changes opening utilization alone in the first three cases. Two other counterfactuals also change opening difficulty, and one resets the age of the incomplete epoch. A hash-pinned derivative exposes epoch progress and accepts the opening utilization vector. With the inherited vector it reproduces all original daily fields, signed balances and journals across the thirteen archived cases.
+
+The isolated price treatment changes the target on day 15 to 48% of the opening mark and disables price impact from sales in both the treatment and control. The joint treatment additionally reduces refinancing and instructs stablecoin redemptions. Each joint case is compared to its own unchanged-target control under the same feedback closure. The inherited nonbank maturity calendar is common to the runs. Within an opening, no intervention changes the paths before day 15.
+
+| Opening | Constant-price control day 180 (EH/s) | Day-14 difficulty (trillion) | Price-only first retarget after shock | Price-only day 180 (EH/s) | Joint first retarget after shock | Joint day 180 (EH/s) |
+|---|---:|---:|---:|---:|---:|---:|
+| Inherited full utilization | 727.23 | 128.162 | Beyond horizon | <1 | Beyond horizon | <1 |
+| Smooth at inherited difficulty | 727.48 | 97.988 | 40 | 316.57 | 59 | 558.34 |
+| Strict at inherited difficulty | 727.57 | 104.656 | 60 | 131.28 | 133 | 128.86 |
+| Stationary difficulty with archived age | 728.53 | 95.873 | 17 | 22.40 | 17 | 23.49 |
+| Stationary difficulty and age | 728.49 | 100.915 | 18 | 117.08 | 18 | 110.59 |
+
+![The isolated and joint shocks follow different paths across opening states even when constant-price controls converge. The vertical line marks day 15 and dots mark first post-shock retargets.](../figures/development/archived-opening-trajectories.png){#fig-final-archived-openings}
+
+In the inherited-opening case the first retarget occurred on day 5. In the smooth-opening case it occurred on day 10. Before the adverse shock their delivered work is nearly equal at 552.04 and 548.59 EH/s, with respective inherited difficulty of 128.162 and 97.988 trillion. The latter has farther to the next block-count boundary, but greater expected revenue per hash at the same price. Thus neither day-14 work nor the day-180 control alone reveals the relevant opening dynamics. A sufficiently large price shock reaches near-zero work in the original model without adding a refinancing or redemptions shock. Its persistence beyond the opening path is not invariant. Joint stress can delay a retarget and finish with more work because the policy follows a discontinuous timing rule, which reverses any simple ranking of endpoints.
+
+## Collateral timing and an adverse feedback loop {#sec-coupled-settlement-stress}
+
+A separate conditional model combines the work clock with a collateral loan, principal and interest due dates, refinancing against marked collateral, finite executable bids and a routine queue. Confirmations per step serve the symbolic queue at a defined common scale. Its units are normalized congestion units, not observed transaction counts or block capacity. The settlement share for executable trades depends on delivered arrival flow and one day’s outstanding backlog. Loan proceeds transferred to the borrower, actual sale proceeds, repaid face value, capitalized interest and residual write-offs each have their own posting. Unconfirmed bids do not transfer coins. Cash receipts may arrive after the payment due date even when the lender’s collateral still has positive value.
+
+![A decline in price may reduce work, delay clearances and weaken creditor liquidity. The feedback requires settled sales and a mark response.](../figures/development/settlement-feedback.png){#fig-final-stress-loop}
+
+The comparison changes either the target or several financial and industrial constraints together. It compares a log-target adjustment and a level-target adjustment, both with limited same-day price response and with previously settled sales carried forward on a daily clock. A matching counterfactual allows collateral trades to settle without the chain-dependent friction but retains the same routine queue, bids and opening accounts. At a 50% target the chain-coupled variants end at approximately 302 and 177 EH/s under the two price rules, versus 522 and 443 EH/s with that settlement channel disabled. Corresponding arrears are about USD 5.39 and 5.47 million in the coupled cases and zero in their counterparts. These paths can have lower terminal queue counts under coupling while finishing with less work, because the queue reflects the entire accumulated path. Cash arrears, lender write-offs and settlement throughput are separate. No lender write-off is realized in these four paths.
+
+![Modeled mining work, routine backlog and credit arrears in isolated and combined stress cases.](../figures/development/coupled-paths.png){#fig-final-coupled-trajectory}
+
+Increasing the tariff by 30% and lowering refinancing availability to 10% in the half-price scenario produces near-cessation and only one post-shock retarget. The combined variant adds USD 200 million of funded operating support, reduces scheduled principal payments by 75% after the initial two weeks of stress and includes an undrawn USD 30 million warehouse ceiling. It produces repeated adjustments in the same horizon. A finite support payment can postpone failure or change later difficulty without supporting a permanent level of work. In the separately matched support-only fixture, the funded path reaches ten retargets at daily, half-day and quarter-day resolution and eleven at one-eighth-day resolution. Final work is about 225, 510, 342 and 519 EH/s, respectively. The unfunded counterpart reaches one retarget and finishes below 1 EH/s at every tested resolution. A rescaled fine-step scenario preserves the daily price lag and fixed one-day backlog interpretation. Business decisions can still be taken more frequently and move realized states near a threshold. The exact terminal work is therefore reported as a scenario artifact, not a robust point result.
+
+## Structured robustness over competing closures {#sec-structured-robustness}
+
+A fixed seed places 48 points across separate stratified ranges for the price target, price impact, available bid money, refinancing ceiling, collateral haircut, dispatch response, congestion, electricity tariff, efficiency, fee target and investment hurdle. Each point is run with the reference closure and five separately changed structural or timing choices. Pair the points before counting differences. The reference uses a stationary operating opening under the expected clock. All reference points reach at least one later adjustment and 13 end below 1 EH/s. With inherited opening conditions, 17 points reach no later adjustment and 17 end below 1 EH/s. With strict immediate dispatch, three reach no later adjustment and 32 end below 1 EH/s. Reducing the time step to half a day preserves whether the reference reaches any later adjustment in all 48 cases and changes one point's final status relative to 1 EH/s. Independent epoch timing and cash deadlines can leave a viable trade-off even where numerical terminal work remains sensitive.
+
+![Outcomes for 48 matched parameter designs across alternative opening, market, dispatch and within-day timing rules.](../figures/development/sensitivity-outcomes.png){#fig-final-sensitivity-map}
+
+The counts summarize a design, with no estimated population weights. They separate parametric changes within a system of equations from replacing its operating and refinancing behavior altogether. The reference produces repeated adjustments at half price under some conditions and the same target can cause extended near-zero work under another opening. Those differences are evidence of mechanism sensitivity; they cannot be used to assign real-world shutdown frequencies.
+
+## Restoration and path dependence {#sec-restoration-hysteresis}
+
+The combined tariff and price intervention began on day 15 in four matched cases. Removing it at days 25, 40, 70 and 110 restored the initial price target, tariff and ordinary refinancing rule. All four recovered substantial work by day 180. They ended with roughly 552, 528, 702 and 712 EH/s while their modeled backlogs ended at 219, 95, 3,269 and 9,032. The longer interventions left substantial queues even when work had recovered, and the short-horizon ranking by work changed with the last retarget. The permanent intervention did not reproduce those recoveries. This demonstrates finite-horizon dependence on the inherited difficulty, queue and funded fleet. It does not establish multiple long-run attractors at constant fundamentals.
+
+
+## Financing and price simulations {#sec-wp044-092}
+
+The paired comparisons run scenarios B, C, D and J through the unchanged dynamic sector ledger. They add market-settlement attribution. The iteration 01 and 02 archives preserve the opening stocks, mining duties, collateral accounting and research checkpoint. The parameter choices are conditional and no relation is treated as an estimated forecasting equation.
+
+
+### B and C. Demand targets and financing pass-through {#sec-wp044-092-01}
+
+The archived programme's expansion and tightening cases change the BTC price target, the miner borrowing rate and the maximum flow of refinancing. The new comparison applies those changes from period 1 so the opening interest rate and policy target change at the same time. The matched control starts from the same stocks and repayment schedule. Its price target and borrowing rate are unchanged. The control suppresses the forced-sale price feedback term to establish a fixed-purchase-price counterfactual. The demand-only and financing-only cases likewise suppress that term. Thus the joint case and decomposition are controlled comparisons under stated behavioural assumptions. They do not partition an empirically identified treatment effect.
+
+| Case | End price USD/BTC | End hash EH/s | 180-day electricity TWh | Lender write-offs USD m |
+|---|---:|---:|---:|---:|
+| Matched control | 47,362 | 727 | 55.61 | 0 |
+| B. Expansion, joint | 68,675 | 885 | 69.11 | 0 |
+| B. Demand target only | 68,675 | 883 | 69.11 | 0 |
+| B. Financing only | 47,362 | 729 | 55.63 | 0 |
+| C. Debt-deflation, joint | 28,017 | 384 | 22.52 | 30.76 |
+| C. Demand target only | 30,786 | 393 | 23.14 | 27.27 |
+| C. Financing only | 47,362 | 725 | 55.58 | 0 |
+| C. Joint, shallower coin market | 28,588 | 402 | 22.78 | 70.59 |
+
+Expansion lowers the miner borrowing APR from 9% to 5.5% and sets the refinance fraction to 0.55. Debt-deflation raises the APR to 15% and lowers the refinancing fraction to 0.06. The financing-only changes to end work are small compared with changes required by the price scenario in this model. They depend on current cash, installed work, absence of sustained large mining arrears and the assumed ability to sell BTC. These paths do not associate the target shifts with measured macroeconomic changes.
+
+The debt-deflation run with weaker cash bids shows an important distinction between market marks and losses. Shallower settlement accepts fewer collateral coins for cash. It increases write-offs from roughly USD 31m to USD 71m despite yielding a higher final marked BTC price. The full path records separately cash auctions, native collateral taken in kind and additional BTC sold by miners. In the base deflation case, auctions sell approximately 4,912 BTC and another 41,088 BTC are taken in kind. The latter reduce loan claims using a 35% collateral haircut and do not hit the sale-impact mechanism as auction flow. The markets remain stylized. Spot transactions settle as paired changes in deposit and native BTC ownership. Confirmation delays, repo re-use and off-chain clearing failures are absent.
+
+
+### D. Eight price targets and the role of the utilization floor {#sec-wp044-092-02}
+
+The model moves toward a price target at a stated daily rate with a cap on log-price changes. With the extra-sale feedback disabled, the terminal price converges to the requested fixed target. This is a target shock applied on day 15 and not an instantaneous order-book mark. The sales-feedback cases leave the target fixed while prior-day filled collateral auctions and miners' additional cash sales can reduce subsequent marks. Lower cash bids provide a separate settlement experiment. The legacy sensitivity holds the price-impact rule fixed and restores the earlier 6% minimum utilization target. All variants retain the same block subsidy and calendar horizon.
+
+| Target shock | End work, target only EH/s | Post-shock expected blocks, target only | End work with zero floor and feedback EH/s | End work with legacy floor and feedback EH/s |
+|---|---:|---:|---:|---:|---:|
+| −25% | 627 | 22,537 | 610 | 602 |
+| −50% | <1 | 674 | <1 | 231 |
+| −75% | <1 | 525 | <1 | 175 |
+| −90% | <1 | 520 | <1 | 135 |
+| USD 20,000 | <1 | 603 | <1 | 239 |
+| USD 10,000 | <1 | 521 | <1 | 86 |
+| USD 8,000 | <1 | 520 | <1 | 96 |
+| USD 5,000 | <1 | 520 | <1 | 165 |
+
+The minus-25% case retargets on day 36 under the price-only setting. The seven deeper price-only cases produce no retarget after the shock by day 180. Positive-floor runs retain enough work to eventually lower scheduled difficulty, with path-dependent timing and subsequent price feedback. They can show higher terminal work despite a lower target because of discrete retargets, differing timing and liquidity paths. End work near zero is a consequence of the represented cohort cost curve at inherited difficulty, plus installed retirement and gradual decay. It is not a measured shutdown price or probability that Bitcoin ceases operation. Some power may be available below the modeled cutoff, and the model omits real-world entry, subsidies, shifting security demand and miner geography. A low-work day implies limited protocol throughput and scheduled issuance. It does not by itself imply bankruptcy of any operator, whose ability to pay depends on cash, inventory, future revenue, debt and counterparties.
+
+![Price-grid closure comparisons and conditional distribution of end work](../figures/21-stress_grid.svg)
+
+
+### J. Paired design sensitivity {#sec-wp044-092-03}
+
+Ninety-six stratified draws cover explicit intervals for the demand target, price impact, BTC and bond bids, financing, reserve redemptions, tariff and APR. The draws use seed 78405. Each input pair is reused with the standard zero dispatch floor, the legacy 6% floor and zero floor with price feedback suppressed. The design represents an equal spread across assumed parameter intervals. It is not an estimated distribution for these parameters or the frequency of real-world volatility and exposure. Design quantiles and counts describe the tested inputs and their closure only.
+
+| Joint stress design | Median end work EH/s | Median end price USD/BTC | Median 180-day energy TWh | Draws with post-shock retarget |
+|---|---:|---:|---:|---:|
+| Zero floor, all additional sales enter feedback | <1 | 25,713 | 5.65 | 27 of 96 |
+| Legacy floor, all additional sales enter feedback | 455 | 24,482 | 24.76 | 96 of 96 |
+| Zero floor, additional sales excluded from feedback | <1 | 26,467 | 5.87 | 28 of 96 |
+
+In the zero-floor design, end-price 5th and 95th percentiles are USD 18,148 and 33,134. End work ranges from below 1 EH/s at the 5th percentile to 611 EH/s at the 95th. These values quantify how much this parameter design spans qualitatively different regimes. The indicator for under 1 EH/s is a reportable scenario outcome, not a measure of attack feasibility. The number of draws reaching it was 63 in the zero-floor case, zero under the legacy floor and 62 with feedback disabled. Post-shock block and issuance totals measure the throughput consequence directly. Lost lender assets, accrued supplier bills, unmatched bank funding payments and unavailable borrower cash are distinct from all of these measures.
+
+Rank correlations on the retained draws describe within-design associations. Terminal work below 1 EH/s is tied at zero for rank calculations, to prevent harmless numerical decay in near-idle paths from ranking outcomes. Constant outcomes have no rank coefficient. The paired-effects file computes empirical quantiles of draw-by-draw differences. The legacy floor raised median end work by 281 EH/s and median use by 16.55 TWh on this paired basis. The central 90% of paired work changes spanned −16 to +605 EH/s. Differences in price and retarget timing can reduce terminal work in some cases even when the utilization lower bound rises. A forecast distribution would require empirical parameter and error distributions, dependence across inputs, sampling choices and held-out settlements across actual funding shocks. None is claimed here.
+
+
+### Verification {#sec-wp044-092-04}
+
+From the research root, use the Python environment already used for iteration 01. The stress suite uses the archived anchor and the iteration-01 sector model without changing it.
+
+```powershell
+$env:PYTHONDONTWRITEBYTECODE = '1'
+python iterations/02/stress/stress_program.py
+python iterations/02/stress/audit_stress.py -v
+python iterations/02/stress/plot_stress.py
+```
+
+The deterministic cases store 43 sets of parameters and 7,740 daily rows. The sensitivity files include all 96 input rows, 288 outcome rows and paired closure differences. The independent CSV audit recomputes block, issuance, energy, loan loss, settlement and retarget identities and checks that each input occupies every stratum exactly once. Internal stock-flow and physical assertions run throughout. The ledger statuses for IX.B, IX.C, IX.D and IX.J remain Implemented but unvalidated until historical evidence can establish the joint funding and demand closure, distribution of dispatch costs, actual settlement limits, and identifiable shock sources.
+
+
+## Signed stock and flow checks for the complete stress design {#sec-wp044-122}
+
+The original Monte Carlo and deterministic stress results can be reproduced with full account detail. The replay runs **43 deterministic cases** and **288 sensitivity cases** across 96 paired draws, with the same settings and initial conditions as the existing study. It returns **59,580 modeled days** with gross postings and signed end-of-day sector balances. The producer rechecks each saved stress outcome, including settlement volumes when originally reported. The original outputs remain the frozen comparisons.
+
+The archive-only checker sums the daily gross changes by instrument, holder and obligor, then rebuilds sector stocks and marked net worth. It verifies **3,730,653 gross postings**, **2,442,834 bilateral position closes** and **5,314,590 signed cells**, including openings. It checks 33 observed event-category-instrument combinations, physical additions and retirements, energy conversion and loss, scheduled reward changes at epoch boundaries in the expected-block paths, and fuel and material continuity. Cumulative financial obligations are paired and nonnegative. Native BTC changes with subsidy and transfers. Receipts, cash defaults and per-sector revaluations remain separate. The replay verifies the stated model identities and leaves parameter estimation to the evidence chapters. [Case and closure index](evidence-access.qmd#ev-83856b776675da) · [Enforced event classes](evidence-access.qmd#ev-0424cbee40ad8a) · [Coverage](evidence-access.qmd#ev-dd02e2a4cffef6).
+
+| Model component | Existing independent check |
+| --- | --- |
+| Original sector dispatch, accounting and financial liquidity | [Prototype and expanded accounts](independent-accounts.qmd#sec-wp044-140) |
+| Public spending and external obligations | [Fiscal extension](public-external.qmd#sec-wp044-093) · [Coupled accounts](independent-accounts.qmd#sec-wp044-178) |
+| Borrower delinquency, queues and collateral workouts | [Core transition and openings](independent-accounts.qmd#sec-wp044-163) · [Restructuring](independent-accounts.qmd#sec-wp044-157) · [Holder puts](collateral.qmd#sec-wp044-015) |
+| Central-bank reserves, deposit funding and maturity | [Reserve regime independent review](independent-macro.qmd#sec-wp044-156) |
+| Clearing-member default, lender contagion and buyer constraints | [Clearing audit](independent-market.qmd#sec-wp044-158) · [Second-link default](runs.qmd#sec-wp044-032) · [Bid concentration](clearing.qmd#sec-wp044-033) |
+| Equipment capital, recovery and physically constrained turnover | [Capital recovery](fleet-rebound.qmd#sec-wp044-031) · [Hardware and resource paths](fleet-rebound.qmd#sec-wp044-018) |
+| Source-and-use signs, instrument valuation and validation services | [Transaction-flow reconciliation](sfc-matrices.qmd#sec-wp044-034) · [National-account bridge](institution.qmd#sec-wp044-009) |
+
+These are controlled model runs. Closure comparisons vary a price target, funding access, dispatch constraint or settlement condition in coordinated scenarios. Treatment of that input is verified by the comparator outcomes and account identities. The resulting conditional responses have no implied frequency in historical markets.
+
+Use the [archived cases](evidence-access.qmd#ev-a4512fdb1ec2ed) with the [independent checker](evidence-access.qmd#ev-f93c9c38616dbf) for a separate balance audit. The [producer](evidence-access.qmd#ev-cfc7b4340027f4) calls the prior stress and sector models with detailed output enabled and generates the archive.
+
+

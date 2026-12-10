@@ -1,0 +1,122 @@
+project:
+  type: book
+  output-dir: _book
+  resources: [assets/, downloads/, CITATION.cff, references.bib, evidence-links.bib, third-party-notices.txt]
+book:
+  title: "The Political Economy of Bitcoin"
+  subtitle: "Money, mining and financial fragility"
+  author: SamSteProjects
+  output-file: the-political-economy-of-bitcoin-monograph
+  downloads: [pdf, epub]
+  site-url: https://samsteprojects.github.io/ThePoliticalEconomyOfBitcoin/
+  repo-url: https://github.com/SamSteProjects/ThePoliticalEconomyOfBitcoin
+  search: true
+  sidebar:
+    collapse-level: 1
+  chapters:
+    - index.qmd
+    - chapters/literature.qmd
+    - chapters/scope.qmd
+    - chapters/reader-summary.qmd
+    - chapters/edition-disclosure.qmd
+    - part: "Bitcoin as a monetary and economic institution"
+      chapters:
+        - chapters/institution.qmd
+        - chapters/history.qmd
+        - chapters/authority.qmd
+    - part: "Competing schools of economic thought"
+      chapters:
+        - chapters/theory-intro.qmd
+        - chapters/post-keynesian.qmd
+        - chapters/austrian.qmd
+        - chapters/marxian.qmd
+        - chapters/monetarism.qmd
+        - chapters/financial-economics.qmd
+        - chapters/institutional.qmd
+        - chapters/ecological-theory.qmd
+        - chapters/theoretical-synthesis.qmd
+    - part: "Bitcoin and the global monetary economy"
+      chapters:
+        - chapters/credit-accounts.qmd
+        - chapters/credit-countries.qmd
+        - chapters/bank-balance-sheets.qmd
+        - chapters/offshore-dollar.qmd
+        - chapters/market-claims.qmd
+    - part: "Bitcoin as a liquidity-sensitive asset"
+      chapters:
+        - chapters/liquidity.qmd
+        - chapters/news.qmd
+        - chapters/valuation.qmd
+    - part: "The industrial economy of Bitcoin"
+      chapters:
+        - chapters/competition.qmd
+        - chapters/hardware.qmd
+        - chapters/issuer-evidence.qmd
+        - chapters/workouts.qmd
+    - part: "Ecological and biophysical economics"
+      chapters:
+        - chapters/physical-accounting.qmd
+        - chapters/electricity-markets.qmd
+        - chapters/fleet-rebound.qmd
+    - part: "The stock-flow consistent framework"
+      chapters:
+        - chapters/sfc-core.qmd
+        - chapters/sfc-matrices.qmd
+        - chapters/credit-regimes.qmd
+        - chapters/public-external.qmd
+    - part: "Financial fragility and debt-deflation"
+      chapters:
+        - chapters/collateral.qmd
+        - chapters/clearing.qmd
+        - chapters/runs.qmd
+    - part: "Dynamic numerical experiments"
+      chapters:
+        - chapters/anchors.qmd
+        - chapters/stress.qmd
+        - chapters/fees.qmd
+    - part: "Long-run viability and comparative synthesis"
+      chapters:
+        - chapters/viability.qmd
+    - chapters/independent-core.qmd
+    - chapters/independent-accounts.qmd
+    - chapters/independent-market.qmd
+    - chapters/independent-macro.qmd
+    - chapters/independent-industry.qmd
+    - chapters/independent-fees.qmd
+    - chapters/independent-synthesis.qmd
+    - chapters/research-limitations.qmd
+    - chapters/data-rights.qmd
+    - chapters/archived-reproduction.qmd
+    - chapters/glossary.qmd
+    - chapters/references.qmd
+    - chapters/research-gates.qmd
+    - labs.qmd
+    - chapters/evidence-access.qmd
+bibliography: references.bib
+link-citations: true
+lang: en-US
+format:
+  html:
+    theme:
+      light: [cosmo, styles/book.scss]
+      dark: [darkly, styles/dark.scss]
+    css: styles/book.css
+    toc: true
+    toc-depth: 2
+    number-sections: false
+  typst:
+    toc: true
+    toc-depth: 1
+    citeproc: true
+    number-sections: false
+    template-partials: [styles/typst-show.typ]
+    include-in-header: styles/print.typ
+    filters: [scripts/monograph-print.lua]
+  epub:
+    toc: true
+    toc-depth: 2
+    number-sections: false
+    epub-cover-image: figures/illustrations/cover.png
+    filters: [scripts/monograph-print.lua]
+execute:
+  enabled: false

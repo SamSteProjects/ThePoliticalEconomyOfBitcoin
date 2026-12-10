@@ -1,0 +1,168 @@
+# Monetary accounts and the expanded-sector model {#sec-sfc-core}
+
+The preceding parts distinguish cash expenditure, credit, physical investment and delivered services. The sector accounts put those boundaries into one dated journal. Each financial asset has its own counterpart where the model represents a liability. Separate asset, quantity and valuation accounts make the consequences of changing the rules traceable.
+
+## Building the accounts from settlement transactions
+
+The model’s financial accounts distinguish a reserve asset, a deposit claim on a bank and a loan owed to a bank. Its physical accounts retain units of bitcoin, electricity, thermal fuel and hardware. A value expressed in one column can appear as a liability to another sector. A measure of hardware, energy or work does not become a financial claim just because the model attaches a price to it.
+
+Consider a miner borrowing 100 currency units from Bank A and paying an equipment supplier who uses Bank B. Bank A first creates a deposit for 100. An 80-unit purchase then transfers 80 of that deposit, with reserves moving from Bank A to Bank B. Take the two banks’ reserve holdings and the miner’s property as opening conditions. The table shows changes to closing balance-sheet positions, using signs positive for assets and negative for liabilities.
+
+| Account, in common currency units | Miner | Supplier | Bank A | Bank B | All sectors |
+|---|---:|---:|---:|---:|---:|
+| Miner loan | −100 | 0 | +100 | 0 | 0 |
+| Bank A deposit | +20 | 0 | −20 | 0 | 0 |
+| Bank B deposit | 0 | +80 | 0 | −80 | 0 |
+| Settlement reserves | 0 | 0 | −80 | +80 | 0 |
+| Equipment at transaction price | +80 | −80 | 0 | 0 | 0 |
+
+![The 100-unit loan creates a paired asset and liability. The purchase transfers 80 units of deposits and reserves between banks.](../figures/learning/monetary-circulation.png){#fig-loan-payment}
+
+The equipment row assumes equal carrying values and excludes any producer markup. A sale above carrying value changes the supplier’s equity. A later change in the market value of the same equipment changes owner equity as revaluation. A later impairment on the bank’s loan changes the creditor’s asset and may affect bank equity before extinguishment of the borrower’s legal obligation. Those changes require their own timing and economic interpretation.
+
+For instrument $j$ and sector $s$, use a signed closing position $B_{s,j,t}$, transactions $T$, revaluation $V$ and other recognised changes $W$,
+
+$$
+B_{s,j,t}=B_{s,j,t-1}+T_{s,j,t}+V_{s,j,t}+W_{s,j,t}.
+$$
+
+For a paired financial instrument in consistent valuation, every paired financial posting enters with offsetting holder and obligor signs. That identity can be verified at each event or after aggregating to the daily table. The source-and-use projection uses a different convention. A sector acquiring a financial asset uses funds, while a corresponding liability issue provides funds. The conversion between balance-sheet and source-and-use signs must be explicit when reconciling an estimated flow against a modeled stock. The expanded-sector matrix later traces the posting through to marked equity across all 16 sectors.
+
+
+## Expanded-sector gross postings and closing account schedules {#sec-wp044-035}
+
+The expanded sector model previously saved gross journals and signed closing matrices for its control and stress cases. This edition exports the same account schedules for all thirteen cases using the original saved configurations. Financial positions retain the holder and obligor. Native BTC has ownership and valuation records. Energy, equipment and resource balances have physical units. The exporter changes no scenario rule or original file.
+
+| Archive scope | Rows or values |
+| --- | ---: |
+| Simulated case-days plus thirteen separate openings | 2,340 |
+| Archived daily numeric values checked against the original simulation outputs | 107,640 |
+| Gross postings, including openings | 148,822 |
+| Bilateral closing positions | 93,750 |
+| Signed sector and memorandum rows | 206,538 |
+
+The ZIP contains four CSVs for gross postings, bilateral closes, signed sector closes and selected daily physical and price controls. Events identify paid principal, asset formation, loan write-offs and book depreciation separately. Carrying values, dollars and physical amounts follow the original model units. Monetary and USD valuation lines use millions of dollars. Native BTC uses coins. Electrical usage is in MWh, thermal inputs in MWh of heat and equipment mass in modeled tonnes. The export preserves original output rows with zero balances. Day-0 representations can repeat sector keys where distinct counterparties are involved. Subsequent dates consolidate each instrument by sector.
+
+The independent replay checks every opening or closing account in the selected archive and evaluates additional native issuance, valuation, liability, equity, energy and material identities. Output comparisons verify all original daily values. Independent reconstruction covers the identities documented in the [separate audit](independent-accounts.qmd#sec-wp044-140). Each other modeling extension has its own schedule and replay. [Four-member archive](evidence-access.qmd#ev-8976d8f83ac685) · [Case summaries](evidence-access.qmd#ev-8f1f7c88074731) · [Coverage record](evidence-access.qmd#ev-e715b096083f09) · [Producer](evidence-access.qmd#ev-16e22a2a3ac9ea)
+
+Fixed-capital consumption in the ledger is ordinary model depreciation. The underlying model does not post an equipment impairment or a salvage transaction when devices retire. The material schedule tracks modeled recovery into new hardware and waste separately. Documented issuer impairments and sale proceeds supply evidence at their disclosed financial perimeter. An issuer total does not give an impairment or recovery value for a specific set of retired devices. [Issuer capital evidence](hardware.qmd#sec-wp044-019) · [Recycling and lifecycle evidence](physical-accounting.qmd#sec-wp044-017) · [Original gate review](independent-accounts.qmd#sec-wp044-141)
+
+
+## Transition from the archived core to expanded sectors {#sec-wp044-036}
+
+The original v0.1 simulator and its published tables remain at their release paths. The replay checks the original SHA-256 records for the simulator, parameters, test, accounting extraction and four day-one accounting exhibits. It then runs the released simulator and the existing expanded sector model side by side from the same parameter file. The two paths share the exact expected-block and difficulty-retarget function.
+
+
+### Opening account bridge {#sec-wp044-036-01}
+
+The original and expanded models each begin with 20,122,909.375 units of native BTC, including 38,000 held by miners. They share $1.8 billion of miner deposits, $60 billion of other deposits, $6.4 billion of miner bank debt and $13.833 billion of mining capital. The expanded model divides the other native holdings and deposits among named sectors. Custody balances appear as a memorandum line without creating an additional native asset. Native units never acquire an issuer liability. [Opening bridge](evidence-access.qmd#ev-34a98b13f3e932)
+
+The following changes arise from the expanded opening accounts. All entries are expressed in billions of U.S. dollars.
+
+| Opening instrument or aggregate | Core | Expanded |
+|---|---:|---:|
+| Bank loans to borrowers other than miners | 0 | 1.4 |
+| Nonbank loans | 0 | 0.36 |
+| Public bonds | 0 | 64.7 |
+| Reserve claims | 0 | 5.0 |
+| Stablecoin claims | 0 | 1.0 |
+| Legacy bank real assets | 61.0 | 0 |
+| Bank net worth | 5.6 | 7.0 |
+| Consolidated net worth | 1,027.901 | 966.901 |
+
+The original commercial bank starts with a $61 billion real asset. The expanded bank instead holds $56 billion of government paper and $5 billion of reserve claims. Both have named counterpart liabilities. The $1.4 billion of additional bank lending increases the expanded bank's opening equity by the same amount on this parameterization. The matching borrower liabilities offset those assets in consolidated net worth. Removing the real asset reduces consolidated net worth by $61 billion. This is an opening modeling choice rather than a flow, valuation loss or observation of an actual bank.
+
+
+### Aligned operating paths and dynamic accounts {#sec-wp044-036-02}
+
+Aligning the active utilization floor at its original 6% and holding price feedback at zero gives the same first-day mining operation. Both simulations yield 888.107428 EH/s, 123.136011 expected blocks, 384.800033 BTC of subsidy, 3.186016 BTC of fees and $20.549846 million in power cost. Total expanded day-one deposits are $1.183562 million lower. The original model immediately distributes all bank interest to other nonbanks. The expanded model spends one-quarter of received interest and retains the rest. The journal accounts for the entire first-day deposit difference. [Aligned day one](evidence-access.qmd#ev-8d685d4369f63b)
+
+Under the same aligned price and utilization settings, capital spending first differs on day 29. Active work and expected blocks first differ on day 30. Difficulty first differs on day 39. Capital investment in the expanded model also requires activity and available cash. The resulting physical divergence can feed back into the shared retarget rule through a different block-arrival path. [Aligned operating path](evidence-access.qmd#ev-cd0b0b00a7cf9e)
+
+A second comparison tests each model's own control and its endogenous response to a price target of 48% of the opening price. This comparison holds the opening financial and operating parameters where the account definitions coincide. It retains each model's own price feedback, borrowing, cash waterfall and capital formation behavior. The 120 paired dates verify the core deposit and loan movement, native issuance, revaluation, bank net worth and productive capital identities. The expanded journal independently reconstructs native holdings, loan balances, deposits and capital, verifies that fee transfers net to zero, and checks that named financial claims and liabilities cancel in consolidated net worth. The core's loan measure covers miner bank debt, and the expanded measure covers all bank and nonbank loans. The levels should therefore be read against the opening bridge. [Daily roll-forward](evidence-access.qmd#ev-7aaf2967a4fcc8)
+
+The transition verifies continuity of the opening mining and monetary stocks and discloses which differences come from account boundaries and behavioral changes. The simulated paths are accounting and mechanism evidence under their declared assumptions. Neither path is used here as an empirical estimate of counterparties' balance sheets. [Replay](evidence-access.qmd#ev-3b63a5d9957543)
+
+
+## Sector accounts, electricity and financial stress {#sec-wp044-089}
+
+This supplement extends the archived day-by-day model and journal examples. It uses the original difficulty-retarget function and parameter file. The extended scenarios test accounting and mechanisms under explicit assumptions. They do not estimate the balance sheets or behaviour of Bitcoin's counterparties.
+
+
+### Executed results {#sec-wp044-089-01}
+
+| 180-day case | End price USD/BTC | End active EH/s | Facility electricity TWh | Loan write-offs USD m | Peak queued stablecoin redemptions USD m | First post-shock retarget |
+|---|---:|---:|---:|---:|---:|---:|
+| Matched control | 46,002 | 717.4 | 55.5 | 0.00 | 0 | Day 28 |
+| Joint stress | 22,734 | <0.01 | 5.6 | 25.91 | 338 | None by day 180 |
+| Joint stress, shallower auctions | 22,734 | <0.01 | 5.7 | 81.19 | 346 | None by day 180 |
+| Joint stress, reserve facility | 22,734 | <0.01 | 5.6 | 25.91 | 0 | None by day 180 |
+| Joint stress, original 6% target floor | 21,950 | 168.6 | 22.1 | 25.91 | 338 | Day 83 |
+| Joint stress, fixed difficulty | 22,734 | <0.01 | 4.7 | 25.91 | 338 | Disabled |
+| Joint stress, no forced-sale price feedback | 22,734 | <0.01 | 5.8 | 65.31 | 338 | None by day 180 |
+
+The paired scenarios keep the common opening stocks, repayment schedule and timing. The joint shock arrives on day 15. It lowers the price target to 48% of the opening price, requests redemption of 65% of outstanding stablecoins and lowers the ceiling on new miner bank credit. The legacy schedule also drains funding by requesting up to USD 30m of nonbank bank-loan repayment each day for 15 days in every path, including the control. An auction closes a secured investor position on day 15 and a treasury position on day 16. Central-bank purchases in a reserve-facility experiment settle the queue immediately. This policy directly changes the stablecoin reserve market only. Its market impact is deliberately isolated from BTC price formation, so the BTC series is identical to the joint stress path by construction.
+
+The no-floor joint case produced its only retarget on day 5, before the stress. The positive-floor case shows that a small modelled activity floor and ensuing difficulty adjustments can have a large effect on network work. Real mining could have additional low-cost sites, heterogeneous curtailment options and unleveraged operators that stay active when represented cohorts exit. The work collapses in this calculation because the adopted avoidable-cost curve is sufficiently restrictive at the shocked price and inherited difficulty. It is a sensitivity finding, with no empirical implication that the actual network would come to a halt at this price. Opening conditions also fail to sustain the initial 988 EH/s in the continued model's control. This sustains the previous dispatch audit's finding about the opening inconsistency and does not settle the held-out validation task.
+
+The deeper auction matches cash bids against a larger share of distressed collateral and reduces write-offs relative to the shallow auction. Removing sale-price feedback delays a collateral threshold crossing, so liquidation occurs at a different price and bid mix. That change raises write-offs in this particular deterministic closure even as it removes direct price amplification from prior-day forced sales. Treating endogenous impact as a simple monotone scalar loss multiplier would miss the contractual timing. There is no consolidated exposure matrix, recovery-rate evidence or exogenous identification for these results.
+
+![Conditional price, mining work, redemption queue and write-offs](../figures/17-sector_stress.svg)
+
+
+### Stock and transaction model {#sec-wp044-089-02}
+
+Native BTC appears once at its beneficial owner. Its end-of-day reported USD value changes with both BTC movements and opening-quantity revaluation. Custody and collateral appear as memorandum lines. An exchange earns fees and holds its own deposit but carries no balance-sheet asset for client holdings. Stablecoins and loans have matched issuer or borrower liabilities, and reserves are a commercial-bank asset and central-bank liability. Bonds held by the treasury-reserve vehicle, investors, bank and central bank are all claims on government. A bank loan draw creates a deposit and principal repayment extinguishes one. Nonbank loan draws and repayments shift deposits between counterparties. The accounting measures bank retained interest via lower deposits after bank operating expenses. Purchased hardware adds to the mining capital stock and depreciation reduces it independently of cash.
+
+For a secured loan, the borrower first pays from available cash. At 75% loan-to-pledged-value, the entire balance accelerates. Cash auctions sell at the modelled market price within available bids. A lender may also take possession of collateral against the debt at 65% of prevailing value. The lender writes off remaining debt and the asset and liability clear symmetrically. This scenario deliberately simplifies the waterfall to a same-day, contract-specific process. It tracks a separate nonbank credit intermediary and its bank funding, but does not model derivatives margining, run resolution or lender-wide insolvency transfers. The stablecoin reserve book is money and bonds valued at par. Redemption transfers reserves in cash and extinguishes stablecoin liabilities. Reserve fire-sale discounts, duration, statutory eligibility and treatment of different stablecoin designs are outside these closures.
+
+Forecast price adjusts toward an assumed conditional target. The log gap is reduced by a coefficient times the previous day's additional sales divided by 450 BTC and the daily log change is capped at 0.18 in either direction. Buyers have per-day bids and deposit ceilings. Neither the coefficient, the bid caps nor the conditional price target was estimated from realized order flow. Mining dispatch uses the original smooth rule, with zero lower target in the extended case unless the legacy floor is reinstated. Sales cover routine disposal and shortfalls. Actual deposits and credit constraints limit cash settlement. Suppliers may accrue matched arrears. No emergency equity transfer is assumed. Miners can build new productive capital from available cash, subject to a margin and utilization hurdle. Modelled plant and supplier capacity are aggregate. Each stylized sector has one institutional role and some sectors have limited dynamics. The government has outstanding claims but no fiscal rule, the external sector acts as a domestic-currency buyer without FX, and the custodian provides only an aggregate fee and memorandum account. The model does not cover unrestricted household production, employment or a general macro closure.
+
+The long matrices and event journals report both financial and nonfinancial positions for the control and stress, including opening at day 0. The journal reports changes to the listed holder position. A financial obligor receives the opposite-signed change. The daily balance files include signed stocks by sector and separate revaluation, units and memorandum rows. A user can pivot these text outputs on the sector column. This is a stock-flow implementation with a transaction journal, rather than a complete system of national production, consumption and capital accounts.
+
+
+### Physical layer and efficiency {#sec-wp044-089-03}
+
+The engineering layer uses wall electricity for hardware plus facility overhead. Generators first dispatch the nonthermal fund up to 16 GW times a 0.60 assumed service fraction, then dispatch a 23 GW thermal fund at up to 0.90. Transmission and distribution remove 5% of generated energy. Thermal fuel input is metered in MWh thermal and converted to electrical output at the inherited 40% efficiency. The model retires hardware capacity at an assumed rate and separately depreciates the dollar carrying amount. New production uses virgin fabricated-equivalent mass or material recovered from retired units. Residual equipment leaving the represented system is recorded as tonnes. Fuel and the fabricated-equivalent material reservoir remain finite throughout the run. They have scenario openings and no link to measured mineable reserves or primary exergy. This application follows the stocks, flows and productive funds distinction, with a narrow mining-sector boundary. [Dafermos, Nikolaidi and Galanis (2017)](https://doi.org/10.1016/j.ecolecon.2016.08.013).
+
+Two manufacturer configurations give physical conversion cases. The S21 XP manual lists 18.7 kg for 270 TH/s, roughly 69.3 t/EH/s. The S19j Pro 104T chart gives 14.6 kg and 104 TH/s, roughly 140.4 t/EH/s. The two devices were used to isolate the effect of assembly weight per unit of nameplate hashrate. Each case applies its own device mass conversion to the opening fleet, replacement hardware and retired units. The actual equipment mix remains unknown. The cases generate 2.89 to 5.87 kt of equipment leaving the scenario boundary over 180 days. Routing to reuse in the wider economy, recycling or landfill is unresolved. The historical device-retirement estimate by de Vries and Stoll used a model of economic lifetimes and a different fleet and year. Their estimate provides no ground truth for these simulated 180-day outflows. [BITMAIN S21 XP manual](https://support.bitmain.com/hc/en-us/article_attachments/38059219790617) [BITMAIN S19j Pro 104T specifications](https://support.bitmain.com/hc/en-us/articles/900006762746-S19j-Pro-Specifications) [de Vries and Stoll (2021)](https://doi.org/10.1016/j.resconrec.2021.105901).
+
+A 30% improvement in energy per hash lowers simulated facility electricity from 55.51 TWh to 46.40 TWh with investment disabled. The same efficiency shock with stronger investment uses 47.96 TWh and ends with 849 EH/s compared with 802 EH/s under zero investment. These runs retain the same price target, sale-impact rule and initial grid dispatch assumptions. Realized price can differ when sale pressure differs. The difference indicates partial engineering savings erosion through a modelled investment response. The empirical rebound coefficient remains unidentified. Fuel is a thermal-equivalent input, and operational emissions use a single illustrative 0.58 tCO₂e/MWh factor on thermal electricity. Supply-chain emissions and actual marginal power-system displacement require grid and mine observations.
+
+
+### Stationary competitive benchmark and later subsidy eras {#sec-wp044-089-04}
+
+The benchmark orders potential sites by dollar cost per active EH/s-day. At stationary difficulty about 144 blocks are expected each day, giving a gross budget of 144 times BTC price times the BTC subsidy and fee sum. Revenue per active EH/s-day equals that budget divided by active work. The algorithm fills each increasing cost step until supply equals demand for work. Partially filled steps break even. Full steps can earn inframarginal rents. The operating benchmark prices only avoidable cost on existing capacity. The replacement benchmark adds daily fixed cost and the annualized service cost of assumed capex at 9% for four years, with an unlimited higher-cost expansion step. The solver checks the operating conditions on every case.
+
+At the archived reference price and daily median fee, the sunk-cost benchmark clears at approximately 798 EH/s and the replacement benchmark at 512 EH/s. The handover's recent inferred work of 988 EH/s cannot validate or refute a stationary calculation on assumed marginal costs. It provides a discrepancy that calls for measured capacity by cost tier, financing and timing. One halving reduces the conditional budget to 50.45% of the current reference and the benchmarks to 474 and 320 EH/s. At a zero subsidy, full replacement gives approximately 2.9, 5.7 and 45.7 EH/s using the archived 5th percentile, median and 95th percentile of daily fees per expected block. Those fee values are drawn from the bundled aggregate daily record. They contain no information about minute-scale fee variability, policy changes or causal responses of demand to fees. The 0.75 BTC/block high-fee experiment gives 151 EH/s at the same USD price. The cases are a sequence of stationary conditional comparisons in height space. Achieving those heights or stationary difficulty in calendar time depends on persistent block production. No case estimates a security threshold.
+
+![Stationary work under alternative cost measures and later subsidy eras](../figures/18-sector_fee_eras.svg)
+
+
+### Reproduction and ledger coverage {#sec-wp044-089-05}
+
+From the original package root, with NumPy and Matplotlib available, run these commands. The scripts regenerate only files in this supplement.
+
+```powershell
+$env:PYTHONDONTWRITEBYTECODE = '1'
+python iterations/01/sectors/sector_model.py
+python iterations/01/sectors/epoch_equilibrium.py
+python iterations/01/sectors/monetary_extension.py
+python iterations/01/sectors/audit_sector_outputs.py -v
+python iterations/01/sectors/sector_figures.py
+```
+
+Use the saved test log, hash list, daily simulation table and closing sector matrices to audit the result. The independent CSV audit does not import the model. It rebuilds every archived sector-position roll-forward in the control and joint stress, verifies signed financial consolidation and BTC issuance, and checks scenario selection and daily physical bounds.
+
+| Items | Evidence added | Remaining acceptance gate |
+|---|---|---|
+| II.04 | Heterogeneous competitive optimum, alternate costs, explicit KKT checks and analytic fixtures | Matched industry cost and capacity observations and external validation |
+| V.02, V.03, V.04, V.06, V.07 | Executed paired-claim and native-quantity stocks, cash and stock matrices, active miners, issuance, loans, securities, stablecoins, fuel use, capital services | Full fiscal and external closure, legally heterogeneous instruments, production and income accounts, historical sector-level validation |
+| VI.01, VI.02, VI.03, VI.04, VI.05, VI.06 | Capacity and energy conversion, installed/active hardware, two manufacturer-anchored mass scenarios, recycling and depletion, operational emissions, matched efficiency paths | Metered technology and geography-specific mix, resource composition and end-of-life evidence, lifecycle boundaries, causal rebound |
+| VIII.01, VIII.02, VIII.03, VIII.04 | Dynamic collateral waterfall, lender write-offs, redemption queues, optional reserve facility and no price-feedback control | Dated contracts, measured liquidity, linked claims, derivative liquidation, statutory and systemic reach |
+| IX.I | Real output and labour utilization with four explicit settlement and lending closures | Behavioural calibration and production/investment dynamics |
+| IX.E, IX.F, IX.G, IX.H, IX.J | Executed tariff and efficiency comparisons, stationary subsidy/fee-era cases, combined stress and matched sensitivities | Fitted heterogeneity, calendar-time fee and halving dynamics, uncertainty based on observed inputs and tests across independent historical episodes |
+
+All additions remain computationally checked but empirically unvalidated. Evidence for a conditional mechanism is weaker than evidence for measured exposures or out-of-sample trajectories.
+
+

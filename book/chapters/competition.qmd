@@ -1,0 +1,225 @@
+# Competitive mining, costs and operating choices {#sec-competition}
+
+Market marks affect expected mining revenue. Operating, entry and shutdown choices also depend on power contracts, access to equipment and financing. The issuer comparisons show what can be learned separately from those expenditures and contractual arrangements.
+
+## Observed mining cost distributions and accounting boundaries {#sec-wp044-025}
+
+The original miner panel separates reported electricity, curtailment credits, BTC produced, depreciation and financing across filings. This extension reports within-issuer ranges and quantiles on a common filing-quarter window from March 2025 through September 2026. Earlier available quarters are also tabulated by issuer and metric. It does not pool incompatible accounting lines into an industry cost curve. [Original issuer-quarter panel](competition.qmd#sec-wp044-074) · [Earlier evidence](competition.qmd#sec-wp044-075) · [Recent miner cost and finance evidence](hardware.qmd#sec-wp044-026)
+
+| Reported measure in common-date sample | Quarters | Minimum, USD/BTC | Median, USD/BTC | Maximum, USD/BTC |
+| --- | ---: | ---: | ---: | ---: |
+| CleanSpark owned-site electricity | 7 | 42,656 | 45,385 | 52,463 |
+| Riot gross mining power | 7 | 40,412 | 46,313 | 58,585 |
+| Riot gross less reported power credits | 7 | 30,657 | 36,797 | 49,128 |
+| MARA owned-site purchased electricity | 7 | 33,735 | 39,235 | 48,611 |
+
+Riot's power-credit treatment moves the median and the spread. It represents invoiced or recognized offsets and leaves the value of the next avoidable MWh under a particular tariff open. CleanSpark’s estimated electricity cost divides power by the owned BTC denominator. MARA has a distinct issuer-wide BTC count across owned and other channels. Dividing owned purchased energy by the wider denominator would place the median at $20,093 per BTC in this sample. The source’s owned denominator yields $39,235. The mismatch is preserved as a check on accounting perimeter. [Observation-level filing references and formulas](evidence-access.qmd#ev-662a5cbabc169f) · [Within-issuer distribution values](evidence-access.qmd#ev-febf7a2b2cbc16)
+
+![Within-issuer costs for the common quarters. Lines span the sample minima and maxima, points are quarters, and diamonds are medians.](../figures/02-observed-cost-dispersion.png)
+
+The lower chart uses separate cost layers. CleanSpark’s reported owned-site revenue minus electricity, miner depreciation and directly reported miner financing has a median of −$5,170 per BTC and is negative in four of seven common quarters. Riot’s reported BTC production value minus reported segment cost and mining D&A has a median of −$197 across the six available quarters and is negative in three. Neither subtraction adds all corporate overhead. Price and financial accounting can change the margin without changing immediate profitability at an hourly electricity decision. MARA’s reported aggregate mining revenue is not used for an owned-site margin where the matching numerator is missing.
+
+These are issuer and period observations. They support the original empirical dispersion comparison and preserve gross and net inputs for comparative calibrations. Comparable hours, contract opportunity costs, delivered work at the same sites and disclosed installed fleet would be needed to estimate site shutdown and capital-entry thresholds in a competitive model. [Competitive model benchmark](theoretical-synthesis.qmd#sec-wp044-039) · [Measured Greenidge wholesale quantities](electricity-markets.qmd#sec-wp044-080) · [Replay](evidence-access.qmd#ev-65b578f4588dd9)
+
+
+## Competitive dispatch comparisons and joint mining holdouts {#sec-wp044-040}
+
+The original II.04 gate asks for a heterogeneous-cost free-entry and shutdown solution and comparison on matched data. IX.A asks for calibration to be frozen, complete joint outcomes to be held out, and a persistence benchmark. The archive supplies a conditional heterogeneous-cost solver and partial operating validation. This intake adds two calendar-aligned quarters of original Greenidge/Vulcan mining disclosures and discovers a directly distinguished CleanSpark mining-equipment cash series. The CleanSpark panel measures all six requested headings at a useful public-data resolution. The CleanSpark benchmark now includes two market-input versions of one frozen eight-output candidate with an independent replay. Neither version improves all outcomes in the two-quarter public sample.
+
+
+### Sources and clocks {#sec-wp044-040-01}
+
+- Use April 1 and July 1, 2026 as strict information cutoffs. All source publication dates used in the predictions strictly precede the relevant clock. The first full Greenidge quarterly operating panel available on April 1 was September 2025, and the latest on July 1 was March 2026. The 2025 annual report was published March 31 and is eligible for an inferred fourth-quarter sensitivity. Recovered market series observations are gated by the issuer's filing date in this replay, even though independent daily market providers may have published more current observations. The fee calculation uses the 30 archived daily dated Bitcoin observations before the clock. Archive vintage comparability for those protocol fees is an assumption. [Greenidge FY2025](https://www.sec.gov/Archives/edgar/data/1844971/000184497126000011/gree-20251231.htm) · [2025 Q3](https://www.sec.gov/Archives/edgar/data/1844971/000162828025051859/gree-20250930.htm) · [2026 Q1](https://www.sec.gov/Archives/edgar/data/1844971/000162828026035547/gree-20260331.htm)
+- Greenidge Q2 and Q3 original filings report company-owned mean active hashrate and company mining energy, BTC, revenue and incurred cost excluding depreciation and amortization. Hosting is presented in separate rows. Average market BTC price and network difficulty are different observations in the same original report. The original early filings print work on an implausible scale, including 578,130 under an EH/s label in Q2. Dividing those digits by one million is consistent with the stated roughly 1.0 EH/s installed company fleet and the later vintage's rounded 0.8 EH/s 2025 comparison and 0.6 EH/s 2026Q3. The extraction preserves original scale and adds an explicit normalized value. The recent rounded 0.6 EH/s was used as published. [Greenidge 2026 Q2](https://www.sec.gov/Archives/edgar/data/1844971/000162828026057159/gree-20260630.htm) · [Vulcan 2026 Q3](https://www.sec.gov/Archives/edgar/data/1844971/000162828026074207/gree-20260930.htm)
+- CleanSpark separately reports payments on miners and mining equipment, including deposits, as a consolidated investing cash flow. Fiscal year-to-date values for December 2025 and March, June and September 2026 are $18.497m, $14.808m, $32.374m and $42.340m, respectively, with December at the fiscal year start in calendar 2025. The signed quarter change in March is an implied −$3.689m. The archive does not establish the reason for this sign. March independently reports positive $27.402m in miners acquired over six months. The latter documents a difference between timing of payments and recognition of mining assets. The held June and September incremental payments were $17.566m and $9.966m. Do not infer completed plant capital, capital per installed EH/s, or payments excluding deposits from this row. Exact locators and source hashes are persisted. [CleanSpark March 2026 filing](https://www.sec.gov/Archives/edgar/data/827876/000119312526217036/clsk-20260331.htm)
+
+
+### Exact II.04 benchmark and held dispatch diagnostic {#sec-wp044-040-02}
+
+The model-side source is the cost-stack solver in project iteration 01, epoch_equilibrium.py and COMPETITIVE_AND_GOLD.md. Its free-entry/shutdown comparator is conditional on expected protocol revenue and stated cost schedules. The fresh matched diagnostic isolates the operating decision for one owned fleet with 1 EH/s rated capacity. Holding opening difficulty and BTC price fixed, implied daily expected BTC per EH/s equals 86,400 × 10^18 divided by difficulty in levels × 2^32, multiplied by subsidy plus preclock fees per block. The cost proxy divides previously reported mining cost by previously delivered EH-days. The desired activity fraction is 0.5 plus the proportional return-on-cost gap divided by 0.58, clipped to the interval from zero to one. Daily realized activity moves 0.16 of the way toward that target. Those coefficients come from the project's original parameter file. A fixed-work protocol forecast and observed-quarter persistence are paired with that dispatch rule. Cost and electricity remain linear in work within each prediction and the assumed observed intensities are constant. This diagnostic was designed retrospectively with deterministic dated rules. There is no contemporaneous forecast registration and the empirical test addresses incurred-cost dispatch.
+
+| Outcome | Q2 2026 held | Q3 2026 held | Direct persistence MAE | Incurred-cost dispatch MAE |
+| --- | ---: | ---: | ---: | ---: |
+| Owned active work, EH/s | 0.57813 | 0.6 | 0.12493 | 0.48885 |
+| Company mining energy, MWh | 32,712 | 34,357 | 4,959 | 22,215 |
+| Company mining BTC | 24 | 25 | 6.04 | 21.70 |
+| Mining revenue, USD millions | 1.685 | 1.802 | 1.244 | 2.511 |
+| Mining cost ex D&A, USD millions | 2.738 | 2.439 | 0.554 | 1.256 |
+| Common BTC price, USD | 71,750 | 70,901 | 24,236 | 24,236 |
+| Common network difficulty, trillions | 134.7 | 128.4 | 8.55 | 8.55 |
+
+- March's preclock incurred cost is $60,216 per EH-day and modeled subsidy-plus-fee revenue is $34,511 per EH-day. The rule projects desired work at zero and ends near zero in September. The company actually continued producing 25 BTC with a reported $637,000 mining gross deficit excluding depreciation and amortization. The comparable June gross deficit is $1.053 million on 24 BTC. The June filing identifies around 35 days of Dresden outage for switchgear replacement and maintenance. The September filing also discusses constraints, repair costs and hosting curtailment. Those separate scope, outage and contract effects can move work independently of the accounting signal. [June 2026 filing](https://www.sec.gov/Archives/edgar/data/1844971/000162828026057159/gree-20260630.htm) · [September 2026 filing](https://www.sec.gov/Archives/edgar/data/1844971/000162828026074207/gree-20260930.htm)
+- The eligible fiscal Q4 bridge uses annual minus filed nine-month flows, with day-weighted differences for mean price, difficulty and work. It moves the June dispatch work error to 0.072 EH/s versus 0.096 for inferred-Q4 persistence, while its 6,044 MWh energy error exceeds 2,827 MWh persistence. Consolidated PPE cash was $2.459m for all 2025 versus $2.477m in the previously filed nine-month 2025 statement. A simple subtraction gives −$18,000 and cannot recover a matched mine investment. The same broad line stands at $168,000 each of Q1, Q2 and Q3 fiscal 2026. Zero incremental published broad cash in June and September carries only the consolidated cash-line meaning. [FY2025 filing](https://www.sec.gov/Archives/edgar/data/1844971/000184497126000011/gree-20251231.htm)
+- The demonstrated result disfavors lagged reported incurred cost as sufficient to govern shutdown. For the exact economic shutdown comparison, match avoidable cost, on-site alternative power revenue, contractual credit eligibility, capacity availability, expected fee and price information, and actual ownership-specific work. For free entry, include dated equipment and plant commitment, lead times, outside option and financing and sustained costs. Actual financial and restructuring evidence from Core Scientific supplies a different possible response to financing stress. It supplies no Greenidge counterfactual or tariff estimate.
+
+Disposition for II.04. Accept the conditional numerical equilibrium benchmark and matched rejection of the accounting-cost proxy. Retain a clearly named validation residual for the economic free-entry and shutdown interpretation. A small multi-operator public aggregate comparison cannot observe state-contingent, site-level opportunity costs or distinguish financial continuity, outage repair and marginal dispatch.
+
+
+### Exact IX.A and public capital bridge {#sec-wp044-040-03}
+
+CleanSpark now offers eight measured headings across both strict clocks. The outcomes are own mining BTC, mining revenue, self-mining electricity quantity and power bills, day-weighted public mean work, equipment cash payments including deposits, and the common price and difficulty proxy from the Greenidge filings. The latter two are paired market observations and have their own later release clocks. No outcome is benchmarked with current-period inputs. Energy and work are comparable at company quarter level, while meter attribution, hosting exceptions, intraquarter ownership and work overlap remain limits. The comparison uses published disclosures as targets and a reproducible persistence vector against the structural candidate presented below.
+
+| CleanSpark held metric | June actual | September actual | Persistence predictions |
+| --- | ---: | ---: | --- |
+| Owned mean work, EH/s | 45.013 | 37.651 | 47.063 and 44.406 |
+| Self-mining electricity, GWh | 1,602.779 | 1,352.650 | 1,701.678 and 1,589.972 |
+| Mining revenue, USD millions | 138.006 | 120.940 | 179.211 and 139.439 |
+| Mining BTC | 1,925 | 1,708 | 1,801.21 and 1,838.98 |
+| Mining power spending, USD millions | 85.309 | 79.337 | 94.498 and 83.462 |
+| Mining equipment payments incl. deposits, USD millions | 17.566 | 9.966 | 18.296 and −3.771 |
+
+The two-quarter MAE in mining equipment payments is $7.233m for signed latest-quarter daily persistence and $68.463m for previous corresponding quarter levels. Additive separate broad fixed-asset payments are excluded. The observed 2026 June and September separate broad cash purchases of property and equipment were $6.098m and $237.643m excluding the disclosed miner payment line. The large difference in late-2026 development investment underscores the benefit of retaining both classifications.
+
+The archived two-quarter portfolio checks replay 126 predictions across Riot, CleanSpark and MARA. Riot Q4-adjusted work improves energy RMSE to 172.854 GWh against 194.641 GWh persistence but gross-power-cost RMSE deteriorates to $7.480m from $5.677m. The inherited gross cost floor rule has 10.987 EH/s work RMSE against 4.177 EH/s direct-work persistence. CleanSpark latest month work worsens quarter work RMSE to 6.179 EH/s from 4.991 EH/s and worsens electricity RMSE to 215.185 GWh from 181.800 GWh, while improving dollar power-cost RMSE to $5.398m from $7.122m. MARA reported owned power bills and portfolio output and nameplate cannot supply an equivalent owned energetic-work pair. Neither company cash PPE nor energy-exhibit dollars should take the place of the narrower published outcomes. Check the keyed in-scope and missing records and keep scopes separate when joining the variables.
+
+Disposition for IX.A. The original procedure is achieved in this scoped public holdout. One frozen model with two market-origin variants produces each required outcome for two held periods, and both variants use the same targets as persistence vectors. The failed cells remain in the scores. This evidence diagnoses candidate performance and does not validate network-wide investment or work, forecast identifiability, or the cash-to-commissioning bridge. Those stronger claims need more matched quarters, asset and meter identity, capacity additions and retirements by interval, financing, ownership changes and equipment payment and acceptance dates.
+
+
+### Replay {#sec-wp044-040-04}
+
+From the staged folder run python replay.py, python archive_join.py, then python cleanspark_investment.py, giving the Bitcoin project root as the first argument to each. Then run python joint_structural.py with the project root, python independent_joint_replay.py with no arguments, and python -B competitive_matched.py with the project root. Run locally without network for the scored artifacts. Python requires BeautifulSoup. The source manifest records archived SEC transport and hashes, and replay verifies ten capture artifacts. The main replay reports 56 prediction rows, the archive comparison 126 rows and 48 keyed scope/status rows, and the CleanSpark join reports 18 forecasts over 16 unique measured outcomes and two seasonal payment alternatives. The source hash and accession ledger identifies the original CleanSpark archive and directions. Earlier release files remain intact.
+
+
+
+
+
+### Frozen candidate specification and independent checks {#sec-wp044-040-05}
+
+The structural rules and numeric constants are fixed in joint_structural_manifest.json, with the original parameters, market data, opening filings, public observation ledger and model code independently hashed. The retrospective design uses a strict information clock and does not fit to held outcomes. The model starts from filed historical mean work and last disclosed month's run rate as a proxy for feasible fleet capacity. Its site energy intensity and effective tariff are last eligible CleanSpark electricity and power bill divided by the corresponding delivered work and electricity. The archival $3,200 per EH-day other variable cost and 0.16 dispatch adjustment determine the operating fraction. A 0.0009 daily gross addition rate applies when operating utilization is over 70% and unit mining revenue exceeds 1.35 times assumed variable cost. The nameplate proxy changes with planned additions and 10% annual physical retirement. The original $14 million per EH/s rate values modeled new capacity, producing an equipment cash observation equation that assumes same-day payment and capacity recognition. Actual deposit timing, contract commitments, asset prices, financing and completion lags can break that identity. Structural draws omit those timing features.
+
+Both market variants hold external price and difficulty at the opening level. The first uses the latest eligible original Greenidge market aggregates. The second uses the 30 days ending the day before each cutoff. The daily-price sample is Coin Metrics archived PriceUSD, and daily difficulty is inferred from Coin Metrics hashrate and block count. Forecast and outcome sources differ for those market series. The inferred difficulty is algebraic and lacks an independent work measurement. The observed target for market price and difficulty remains the same filed quarter average. Both variants take opening-known fees, apply a constant 3.125 BTC subsidy, and derive production and revenue per EH-day from protocol difficulty. Short horizon loss of market share, facility outages and mining-accounting adjustments remain omitted. Daily source observations carry their recorded dates, without a claim that every provider-file revision was archived as it happened.
+
+| Matched two-quarter MAE | Persistence with recent market inputs | Candidate with recent markets | Candidate with issuer-filed markets |
+| --- | ---: | ---: | ---: |
+| Price, USD | 5,010 | 5,010 | 24,236 |
+| Difficulty, trillions | 4.930 | 4.930 | 8.550 |
+| Owned work, EH/s | 4.402 | 5.155 | 7.146 |
+| Owned electricity, GWh | 168.110 | 170.346 | 266.611 |
+| Power cost, USD millions | 6.657 | 3.278 | 11.904 |
+| Production, BTC | 127.386 | 241.992 | 259.396 |
+| Mining revenue, USD millions | 29.852 | 11.116 | 70.193 |
+| Mining equipment cash, USD millions | 7.233 | 13.766 | 42.222 |
+
+The structural recent-market case predicts zero equipment cash in both quarters, and the issuer-origin structural case predicts $55.555m and $56.422m. The actual $17.566m and $9.966m sit between the two structural branches. Both share fee, engineering and decision coefficients. Opening market values alone move investment across the dispatch and investment thresholds. Persistence beats both model variants on delivered work, physical electricity, produced BTC and equipment cash. Holding central market values fixed across comparison methods clarifies which differences arise from the conditional firm mechanism. The separate arithmetic replay derives cumulative work and gross capital from a geometric closed form and verifies 366 daily stock records, all 32 structural target scores and 64 common-target method cells.
+
+The directly matched II.04 comparator calls the already archived exact fixed-difficulty merit-order function in iterations/01/theory/competitive.py. Two equal 0.5 EH/s Greenidge fleet blocks have incurred-cost proxy values equally spaced around the filed mean by 0%, 20% or 40%. The equal ownership shares and dispersion are sensitivity assumptions. Independent arithmetic verifies both allocation inequalities and the original capital recovery formula over twelve cases. The September quoted-market and recent-market paths both reject keeping even the assumed cheap capacity throughout that dispersion grid and predict zero. September actually reports 0.6 EH/s and 25 BTC. June predicts 1.0 EH/s from the filing origin at all assumed spreads and 0, 0.5 and 0.5 with recent markets as assumed spread rises against 0.57813 observed. On the recent daily market path, retaining any work in September with the proxy threshold requires a low-cost block at least about 50% below the opening incurred mean. Under the issuer-filing benchmark it requires just over 42.7%. These are model-implied distances from an average accounting proxy. The actual avoided portion and within-fleet distribution are not disclosed. Adding the original 9% five-year hardware annuity of approximately $9,861 per EH-day leaves the proxy marginal entrant unprofitable in all September cases, while the June entry sign changes across market origin and dispersion. No public site data match those modeled project-specific entry thresholds to contractually feasible additions.
+
+[Scored structural and persistence outcomes](evidence-access.qmd#ev-d75200cfe1f75b) · [Daily structural transitions](evidence-access.qmd#ev-2e6d868b1a4309) · [Model and input hashes](evidence-access.qmd#ev-d688e603a645d1) · [Competitive comparator](evidence-access.qmd#ev-71473d0bc3cf41) · [Original filing receipts](evidence-access.qmd#ev-90ad9b6cdf00e1) · [Equipment observations](evidence-access.qmd#ev-470fb5838eac95).
+
+
+## Observed mining industry {#sec-wp044-074}
+
+The panel uses 24 original 10-K and 10-Q filings for Riot, CleanSpark and MARA. Three December 2024 filings provide reference stocks; the analytical panel covers 21 issuer-quarters from March 2025 to September 2026. All SEC inputs are cached below this directory. [Filing dates and accessions](evidence-access.qmd#ev-c3f06836b6060e) identify the original filing available at each origin. [Source facts](evidence-access.qmd#ev-761b73d443e8a6) retain reported precision, source table and column, furnishing a trace from the facts through the [panel](evidence-access.qmd#ev-5fd7bf5c942a76). [Coverage](evidence-access.qmd#ev-7dc3e4c87cc59a) reports the missing target cells. Consolidated PP&E cash purchases can include non-mining operations, and separate asset acquisitions usually sit outside that line. Miner cash purchases and deposits, depreciation, and changes in deployed capacity have distinct timing.
+
+- Riot delivers a quarter-average work measure. Its June 2026 form reports 37.2 EH/s delivered, 44.4 EH/s deployed at quarter end, 1,587 BTC, $73.499 million gross power expense and $10.054 million curtailment credits. Gross expense less credits is $63.445 million, before other mining costs. The March 2025 table calls the capacity measure deployed, but its footnote indicates a period average. That capacity observation is outside the holdout origin inputs. [Riot June 2026 Form 10-Q](https://www.sec.gov/Archives/edgar/data/1167419/000110465926093448/riot-20260630x10q.htm).
+- CleanSpark reports electricity on an owned-facilities basis. June 2026 use was 1,602,779,051 kWh and expense was $85.309 million. Its 42.6 EH/s is a final-month operating average. September fiscal year-end quarterly flows use full-year less first-nine-month totals. Its September 2026 annual report separately discloses 7,253 gross owned BTC and 7,236 BTC after pool fees for the year. BTC used in the panel follows the named filing table and its vintage, with no conversion from network to pool-net output. [CleanSpark June 2026 Form 10-Q](https://www.sec.gov/Archives/edgar/data/827876/000119312526338382/clsk-20260630.htm), [CleanSpark FY2026 Form 10-K](https://www.sec.gov/Archives/edgar/data/827876/000119312526476040/clsk-20260930.htm).
+- MARA reports energized nameplate and issuer-wide and owned-site BTC separately. Its June 2026 filing reports 70.3 energized EH/s, 2,422 issuer-wide BTC, 1,260 owned BTC and $48.750 million in purchased energy. Third-party hosting and other energy expense is a separate line. Its September balance sheet shows 19,260 BTC receivable. The same-date shareholder letter resolves this into 17,852 pledged plus 1,408 loaned, separate from 14,752 unrestricted units. Do not apply the split to other quarters without the relevant disclosure. [MARA June 2026 Form 10-Q](https://www.sec.gov/Archives/edgar/data/1507605/000150760526000022/mara-20260630.htm), [MARA September 2026 Form 10-Q](https://www.sec.gov/Archives/edgar/data/1507605/000150760526000028/mara-20260930.htm), [MARA September shareholder letter](https://www.sec.gov/Archives/edgar/data/1507605/000150760526000026/q326shareholderletter.htm).
+
+
+### Compared on the two held quarters {#sec-wp044-074-01}
+
+The forecasts start on April 1 and July 1, 2026. In each case the last quarter with an available original filing ended two quarters before the target. Only the original revision of each issuer filing supplies a predictor. Network work and hashprice use the prior 30 complete UTC days of the frozen Coin Metrics revision. The original dispatch shape is used as a static, one-cohort transfer function here. The separate archived baseline audit reproduces the dynamic 180-day network paths. The miner forecast uses the original middle-cohort fleet efficiency, overhead and variable cost, with an expense-implied tariff. Such a tariff cannot identify marginal curtailment revenue or hourly input costs. BTC-per-unit-work is adjusted from the 2025 observations. No model selection follows the comparison.
+
+| Riot forecast | Delivered EH/s RMSE | BTC RMSE | Gross power expense RMSE in USD millions |
+|---|---:|---:|---:|
+| Filing-lagged persistence | 4.17 | 217.00 | 0.826 |
+| Latest constant capacity | 4.55 | 169.32 | |
+| Original-floor transfer function | 10.99 | 501.54 | 14.54 |
+| Original transfer function with zero floor | 10.99 | 501.54 | 14.54 |
+| Threshold with re-entry band | 5.35 | 238.35 | 10.22 |
+| Smooth heterogeneous zero-floor response | 10.75 | 487.24 | 13.88 |
+
+Persistence won for delivered work and gross power spending. Constant deployed capacity and lagged network reward yield scored best for Riot BTC within this comparison. The original floor never bound at the two Riot forecast origins. The three dispatch rules were beaten by an unfit benchmark for each available target. With two quarters from one issuer this ranking supplies a specific model failure and no reliable population ranking. Mine work, engineering electricity, and gross modeled power expense reconcile by construction. The holdout has no independently observed Riot electricity target for these same forecast cells.
+
+CleanSpark owned kWh has two observed targets. Its persistence RMSE is 181.8 million kWh; its power expense persistence RMSE is $7.12 million. MARA purchased energy persistence RMSE is $1.98 million. Quarter cash PP&E persistence RMSE is $142.50 million for CleanSpark, $104.86 million for MARA and $50.48 million for Riot. This measures how poor a simple investment benchmark can be when scope includes data-centre investment. It does not validate an ASIC buying rule. Missing miner-specific investment, missing capacity for CleanSpark, missing MARA delivered work, and any numerator with a different scope cannot be inferred from a different target. Filed quarters alone cannot identify dispatch/re-entry speed or the distribution of hourly short-run opportunity costs.
+
+
+### Reproduction {#sec-wp044-074-02}
+
+With Python and Beautiful Soup, run `python filing_tables.py`, `python miner_panel.py`, then `python score_miners.py` from this directory. Existing rows and outputs use the cached original public filings; network access and an SEC User-Agent contact are needed only for a fresh fetch. The CSV parsers keep unavailable values empty. True disclosed zeros remain zero. Company metric names, reporting vintage and units qualify cross-firm comparisons. An identical short label can have a different issuer boundary.
+
+Next evidence required for broad validation includes matched site and time observations of installed and operating work, fleet efficiency, contractual gross electricity and any dispatch compensation, plus miner-specific equipment receipts and cash commitments. At firm-quarter resolution, report the observed aggregates and their bounds even if those site records cannot be obtained.
+
+
+## Additional miner coverage and electricity benchmarks {#sec-wp044-075}
+
+The comparison adds 21 original filings from the iteration 03 source archive, one per issuer-quarter from March 2023 through September 2024. With the 24 already archived, the files now span 45 company-period records. The narrower earlier schema stores only specifically checked outcomes. CleanSpark yields seven owned-facility kWh and expense observations. MARA reports seven energized nameplate cells and five quarter-average operational observations in the earlier files; the later holdout reports energized capacity on its available comparison table. Riot yields one comparable operating average under the earlier original-report mapping, September 2024 (16.7 EH/s). Its 28.2 EH/s potential work in that report is averaged deployed capacity rather than the ending nameplate. Its June 2024 cost and production table uses six months and cannot be carried into a quarter directly. [Riot September 2024 original filing](https://www.sec.gov/Archives/edgar/data/1167419/000155837024014179/riot-20240930x10q.htm), [MARA September 2024 original filing](https://www.sec.gov/Archives/edgar/data/1507605/000162828024047148/mara-20240930.htm).
+
+The extraction retains issuer-period, source row, original SEC date, document, units and as-reported values. Raw files remain separate from later originals and the previously scored miner-quarter panel. A field skipped for time-basis or definition differences remains empty. Earlier observed quarterly work at MARA demonstrates that comparable observations can exist during one reporting regime and disappear after a disclosure change.
+
+A small retrospective exercise uses measured CleanSpark kWh. At the start of each target quarter, forecasts can only use previously filed original data. Both benchmarks forecast constant daily use from the available reference. Persistence uses the latest filed measurement. The seasonal benchmark uses the same quarter in the most recent filed calendar year. Across five additional retrospective tests ending March 2025 through March 2026, persistent RMSE is 285.8 million kWh versus 626.0 million kWh for the seasonal comparison. On the original two held quarters, the figures are 181.8 and 203.8 million kWh, while the seasonal forecast has lower absolute error (146.3 versus 168.1 million kWh). Growth in deployed facilities and different reporting scopes make the seasonal benchmark fragile. Neither comparison measures electricity-response elasticity.
+
+The earlier filing pass does not create joint site data. Riot ended its monthly operational releases after December 2025 and began announcing quarterly production. The first Q1 2026 operational release was April 2, after the April 1 strict forecast cut. A separately defined post-origin nowcast could use it. It would answer a different timing question. A finer model test still needs comparable measured utilization and cost histories on facilities that operated under the stated power contracts. [Riot final monthly release](https://www.globenewswire.com/news-release/2026/01/06/3213697/0/en/Riot-Announces-December-2025-Production-and-Operations-Updates.html), [Riot first quarterly operational release](https://finviz.com/news/342283/riot-announces-first-quarter-2026-production-and-operations-updates).
+
+From this folder run 'python build_earlier.py' followed by 'python early_scores.py'. Tables use cached sources. 'python fetch_earlier.py' refreshes missing filings only, with a public SEC User-Agent.
+
+
+## Operating release vintages, work and production {#sec-wp044-076}
+
+The original miner holdout used only filings and froze April 1 and July 1, 2026 as forecast origins. The new comparison caches 34 original operating releases for Riot, CleanSpark and MARA. Nine more original CleanSpark releases form a separate 2025 training supplement. Each extracted figure links to the date, literal figure, row, document and SHA-256. A report with a date but no verified timestamp must precede the origin date. A separate nowcast uses releases published before April 9 and July 9. It forecasts the same two full quarters, including the opening days that have already elapsed, with no reported target-period observations at that time. [Primary-source index](evidence-access.qmd#ev-98ab91eb3750b4), [extraction](evidence-access.qmd#ev-a3eb7f88f7f3f0), [locked design](evidence-access.qmd#ev-8bd7ff12177a53).
+
+A Bloomberg or pool-implied aggregate cannot change a company's known disclosure date. Riot announced the end of its monthly reporting in January 2026 and released its first 2026 quarterly operating results on April 2. CleanSpark reported March and June on April 7 and July 7. Its September release announced the end of monthly reporting, so the estimated information benefit cannot be carried forward automatically. MARA's September 2025 shareholder letter moved production reporting to quarterly. Its May 11 and August 6, 2026 letters do not precede either early-quarter nowcast for the most recently closed quarter. [Riot last monthly update](https://www.riotplatforms.com/riot-announces-december-2025-production-and-operations-updates/), [Riot first quarterly operating update](https://www.riotplatforms.com/riot-announces-first-quarter-2026-production-and-operations-updates/), [CleanSpark March](https://investors.cleanspark.com/news/news-details/2026/CleanSpark-Releases-March-2026-Operational-Update/default.aspx), [CleanSpark June](https://investors.cleanspark.com/news/news-details/2026/CleanSpark-Releases-June-2026-Operational-Update/default.aspx), [CleanSpark final monthly update](https://investors.cleanspark.com/news/news-details/2026/CleanSpark-Releases-September-2026-Operational-Update/default.aspx), [MARA reporting change](https://ir.mara.com/sec-filings/all-sec-filings/content/0001507605-25-000026/q325shareholderletter.htm).
+
+
+### Matched holdout {#sec-wp044-076-01}
+
+The comparisons use persistence of the most recent comparable reported measure. BTC is divided by the number of days in the source period and then scaled to the target quarter. Reported average work for a full quarter can come from three consecutive monthly averages weighted by calendar days. This requires all three reports. A calendar quarter's terminal-month activity is a different outcome. A separate forecast uses the most recent available monthly average or daily production. Published revisions and reporting differences are preserved. Riot's 2025Q2 monthlies imply 30.214 EH/s, while the original 10-Q reports 31.7 EH/s. The difference of 1.486 EH/s exceeds plausible monthly rounding. The documented published measures are retained separately because no underlying work series resolves the revision or measurement basis. CleanSpark quarter BTC sums reconcile to the 2026Q1–Q3 owned-site numbers in the original filings. Riot's Q4 2025 unaudited monthly releases sum to 1,325 BTC while the original filing-based quarterly calculation gives 1,324. [Release-to-filing reconciliation](evidence-access.qmd#ev-9e91c7e72ee0c5), [Riot 2025Q2 filing](https://www.sec.gov/Archives/edgar/data/1167419/000155837025009896/riot-20250630x10q.htm), [CleanSpark 2026Q2 filing](https://www.sec.gov/Archives/edgar/data/827876/000119312526338382/clsk-20260630.htm).
+
+| Issuer and target | Filing-only RMSE | Release-aware at opening | Release-aware by day 9 |
+|---|---:|---:|---:|
+| Riot average work, EH/s | 4.17 | 2.11 | 0.58 |
+| Riot self-mined production, BTC | 217.00 | 217.00 | 115.68 |
+| CleanSpark final-month work, EH/s | 8.60 | 8.60 | 5.73 |
+| CleanSpark owned-site production, BTC | 127.44 | 127.44 | 184.33 |
+| MARA company-wide production, BTC | 308.11 | 308.11 | 308.11 |
+
+Each score uses the same two held target quarters. Availability improves some predictions and worsens CleanSpark's quarter-BTC persistence. The latest-month-only CleanSpark comparison had a day-9 BTC RMSE of 123.78 and a strict-origin RMSE of 208.00. MARA's latest monthly production happened to beat stale filing persistence by RMSE, but that report was seven to nine months old at the two origins. It does not solve the cadence gap. No release supplied a new measured electricity, expenditure or investment predictor in comparable units. MARA’s September 2026 total includes 30 BTC attributed to its share of an equity-method investee, as specified in its supplemental production disclosure. No same-scope delivered-work target was recovered for MARA in these holdouts. [All forecast cells](evidence-access.qmd#ev-f2e0cfd17aec15), [paired scores and age](evidence-access.qmd#ev-c5e09d3cf566c8).
+
+[Two reporting clocks and observed work and production for Riot and CleanSpark](evidence-access.qmd#wp-figure-14)
+
+
+### Work-to-production translation {#sec-wp044-076-02}
+
+A separate model multiplies latest dated company work by the last 30 complete days of network BTC per unit of aggregate work and the target's calendar days. The provider's daily hashrate is in TH/s. Division by one million turns the sum into EH/s-days. Network reward is issued BTC plus reported block fees. Training uses 12 paired months per issuer in 2025. Measured company production divided by the resulting estimated share of network production gives a multiplier close to one for both issuers. All 24 ratios are between 0.9968 and 1.0017. Hashrate estimation, pool yields and issuer reporting can share the same underlying work-to-payment accounting. The ratio is an arithmetic bridge and cannot corroborate independent machine operation, true marginal work effort or network cost. [Training inputs](evidence-access.qmd#ev-644fc17c6794a9), [forecasts](evidence-access.qmd#ev-e4c0a83ef0f303).
+
+| Sample and clock | Production persistence RMSE, BTC | Uncalibrated work translation | Calibrated work translation |
+|---|---:|---:|---:|
+| CleanSpark 8 months, strict | 49.36 | 52.69 | 52.42 |
+| CleanSpark 8 months, day 9 | 33.84 | 33.60 | 33.46 |
+| CleanSpark 2 quarters, strict | 208.00 | 262.57 | 261.76 |
+| CleanSpark 2 quarters, day 9 | 123.78 | 137.99 | 136.32 |
+| Riot 2 quarters, strict | 191.37 | 115.80 | 117.07 |
+| Riot 2 quarters, day 9 | 115.68 | 55.78 | 57.12 |
+
+Quarter persistence in this table uses the latest individual eligible operating report, which can be monthly. The previous table uses the filing only or latest complete quarter and answers a different question. The work-to-BTC link predicts Riot better on the two dates and does not establish consistent improvement for CleanSpark. The remaining work-input error is illustrated with realized target work in an explicitly ex post diagnostic. It does not enter any reported forecast comparison.
+
+
+### Riot dispatch with observed opening inputs {#sec-wp044-076-03}
+
+For 12 monthly training periods the ratio of average operating work to month-end nameplate is a proxy for activity, affected by capacity additions and outages. The expense signal uses the stated **net** tariff with the archived power overhead and variable operating cost. It is only a conditional signal. It does not measure the power bill or underutilization caused by market prices. The fitted slope of the activity proxy on the relative margin proxy is −0.040 before imposing nonnegativity, and zero with that restriction. On the four tested origins all four legacy merit responses choose full available capacity under the lower disclosed net-cost proxy. Their strict and day-9 work RMSEs are 4.55 and 5.82 EH/s. Holding the most recent reported work, regardless of publication frequency, yields 1.63 and 0.58 EH/s. The calibrated median activity gives 2.52 and 0.81 EH/s, with BTC RMSE 146.49 and 34.10. Latest work yields BTC RMSE 117.07 and 57.12 under the same network translation. The most useful model depends on the measurement objective. The net-tariff signal and apparent null slope do not identify a shutdown or re-entry cost distribution. [Dispatch forecast cells](evidence-access.qmd#ev-f8c073eb507671), [calibration](evidence-access.qmd#ev-87f4666c4ae7e8), [cost and input clocks](evidence-access.qmd#ev-01b073b270cef0).
+
+
+### MARA Pool as an alternative disclosure signal {#sec-wp044-076-04}
+
+The provider's historical endpoint labels each week by its ending UTC Monday. It estimates the named pool's work by multiplying network work by the fraction of blocks attributed to that pool. That statistic can be read as a pool-tagged reward signal. Pool attribution does not identify the beneficial miner, a third-party payment, or company work outside the pool. The quarterly diagnostic includes only complete weeks, 84 of 90–92 days per quarter. It assigns the pool its observed block share of gross network BTC and scales the covered daily rate to a full-quarter equivalent. This makes proportional fees an assumption. [Archived historical series](evidence-access.qmd#ev-b2848651b960b3), [provider indexing code](https://github.com/mempool/mempool/blob/master/backend/src/api/mining/mining.ts#L2345), [MARA accounting for participation in other pools](https://ir.mara.com/sec-filings/all-sec-filings/content/0001507605-26-000007/0001507605-26-000007.pdf#page=83).
+
+The 2025 issuer totals were 6.5–9.9% higher than the pool-based equivalent. The held-period differences were 9.7% and 10.5%. A forecast using the latest four completed weeks has strict-origin RMSE of 255 BTC, or 305 BTC with a fixed 2025 company-to-pool calibration. Filing persistence gives 308 BTC. The day-9 pool variants have RMSEs of 406 and 431 BTC, worse than the unchanged 308 BTC filing benchmark. By day 9 a completed weekly bin can include early target-quarter blocks, so this test is a nowcast. Historical provider attribution is reconstructed, not a real-time provider vintage. The independent series permits an observed-pool comparison, with no dependable improvement for corporate production at this sample size. [Full-quarter bridge](evidence-access.qmd#ev-30d77993f2f0d4), [dated forecast cells](evidence-access.qmd#ev-c7ea81708a2dc5), [paired scores](evidence-access.qmd#ev-5c95c9ea141e55).
+
+
+### Reproduction and limits {#sec-wp044-076-05}
+
+From the extraction root run the scripts in this order. Original raw inputs are cached. The source registry lists the retrieval endpoints.
+
+    python iterations/04/operating-releases/extract_releases.py
+    python iterations/04/operating-releases/asof_operating.py
+    python iterations/04/operating-releases/audit_asof.py
+    python iterations/04/operating-releases/extract_training.py
+    python iterations/04/operating-releases/work_to_btc.py
+    python iterations/04/operating-releases/riot_dispatch.py
+    python iterations/04/operating-releases/audit_translation.py
+    python iterations/04/operating-releases/plot_releases.py
+    python iterations/04/operating-releases/mara_pool.py
+
+The independent scalar audit checks all fitted ratios, input dates and computed scores. The auditable ledger documents the held-out dating and useful counterexamples. Joint calibration of site work, power price, load and commissioning still needs data at the same site and time boundary.
+
+

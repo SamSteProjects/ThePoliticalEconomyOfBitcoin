@@ -1,0 +1,20 @@
+# Glossary and notation {#sec-glossary}
+
+| Term or symbol | Meaning in this book |
+|---|---|
+| ASIC | Application-specific integrated circuit used for mining. An installed unit can be idle, retired, resold or dismantled. |
+| BTC and native settlement base | A Bitcoin unit and the outstanding native units governed by the protocol. A private obligation denominated in BTC belongs to its own issuer and holder accounts. |
+| Block subsidy and fees | Newly issued BTC in an eligible block and transfers of existing units from spenders, respectively. A block's coinbase output is subject to protocol maturity. |
+| Compact target and difficulty ($D$) | The consensus target bounds acceptable block hashes. Higher numerical targets permit easier proof of work. Difficulty is a measure of work relative to a reference target and moves inversely to the numerical target. |
+| Retarget; expected clock | The scheduled protocol target change after a 2,016-block window and a deterministic calculation that accumulates fractional expected arrivals in a model. |
+| $H(t)$, $W$, EH/s and J/TH | Active work rate at time $t$, cumulative computational work, exahashes per second, and device energy per terahash. Distinguish measured work from installed nameplate capacity and distinguish the rate from the period total. |
+| $\lambda(t)$, $\Lambda_T$ and $m$ | Model arrival intensity in expected blocks per day, the integrated expected count through day $T$, and the remaining old-target arrivals for the specified boundary. |
+| MWh, MWh thermal, MW | Electricity over a period, thermal energy over a period, and power. Transmission losses and conversion efficiency connect specific meter boundaries. |
+| PUE and exergy | Power usage effectiveness relates total facility electricity to device electricity. Exergy measures maximum useful work relative to a reference environment. |
+| Current, capital and financial accounts ($C$, $K$, $F$) | In the signed projection these represent gross saving from operations, net acquisition of nonfinancial assets before depreciation, and net acquisition of financial assets less incurred liabilities. |
+| Mark, haircut and realized proceeds | A valuation at a quoted price, a discount applied to collateral for a stated lender or contract, and the amount actually received when a trade settles. |
+| Market, funding and monetary liquidity | Capacity to execute a trade, availability of funds when needed, and availability and use of broadly spendable balances. |
+| Conventional beta, downside slope and volatility | A single market-return slope, the separate slope fitted to negative benchmark returns, and return dispersion. |
+| NFCI and vintage | The Chicago Fed National Financial Conditions Index, and the version of an observation obtainable at a specified date. Captured historical releases and later revised observations enter different tests. |
+| Retarget reachability, stability and economic security | Reaching a specified block-clock boundary, returning to a neighborhood under a stated adjustment law, and meeting service and incentive conditions with credible resources. |
+| RMSE and MAE | Root mean squared error and mean absolute error, evaluated on common eligible forecast origins in the matched comparisons. |

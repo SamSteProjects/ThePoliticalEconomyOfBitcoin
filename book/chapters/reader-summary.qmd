@@ -1,0 +1,11 @@
+# Summary for general readers {#sec-reader-summary}
+
+Bitcoin's software limits how new bitcoin enter circulation. People can still borrow against bitcoin, trade it through intermediaries, or use contractual claims that promise future payment. Those arrangements have their own balance sheets and deadlines. A lender can face a cash shortage when a borrower misses a payment even if the pledged bitcoin are still worth more than the loan on paper.
+
+Mining uses equipment and electricity to compete to add blocks. If revenue falls, some miners can turn off quickly. The rules adjust mining difficulty after a specified number of blocks. When work falls abruptly, getting to that adjustment can take longer. A calculation showing that mining could operate profitably after an adjustment therefore leaves a separate question about how much work and financing are needed to reach it.
+
+The book compares these mechanisms in historical records and controlled simulations. In the market data, Bitcoin moved more strongly with equities during market declines in one sample. That result is uncertain after accounting for related tests, and the tested weekly economic indicators did not improve on predicting zero return across 459 forecast dates. The book keeps the data available on each forecast date separate from later revisions.
+
+Simulations also show how emergencies might be financed and how the result can change with the opening difficulty, cash balances, or the speed at which operators respond. They report outcomes under stated assumptions. They do not establish that any firm, lender or holder would fund an emergency on the real network.
+
+More efficient mining equipment uses less electricity for a fixed amount of computing work. Industry investment and operations can change the amount of work. The public records studied lack the matched electricity, equipment, price and operating data needed to estimate how much that response offset electricity savings historically. See [the conditions for falsification](research-limitations.qmd#sec-research-limitations) for the evidence that could change these conclusions.

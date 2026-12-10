@@ -1,0 +1,182 @@
+# Halvings, fees, retarget timing and model reachability {#sec-fees}
+
+## Existence, local stability and arrival at an equilibrium {#sec-formal-reachability}
+
+At fixed inherited difficulty $D$, active work $H(t)$ implies expected block arrival rate $\lambda(t)=86{,}400\,10^{18}H(t)/(2^{32}D)$ per day. At a constant aggregate daily reward $144B$ after a successful retarget, the operating supply crossing can be positive even when no cohort finds it worthwhile to operate at the inherited difficulty. A positive root establishes existence under the given assumptions. The map $D_{j+1}=\left(86{,}400\,10^{18}/(144\,2^{32})\right) H(D_j)$ describes an instantaneous, unclamped expected-rate approximation. Under the smooth rule’s differentiable segment the local derivative at the tested fixed point is $-0.96297$. A centered finite difference agrees. The sign produces alternating adjustment under that map and magnitude just below one implies local asymptotic stability. Delayed dispatch, investment, cash exhaustion, a change in active cohorts or factor bounds change the map and can invalidate the result.
+
+If $m$ old-target blocks remain before the next target can be computed, the deterministic expected-clock criterion through date $T$ is $\int_0^T \lambda(t)\,dt\ge m$. Slow blocks can lead to a higher numerical target and lower difficulty. Positive work alone need not satisfy the expected-clock criterion. With an adjustment fraction $a$, daily retirement $r$ and zero desired dispatch, expected arrivals before any new target depend on the geometric factor $(1-a)(1-r)$. Starting from 474.29 EH/s, the strict operating allocation at inherited difficulty, and using $a=0.16$ and $r=0.10/365$, the infinite sum is about 345 expected blocks, below 445. Very low but persistent work can still produce long delays. Complete absence of work prevents progression altogether until re-entry. Retirement, financing deadlines and loss of reusable contracts can make an initially temporary reduction costly to reverse.
+
+![Under the specified zero-dispatch, no-entry path, the cumulative expected count approaches 344.74 at the modeled 474.29 EH/s starting point, short of the threshold of 445 arrivals. The plot compares expected counts from the archived scenario, conditional on fixed inherited difficulty.](../figures/learning/retarget-expected-clock.png){#fig-expected-retarget-clock}
+
+The historical header arithmetic uses 2,015 timestamp gaps in a 2,016-block retarget window. At tip 979,330 there are 445 further old-target arrivals before the first new-target template may be mined. The archived expected-clock model treats its 1,570 phase count as leaving 446 expected blocks and averages 2,016 gaps. Those are distinct conventions. Integer compact-target validation remains in the original methods. The newer model integrates integer-satoshi subsidy changes under fractional expected counts, while the decision taken at the start of a step uses its opening subsidy quote. It does not infer the time of an actual future block.
+
+For an exogenously specified work path with Poisson arrivals conditional on that path, total arrivals by $T$ have a Poisson distribution with parameter $\Lambda_T=\int_0^T\lambda(t)\,dt$. The next-target completion probability in this stylized model is $1-e^{-\Lambda_T}\sum_{k=0}^{m-1}\Lambda_T^k/k!$. In the example above, the unrounded infinite-horizon mean is 344.744 and the conditional probability of reaching 445 is about $1.31\times 10^{-7}$. If work stays at zero, the integrated intensity and the probability of another arrival are both zero. This is a probability conditional on a specific process and commitment. Shutting down in response to surprises or declining cash means the intensity is itself adapted to past events and the same unconditional count formula need not apply. A scenario near the expected-count cutoff can consequently show appreciable stochastic probability of either outcome without establishing empirical odds of continuity.
+
+## Who might finance temporary mining? {#sec-network-support-economics}
+
+For effective cohort cost $c_i$, block revenue per EH/s-day $b(D)$ and strategic benefit already committed per EH/s-day $\sigma_i$, an incremental sponsor covers $[c_i-b(D)-\sigma_i]_+$. Electricity charges already unavoidable during the commitment do not enter the marginal comparison, while capacity, delivery of work and up-front liquidity remain binding. The least-cost short-term offer sorts surviving capacity by incremental shortfall and pays only enough work to close the gap after voluntary work. A mean deadline $T$ uses $H=m/(T\lambda(1))$, while a prescribed Poisson completion level uses the required integrated intensity in the same formula. The estimate nets expected reward value over the commitment against operating outlays. Spendable reserves can be larger when electricity is prepaid or coins are unavailable. Bitcoin consensus requires 100 blocks of maturity for a freshly mined coinbase output [@bitcoincore30]. Immediate liquidity in this example therefore assumes an arrangement such as prefunding, credit against receipts or pooled payouts.
+
+![Conditional operating support at a USD 20,000 price and 445 old-target arrivals remaining. Infeasible combinations exhaust surviving capacity at the prescribed deadline.](../figures/development/funding-reachability.png){#fig-final-support-cost}
+
+At the inherited difficulty and a USD 20,000 mark, the mean 14-day target requires 229.25 EH/s. The conditional 95% target requires 247.42 EH/s. With the full assumed fleet available and no sunk tariff deduction, the full-horizon expected net deficits are about USD 32.39 and 34.95 million. At the mean-rate target the modeled gross operating outlay is about USD 60.43 million. The required cash reserve depends on the timing of those payments and eligible receipts. One-quarter surviving capacity changes the composition and raises the mean commitment to USD 51.64 million, and cannot reach the higher target at that deadline. The immediate funding decision should also screen the sponsor’s actual reserves and the ability to settle the contract. A financed extension may buy one retarget yet be too expensive to renew.
+
+Large holders and BTC treasuries might protect liquidation value. An exchange or custodian might protect transaction revenue and withdrawal performance. A fund may face a different incentive because its assets belong to customers and its mandate can constrain discretionary disbursement. Lenders may value timely collateral realization, and incumbent miners may preserve usable capital. Each gain must be incremental to the financed work, valued within that counterparty’s own legal and cash boundary. The ledger must avoid double counting the same exposure at the investor, custodian and lender.
+
+For a threshold commitment of cost $C$, each sponsor $i$ values continuation by $v_i$. Individual sponsorship can be viable if $\max_i v_i\ge C$. A fully coordinated contribution vector with each contribution no larger than that sponsor’s benefit exists when $\sum_i v_i\ge C$. If the maximum lies below cost but the sum exceeds it, failure to coordinate is possible even though funding is collectively worthwhile. A threshold contract can make disbursement conditional on sufficient pledges and verified work. Independent authority, governance, credit and enforceability determine whether such an arrangement is credible.
+
+![Balances exposed to interruption may fund a conditional contract, provided pledged contributions and physically deliverable work reach their respective thresholds.](../figures/development/coordination-circuit.png){#fig-final-support-coordination}
+
+## Forty-year conditional trajectories {#sec-multi-halving-paths}
+
+A set of 14,600-day paths lets the protocol height determine halving dates. It changes baseline fee bids, circulation of already existing funds, contingent bank lending, operating funding, tariff growth, efficiency, equipment purchases and debt treatment. The slow-circulation cases all stop producing before the next halving, including those with higher fee bids and a credit line. The immediate ability to sell receipts for the payout currency, operating and replacement liquidity and the reached difficulty matter even when the nominal reward is high.
+
+With faster payments circulating through the same balance-sheet circuit, the observed-scale reference fee path reaches nine halvings and ends near 24 EH/s. The stipulated 1 BTC and 4 BTC fee paths reach ten with closing work near 431 and 61 EH/s. The higher fee path does not rank above the 1 BTC case by terminal work. It changes investment, retirement, the use of finite fuel and later difficulty. A fee bid is also subject to the users’ available native balance. Credit limits of zero and USD 1.2 billion produce identical long paths in two of the faster-circulation cases because the line does not bind there. Dispersed stress and high electricity cost cannot be offset merely by assigning a larger maximum fee or a temporary budget. These are scenario comparisons, not projections of adoption or of BTC/USD.
+
+![Both work and the expected height path are needed to interpret the long-horizon comparisons. Reaching the end of the calendar window does not imply reaching another subsidy stage.](../figures/development/long-horizon-paths.png){#fig-final-long-horizon}
+
+The near-term runs and the prior archived subsidy-free counterfactual answer different questions. None of these new forty-year paths reaches subsidy exhaustion. The existing subsidy-free scenarios begin from a stipulated terminal regime and test conditional behavior there. Actual observations of Bitcoin operating without any subsidy do not exist in the evidence used.
+
+
+## Fees and the difficulty clock {#sec-wp044-100}
+
+This extension archives 600 public Mempool block summaries. Four pre-set windows of 150 consecutive heights cover the immediate pre-halving period, the April 2024 halving block and its successors, the corresponding window one difficulty epoch later, and the continuation's late-2026 reference window. The analysis verifies unique heights, previous-hash continuity, non-stale status and reward bounds for every window. The remainder of allowable reward above reported coinbase outputs is recorded separately. Scheduled subsidy, per-block fees and actual payout are separate amounts in satoshis. [Mempool REST documentation](https://mempool.space/docs/api/rest).
+
+| Window | Median fee per block, BTC | 5th–95th percentile, BTC | Fees / coinbase sum | Share of fees from 15 highest-fee blocks |
+|---|---:|---:|---:|---:|
+| Before halving | 0.788 | 0.319–1.239 | 11.0% | 18.7% |
+| At halving | 7.034 | 1.912–19.056 | 73.6% | 25.1% |
+| One epoch later | 0.326 | 0.210–0.481 | 9.7% | 15.3% |
+| Reference window | 0.0206 | 0.00335–0.0507 | 0.81% | 31.5% |
+
+The halving window is an event comparison with concurrent changes in fee demand. Its gross share should not be extrapolated. The late-2026 reference window has low absolute fees and marked concentration even within a single sequence. Explorer pool labels measure blocks attributed to coordinators, not ownership of fleets, investment or protocol voting. Work, block timing and revenue proxies do not measure realized censorship risk or reorganization incentives. [Carlsten et al.](https://doi.org/10.1145/2976749.2978408).
+
+[Observed fee distributions and simulated work by subsidy era](evidence-access.qmd#wp-figure-24)
+
+
+### Conditional long-horizon paths {#sec-wp044-100-01}
+
+The simulation starts at a difficulty boundary near the archived reference block, with the archived difficulty, price and cost assumptions held fixed. It advances to the next difficulty epoch or subsidy change, whichever comes first. Within a segment, expected block time is difficulty times 2³² divided by hashrate in hashes per second. At retarget, it uses expected first-to-last time (2,015 gaps counted across 2,016 blocks) and the fourfold clamp. Sunk fleet avoidable costs come from the archived power, cooling and operation inputs. Equilibrium dispatch shuts capacity when gross margin is insufficient. For one fee-demand rule, per-block fees increase with the time since the previous block up to a saturation cap. Recent or elevated window medians and 95th percentiles provide distinct conditional anchors. They do not estimate delay elasticity or forecast future fees. Absolute prices, productive fleet, depreciation, entry, strategic withholding, and aggregate fee demand are deliberately held outside this experiment.
+
+All four unfunded paths stop at height 1,050,000 because, at then-simulated difficulty, none of the existing cohorts covers its avoidable costs. This is a failure of the strict dispatch closure at the parameter anchor. Retargeting requires completed blocks. A separately funded work commitment tests that transit mechanism. It operates 10% of the cheapest cohort when private dispatch otherwise reaches zero and pays only the avoidable shortfall. With the two fee curves and that commitment, both paths reach the zero-subsidy regime. At entry into that regime, simulated work is 47.4 EH/s with the reference fees and 118.2 EH/s with elevated fees. The lower-fee case still draws support. The high-fee case at that checkpoint is privately financed. The bridge also makes earlier elapsed years highly assumption-dependent. This experiment demonstrates a reachable versus unreachable equilibrium under different contracts. Neither the calendar dates nor implied funding totals are forecasts.
+
+[Archived reproduction procedure](archived-reproduction.qmd#sec-archive-procedure-07).
+
+
+## Observed block-fee timing and fee-funded work {#sec-wp044-101}
+
+Fees were higher, on average, after longer gaps between adjacent Bitcoin header timestamps. The fitted slope is 0.426 [0.398, 0.454] in units of the trailing average fee for an additional ten minutes up to the stated 30-minute cap. The model's fitted intercept is 0.622 in those units. The late-2026 held sample gives a steeper descriptive slope of 0.764 [0.717, 0.811]. The earlier training-window slopes were 0.319 in spring 2024, 0.495 in January 2025 and 0.574 in June 2026. The slope estimates are associations with an observed header gap. They vary across fee regimes and do not identify how users would change their willingness to pay after a sustained change in the block production rate. [Registered design](evidence-access.qmd#ev-580b1a854c4f0b), [regression results](evidence-access.qmd#ev-c65ad4d4785fb5).
+
+
+### Block records and clocks {#sec-wp044-101-01}
+
+The panel contains 26,364 blocks across 183 sample days, with 1,481 surrounding blocks retained for context. Blockchair supplied 160 daily exports and returned a payment-required response for the other 31 requested dates, including two prefatory padding days. The public Mempool Explorer supplied 4,785 gap and padding records. All expected in-window height sequences are contiguous. At 27,841 heights we rebuilt the 80-byte header, verified its hash against the published identifier and checked that it meets the encoded work target. Each of the four sequences starts without a preceding record for that first hash check. Header verification addresses chain linkage and header fields. It neither validates downloaded fees transaction by transaction nor observes rejected blocks. As a separate check, block identifiers and fee amounts match the previous Explorer sample over all 450 common heights. [Bulk archive](https://blockchair.com/dumps), [Mempool API](https://mempool.space/docs/api/rest), [daily download register](evidence-access.qmd#ev-157ddb6c02ac37), [gap recovery register](evidence-access.qmd#ev-ab544c74531315).
+
+There are 456 nonpositive differences between consecutive header timestamps, including 302 in the reserved windows. Header timestamps are assigned by miners under protocol constraints and can differ from arrival times. We exclude nonpositive gaps from regressions that condition on the realized gap. Fifteen additional early January 2025 blocks lack enough prior observations to compute the rolling mean. The held October–November 2026 sample has complete prior context for all 8,886 blocks. The trailing fee normalizer uses the previous 144 height-ordered fees only. In the full training panel, clustering by UTC day allows dependence within a day. Adding a measure of whether the previous block was close to its weight limit leaves the slope almost unchanged at 0.426. Winsorizing the normalized training fee at its 99th percentile reduces the slope to 0.410. The data in the 30–60 and 60-plus minute bins continue to rise on average. The 30-minute cap therefore bounds extrapolation in the simulation and is a modeling choice rather than a saturation point identified by the records. [Block-level inputs](evidence-access.qmd#ev-a95116784cdfab), [timing bins](evidence-access.qmd#ev-cac0ca56b96396), [Bitcoin timestamp conventions](https://developer.bitcoin.org/reference/block_chain.html).
+
+
+### Held-window forecast comparison {#sec-wp044-101-02}
+
+| Fee rule, BTC per block | Positive-gap RMSE | Positive-gap MAE | RMSE over all held blocks with prior data |
+|---|---:|---:|---:|
+| Trailing mean | 0.02116 | 0.01199 | 0.02097 |
+| Zero-intercept linear comparator with actual gap, clipped at 30 minutes | 0.01808 | 0.00812 | — |
+| Fitted intercept and bounded slope with actual gap | 0.01805 | 0.00860 | — |
+| Fitted expectation with a 600-second arrival scale | 0.02117 | 0.01210 | 0.02098 |
+
+![Observed fee timing and held errors for the conditional and ex ante fee rules](../figures/25-fee_response.svg)
+
+The first two columns compare 8,584 common blocks. The gap-conditioned rows use information from the time the next block was produced. Before production, under an exponential arrival distribution with a fixed ten-minute mean, the fitted curve only rescales the trailing fee level. On all 8,886 held blocks, this expectation gives MAE 0.01214 versus 0.01202 for trailing fees alone. The held positive-gap fitted rule slightly improves RMSE relative to the clipped linear rule, and its MAE is higher. The estimated relation consequently helps describe timing variation and supplies no demonstrated independent next-block forecasting gain. [Conditional held rows](evidence-access.qmd#ev-b5aaf0ab58326d), [prior-information held rows](evidence-access.qmd#ev-43f54c2a854a72).
+
+
+### Conditional fee-only paths {#sec-wp044-101-03}
+
+The fitted path retains the archived price, fleet, avoidable cost and subsidy clock. It varies the way fee expectations are formed. One curve evaluates the fit at mean block time, and the other integrates it over exponential waits. For a mean wait of `m` seconds, the expected truncated delay is `m*(1-exp(-1800/m))`. Both curves are normalized to the same BTC fee at a 600-second mean and retain a finite limit at very low work. The two historical fee levels remain approximately 0.0206 BTC from the original reference window and 0.3264 BTC from the window one epoch after the 2024 halving. Integrating individual wait times does not turn the entire path into a stochastic forecast. [Original scenario design](fees.qmd#sec-wp044-100), [new scenario code](evidence-access.qmd#ev-83bf8023b3d9e4).
+
+Each of the six purely private paths still stalls at height 1,050,000 under the frozen assumptions. A support case commits 10% of the cheapest installed cohort when private work reaches zero and pays its avoidable cash shortfall. The reference cases then enter the zero-subsidy regime at 47.43 EH/s while drawing a continuing modeled payment of roughly $753,000 per day. At the elevated fee level, the flat rule likewise still needs support at entry. The two fitted elevated-fee rules enter at 416.21 and 433.26 EH/s without a contemporaneous payment, after earlier funded segments bridged otherwise unreachable epochs. The integrated arrival paths still require cumulative undiscounted support of $37.47 billion at the reference fee level and $56.37 billion at the elevated level before the full modeled endpoint. Settlement is assumed whenever the bridge triggers. These levels depend on the shaped fee rule, the earlier difficulty trajectory and the assumed persistence of historically elevated fees. They do not establish sustainable compensation or future network security. [Twelve-scenario summary](evidence-access.qmd#ev-6e00b4311eda38), [18,156 audited segments](evidence-access.qmd#ev-a0e978a57b6f3a), [offline arithmetic audit](evidence-access.qmd#ev-e42c57d1bc299b).
+
+[Archived reproduction procedure](archived-reproduction.qmd#sec-archive-procedure-08).
+
+
+## Independent daily fee sources {#sec-wp044-102}
+
+On 163 original-analysis dates covered by the public full-node release, every daily block count and fee total from the verified block panel matches Open Bitcoin Metrics under the miner's header clock, to the satoshi for fees. Re-binning the same block fees by each block's reported median date matches Coin Metrics to within one satoshi on all 163 dates. Across the longer 4,697-date common panel, nominal UTC block counts are identical, but daily fee totals from the two sources differ on their original clocks. The largest absolute fee difference is 62.93 BTC on April 19, 2024. Coin Metrics documents the use of the median block timestamp for this fee aggregate. This result explains why the largest day-scale deviations cannot be interpreted as differing confirmed fee receipts. Our clock reconciliation covers the sampled dates. [Open Bitcoin Metrics release](https://doi.org/10.5281/zenodo.21156871), [data methods](https://arxiv.org/abs/2607.03124), [Coin Metrics FAQ](https://github.com/coinmetrics/docs-website/blob/master/asset-metrics/asset-metrics-faqs.md), [matched block clocks](evidence-access.qmd#ev-c6fe9d8ffdaa34).
+
+Recorded OBM mining compensation equals its fee and issuance components exactly on all 4,697 common dates. Daily issuance differs from Coin Metrics on 83 dates, with a largest difference of 62.5 BTC in the 2016 halving period. This comparison does not separately attribute each issuance difference. Miner-header and median-time dates can be different, and available subsidy and actual coinbase proceeds have different accounting interpretations. The day-level data preserve both histories. [Common daily comparison](evidence-access.qmd#ev-fddbd18d44e5d5), [source version and hashes](evidence-access.qmd#ev-b6dee06e61dda9), [audit summary](evidence-access.qmd#ev-416d1a9e71fe8f).
+
+| OBM daily coverage | Days | Fees as share of recorded gross BTC receipts | Days with fee share below 1% | Days with fee share above 10% |
+|---|---:|---:|---:|---:|
+| April 21–December 31, 2024 | 255 | 5.48% | 0 | 23 |
+| 2025 | 365 | 1.03% | 198 | 0 |
+| January 1–November 10, 2026 | 314 | 0.63% | 305 | 0 |
+
+The percentages use aggregate period fees divided by aggregate period coinbase receipts. The daily counts are based on their own shares. The table excludes the April 20 halving date and uses only the dates present in the pinned version. These shares describe recorded gross BTC compensation prior to accounting for power, equipment, labor or capital. They provide context for the elevated fee path, whose assumptions require much more sustained fee income than the latest observations document. They do not estimate a price floor, future adoption or an adequate security budget. [Period sums](evidence-access.qmd#ev-20739dbe0820fb), [observed timing study](fees.qmd#sec-wp044-101).
+
+[Archived reproduction procedure](archived-reproduction.qmd#sec-archive-procedure-09).
+
+
+## Next-block fee forecasts from archived queues {#sec-wp044-103}
+
+Data available before the next block helped forecast its aggregate fees in the January 2025 test. Combining an archived Bitcoin node queue with a trailing average reduced RMSE by 5.0% relative to the preceding 144 blocks. The same model had higher mean absolute error than the preceding six-block average. Its RMSE advantage over that shorter benchmark was uncertain. The forecast uses observations from the previous block, so the result addresses a different information set from the models fitted to realized interblock waits. [Fixed design](evidence-access.qmd#ev-c4ef1646449ae7), [results](evidence-access.qmd#ev-81bed614d8114d), [five-second predictions](evidence-access.qmd#ev-84d6e1c8c04596), [sixty-second predictions](evidence-access.qmd#ev-7e8b4097b97cec).
+
+
+### Timestamp and queue evidence {#sec-wp044-103-01}
+
+The archive contains 137,642 snapshots from Jochen Hoenicke’s large Bitcoin mempool. Each includes count, virtual bytes, and total satoshis in ordered fee-rate bands. The archive requests cover April–May 2024 and January 2025 with boundary days. The snapshot forecaster fills one million virtual bytes from the highest populated fee bands and prorates the marginal band by size. It does not reconstruct a candidate block transaction by transaction. The public chart’s data and the peer-observer files are kept in compressed form with hashes of the original payloads. The peer-observer data are CC0 and pinned to revision `1bb1c1b750dcc4633a54f01cbaaed8d789c3f4c0`. [Johoe archive](https://mempool.jhoenicke.de/), [chart data conventions](https://mempool.jhoenicke.de/mempoolv2.js), [CC0 receipt dataset](https://github.com/bitcoin-data/block-arrival-times), [source register](evidence-access.qmd#ev-a86ede3fbcf263).
+
+The previous block and target both match the confirmed chain by full hash and height. The origin is the later previous-block receipt at the two observer nodes. The queue snapshot has to be at least 5 seconds before the earlier previous-block receipt and no more than 180 seconds old at the origin. Both observed target receipts have to follow the origin. The bootstrap groups paired errors into January calendar dates by origin, putting any spillover at the nearest boundary. It resamples seven-day circular runs and retains days with zero matched observations. The earliest observed arrival minus the recorded header time has a median of 13.2 seconds in January, with 5th and 95th percentiles of −2.6 and 40.4 seconds. This is an observable difference between the two clocks. The queue node's own block receipt or publication clock is unavailable, so the sequence is established relative to the two separate observers. [Matched observations](evidence-access.qmd#ev-9409cb73e64b58), [calendar coverage](evidence-access.qmd#ev-f85d12443f733a), [prior block data](fees.qmd#sec-wp044-101).
+
+
+### Chronological scoring {#sec-wp044-103-02}
+
+The two candidates fit on 7,472 April–May 2024 blocks. They use the same two inputs, a 144-block mean and the queue proxy. The equal-weight model multiplies their sum by a single fitted scale. The other model estimates a separate nonnegative scale for each input. Both are scored on the same set of 3,729 January 2025 blocks, covering 84.1% of the 4,434 January chain outcomes. Missing receipt pairs account for 676 exclusions, including three dates with no scored block by header date and one date with only one. The remaining exclusions come from boundary histories, inconsistent receipt ordering, or unavailable recent queue snapshots. The matched January date sample is incomplete and scores are conditional on it.
+
+| January 2025 forecast | RMSE in BTC/block | MAE in BTC/block |
+|---|---:|---:|
+| Previous 144-block mean | 0.032661 | 0.019648 |
+| Previous six-block mean | 0.032057 | 0.017565 |
+| Previous block fee | 0.039642 | 0.019910 |
+| Queue proxy | 0.033255 | 0.019187 |
+| Equal weights, fitted common scale | 0.031018 | 0.018077 |
+| Separately fitted weights | 0.031983 | 0.017820 |
+
+For the equal-weight model, the paired seven-day interval for the RMSE difference is [−0.002618, −0.000990] against the 144-block mean and [−0.002173, +0.000217] against the six-block mean. The separately weighted model’s intervals include zero against both benchmarks. The time-buffer sensitivity uses 3,726 blocks and a median archive age of 89.9 seconds. It gives an equal-weight RMSE of 0.030944, with a difference interval of [−0.002776, −0.001077] against the 144-block mean and [−0.002169, +0.000042] against the six-block mean. These are paired interval estimates from one calendar month with serial dependence and receipt gaps. They are reported for each comparison without adjustment across models or metrics. Independent checks reproduced both runs. Refitting the same model using May alone erased the gain over the 144-block mean at both buffers. [Full scores and exclusions](evidence-access.qmd#ev-81bed614d8114d), [independent reanalysis](independent-fees.qmd#sec-wp044-176).
+
+
+### Economic interpretation {#sec-wp044-103-03}
+
+The local queue adds information to a slow-moving historical mean under an observed subset of one fee regime. The 2026 samples used for the prior forecast exercise fall outside the pinned node-receipt files. The January outcomes were used as training data for the earlier, different header-gap exercise, so this is a chronological test for the new queue models using outcomes already known to the programme. A prospective test against both benchmarks remains open. Queue contents reflect node retention and policy, and this experiment does not observe rejected or privately relayed bids, arrival-rate histories by transaction type, or demand after a sustained change in service time. No long-run funded work or security result is revised using the short-run fit.
+
+Replay `python iterations/08/mempool-forecast/analyze.py` from the extracted package root. The optional acquisition script is `python iterations/08/mempool-forecast/fetch.py`.
+
+
+## A second out-of-sample next-block fee test {#sec-wp044-104}
+
+The November 6–12, 2026 test scores 607 of 880 confirmed Bitcoin blocks. An equal-weight blend of archived mempool fees and the 144-block trailing fee average lowers held RMSE by 4.7% against the 144-block mean. It also lowers RMSE and MAE against the six-block mean. This extends the January 2025 test into another period, using the coefficients estimated in April–May 2024. Both comparisons are conditional on observing the queue and both block clocks. [Registered comparison](evidence-access.qmd#ev-b7a00535f05ac6), [original estimators and training windows](fees.qmd#sec-wp044-103).
+
+
+### Sources and timing {#sec-wp044-104-01}
+
+The sample uses all 880 header-dated blocks in the November window from the linked, hash-checked chain panel. Fifty archived Mining Pool Observer listing pages preserve block hashes, heights and block seen times. DataForge's 13 public preview pages preserve first peer announcement times. The observed Bitcoin records matching the autumn block panel list only inventory messages. The data field named `block_hash_prefix` holds full 64-character hashes in the Bitcoin preview. Main-chain membership comes from the verified chain panel. Six archived DataForge records matched that panel despite a negative provider canonical flag across the preview and padding dates. Where a hash was observed repeatedly, the replay uses the earliest archived DataForge announcement. [Verified block panel](fees.qmd#sec-wp044-101), [Mining Pool Observer](https://miningpool.observer/template-and-block), [DataForge public preview](https://huggingface.co/datasets/dataforge-labs/network-propagation-timing-preview), [source register](evidence-access.qmd#ev-acb140a9937fe7).
+
+The two sources cover 818 and 743 of the 880 confirmed blocks, with 686 in common. The signed Mining Pool Observer clock minus DataForge clock has a median of 6.871 seconds and 5th and 95th percentiles of 1.804 and 11.659 seconds. The extremes are −614.876 and +112.333 seconds. The providers observe different events on separate clocks. The DataForge card documents pauses between collection windows. The clock disagreement does not identify which observation was delayed or how much came from clock offset. Neither observation is a network-wide time of production. [Daily coverage and selection](evidence-access.qmd#ev-d5b560f3bc58b5), [matched receipt records](evidence-access.qmd#ev-938b6b401c413e).
+
+Each pair must contain the canonical block and its immediate predecessor on both clocks. Use the later previous-block observation for forecast origin. Select the latest archived Johoe snapshot at least five seconds before the earlier previous-block observation, and at most three minutes before the forecast origin. Require the earliest target observation to follow the origin. This rule brings 607 target blocks into the primary test, 69.0% of confirmed blocks in the window. The median snapshot age is 42 seconds. At a 60-second buffer, the median age is 97.5 seconds and 606 blocks remain. In six primary cases the earliest target observation follows the origin by 10 seconds or less, with a minimum lag of 0.95 seconds. The third-system snapshot timestamps and the short lead times limit conclusions about live execution. [Johoe Bitcoin mempool archive](https://johoe.jochen-hoenicke.de/queue/#BTC,all), [primary forecasts](evidence-access.qmd#ev-b715d8f2eba0bf), [60-second comparison](evidence-access.qmd#ev-650a6f62c5faeb).
+
+
+### Held results {#sec-wp044-104-02}
+
+All errors are in BTC per block. The primary blend applies the same coefficient of 0.545631 to both the 144-block mean and the queue proxy. The 60-second check uses its own frozen coefficient of 0.543079. Both coefficients come from iteration 08.
+
+| Before-block estimate | RMSE, 5 s | MAE, 5 s | RMSE, 60 s | MAE, 60 s |
+| --- | ---: | ---: | ---: | ---: |
+| 144-block mean | 0.016654 | 0.013111 | 0.016629 | 0.013087 |
+| Six-block mean | 0.019144 | 0.013194 | 0.019116 | 0.013163 |
+| Previous block | 0.018652 | 0.014619 | 0.018627 | 0.014593 |
+| Queue proxy | 0.018172 | 0.014183 | 0.018246 | 0.014095 |
+| Equal-weight blend | 0.015872 | 0.012955 | 0.015835 | 0.012843 |
+
+Removing one header day at a time leaves the primary blend ahead of the 144-block mean by 0.000614 to 0.000924 BTC of RMSE. An exploratory check retains the 602 origins where the two observers differ by at most 30 seconds at both the parent and target. The blend's RMSE is 0.015889 BTC, versus 0.016661 for the 144-block mean. The primary scored blocks average 0.023353 BTC in realized fees. The 273 omitted blocks average 0.024051 BTC. This fee comparison measures one aspect of selection and cannot establish that the exclusions are random. Seven days do not establish persistence across demand regimes or identify future financing at low subsidy. [Exact scores and sensitivities](evidence-access.qmd#ev-917838e3b7a85a), [independent review](independent-fees.qmd#sec-wp044-177).
+
+[Archived reproduction procedure](archived-reproduction.qmd#sec-archive-procedure-10).
+
+

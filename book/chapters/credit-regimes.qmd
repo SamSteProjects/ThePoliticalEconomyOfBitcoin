@@ -1,0 +1,73 @@
+# Settlement reserves and monetary-system closures {#sec-credit-regimes}
+
+## Loan creation and cash turnover over a longer horizon {#sec-long-monetary-circuit}
+
+The longer-horizon experiment overlays two monetary arrangements on identical opening actors and native issuance. In one, nominal funding is redistributed from existing cash. Loan advances by the represented secured lender draw its own previously funded account or a bounded contingent advance. The other additionally supplies a revolving inside-money facility. When the modeled bank credits a household deposit, it gets a household loan asset of the same size. When that principal is repaid, both the loan and the deposit shrink. At each step the difference in aggregate spendable balances from the opening total equals the outstanding balance on this bank loan. Native BTC supply moves only through protocol issuance, with fee and market trades transferring already issued coins.
+
+Faster turnover is a separate behavioral assumption. It changes the share of available balances returned to households and paid to buy coins from market intermediaries, without adding any new nominal balances. The long-horizon experiment separates this circuit from the ceiling on new bank credit. Under slow payments circulation every examined fee and credit pair stalls before the next scheduled halving in height. Under the faster circuit and a one-BTC base fee the two credit-limit alternatives both reach ten halvings in 14,600 days. At this operating boundary the loan facility is not binding. This is a counterexample to the implication that a large lending line must increase mining work, and also to the implication that a fixed quantity of nominal money prevents circulation from funding operations. It makes no estimate of national income, payment preference or a historical BTC-denominated economy.
+
+
+## Binding settlement reserves and matched credit regimes {#sec-wp044-048}
+
+This study separates the ability to issue settlement balances from the willingness and capacity of banks to expand private credit. It joins original Federal Reserve facility releases to transaction records, then varies reserve access and maturity timing on otherwise matched balance sheets. The historical section observes collateralized reserve lending and its accounting clock. The model uses normalized economies and does not infer the funding facility's causal effect on U.S. credit or real activity. [Federal Reserve programme and final disclosure](https://www.federalreserve.gov/financial-stability/bank-term-funding-program.htm) · [Source manifest](evidence-access.qmd#ev-c5192151befa45)
+
+
+### The observed reserve facility {#sec-wp044-048-01}
+
+The Bank Term Funding Program opened in March 2023. It provided recourse advances with terms of up to one year to eligible institutions against classes of qualifying government and agency securities valued at par. The published workbook records originations, scheduled maturity, final repayment and pledged security values. The replay retains all 9,812 advance records, covering 1,806 borrowing institution identifiers. Their gross originations sum to $759.594 billion. This is activity accumulated over the full origination window, including repeated advances. The first originations are dated March 13, 2023 and the last March 11, 2024. The last final repayment in the workbook is March 7, 2025. The Fed's final programme report confirms zero outstanding at March 31, 2025 and no Federal Reserve losses. [Initial terms](evidence-access.qmd#ev-904f5f8c7f0169) · [Original workbook](evidence-access.qmd#ev-5bf5c46ec382dd) · [Final report](evidence-access.qmd#ev-fa42e0cc3cbd53)
+
+All records' stated terms match their scheduled date differences. In 7,885 records, full repayment occurred before scheduled maturity. The workbook includes 93 rows beyond the set of distinct reported field combinations. It supplies no unique advance identifier, so the main calculation keeps these rows. A sensitivity that collapses equal tuples removes $3.524 billion of gross originations. Borrowers can draw several advances with the same visible characteristics. Equal worksheet fields do not identify a duplicate transaction. [Workbook replay and summary](evidence-access.qmd#ev-0f83a7191e764e)
+
+The workbook dates final repayment and leaves the amounts and timing of earlier partial repayments unobserved. The sum of original face values for advances originated by a given date and awaiting final repayment is consequently a ceiling under this reconstruction for records still assigned to the programme line. We compare with the Wednesday point observations from 14 dated H.4.1 releases, rather than their adjacent weekly averages.
+
+| Wednesday | Published BTFP, USD bn | Unretired original face, after category correction, USD bn | Difference, USD bn |
+|---|---:|---:|---:|
+| March 15, 2023 | 11.943 | 11.945 | 0.002 |
+| March 22, 2023 | 53.669 | 53.975 | 0.306 |
+| May 3, 2023 | 75.778 | 76.428 | 0.650 |
+| September 13, 2023 | 107.993 | 111.009 | 3.016 |
+| January 24, 2024 | 167.768 | 172.772 | 5.004 |
+| March 12, 2025 | 0 | 0 | 0 |
+
+On the May 3 balance date, the disclosed original faces awaiting final repayment total $90.272 billion before adjustment. The May 4 release moved its outstanding First Republic lending under other credit extensions after the bank closed. Removing the two outstanding BTFP entries for that institution removes $13.844 billion from the workbook comparator and leaves $76.428 billion. The remainder above the published line is consistent with incompletely observed interim payments and reporting precision. The files do not permit assigning it to particular advances. The early and late point observations quantify the facility stock and its distinction from gross originations. The programme raised bank settlement balances against eligible collateral. The worksheet does not reveal the counterpart withdrawal, reserve allocation, credit supply or real activity that would have followed under a fixed base. [Wednesday reconciliation](evidence-access.qmd#ev-1feaa27e76e764) · [First Republic reclassification](evidence-access.qmd#ev-35aec6e360dc17) · [Federal Reserve research discussion](evidence-access.qmd#ev-2a76e6468caeb0)
+
+
+### Matched reserve and credit experiments {#sec-wp044-048-02}
+
+Each run opens with 100 demand-deposit units, 35 term liabilities, 30 bank reserves, 125 business loans, 30 eligible government bonds and bank equity of 50. Households hold the bank's deposits and term claims. Firms use credit to fund spendable deposits. The eligible bonds are the government's obligation, and any advances are a separate bank liability to the reserve issuer. Opening assets, deposits, loans and term obligations match across policies. The comparison retains the previous normalized production, payroll, and sticky-price rules and adds a redemption queue that freezes pending claims against spending. At maturity the bank converts the term claims to demand deposits, which may be requested for withdrawal. No new term issuance occurs during a run.
+
+The factorial crosses four withdrawal stresses, term maturity inside or after the run, two private-credit rules, and three settlement policies. The fixed-base bank can pay only from the underlying reserves it has. The payment-only facility advances enough for pending withdrawals up to the assumed collateral ceiling. The buffer policy may preserve a 30% liquidity floor as well, under the same 24-unit ceiling. The private-credit rules either hold new lending at zero, allowing existing loans to amortize, or allow new bank credit within its reserve buffer and solvency constraint. Deposit production and settlement issuance are separately recorded. [Model and initial accounts](evidence-access.qmd#ev-c554293bff7243) · [Inherited monetary experiment](credit-regimes.qmd#sec-wp044-099)
+
+At zero requested withdrawals, the facility draws nothing and each paired private-credit regime has identical output under all settlement policies. At an early term maturity and moderate run of four units per period, the inside-credit configuration produces the following matched outcomes.
+
+| Early maturity, four requested units per period | Peak queued withdrawals | Peak reserve advance | Private lending in periods 4–15 | Mean real output in periods 4–15 |
+|---|---:|---:|---:|---:|
+| Fixed base | 15.00 | 0.00 | 2.06 | 84.54 |
+| Payment-only support | 0.00 | 15.00 | 17.23 | 89.50 |
+| Buffer support | 0.00 | 24.00 | 25.85 | 91.47 |
+
+In the same four-unit case with private-credit expansion disabled, payment-only and buffer support both clear the queue and leave identical mean real output of 81.75, although the buffer policy draws nine more reserve units. The monetary base and new spending claims therefore need separate measurements. In the early maturity eight-unit case, both facilities exhaust their ceiling and leave a 15-unit peak queue. For the strongest withdrawal stress under inside credit, moving maturity from period 6 to period 13 reduces the fixed-base peak queue from 51.00 to 27.92. With payment-only support the same timing change reduces the peak queue from 28.63 to 2.26. Queued withdrawals and endogenous lending also alter later balances, so the effect of maturity timing need not order all real-output measures in the same way. [All 48 cases](evidence-access.qmd#ev-ef4a466ed89056) · [1,728 simulated periods](evidence-access.qmd#ev-cd645a6440101d)
+
+The results distinguish three observable margins. Reserve advances can change the settlement queue. Private lending can expand spendable deposits. A term maturity can bring otherwise locked claims into the withdrawal window. That distinction informs the competing monetary chapters and the comparison of fixed and elastic settlement regimes. Estimating the historical output effect still requires comparable institution-level runnable balances and maturities, liquidity access, lending and borrower activity. The original experiments for productivity, labour supply and confidence remain preserved. IX.I gains the binding-reserve mechanism and a documented institutional comparison. Its empirical calibration gate remains open. [Empirical replay](evidence-access.qmd#ev-2962e5a40ec4fb) · [Independent review](independent-macro.qmd#sec-wp044-156)
+
+
+## Monetary-system experiments {#sec-wp044-099}
+
+This supplement extends the archived 48-period monetary experiment with explicit matching positions for households, firms, the bank and central-bank facility. Four systems face the same normalized opening spending balances and an identical demand and adjustment rule. The two elastic systems differ solely in whether their bank can access an emergency reserve facility. The term-credit system funds firms by locking deposits that savers already own into separate term claims. Its loan principal transfers cash back to savers on repayment. The narrow system has no intermediary loan contracts or term claims, which makes it a comparator for the effect of private credit. All BTC labels refer to the settlement base of the stylized economy. Prices are normalized local-denomination indices.
+
+The 72-period experiments apply confidence, productivity, labour-supply growth and funding shocks separately, jointly and against controls. The productive frontier multiplies the workforce by output per worker. Firms hire the labour required to fulfil demand at sticky prices, with production capped by installed labour productivity. Payroll turns over within a period. Firms also distribute deposits to households through dividends, limiting the drift toward idle spending balances. Productivity, the workforce and the debt and payroll rules are all imposed rather than fitted to historical economies. The unemployment share is a recorded labour-hours-equivalent shortfall in the model and the schedule omits skill, wage bargaining and job search. The period does not map to a calibrated calendar interval.
+
+In elastic systems, lending expands inside purchasing power when bank reserves permit. In the term model, the same base supports new loans without expanding total spendable deposits. Bank reserves plus household native wallets constitute the base. Partial withdrawals into wallets slow domestic spending temporarily. The fiat facility supplies collateralized advances within a fraction of the outstanding pool of firm loans. Households' redeemable deposits fall when they withdraw base. Repayment of an advance extinguishes reserves. Fixed-base systems fund all redemptions from the bank's existing reserves. These normalized deposit notes are redeemable at par within reserves. The model has no deposit insurance, tax authority, migration, external trade or private foreign-currency debt.
+
+| Joint shock | Output shortfall at onset | Peak underemployment during shock | Peak real firm debt | Maximum monetary base |
+|---|---:|---:|---:|---:|
+| Fiat, endogenous deposits | 21.8% | 46.3% | 153.2 | 105.21 |
+| BTC, endogenous deposits | 21.8% | 46.3% | 153.2 | 100.00 |
+| BTC, term-savings-funded loans | 29.9% | 69.3% | 110.6 | 100.00 |
+| BTC, narrow balances | 29.9% | 70.2% | 0.0 | 100.00 |
+
+The elastic deposit systems give the same real output in this experiment despite a temporary increase in reserves under the fiat policy. The extra advance is small and does not change credit draws or cash settlement at the specified shock size. No household redemption requests presented to the bank went unpaid. No losses occurred in the joint shock at the assumed trigger. The two systems start with matched opening loan stocks. The narrow case starts with no loans by design. The term-funded system has a fixed base and a real debt burden despite matched transactions and a fully reserved spending balance. Elastic credit cushions nominal demand more effectively here. It also produces a higher real debt peak under the assumed loan and price rules. These comparisons illustrate the importance of denomination, contract and banking structure, with no claim about the magnitude of an actual historical or future recession.
+
+[Archived reproduction procedure](archived-reproduction.qmd#sec-archive-procedure-04).
+
+

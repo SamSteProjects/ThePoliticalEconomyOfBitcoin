@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite the book edition and identify any archived research iteration used."
+title: "The Political Economy of Bitcoin computational companion"
+authors:
+  - name: "SamSteProjects"
+version: "1.0.0"
+type: software
+repository-code: "https://github.com/SamSteProjects/ThePoliticalEconomyOfBitcoin"
+url: "https://samsteprojects.github.io/ThePoliticalEconomyOfBitcoin/"
+preferred-citation:
+  type: book
+  title: "The Political Economy of Bitcoin: Money, Mining and Financial Fragility"
+  authors:
+    - name: "SamSteProjects"
+  edition: "First public working edition"
+  url: "https://samsteprojects.github.io/ThePoliticalEconomyOfBitcoin/"

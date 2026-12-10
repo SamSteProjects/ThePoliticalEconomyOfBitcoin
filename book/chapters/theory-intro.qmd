@@ -1,0 +1,9 @@
+# Economic theories of Bitcoin {#sec-theory-intro}
+
+Observed protocol functions and levels of adoption leave different theories room to disagree. The chapters in this part compare their mechanisms at a common level: what agents can commit to, which balance sheets change and which observations could discriminate among explanations.
+
+## Theoretical mechanisms {#sec-wp044-037}
+
+Research iteration 01, theoretical chapters for *The Political Economy of Bitcoin*. These chapters extend Section 2 of Working Paper 0.1. The archived working paper supplies the existing macro and mining results. The comparisons below distinguish mechanisms, observable implications and evidence available in the record.
+
+

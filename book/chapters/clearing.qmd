@@ -1,0 +1,161 @@
+# Market depth, liquidations and derivative clearing {#sec-clearing}
+
+## Which feedbacks can make a local stress state unstable? {#sec-cash-mark-local-stability}
+
+Let $x_t$ be a normalized adverse mark deviation and $y_t$ a normalized unsettled cash gap. Around a fixed stress state, use the linear approximation
+
+$$
+\begin{pmatrix}x_{t+1}\\y_{t+1}\end{pmatrix}
+=
+\begin{pmatrix}1-a & b\\c & 1-d\end{pmatrix}
+\begin{pmatrix}x_t\\y_t\end{pmatrix}.
+$$
+
+Here $a$ describes outside demand drawing a mark back toward its reference, $d$ how funding and completed settlement resolve the gap, $b$ how impacted sales feed back to the mark, and $c$ how lower marks raise the cash gap through refinancing or collateral requirements. For $0<a,d\le1$ and $b,c\ge0$ this nonnegative matrix is locally asymptotically stable exactly when $bc<ad$. Solving the characteristic polynomial at eigenvalue 1 gives the boundary. Nonnegativity ensures that the other eigenvalue cannot dominate in modulus. If $bc>ad$ the linearized feedback amplifies sufficiently small deviations. A fixed point with this local feature need not explain distant trajectories with exhausted collateral, changing demand and contract activation.
+
+![The stability boundary compares two reinforcing effects with the restoring effect of demand and cash settlement. Coefficients are assumed local slopes, not measured contagion.](../figures/development/financial-stability.png){#fig-final-stability-map}
+
+Price impact on completed executions and the increase in unpaid requests are separate coefficients. Slower clearance can delay immediate sales and reduce their immediate impact while accumulating larger cash gaps. Conversely, some sales restore solvency by cancelling principal. A deeper set of buyers can increase the amount eventually sold yet reduce the price effect per dollar. These competing margins explain why effects need not have the same sign across scenarios. The new scenario logs trace requested, executable and settled positions, capitalized interest, actual loan renewals and cash arrears. The archived observed queues and exposures motivate the comparison. They do not estimate the local coefficients or a causal feedback available to the entire market.
+
+
+## Displayed spot and perpetual order-book depth {#sec-wp044-013}
+
+The perpetual liquidation archive records selected reports and position measures. It leaves cash available to fill a rapid sale unmeasured. This study adds exchange-specific displayed bid depth on the same four September–December 2026 evaluation dates. It measures Binance BTCUSDT spot and the Binance USDⓈ-M BTCUSDT perpetual separately. Both are quoted in USDT. The spot book is relevant to possible BTC sales, and the perpetual book to contract execution. The same underlying asset does not make those books substitutes for cash or for each other. [Original liquidation study](clearing.qmd#sec-wp044-014) · [Tardis data definitions](https://docs.tardis.dev/downloadable-csv-files/data-types) · [Snapshot source manifest](evidence-access.qmd#ev-5000eb2aec9d2a)
+
+
+### Observed depth on the collector clock {#sec-wp044-013-01}
+
+For each five-minute boundary, take the latest book received by the collector strictly before the boundary with a maximum age of five seconds. At midnight no prior within-file snapshot can qualify. The remaining 287 boundaries on each date have qualifying observations in both books. The raw coverage is 10,588,587 messages across eight files. No collector reversals enter the inventory. Median snapshot ages at the selected boundaries are 84 ms for spot and 24 ms for the perpetual. The widest observed ages are 1.384 and 0.483 seconds. Gross displayed bid notional sums the bid price multiplied by bid size across the five levels. The highest and lowest prices in those levels can be different distances apart, so these measurements have a level count and a measured price width. [Opening snapshot calculations](evidence-access.qmd#ev-ffc8ae444490d2) · [Raw coverage](evidence-access.qmd#ev-589e55a7c900b8)
+
+| Book | Openings | Median displayed BTC | Median displayed USDT | At least 100,000 USDT | At least 1,000,000 USDT |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Binance spot | 1,148 | 2.295 | 175,505 | 759 | 18 |
+| Binance perpetual | 1,148 | 4.753 | 361,332 | 1,006 | 143 |
+
+The lowest shown spot capacity is 143 USDT and the highest 3.970 million USDT. For the perpetual they are 923 and 18.785 million USDT. The worst displayed bid lies a median 0.104 basis points below midpoint at spot openings and 0.075 at perpetual openings. These are narrow price bands that omit deeper liquidity and market impact. A five-level instantaneous tally cannot be compared directly with the model's total daily bids. Quotes can cancel between observation and execution. Adding successive quotes would count reusable order book balances repeatedly, and adding the two instrument books would join cash BTC sales to derivative positions. [Depth by day and cash threshold](evidence-access.qmd#ev-1ad0b3c15ec9c1)
+
+
+### Comparison with recorded long closes {#sec-wp044-013-02}
+
+Pair the perpetual book at the opening with the quantity in recorded Binance long closes in the following five minutes, with report membership defined by event time. The result measures reported quantities across a subsequent interval relative to a static opening snapshot. The report amount is in BTC units. The event archive documents that its price field can represent the order price and its exchange coverage is incomplete.
+
+| Following reports compared with opening perpetual bid size | Windows | Median following five-minute mark change, bp |
+| --- | ---: | ---: |
+| No recorded long close | 754 | +1.19 |
+| Positive report quantity no greater than the opening bid size | 349 | −2.40 |
+| Positive report quantity above the opening bid size | 45 | −14.56 |
+
+A larger report quantity than the displayed five levels does not establish an unfilled order. The book can replenish, change prices, and trade at additional levels during the interval. A common shock can move both report quantity and the mark. The opening snapshot cannot measure such trade paths, and the comparison excludes Bybit quantities because the depth sample here is Binance. The result bounds observed quotes and measures whether the size of recorded reports is substantial relative to those quotes. It leaves actual cash slippage, sale sequencing, buyer participation, credit and replenishment as separate empirical gates for the stress model. [Matched window observations](evidence-access.qmd#ev-6898c29b1ee0e6)
+
+The original public samples are preserved for private reproduction. The public sample calendar does not establish permission to redistribute the captured data. [Tardis sample policy](https://docs.tardis.dev/downloadable-csv-files)
+
+
+## Perpetual liquidation reports and effective open-interest clocks {#sec-wp044-014}
+
+Public BTCUSDT liquidation reports are informative about the side and timing of stress. Their coverage depends on what each exchange publishes and what the collector records. The study joins two venues' reports to the Binance BTCUSDT perpetual mark, trade bars and open interest on the first UTC day of each month of 2026. The date rule follows the provider's public sampling calendar. It yields 12 days with 3,456 five-minute intervals, outside of which this archive supplies no observations. [Public sample policy](https://docs.tardis.dev/downloadable-csv-files) · [Source manifest](evidence-access.qmd#ev-7aaad2c5e76135)
+
+
+### Reported quantities and timestamp checks {#sec-wp044-014-01}
+
+The archived normalized files contain 12,991 Binance and 17,807 Bybit reports. The message identifiers are blank. The replay verifies symbol, side, positive fields, both timestamps within their declared days, and distinct timestamp-side-price-quantity tuples. Event timestamps reverse order in one adjacent Binance pair and eight Bybit pairs. Exchange event time and collector receipt time assign 29 Binance and five Bybit messages to different five-minute intervals. The contemporaneous comparison uses event time. The forecasting diagnostic uses only the quantity received by the end of each interval. [Coverage checks](evidence-access.qmd#ev-bbed2bf87ac555)
+
+Sixteen observations during the first five minutes of December 1 also match the exchange-native feed captures. Binance publishes one selected liquidation per symbol over a 1,000 ms window. Its April 14, 2026 documentation change describes the selected order as the largest, where the prior description said latest. The archive shows normalized filled orders with quantity from accumulated filled BTC and price from the order price. The Bybit source provides executed BTC amount and bankruptcy price. Its native long-close side becomes a normalized sell, so both venues' normalized sells close longs. Across the Binance sample, 12,823 of 12,991 recorded liquidation prices lie outside that minute's trade high and low, which reinforces the distinction between the archived order price and an observed execution price. The main comparisons use BTC amounts to avoid applying incompatible quote-price definitions. Counts and amounts still reflect unequal reporting coverage, which rules out interpreting them as venue shares or complete forced sales. [Binance change log](https://developers.binance.com/en/docs/products/derivatives-trading-usds-futures/change-log#2026-04-10) · [Binance mapper](evidence-access.qmd#ev-8cfd9bba1a9f48) · [Bybit feed fields](https://bybit-exchange.github.io/docs/v5/websocket/public/all-liquidation) · [Bybit mapper](evidence-access.qmd#ev-ce0ae4ae85b07a)
+
+
+### Open-interest clocks {#sec-wp044-014-02}
+
+Each Binance metrics file contains 288 unique labels after sorting. The changed convention is visible even though the labels range from 00:00 to 23:55 on all dates. We test whether each metrics timestamp represents the end of the preceding five-minute interval or the start of the following one. We use two separate diagnostics. The quote-to-BTC open-interest ratio should match the end mark, and the source's buy-to-sell taker-volume ratio should match the trade volumes for the chosen interval. The January–April and December files align with the preceding interval. May–November files align with the following interval and require adding five minutes to get the effective observation time. The chosen windows yield correlations of 0.984–1.000 for the taker ratio and mean absolute price gaps below 0.004 basis points. The alternative windows have correlations below 0.19 and mean absolute price gaps above 2.8 basis points. These results apply to the captured files. They do not establish the transition date in any unsampled or earlier archive vintage. [Archive issue](https://github.com/binance/binance-public-data/issues/491) · [Clock comparisons](evidence-access.qmd#ev-0ff7cefbfa0c4b)
+
+Proper alignment leaves 3,444 within-day open-interest changes with both endpoints. The study uses positions in BTC units to distinguish quantity changes from repricing. The sign of the quote-value and BTC-unit change differs in 1,236 matched intervals. Contract closures, openings and switches can all affect the aggregate quantity. A fall in open interest does not measure forced-sales volume, and recorded liquidations can occur with increasing open interest. [Aligned five-minute panel](evidence-access.qmd#ev-9455f13a591b13)
+
+
+### Contemporaneous and held results {#sec-wp044-014-03}
+
+We set the large-quantity cutoff at the January–August 90th percentile of summed observed BTC quantity, 3.0292 BTC per five-minute window. An interval also needs a net side imbalance of at least 75% of the gross amount. This is a sample rule for identifying windows with strongly one-sided observed reports. It leaves 105 selected windows across the four September–December dates by exchange event time. A combined amount denotes recorded quantity across the two sources. It has no market-completeness interpretation.
+
+| Held window classification | Windows | Median current mark return, bp | Median next mark return, bp | Median contemporaneous BTC open-interest change |
+|---|---:|---:|---:|---:|
+| Liquidation selling | 44 | -15.36 | +2.69 | +4.01 |
+| Liquidation buying | 61 | +12.16 | -1.94 | -27.29 |
+
+The two categories co-move with the contemporaneous mark in the direction of the observed forced order. The median next move reverses sign in both cases. Simultaneous market movements, report selection and changing open interest make these descriptive comparisons. They cannot identify the impact of liquidations on prices. [Event summary](evidence-access.qmd#ev-690fda9330e473)
+
+The retrospective forecast fits two regressions on 2,296 January–August windows with a same-day forward benchmark. Both use the current five-minute mark return. The second also uses the signed log quantity received by the collector in that window. Across 1,148 held outcomes, RMSE moves from 12.259 to 12.254 basis points. Within the 104 held windows selected using the collector clock and its own cutoff, the move is from 19.219 to 19.165 basis points. The added signal worsens RMSE on the December date. Four held dates, a changing exchange publication rule and very small pooled differences leave the evidence insufficient for a live forecasting claim or a causal feedback estimate. [Held and daily scores](evidence-access.qmd#ev-a204ed852e1026)
+
+This study supplies verified message chronology, account-side classification and effective open-interest clocks for VIII.01–04. It connects a modeled derivative-liquidation channel to observed market reports while preserving missing account collateral, executable market depth, intraday settlement and bank linkages as separate empirical gates. [Replay](evidence-access.qmd#ev-0a751a92f937fc) · [Independent review](independent-market.qmd#sec-wp044-160)
+
+
+## Cleared derivatives and a dynamic default waterfall {#sec-wp044-028}
+
+This extension uses the existing sector model's deposit, loan, BTC and net-worth accounts. It adds a separate clearing house and matched long and short futures positions. Dated CFTC positions establish the scale and classification of reported contracts. The liquidation study measures the clocks and sides of reported forced orders. Neither source reports the named member positions, margins and losses required to reconstruct a real clearing default. The example uses an assumed matched 1,000 BTC equivalent, or 200 standard five-BTC contracts per side, with an illustrative clearing member on each side. [CFTC positions and terms](market-claims.qmd#sec-wp044-030) · [Public liquidation sample](clearing.qmd#sec-wp044-014)
+
+
+### Settlement accounts {#sec-wp044-028-01}
+
+The model starts from the inherited mark and sector balance sheet. Each member transfers $8 million of cash initial margin and $2 million of refundable guaranty contributions to the clearing house and receives a matching claim. Each claim has a named clearing-house obligation. The clearing house has $1 million of distinct paid-in cash from a sponsor. A payment capacity stress transfers $4 million of the leveraged member's opening cash to another sector, leaving it $1 million of free deposits after prefunding. These amounts and subsequent price changes are scenario inputs.
+
+Each price change creates paired variation-margin claims. The paying member owes cash to the clearing house and the clearing house owes the same amount to the winning member. A loss need not trigger a BTC transaction. In the funding-sale experiment, the losing member can sell unpledged BTC for cash to a buyer with both an order budget and available deposits. Encumbered BTC stays outside this funding lane. Another experiment permits an explicit bank credit draw. That draw has paired loan and deposit postings. The repayment, custody and clearing instruments remain separately identified.
+
+At the settlement deadline the member pays from available deposits. After a miss, the model offsets that member's refundable cash margin and guaranty contribution against the receivable. Remaining losses exhaust clearing-house own cash, the survivor's prefunded contribution and any assessment actually collected, in that order. Each layer uses its own audited balance. The example closes the matched book after a missed deadline and refunds unused prefunds. Marks that follow closure produce no new variation margin. The model writes off any remaining claims at a terminal recovery horizon and records the unrecovered member claim at face value as a memorandum item. This terminal treatment is an assumed insolvency resolution. CME's published rules address ongoing clearing obligations and potential recoveries, so its waterfall structure informs the order of funding layers while the model's terminal claimant write-off has its own assumption. Direct downloads of two CME references failed to yield reusable files. The published text was accessible in the web reader and the offline package retains the BIS financial market infrastructure principles. [BIS principles](evidence-access.qmd#ev-6c15231db11fc7) · [CME clearing safeguards](https://www.cmegroup.com/articles/brochures-and-handbooks/101-overview-cme-clearing-financial-safeguards-waterfalls.html) · [Source capture register](evidence-access.qmd#ev-70e2a8e41310ba)
+
+
+### Matched cases {#sec-wp044-028-02}
+
+| Case and first settlement | Variation margin due, USD m | Cash received by winning member, USD m | Terminal claimant write-off, USD m |
+|---|---:|---:|---:|
+| Ordinary current payment | 2.0 | 2.0 | 0.0 |
+| Miss, defaulter initial margin sufficient | 7.5 | 7.5 | 0.0 |
+| Severe miss, no assessment | 15.0 | 14.0 | 1.0 |
+| Severe miss, $1 million assessment collected | 15.0 | 15.0 | 0.0 |
+| Severe miss, $0.4 million assessment collected | 15.0 | 14.4 | 0.6 |
+| Bank credit arrives before the deadline | 7.5 | 7.5 | 0.0 |
+| Unpledged BTC sold for deposit funding | 3.5 | 3.5 | 0.0 |
+| Equivalent rising-price shock to short member | 15.0 | 14.0 | 1.0 |
+
+The no-futures control carries the same first severe mark change without variation margin. In the severe missed call, $1 million of available deposits and $10 million of defaulter prefunds leave $4 million uncovered by that member. The clearing house absorbs $1 million, the survivor's prefunds absorb $2 million, and the claimant writes off $1 million at resolution. A $1 million collected assessment replaces the terminal loss with a cash contribution. A $0.4 million collection leaves $0.6 million unpaid. The sale case executes about 57.03 unpledged BTC and clears the full variation margin without tapping prefunds. The credit case creates a $6.5 million bank loan and equal deposit and avoids the missed deadline. These outcomes separate settlement liquidity from ultimate recovery.
+
+The replay checks all nine cases, 19 windows and 638 journal entries. Signed financial claims have matched obligors. Only an explicit loan draw expands deposits. A spot funding sale transfers existing BTC and an execution fee, with no creation of BTC or claim on the protocol. Gross notional open interest disappears after closure and the post-deadline balances conserve consolidated net worth at a common mark. The two existing sector accounts for leveraged investors and institutions act as modeled clearing-member proxies. Customer segregation by legal account, additional members, recovery litigation, auction slippage and endogenous spot impact are outside this example. [Settlement intervals](evidence-access.qmd#ev-a9eea87be03969) · [Clearing journal](evidence-access.qmd#ev-b9e35f5169d5e2) · [Independent review](independent-market.qmd#sec-wp044-158)
+
+
+### Earlier feedback evidence and acceptance scope {#sec-wp044-028-03}
+
+The earlier leveraged spot-loan model connects prices, collateral triggers, constrained auctions, realised borrower sales and the subsequent mark. On the first stress day, the feedback setting and its disabled counterpart share a mark of about $42,737 and about 2,223 BTC of forced sales. On day 16 their marks are about $35,697 and $39,123, and the next model liquidation occurs on day 16 versus day 18. The matched cases give total loan write-offs of about $25.9 million and $65.3 million. The shallow-bid case instead writes off about $81.2 million. The combination shows why faster price adjustment, liquidation timing and cash-recovery capacity can lead to different losses. The documented miner agreements verify specific legal triggers. The archived liquidation sample supports contemporaneous co-movement with weak next-window performance. The feedback coefficient, collateral valuations and auction depth remain scenario assumptions. [Sector stress dynamics](sfc-core.qmd#sec-wp044-089) · [Paired stress replay](stress.qmd#sec-wp044-092) · [Filed miner collateral terms](collateral.qmd#sec-wp044-097)
+
+Alongside the dated treasury, stablecoin and commodity-derivative exposures, the new clearing model executes the relational claims and default waterfall. The cases establish the original VIII.01 interaction mechanism and VIII.03 modeling gate within the modeled perimeter. A comparison of timed loan restructuring and renewed credit under one common stress remains open under VIII.02. [Offline replay](evidence-access.qmd#ev-9dac47763bb7e5)
+
+
+## Bid concentration and buyer outage in eight price shocks {#sec-wp044-033}
+
+This extension addresses the market concentration sensitivity in the original IX.D gate. It carries forward the eight archived price targets: −25%, −50%, −75%, −90%, and $20,000, $10,000, $8,000 and $5,000 per BTC. Each uses the iteration-02 zero-floor, additional-sale-feedback design with the same $95 million daily potential cash bid, portfolio openings, marks and other initial settings. The original paths, source and outputs are read-only.
+
+
+### Matched design {#sec-wp044-033-01}
+
+The opening and days 1–14 use the original equal institution and external buyer bids. Beginning on shock day 15 the potential split is 50/50, 90/10, or 10/90, stated in institution/external order. A matched impairment disables only the institution's spot BTC bids on days 15–19. Its unused allocation does not roll to the other buyer, the institution's actual cash and other obligations remain on its own balance sheet, and it is eligible to bid again on day 20. The disabled bid lowers the *effective* limit to $47.5m, $9.5m or $85.5m in the three respective matched cases. Each otherwise retains the same $95m total potential. The allocation is set once before the day's first sale and is then drawn down by actual settlements. The hook leaves the price rule, sale priority and physical and financial equations intact. It restores the original function after each run.
+
+
+### What changes, and why {#sec-wp044-033-02}
+
+For a seller distinct from both buyers, each sale fills up to inventory-adjusted seller demand or the sum of the smaller of cash and remaining limit for each buyer. With enough buyer cash, reassigning a fixed total limit cannot change the immediate aggregate fill. Purchase priority can change which buyer spends and takes BTC, and that can affect later outcomes if funding or other buyer actions become binding. Across all eight healthy paths, neither uneven split nor reversing the purchase priority changes the aggregate daily outputs within numerical tolerance. Under the inherited equal bid and ordering the full replay is exact. Buyer cash and BTC ownership still diverge. For example, at −25% over the horizon, the institutional buyer pays approximately $2,485m with 90% of the day-15-onward limit versus $1,590m with 10%. The two buyers' combined payments and market volumes are the same. None of these dynamic paths reaches a per-buyer cash-allocation shortfall given the represented balances. Two separate executable cash fixtures isolate the boundary. A $10m request fills under each split with ample cash. A $90m request with institution cash $10m and external cash $100m fills $57.5m, $19.5m or $90m, holding potential buyer capacity fixed at $95m.
+
+Disabling the institution removes access to a larger share of effective depth when it receives 90% of the potential limit. Selected results report both lenders' loan write-offs and preserve nonbank funding payment shortfalls separately.
+
+| Price target | Bid split | Institution available | Collateral sold, BTC | Lender write-offs, $m | Nonbank payment shortfall, $m | First post-shock retarget | End work, EH/s |
+| --- | --- | --- | ---: | ---: | ---: | ---: | ---: |
+| −25% | 50/50 | Yes | 4,852 | 15.335 | 60.048 | 41 | 609.55 |
+| −25% | 90/10 | Disabled for five days | 2,850 | 45.873 | 145.505 | 36 | 605.20 |
+| −50% | 50/50 | Yes | 4,856 | 19.507 | 60.048 | — | <1 |
+| −50% | 90/10 | Disabled for five days | 498 | 114.881 | 145.505 | — | <1 |
+
+In the −25% case with the high-allocation buyer impaired, fewer completed auctions enter the price feedback and post-shock blocks rise from 21,898 to 22,396. The retarget is earlier, even while cash recovery and terminal work deteriorate. In the −50% case, the same change lifts expected post-shock blocks from about 567 to 662 but never reaches a post-shock retarget. These are conditional outputs. Marks and activity can be better on some days despite a worse funding and default outcome. The variant holds spot sale priority fixed in the principal comparisons and alters only available buyer budgets. Operational re-entry and sustained work under an explicit recovery price path are exercised separately by the matched workout study in iteration 25. Earlier iteration 02 isolates dispatch-floor and additional-sale feedback sensitivity at every target.
+
+
+### Independent checks and scope {#sec-wp044-033-03}
+
+The script compares all 1,440 archived daily rows exactly, then verifies that the 50/50 healthy hook trajectory equals the original live model's daily rows, opening/closing signed stocks and gross journals for each target. The 48 dynamic paths keep identical opening postings and pre-offer numerical histories and validate all 26,016 auction and mining-sale invocations against independently computed funds and inventory. Deposit and BTC owner postings match settled consideration at the observed model mark and the impaired buyer purchases zero during the outage. Daily caps reset once. The original model's stock-flow assertions run throughout. The recorded pooled shortfall diagnostic sums the model's sale requests capped by each seller's actual inventory and compares them with same-call pooled resources. It does not identify unfilled external market orders or a cash loss.
+
+This satisfies the exact original IX.D model gate together with the earlier dispatch, re-entry and forced-sales experiments. The two buyers are model roles. No calibration estimates actual market-maker shares, correlated outages, intraday order priorities, cross-venue funding or a market-wide aggregate liquidation depth. Public pool or custody concentration concerns different entities. Historical counterparty liquidity and executable depth remain unidentified by the cited work.
+
+[Archived reproduction procedure](archived-reproduction.qmd#sec-archive-procedure-02).
+
+

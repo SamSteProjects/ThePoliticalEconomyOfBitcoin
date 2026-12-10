@@ -1,0 +1,164 @@
+# Dollar funding, international rates, FX and basis {#sec-offshore-dollar}
+
+## Three-month FX swap basis and dollar hedging {#sec-wp044-042}
+
+The BIS Quarterly Review published December 8, 2025 supplies the data behind a dollar funding comparison. Graph 5 contains a public workbook for the monthly three-month USD forward premium, the monthly cross-currency basis, and an inferred quarterly offshore lending position. This study builds on the [cross-border bank balance-sheet comparison](offshore-dollar.qmd#sec-wp044-046) and [international rates forecasts](offshore-dollar.qmd#sec-wp044-047). It adds an observed basis series at a source-defined perimeter. [BIS article and underlying data](evidence-access.qmd#ev-258934538c5015) · [Original Graph 5](evidence-access.qmd#ev-104d145ad673bf)
+
+
+### Three different measurements {#sec-wp044-042-01}
+
+The forward premium measures the annualized exchange-rate cost embedded in a three-month FX swap. The basis measures the deviation between an FX swap-implied dollar rate and the actual rate, in basis points. Under the chart’s sign convention, a more negative basis denotes a larger USD premium over the relevant cash-rate comparison. The weighted forward premium covers USD against EUR, JPY, CHF, AUD and CAD. The basis includes GBP in place of AUD. Individual numerical worksheet columns lack currency labels, consistent with the anonymous individual lines in the chart. Their minor coverage gaps are preserved. The weighted series spans 65 months from January 2020 through May 2025 for the forward premium, and 57 months from February 2021 through October 2025 for the basis.
+
+The turnover-weighted forward premium rose from 0.565% in January 2022 to 3.188% in December 2022. The turnover-weighted basis was negative in all 57 months, at its most negative in October 2022 at −58.50 basis points. It was −4.04 basis points in August 2025 and −9.44 in October 2025. The July and August 2024 basis points were respectively −7.97 and −9.16. These are monthly market measures during the previously examined yen episode. They do not identify leverage, the execution dates of investor positions, or who traded BTC. [Three-month basis data](evidence-access.qmd#ev-1fda63cad8ad2b) · [Forward premiums](evidence-access.qmd#ev-d66b7712f223a0)
+
+The position estimates derive from combining banking-system currency balance-sheet mismatches with CLS derivative positions under the authors’ offset assumptions. They refer to net dollar lending to nonbanks by the specified banking systems. The unfolded chart has 26 quarter values from 2019 Q1 through 2025 Q2 and three turnover observations. The estimated net offshore position rises from $573.16 billion at 2024 Q4 to $932.69 billion at 2025 Q2. Position stocks, turnover observations and BIS on-balance-sheet credit are different measurements, even where borrowers or instruments appear in multiple sources. The source provides no reconciliation of the underlying borrowers. [Positions and turnover](evidence-access.qmd#ev-04d3a9c49d78fc)
+
+The ECB’s separately published 2024 Money Market Study identifies 3-month EUR/USD basis seasonality and reports an episode in March 2023 when implied dollar funding temporarily reached up to nine basis points above the official swap-line rate. That market-rate comparison and the all-pair monthly basis measure use different denominators and frequencies. Both establish price differences whose timing is useful for interpreting the official facility. [ECB Money Market Study](evidence-access.qmd#ev-6c8bbde3416804) · [Historical Federal Reserve facility use](offshore-dollar.qmd#sec-wp044-065)
+
+
+### BTC return comparisons using retrospective charts {#sec-wp044-042-02}
+
+A monthly growth observation is the change in the published rate since the preceding labeled month. The BTC outcome is a log return between archived UTC calendar-end dollar marks, for the same month or the next. The basis-only comparison has 56 matched months. The two-variable comparison has 51 months and conditions on the change in the separately published forward premium on the same labels. The workbook was published together in December 2025. Its labels are economic reference months and do not establish prospective availability of these exact series. All estimates below are retrospective descriptive comparisons.
+
+| Monthly descriptive fit | BTC log points per +10 bp in the basis | Pointwise 95% HAC interval |
+| --- | ---: | ---: |
+| Same month, basis alone | −5.46 | [−11.16, 0.24] |
+| Next month, basis alone | 3.14 | [−1.83, 8.12] |
+| Same month, basis alone on the 51-month sample | −5.58 | [−11.39, 0.23] |
+| Next month, basis alone on the 51-month sample | 2.88 | [−2.26, 8.03] |
+| Same month, with forward premium | −14.27 | [−20.71, −7.84] |
+| Next month, with forward premium | −4.27 | [−11.29, 2.74] |
+
+The next-month basis intervals include zero in both specifications. Restricting the basis-only fits to the 51 common months changes the results little. Adding the forward-premium control within that common sample moves the same-month coefficient from −5.58 to −14.27 and changes the next-month sign while its interval still includes zero. The differently weighted baskets prevent a literal decomposition of one series by subtracting the other. Changes in funding demand, policy rates, dollar prices and trading position valuations can occur together. These results establish an archived market series with a stated economic sign. They leave a prospective independently timed test, granular counterparty linkage and causal BTC transmission open. [Monthly aligned data](evidence-access.qmd#ev-8653a2fddf47e1) · [Descriptive estimates and controls](evidence-access.qmd#ev-a7b7ed9097ac23)
+
+The materials are retained for private reproduction. The BIS workbook attributes its inputs to Bloomberg, CLS Group and the BIS. The workbook's publication establishes public access to the cited figures. Redistribution permissions for the underlying vendor inputs remain unverified.
+
+
+## Cross-border bank credit and global liquidity {#sec-wp044-046}
+
+The BIS Locational Banking Statistics report a $885.4 billion adjusted rise in cross-border bank credit in 2026 Q2 in the later frozen research extract. The October statistical release had reported $877 billion. Its broader cross-border claims includes derivatives and other instruments, changing the size of the headline. The release and current extract agree on several rounded figures, but the bank credit amounts differ by more than the stated precision. Both are preserved. [October 29 original release](evidence-access.qmd#ev-dd2a7cdd72df56) · [Reconciliation and source keys](evidence-access.qmd#ev-218beae61fd8e7).
+
+
+### Reporting perimeters {#sec-wp044-046-01}
+
+The bank statistics follow the residence of the reporting office, include its intragroup positions, and distinguish cross-border claims from local claims. The study uses quarterly all-reporting-bank observations from 2014 Q1 through 2026 Q2, with both USD-valued stocks and BIS FX- and break-adjusted changes in USD millions. An adjusted change approximates a flow. The pre-break stock for a given quarter preserves the amount measured under its old methodology. Each reported currency denomination remains distinct from the common USD valuation unit. The 41,075 selected raw observations include 21,592 matching the selected claims dimensions across named borrower areas and sector codes. Some requested dimensional combinations are unavailable, and their absence does not imply zero. [Provider scope](https://data.bis.org/topics/LBS) · [Adjusted-change glossary](https://data.bis.org/help/glossary?item=Adjusted+change) · [Borrower observations with break status](evidence-access.qmd#ev-3ed9df281aae53).
+
+The BIS Global Liquidity Indicators use a broader nonbank borrower funding concept across currency areas. They report bank loans, including certain local foreign-currency positions, plus international debt securities issued, wherever they are held. They give three denominated stocks and adjusted growth rates for borrowers outside the applicable currency area. Bank holdings of debt securities and borrowers' issued securities can describe opposite positions on the same instrument. Adding the two would double count some exposure. The difference between all cross-border claims and bank credit separates other instruments. The difference between GLI loans and LBS cross-border claims after residence exclusion still includes methodological coverage differences. It does not identify the actual local loan amount. [Global liquidity indicator notes](https://data.bis.org/topics/GLI) · [BIS sources and estimation of local positions](https://www.bis.org/pages/statistics/gli-methodology.pdf#page=6) · [Retrieved GLI stocks and growth](evidence-access.qmd#ev-da91ae4204415a).
+
+
+### Release and break examples {#sec-wp044-046-02}
+
+| 2026 Q2 comparison | October release, USD billion | Frozen series, USD billion |
+| --- | ---: | ---: |
+| All cross-border claims, adjusted change | approximately 1,300 | 1,272.6 |
+| Loans and deposits, adjusted change | 560 | 563.3 |
+| Bank holdings of debt securities, adjusted change | 317 | 322.1 |
+| Bank credit, sum of loan and securities components | 877 | 885.4 |
+| Cross-border EMDE bank credit, adjusted change | 105 | 104.8 |
+
+The stock of bank credit was $40.734 trillion in the later archive, consistent with the release's $40.7 trillion. The adjusted increase in derivatives and other residual claims was $387.2 billion. Aggregate cross-border bank liabilities rose by $715.9 billion on their separately reported adjusted basis. Bank claims and liabilities can involve different institutions, and their difference does not track global credit creation. The $8.4 billion flow discrepancy remains visible, and the later system is a new extraction, not a reconstruction of every past release. In the EMDE aggregate, the BIS publishes $4,189.6 billion end-quarter stock and $3,498.4 billion using the pre-break basis. The difference at the same quarter is $691.2 billion. The prior-end-quarter stock was $4,087.4 billion and the adjusted change during the quarter $104.8 billion. The paired pre-break observation does not establish the reporting changes behind the break. Quote current stocks, comparable changes and adjusted annual growth rates separately. [Published pre-break concept](https://data.bis.org/help/glossary?item=Observation+pre-break+value) · [Archived SDMX data](evidence-access.qmd#ev-0708cfecd21cfc) · [Separate aggregate claims and liabilities](evidence-access.qmd#ev-e644179e68dd7d).
+
+
+### USD, EUR and JPY outside their currency areas {#sec-wp044-046-03}
+
+| 2026 Q2 funding measure | USD-denominated | EUR-denominated | JPY-denominated |
+| --- | ---: | ---: | ---: |
+| LBS cross-border loans and deposits on nonbanks outside currency area, stock in USD trillion | 4.689 | 1.636 | 0.167 |
+| Same LBS cross-border claims, FX- and break-adjusted change in USD billion | +115.8 | +108.4 | +10.2 |
+| GLI bank loans outside currency area, trillion units of denomination | 6.941 | 2.141 | 44.819 |
+| GLI international debt securities outside currency area, trillion units of denomination | 8.203 | 3.255 | 25.409 |
+| GLI total credit adjusted annual growth, percent | +8.05 | +13.85 | +7.22 |
+
+The LBS USD scope starts with $6.485 trillion in bank cross-border USD loan and deposit claims on nonbanks worldwide and removes $1.796 trillion of claims on nonbanks resident in the United States. Apply the same residence subtraction separately in EUR and JPY with the recorded euro-area and Japan counterpart groups. In the selected USD scope, $2.252 trillion separates LBS outside-area cross-border claims from the GLI bank-loan total. The figures involve different perimeters and a bank-loan scope that includes local foreign-currency lending. This comparison cannot assign the entire gap to one identified lending component. In the freeze, global cross-border JPY loans and deposits to nonbanks fell $55.6 billion in the quarter while the comparable outside-Japan grouping rose $10.2 billion. Reporting banks' cross-border USD claims to nonbank financial institutions worldwide rose $140.5 billion, while claims on nonfinancial sectors decreased $8.7 billion. The nonbank financial and nonfinancial subgroups use the original provider taxonomy and leave unallocated exposure in higher groups. [Joint cross-border and GLI series](evidence-access.qmd#ev-31da65942a4aab) · [Provider metadata](evidence-access.qmd#ev-97e44f09f77501).
+
+Under the same outside-area split in 2022 Q4, the USD series declined $87.4 billion while the EUR and JPY series rose $7.3 billion and $16.9 billion. A common USD-priced crypto outcome does not by itself identify which borrowers faced a funding change. Official central-bank swaps describe administered liquidity to separate counterparties. Cross-currency basis requires actual quoted funding instruments, tenor and reference rate. Neither the stock count nor a single sovereign yield differential observes marginal private dollar funding costs or links balance sheets to BTC positions. [Official dollar swap clocks](offshore-dollar.qmd#sec-wp044-065) · [Currency and market risk evidence](offshore-dollar.qmd#sec-wp044-047).
+
+The [source manifest](evidence-access.qmd#ev-0708cfecd21cfc) records the three exact reporting keys, metadata and GLI version. The [BIS statistics terms](https://data.bis.org/help/legal) govern attribution on reproduction. The detailed reporting panels and associated results are reproducible in the local research package. [Independent review](independent-macro.qmd#sec-wp044-149).
+
+
+## International rates, FX and BTC returns {#sec-wp044-047}
+
+The broad dollar and US corporate spread were negatively associated with BTC returns over 623 matched weekly changes. Adding lagged international yields, spreads and FX to a fixed-coefficient weekly forecast increased held error. Daily BTC returns around UK and euro-area policy events do not identify a consistent response to measured intraday one-year OIS movements. [Estimates and source coverage](evidence-access.qmd#ev-5a155368364cd5).
+
+
+### Source scopes and clocks {#sec-wp044-047-01}
+
+The panel matches 2,749 daily dates across the four sovereign curves and the BTC series. It uses nominal two- and ten-year rates for the United States, AAA euro-area issuers, the United Kingdom and Japan. It also uses US and UK ten-year real rates, the US Moody's Baa corporate-minus-Treasury benchmark, and the ECB all-issuers minus AAA ten-year spread. These last two measures differ in instrument and risk scope. The ECB reports a continuously compounded fitted sovereign spot curve. The UK series is a continuously compounded fitted gilt spot curve. The US and Japanese sovereign constant-maturity series use their own conventions. The UK and Japanese archives each end November 30, 2026. The last fully covered matched week ends November 27. The US short-term series, foreign-exchange rates and real yields retain their original observation clocks. [FRED U.S. yields and FX archive](evidence-access.qmd#ev-99b1a6ececf6a2) · [ECB AAA curve](https://data.ecb.europa.eu/data/datasets/YC/YC.B.U2.EUR.4F.G_N_A.SV_C_YM.SR_2Y) · [Bank of England curve methods](evidence-access.qmd#ev-6b70093da05ca2) · [Japanese Ministry of Finance methods](evidence-access.qmd#ev-2abddb2f613150).
+
+The 625 observed weeks use the last date jointly available in each ISO week. There is no common observation in the week of April 29, 2019, during Japan's extended holiday. The affected adjacent returns are absent. BTC uses the end of the labeled calendar day in UTC. Foreign yields and FX rates use local market closes or their publishers' fixing observations, which can differ by hours. The FRED broad-dollar series includes pre-2019 back history of an index published from 2019. Weekly values are revisions and timing available at retrieval. Older calendar marks coexist with next-business-day UK and Japan releases and the Fed's weekly FX releases. The fit delays macro inputs by two week indexes, so their end dates precede the start of the outcome interval by one labeled week. The audit uses dated latest-vintage inputs and gives no admissibility claim for historically trading the full model in real time. [Predeclared protocol](evidence-access.qmd#ev-4fd2f905c0ef3f) · [Weekly panel](evidence-access.qmd#ev-13d08d5434d81c).
+
+
+### Same-period associations {#sec-wp044-047-02}
+
+| Weekly measure | BTC log points per unit | 95% HAC interval |
+| --- | ---: | ---: |
+| Broad dollar, one log point | −1.860 | [−2.991, −0.729] |
+| U.S. Baa-minus-Treasury, 10 bp | −1.977 | [−3.191, −0.762] |
+| U.S. 10-year real yield, 10 bp | −0.698 | [−1.431, +0.036] |
+| Euro-area AAA 2-year rate, 10 bp | −0.689 | [−1.496, +0.119] |
+| U.K. 10-year real yield, 10 bp | −0.039 | [−0.531, +0.452] |
+| U.S. dollar per euro, one log point | +0.976 | [+0.250, +1.702] |
+| Yen per U.S. dollar, one log point | −0.319 | [−0.847, +0.209] |
+
+All rows use 623 weekly changes. Pointwise intervals use four HAC lags. Curve slopes, wider FX comparisons and alternative spreads appear in the machine-readable result. A separate monthly sample matches 143 changes in the New York Fed's ten-year ACM term premium estimate and BTC. Its slope per 10 bp is −0.211 log points [−2.046, +1.623]. ACM is a fitted compensation estimate, with retrospective parameters. It is excluded from the forecast. The observed dollar, spread and equity beta mechanisms can respond to common risk. These bivariate results do not identify distinct shocks. [Estimates](evidence-access.qmd#ev-5a155368364cd5) · [New York Fed ACM documentation](https://www.newyorkfed.org/research/data_indicators/term-premia-tabs).
+
+
+### Fixed holdout {#sec-wp044-047-03}
+
+| Forecast | RMSE, 256 weeks | MAE, 256 weeks | RMSE, 169 Friday-only weeks |
+| --- | ---: | ---: | ---: |
+| Zero return | 7.073 | 4.925 | 6.916 |
+| Training mean | 7.168 | 5.095 | 6.913 |
+| Repeat prior BTC return | 9.890 | 7.266 | 9.690 |
+| Fitted prior BTC return | 7.169 | 5.115 | 6.940 |
+| Fitted prior BTC return and lagged dollar | 7.168 | 5.114 | 6.955 |
+| International yields, spreads, FX and prior BTC return | 7.930 | 5.794 | 8.109 |
+
+The full model uses 16 macro changes and prior BTC return. Its parameters are fixed from 363 eligible training weeks through December 30, 2021. The other forecasts use the same outcomes from January 7, 2022 through November 27, 2026. The paired circular block interval gives the international model's RMSE difference from zero as +0.420 to +1.271 log points. The Friday-only comparison starts at the first eligible four-Friday sequence and refits all coefficients on its own 243 training observations. Sample-order blocks for that sensitivity can span missing dates. The two simple means are effectively tied by RMSE on the restricted sample. These model comparisons neither estimate a tradeable rule nor resolve the role of funding in market repricing. [Held outcomes and forecasts](evidence-access.qmd#ev-51a1742ebed190) · [Block intervals](evidence-access.qmd#ev-5a155368364cd5).
+
+
+### Policy event and carry evidence {#sec-wp044-047-04}
+
+Use the ECB dataset's monetary-event window and the UK database's MPC-only announcements. Each regressor is the workbook's one-year OIS change, harmonized into basis points. The UK workbook supplies GMT timestamps and distinguishes separate press conferences. ECB dates use day-first parsing when they are printed as text and preserve date serials elsewhere. EA and UK series each use their provider's own event definitions. The ECB combined window and MPC-only estimate describe different announcement perimeters. The outcome before-to-same is the BTC move from the prior UTC day end to the announcement date's UTC day end. The next-day outcome extends from that mark to the following close. [ECB methodology](evidence-access.qmd#ev-872a040be50b2b) · [UK methodology](evidence-access.qmd#ev-0d86800159065b).
+
+| Region and BTC window | Events | BTC log points per +10 bp OIS | 95% HC3 interval |
+| --- | ---: | ---: | ---: |
+| Euro area, event date | 88 | −2.094 | [−6.781, +2.593] |
+| Euro area, next date | 88 | +1.078 | [−1.688, +3.845] |
+| United Kingdom, event date | 97 | +0.340 | [−1.347, +2.027] |
+| United Kingdom, next date | 97 | +0.852 | [−0.909, +2.613] |
+
+ECB events end October 30, 2025 and UK events end April 30, 2026 in the frozen workbooks. The OIS changes observe intraday repricing and can reflect monetary policy or information about the economy. Daily BTC marks also absorb unrelated changes outside those windows. The observed coefficients leave both signs plausible in each region and window. [Matched event observations](evidence-access.qmd#ev-0829ef5cd02e64).
+
+On July 31, 2024 the Bank of Japan announced a roughly 0.25% overnight call-rate guideline plus a separate purchase-reduction plan. Between July 30 and August 5, USD/JPY fell 6.57 log points and BTC/USD fell 19.72 log points. The US-minus-Japan two-year yield spread moved from 397.6 to 362.5 bp, following a narrower 347.0 bp reading on August 2. These dates describe joint market repricing in the episode discussed by BIS. Cash yen funding quotes, covered FX forwards, marginal BTC investor positions and the size of any BTC carry unwind remain open. The two-year government yield difference is a market proxy for the rate gap. A static illustration adds six days of the initial 397.6 bp annualized spread, around 0.065 log points, to the −6.567 log-point FX leg. The implied −6.501 log points on a long-dollar, short-yen exposure omits quotes, fees, funding variation and leverage. [BOJ decision and minutes](evidence-access.qmd#ev-5e9b57a96928ba) · [BIS episode review](evidence-access.qmd#ev-8b982071e69a92) · [Dated market observations](evidence-access.qmd#ev-9e448bc3e94086).
+
+![Matched forecast errors and daily BTC policy-event slopes with 95 percent intervals.](../figures/09-international-rates.png)
+
+The underlying vendor and workbook data are preserved for private reproduction. The [rights register](evidence-access.qmd#ev-a5501add43e710) records primary redistribution constraints relevant to an external release. [Source hashes](evidence-access.qmd#ev-43987b7af133f0) · [Independent methodological review](independent-macro.qmd#sec-wp044-153).
+
+
+## International dollar funding and BTC announcement windows {#sec-wp044-065}
+
+On five Federal Reserve dollar-funding announcement dates, Coinbase BTC-USD rose in four of the first 30-minute windows and fell in one. The largest move, +6.09 log points, came on March 15, 2020, at exactly the same time as the emergency rate cut and asset-purchase announcement. The two-hour result was +3.31. On March 19, 2020, the half-hour return was −1.00 even as markets learned that nine central banks would gain access to dollar swap lines. The March 2023 frequency announcement produced +0.79 log points and came on the day of the Credit Suisse intervention. These are timed observations of bundled policy news in two episodes. They cannot identify a structural BTC dollar-funding coefficient. [2020 simultaneous FOMC statement](https://www.federalreserve.gov/newsevents/pressreleases/monetary20200315a.htm), [2023 Federal Reserve financial stability report](https://www.federalreserve.gov/publications/files/financial-stability-report-20230508.pdf).
+
+| Announcement date (UTC) | BTC previous 30 min | BTC next 30 min | BTC next 120 min | Swap principal before date (\$bn) | Next 7 days gross swap settlements (\$bn) | Net stock change over window (\$bn) |
+|---|---:|---:|---:|---:|---:|---:|
+| 2020-03-15 | −1.84 | +6.09 | +3.31 | 0.045 | 162.485 | +162.440 |
+| 2020-03-19 | +1.97 | −1.00 | −0.56 | 0.045 | 206.051 | +206.006 |
+| 2020-03-20 | +0.61 | +2.43 | +1.06 | 162.485 | 194.403 | +145.570 |
+| 2020-03-31 | −0.32 | +1.17 | +1.56 | 327.240 | 164.187 | +64.249 |
+| 2023-03-19 | −0.31 | +0.79 | +0.79 | 0.471 | 0.591 | +0.120 |
+
+[BTC event-window returns compared with matched hours and official weekly dollar swap balances](evidence-access.qmd#wp-figure-11)
+
+Event windows include the seven calendar dates beginning with each press announcement. The 2020 windows overlap and the dollar amounts must be read separately. The March 31 announcement concerns FIMA repo, a separate facility. Its row shows contemporaneous swaps and gives no FIMA cash amount. The March 20, 2020 window saw $194.403 billion gross and $145.570 billion net new outstanding principal, against $0.591 billion gross and $0.120 billion net in the corresponding March 2023 window. The ECB and Bank of Japan accounted for most 2020 amounts. The 2023 window recorded transactions with the ECB and Swiss National Bank. The March 19, 2020 window ends before any transaction with the nine newly eligible counterparties appears in the sampled records. By the last date of the March 31 window, six of the nine had funded outstanding swaps. [Transaction stocks](evidence-access.qmd#ev-cae3a3099e2d75), [counterparty details](evidence-access.qmd#ev-5226413640022f).
+
+The reconstructed stock sums 652 dollar-denominated contracts from each settlement date up to, excluding, maturity. It includes small readiness trades when outstanding. All 183 Wednesday values from January 2020 through June 2023 match the published H.4.1 stock to within $0.5 million, its reporting precision. The 2020 Wednesday stock peaked at $448.946 billion on May 27. H.4.1 reports official holdings at the stated reference date. Current operation data are historical extracts. The calculation gives no evidence that market participants knew the later take-up at announcement time. The foreign central bank is the Fed counterparty, and onward loan recipients are outside the operations file. [New York Fed market data](https://www.newyorkfed.org/markets/desk-operations/central-bank-liquidity-swap-operations), [SWPT](https://fred.stlouisfed.org/series/SWPT), [183-date reconciliation](evidence-access.qmd#ev-91663442230ef6).
+
+Each BTC return joins completed five-minute candles using their ending timestamps. The four nearby week controls per event are the same UTC hour and weekday. The event exceeds all four half-hour control returns in three of the five cases. The March 12, 2023 comparison window includes the federal SVB and Signature statement at +75 minutes, after its 30-minute window ends. Its +1.75 two-hour return is retained and flagged. Among the three other March 2023 controls, the maximum two-hour return is +0.95, which still exceeds the event's +0.79. The realized mean of the five half-hour event moves is +1.90 log points and falls to +0.85 if the simultaneous March 15 policy announcement is omitted. The comparison dates differ in other news and volatility. These descriptive statistics provide no randomization confidence interval. The daily Coin Metrics series reverses the sign of the narrow Coinbase move on three of the five dates. The strict adjacent NAV-date comparison adds BTC, IVV and IAU at common date labels and spans two to four calendar days. It cannot serve as an intraday benchmark. [Coinbase candle specification](https://docs.cdp.coinbase.com/exchange/reference/exchangerestapi_getproductcandles), [March 12 joint release](https://www.federalreserve.gov/newsevents/pressreleases/monetary20230312b.htm), [intraday returns](evidence-access.qmd#ev-d6e9b94d1d9a6f), [daily market sensitivity](evidence-access.qmd#ev-d6174c939e1fcf).
+
+Official credit provision, private FX basis prices and realized institution-level funding are different variables. The [New York Fed study](https://libertystreeteconomics.newyorkfed.org/2020/05/have-fed-swap-lines-reduced-dollar-funding-strains-during-the-covid-19-outbreak/) compares private swap basis changes across currencies and dates. Its licensed basis history is not an input here. The [BIS funding analysis](https://www.bis.org/publications/bulletin-1-dollar-funding-costs-during-covid-19-crisis-through-lens-fx-swap-market) documents simultaneous changes in both the demand and supply of private USD funding. Ledger III.02 gains dated foreign central-bank exposures and actual settlement flows. III.06 and IV.03 gain narrower BTC observations, and IX.B gains an empirical scale for two interventions. A usable structural experiment would still need an independently observed FX basis or credit-spread first stage, the size of the news relative to prior expectations, and sufficient non-overlapping events with controls. The funding quantities do not establish who bought BTC or validate the simulated credit-to-BTC channel.
+
+The [frozen design](evidence-access.qmd#ev-7b29ae07797a07) defines the event selection and controls. The [event register](evidence-access.qmd#ev-c0487b16b575fc) names the release timestamps and source URLs. The [acquisition manifest](evidence-access.qmd#ev-9c40051a58b97a) preserves hashes and download details. Run `python iterations/05/dollar-funding/analyze.py` and `python iterations/05/dollar-funding/plot_funding.py` from the package root.
+
+
