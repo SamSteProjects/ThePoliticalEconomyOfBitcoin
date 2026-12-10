@@ -1,0 +1,1721 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en-US" xml:lang="en-US"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Central banks, balance sheets and funding facilities – The Political Economy of Bitcoin</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../chapters/offshore-dollar.html" rel="next">
+<link href="../chapters/credit-countries.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-f7d12de7824f121f72e1fd98ae57caee.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-475962721e4b543cb5aa9f9c5f6bd9c7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-f7d12de7824f121f72e1fd98ae57caee.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+<link rel="stylesheet" href="../styles/book.css">
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          toggle.setAttribute("aria-checked", alternate ? "true" : "false");
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455).
+    // Not run on load: stylesheets are set before first paint there, and
+    // scrolling would undo the scroll to a URL fragment (#14973).
+    // The one pixel nudge keeps the reader where they were.
+    const refreshSafariScrollbar = () => {
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        const scrollY = window.scrollY;
+        window.scrollTo(0, scrollY > 0 ? scrollY - 1 : 1);
+        setTimeout(() => {
+          window.scrollTo(0, scrollY);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      refreshSafariScrollbar();
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/credit-accounts.html">Bitcoin and the global monetary economy</a></li><li class="breadcrumb-item"><a href="../chapters/bank-balance-sheets.html"><span class="chapter-title">Central banks, balance sheets and funding facilities</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Site">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">The Political Economy of Bitcoin</a> 
+        <div class="sidebar-tools-main tools-wide">
+    <a href="https://github.com/SamSteProjects/ThePoliticalEconomyOfBitcoin" title="Source Code" class="quarto-navigation-tool px-1" aria-label="Source Code"><i class="bi bi-github"></i></a>
+    <div class="dropdown">
+      <a href="" title="Download" id="quarto-navigation-tool-dropdown-0" class="quarto-navigation-tool dropdown-toggle px-1" data-bs-toggle="dropdown" aria-expanded="false" role="link" aria-label="Download"><i class="bi bi-download"></i></a>
+      <ul class="dropdown-menu" aria-labelledby="quarto-navigation-tool-dropdown-0">
+          <li>
+            <a class="dropdown-item sidebar-tools-main-item" href="../the-political-economy-of-bitcoin-monograph.pdf">
+              <i class="bi bi-file-pdf pe-1"></i>
+            Download PDF
+            </a>
+          </li>
+          <li>
+            <a class="dropdown-item sidebar-tools-main-item" href="../the-political-economy-of-bitcoin-monograph.epub">
+              <i class="bi bi-journal pe-1"></i>
+            Download ePub
+            </a>
+          </li>
+      </ul>
+    </div>
+  <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode" aria-label="Toggle dark mode"><i class="bi"></i></button>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">The Political Economy of Bitcoin</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/literature.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Bitcoin in the economic literature</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/scope.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Evidence, scope, and reading plan</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/reader-summary.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Summary for general readers</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/edition-disclosure.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Authorship, assistance and review</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">Bitcoin as a monetary and economic institution</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/institution.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Bitcoin’s protocol and institutional architecture</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/history.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Monetary history, payments and units of account</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/authority.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Custody, beneficial ownership and mining-pool authority</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">Competing schools of economic thought</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/theory-intro.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Economic theories of Bitcoin</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/post-keynesian.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Post-Keynesian economics</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/austrian.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Austrian economics</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/marxian.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Marxian political economy</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/monetarism.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Monetarism</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/financial-economics.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Mainstream financial economics</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/institutional.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Institutional and evolutionary economics</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ecological-theory.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Ecological and biophysical economics</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/theoretical-synthesis.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Comparative mechanisms and falsifying evidence</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">Bitcoin and the global monetary economy</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/credit-accounts.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Private debt, financial transactions and global borrowing</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/credit-countries.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Credit vintages in the euro area, UK, Canada and Australia</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/bank-balance-sheets.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">Central banks, balance sheets and funding facilities</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/offshore-dollar.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Dollar funding, international rates, FX and basis</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/market-claims.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Trusts, stablecoins, treasuries and derivatives</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-4-label">Bitcoin as a liquidity-sensitive asset</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/liquidity.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Global liquidity exposure, responses and forecasts</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/news.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Inflation, asset stress and policy announcement windows</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/valuation.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Adoption, scarcity, position data and Bitcoin’s relative value</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" aria-controls="quarto-sidebar-section-5" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-5-label">The industrial economy of Bitcoin</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/competition.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Competitive mining, costs and operating choices</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/hardware.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">ASIC procurement, hardware states and equipment finance</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/issuer-evidence.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Riot, CleanSpark and MARA: work, costs and corporate accounts</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/workouts.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Core Scientific and Keel: insolvency and closure</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" aria-controls="quarto-sidebar-section-6" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-6-label">Ecological and biophysical economics</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-6" aria-labelledby="quarto-sidebar-section-6-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/physical-accounting.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Primary energy, conversion, exergy and physical inventories</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/electricity-markets.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Grid prices, behind-the-meter use and curtailment</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/fleet-rebound.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Fleet turnover and rebound under alternative closures</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" aria-controls="quarto-sidebar-section-7" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-7-label">The stock-flow consistent framework</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-7" aria-labelledby="quarto-sidebar-section-7-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/sfc-core.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Monetary accounts and the expanded-sector model</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/sfc-matrices.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Transaction flows, stocks and equity rollforwards</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/credit-regimes.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Settlement reserves and monetary-system closures</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/public-external.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Fiscal production, external trade and mining settlement</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" aria-controls="quarto-sidebar-section-8" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-8-label">Financial fragility and debt-deflation</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-8" aria-labelledby="quarto-sidebar-section-8-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/collateral.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Collateral, holder puts and settlement arrears</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/clearing.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Market depth, liquidations and derivative clearing</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/runs.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Celsius, stablecoin runs and financial contagion</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" aria-controls="quarto-sidebar-section-9" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-9-label">Dynamic numerical experiments</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-9" aria-labelledby="quarto-sidebar-section-9-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/anchors.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Calibration, cohort ranges and chronological validation</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/stress.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Financing, price stress and conditional trajectories</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/fees.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Halvings, fees, retarget timing and model reachability</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-10" aria-controls="quarto-sidebar-section-10" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-10-label">Long-run viability and comparative synthesis</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-10" aria-labelledby="quarto-sidebar-section-10-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/viability.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Economic utility, ecological costs and network viability</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/independent-core.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Evidence audit and research acceptance</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/independent-accounts.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Model, accounting and protocol replays</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/independent-market.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Market depth, intermediation and settlement replays</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/independent-macro.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Monetary, policy and credit vintage replays</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/independent-industry.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Industrial, power and equipment evidence replays</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/independent-fees.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Fee timing, exposure and queue forecast replays</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/independent-synthesis.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Research design, monetary services and viability audit</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/research-limitations.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Research Limitations, Unresolved Questions and Conditions for Falsification</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/data-rights.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Data rights, lineages and release vintages</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/archived-reproduction.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Archived study reproduction procedures</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/glossary.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Glossary and notation</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/references.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">References and archived editions</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/research-gates.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Research requirements and acceptance evidence</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../labs.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Economic laboratories</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/evidence-access.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Evidence access and redistribution</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul class="collapse">
+  <li><a href="#sec-wp044-044" id="toc-sec-wp044-044" class="nav-link active" data-scroll-target="#sec-wp044-044">Protocol anchors and nominal or market general-government debt</a></li>
+  <li><a href="#sec-wp044-049" id="toc-sec-wp044-049" class="nav-link" data-scroll-target="#sec-wp044-049">BTFP access and observed charter balance sheets</a></li>
+  <li><a href="#sec-wp044-058" id="toc-sec-wp044-058" class="nav-link" data-scroll-target="#sec-wp044-058">Central-bank stocks and reported transactions on original release dates</a></li>
+  <li><a href="#sec-wp044-059" id="toc-sec-wp044-059" class="nav-link" data-scroll-target="#sec-wp044-059">Central-bank accounting comparison</a></li>
+  <li><a href="#sec-wp044-060" id="toc-sec-wp044-060" class="nav-link" data-scroll-target="#sec-wp044-060">Federal Reserve asset composition through selected disruptions</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/credit-accounts.html">Bitcoin and the global monetary economy</a></li><li class="breadcrumb-item"><a href="../chapters/bank-balance-sheets.html"><span class="chapter-title">Central banks, balance sheets and funding facilities</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span id="sec-bank-balance-sheets" class="quarto-section-identifier"><span class="chapter-title">Central banks, balance sheets and funding facilities</span></span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="sec-wp044-044" class="level2">
+<h2 class="anchored" data-anchor-id="sec-wp044-044">Protocol anchors and nominal or market general-government debt</h2>
+<p>The original model opening mixes dated protocol and valuation data with scenario inputs for equipment, sectors and balance sheets. This study reproduces the protocol inputs from the preserved sources and records comparable operating and financial observations alongside their reference windows. It adds a sovereign benchmark from the December 2026 BIS bulk release. The archive does not overwrite the original anchors or replace the model economy with a national balance sheet.</p>
+<section id="sec-wp044-044-01" class="level3">
+<h3 class="anchored" data-anchor-id="sec-wp044-044-01">Eight opening parameters</h3>
+<p>The last market-price value in the original file is $47,362.3273 for December 8, 2026. That label has no network work, block count, fees or observed issuance attached. December 7 is the last complete network reference day. The trailing seven-day reported-work calculation yields 988.1002 EH/s. Pooling thirty days of fees and blocks yields 0.025874 BTC per observed block. The measured work proxy reflects previous puzzle difficulty and block arrivals. It is used as opening installed capacity by the model under an explicit assumption rather than as a recorded inventory of devices.</p>
+<p>The latest block used at the opening is header 979,330, at 20:37:31 UTC on December 8. Recomputing its hash verifies the encoded target, which matches the epoch-opening target. From the two archived header records, the opening state is 1,570 block gaps and 11.6390 calendar days into the epoch. The issuance summation gives 20,122,909.375 scheduled BTC through that height, including genesis. The provider’s December 7 supply figure is 20,122,432.338 BTC on its earlier reference day under its own definition. Comparing the two does not measure inaccessible keys or coin supply when private reports were published. <a href="../chapters/evidence-access.html#ev-16f9ea4db3f84e">Protocol anchor calculations</a> · <a href="../chapters/evidence-access.html#ev-849eecda586a93">Original source dictionary</a></p>
+</section>
+<section id="sec-wp044-044-02" class="level3">
+<h3 class="anchored" data-anchor-id="sec-wp044-044-02">Gross consolidated general government</h3>
+<p>The BIS documentation dated December 7, 2026 defines the target measure as currency and deposits, loans and debt securities, consolidated inside general government. Gross means that holdings of public assets are not subtracted. National series carry different source exceptions, and historical portions can use interpolated or extrapolated inputs. General government typically includes multiple levels of government and social security, and differs from the public corporate sector. GDP ratios divide end-quarter debt by GDP over the four quarters ending on that date. BIS provides regional ratios with market exchange rate and purchasing-power-parity conventions. This extract uses source unit 770 and excludes the separate PPP ratio field. China’s nominal series is a stated exception with unconsolidated, broader instruments and interpolated IMF WEO inputs. The bulk release includes GDP and U.S.-dollar valuation measures from 1999 through 2026 Q2 in the selected supports. The extract retains 5,594 populated cells, including domestic currency where present; coverage varies by economy and valuation. <a href="../chapters/evidence-access.html#ev-c72af2b58d0e53">BIS general-government methods</a> · <a href="../chapters/evidence-access.html#ev-41ad4f7938c092">BIS source extract</a> · <a href="../chapters/evidence-access.html#ev-ce274433758d72">Quarterly source panel</a></p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 15%">
+<col style="width: 21%">
+<col style="width: 21%">
+<col style="width: 21%">
+<col style="width: 21%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Source population</th>
+<th style="text-align: right;">2026 Q2 nominal, USD tn</th>
+<th style="text-align: right;">Market, USD tn</th>
+<th style="text-align: right;">Nominal GDP ratio</th>
+<th style="text-align: right;">Market GDP ratio</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>All reporting economies</td>
+<td style="text-align: right;">105.829</td>
+<td style="text-align: right;">104.777</td>
+<td style="text-align: right;">94.5%</td>
+<td style="text-align: right;">93.5%</td>
+</tr>
+<tr class="even">
+<td>Advanced economies</td>
+<td style="text-align: right;">72.748</td>
+<td style="text-align: right;">68.777</td>
+<td style="text-align: right;">102.3%</td>
+<td style="text-align: right;">96.7%</td>
+</tr>
+<tr class="odd">
+<td>Emerging-market cohort</td>
+<td style="text-align: right;">33.081</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">80.8%</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr class="even">
+<td>United States</td>
+<td style="text-align: right;">36.665</td>
+<td style="text-align: right;">34.668</td>
+<td style="text-align: right;">115.4%</td>
+<td style="text-align: right;">109.1%</td>
+</tr>
+<tr class="odd">
+<td>Euro area</td>
+<td style="text-align: right;">16.450</td>
+<td style="text-align: right;">15.964</td>
+<td style="text-align: right;">88.7%</td>
+<td style="text-align: right;">86.1%</td>
+</tr>
+<tr class="even">
+<td>Japan</td>
+<td style="text-align: right;">8.008</td>
+<td style="text-align: right;">7.191</td>
+<td style="text-align: right;">191.7%</td>
+<td style="text-align: right;">172.2%</td>
+</tr>
+<tr class="odd">
+<td>United Kingdom</td>
+<td style="text-align: right;">4.209</td>
+<td style="text-align: right;">3.586</td>
+<td style="text-align: right;">102.7%</td>
+<td style="text-align: right;">87.5%</td>
+</tr>
+</tbody>
+</table>
+<p>The nominal U.S.-dollar advanced and emerging cohort amounts sum to the inclusive nominal total in the latest quarter. The source supplies no market-value series for the emerging aggregate. No market value was reconstructed from this nominal comparison. Differences between market and nominal debt include valuation and source scope. Differences over time in U.S. dollar stocks also include exchange-rate translation and other changes. These aggregate debt amounts give a fiscal size and valuation reference rather than cash issuances, debt service or the appropriate level for the study’s modeled public debt. Source attribution is BIS total credit statistics. <a href="../chapters/evidence-access.html#ev-e6835a1a6db2e5">Latest sovereign observations</a></p>
+</section>
+<section id="sec-wp044-044-03" class="level3">
+<h3 class="anchored" data-anchor-id="sec-wp044-044-03">Operating and institutional comparison</h3>
+<p>The comparison records the two observed equipment specifications for the 2024 options, CleanSpark’s FY2026 owned-facility electricity and capital charges, disclosed cash and dated debt terms, the 2025 Greenidge direct-use quantity, the global cross-border bank credit stock in its reference quarter, and a separately timed Eurosystem M3 growth report. Values keep their own units, scope and date. The project’s opening $6.4 billion miner debt, $14 million per EH/s capex cost, 10% physical retirement rate and 1.10 site power usage effectiveness are illustrative assumptions. Company-specific benchmarks bound possible magnitudes without supplying a global observation or estimate for those parameters. <a href="../chapters/evidence-access.html#ev-e56e4c7649c3e4">Scope comparisons</a> · <a href="../chapters/hardware.html#sec-wp044-026">Mining cost and cash evidence</a> · <a href="../chapters/hardware.html#sec-wp044-019">Equipment contract scope</a></p>
+<p>A historical fit needs observed operator or geography-specific equipment stocks, investments, tariffs, unrestricted liquidity and complete debt exposure at the same horizons. The output is a versioned reconstruction of the input clock and named benchmarks. It does not constitute a new calibrated joint forecast. Missing series and any alternative rates stay separate from the original scenario definitions. <a href="../chapters/evidence-access.html#ev-d1ecd888cad5a1">Reproducer</a></p>
+</section>
+</section>
+<section id="sec-wp044-049" class="level2">
+<h2 class="anchored" data-anchor-id="sec-wp044-049">BTFP access and observed charter balance sheets</h2>
+<p>The retrospective linkage measures 302 domestic bank or thrift charters that first drew on the Bank Term Funding Program by March 31, 2023. These banks’ reported deposits contracted by the equivalent of 2.255% of their December 2022 assets in Q1. Excluding First Republic reduces that contraction to 0.445%. Matched-peer loan and cash comparisons change materially when the largest banks are removed. These results validate a measurement bridge from facility use to subsequent <strong>observed</strong> balance sheets. They leave the causal credit response and reserve-to-loan elasticity open.</p>
+<section id="sec-wp044-049-01" class="level3">
+<h3 class="anchored" data-anchor-id="sec-wp044-049-01">Reporting and borrower boundaries</h3>
+<p>The Fed final Section 11(s) disclosure contains 9,812 advance records and 1,806 borrower RSSDs through March 11, 2024. Borrower cohort uses the minimum advance date across all rows for an RSSD; exact duplicate advance rows have no effect on a first date. The size of an advance, the observed change in a stock, and a balance outstanding are distinct. This study uses cohort membership and balance-sheet stocks. The final borrower release and current revised FDIC filings are retrospective research inputs. Report dates identify balance-sheet measurement dates. Labels such as “no disclosed draw” use the completed program ledger and were unavailable in March 2023. No finding is a real-time trade, forecast or bank-specific information set. <a href="https://www.federalreserve.gov/financial-stability/bank-term-funding-program.htm">Fed program page and final disclosure</a>.</p>
+<p>The FDIC BankFind financials returned complete API result pages for September and December 2022 and March, June and September 2023 from the same November 19, 2026 financial index. The live financial records give FDIC CERT. The December 4, 2026 BankFind institutions census links CERT to the provider’s positive FED_RSSD where available, including inactive records. Join to the Fed loan’s RSSD directly after this crosswalk. There is no name-based join and no holding company aggregation. Include BankFind bank and thrift classes N, NM, SM, SI, SB and SL. Exclude nondeposit NC and foreign branch OI rows, and preserve them in the exclusions file. Classes describe the charter perimeter. The source stocks are reported in USD thousands. ASSET is total assets, DEP total deposits, LNLSNET net loans and leases, and CHBAL cash and due from depository institutions. CHBAL is broader than balances at the Federal Reserve and cannot isolate BTFP reserves or settlement use. <a href="https://api.fdic.gov/banks/docs">FDIC API documentation</a>, <a href="https://api.fdic.gov/banks/docs/risview_properties.yaml">FDIC financial dictionary</a>, <a href="https://www.ffiec.gov/npw/Help/InstitutionTypes">FFIEC institution categories</a>.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Period end</th>
+<th style="text-align: right;">BankFind census</th>
+<th style="text-align: right;">Linked in-scope bank or thrift RSSDs</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2022-09-30</td>
+<td style="text-align: right;">4,813</td>
+<td style="text-align: right;">4,737</td>
+</tr>
+<tr class="even">
+<td>2022-12-31</td>
+<td style="text-align: right;">4,773</td>
+<td style="text-align: right;">4,698</td>
+</tr>
+<tr class="odd">
+<td>2023-03-31</td>
+<td style="text-align: right;">4,740</td>
+<td style="text-align: right;">4,666</td>
+</tr>
+<tr class="even">
+<td>2023-06-30</td>
+<td style="text-align: right;">4,714</td>
+<td style="text-align: right;">4,639</td>
+</tr>
+<tr class="odd">
+<td>2023-09-30</td>
+<td style="text-align: right;">4,686</td>
+<td style="text-align: right;">4,608</td>
+</tr>
+</tbody>
+</table>
+<p>All four raw stock fields are populated in the census. The <strong>current</strong> CERT–RSSD lookup assigns a common RSSD to two different historical charter records for each of three cases. Quarantine each implicated CERT across every period rather than splice histories. These six certificates are 8110/16471 (Spring Hill/Kendall), 12054/57083 (Emigrant/Plus International), and 16022/32541 (New York Community/Flagstar). This also keeps the later-disclosed Flagstar RSSD outside the domestic cohort calculation. Historical statement names and current institution names are both retained in a diagnostic when normalized names differ. Abbreviations, legitimate name changes and possible residual crosswalk changes all contribute. Quarter-native FFIEC IDRSSD extraction could directly verify these exceptions and the residual mapping. <a href="https://www.ffiec.gov/npw/Institution/Profile/137915?dt=20120101">FFIEC Emigrant profile with earlier certificate</a>, <a href="https://www.ffiec.gov/npw/Institution/Profile/137915">FFIEC Emigrant profile with later certificate</a>, <a href="https://crapes.fdic.gov/publish/2025/8110_250818.PDF">FDIC document describing the Spring Hill/Kendall merger</a>, <a href="https://www.federalreserve.gov/foia/files/ny-community-bancorp-flagstar-bancorp-combined-application-20210519.pdf">Federal Reserve bank merger application reproducing Flagstar FSB Call Report IDs</a>.</p>
+<p>The December cohort counts are 302 March first draws, 516 April–June first draws, 182 July–September first draws, 326 later first draws, and 3,372 bank or thrift RSSDs with no disclosed program advance. They account for 4,698 baseline charter records. The full Fed list adds 82 March borrower names identifiable as credit unions and two foreign branch names. Those borrowers stay outside the bank comparison. Across the full program, 470 unmatched RSSDs are explicitly identifiable by “CREDIT UNION”, “CU” or “FCU” in the source name. The borrower file preserves other names and statuses, including abbreviations and trade names that fail that rule. These name flags are a lower bound. Absence from the bank panel has multiple causes and never serves alone as credit-union classification.</p>
+</section>
+<section id="sec-wp044-049-02" class="level3">
+<h3 class="anchored" data-anchor-id="sec-wp044-049-02">Cohort and matched comparisons</h3>
+<p>The cohort change for each stock equals the sum of each available bank’s changes from December 2022 divided by the same banks’ summed December assets. The output reports charter counts and the fraction of frozen baseline assets carried by observed members. Missing quarters never enter as zero and successor charters never inherit predecessor observations. Dollar expenditures, securitizations, acquisition flows and unadjusted originations are unobserved in these stock changes. The September 2022 comparison measures the starting differences relative to December for an adjacent pre-program quarter.</p>
+<p>The matched comparison uses the nearest log December assets among domestic banks or thrifts with no disclosed advance at any point. Matching uses replacement, a factor-of-two asset caliper, lower RSSD to break exact size ties, and December values alone for ranking. Every treated bank’s December assets weight both legs of its pair. Each leg’s stock change is divided by that bank’s own December assets. The displayed gap subtracts the peer mean from the recipient mean in percentage points. Every matched comparison is paired complete-case for its date. The results include equal-pair weights, every-size baseline, excluding First Republic, fixed pairs appearing all five dates, and a supplemental comparator restricting both legs to December assets below $100bn. The optional size bands are based on December assets of $100m, $300m, $1bn, $3bn, $10bn, $30bn and $100bn.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 13%">
+<col style="width: 17%">
+<col style="width: 17%">
+<col style="width: 17%">
+<col style="width: 17%">
+<col style="width: 17%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Date</th>
+<th style="text-align: right;">Complete pairs of 302</th>
+<th style="text-align: right;">Deposits gap</th>
+<th style="text-align: right;">Net loans gap</th>
+<th style="text-align: right;">Total assets gap</th>
+<th style="text-align: right;">Cash and due gap</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2022-09-30 vs 2022-12-31</td>
+<td style="text-align: right;">302</td>
+<td style="text-align: right;">+1.581</td>
+<td style="text-align: right;">+6.900</td>
+<td style="text-align: right;">+3.858</td>
+<td style="text-align: right;">−4.818</td>
+</tr>
+<tr class="even">
+<td>2023-03-31 vs 2022-12-31</td>
+<td style="text-align: right;">291</td>
+<td style="text-align: right;">−0.747</td>
+<td style="text-align: right;">+2.593</td>
+<td style="text-align: right;">+2.479</td>
+<td style="text-align: right;">−3.658</td>
+</tr>
+<tr class="odd">
+<td>2023-06-30 vs 2022-12-31</td>
+<td style="text-align: right;">289</td>
+<td style="text-align: right;">+2.347</td>
+<td style="text-align: right;">+3.089</td>
+<td style="text-align: right;">+4.849</td>
+<td style="text-align: right;">−1.908</td>
+</tr>
+<tr class="even">
+<td>2023-09-30 vs 2022-12-31</td>
+<td style="text-align: right;">285</td>
+<td style="text-align: right;">+2.672</td>
+<td style="text-align: right;">+2.682</td>
+<td style="text-align: right;">+5.511</td>
+<td style="text-align: right;">−1.931</td>
+</tr>
+</tbody>
+</table>
+<p>The September 2022 row displays September minus December, so the net-loan gap over the preceding quarter in forward time is −6.900 percentage points. Among pairs in which both banks start below $100bn, Q1–Q3 net-loan gaps change to +1.009, −0.325 and −0.640, while cash gaps change to +1.334, +1.403 and +1.286. Size alone leaves differences in funding mix, deposit pressure, pledgeable collateral, securities losses, acquisition activity and credit demand. Even the direction of quarterly cash and some loan results depends on panel composition. An increase in net loans outstanding combines originations, repayments, portfolio transfers and other changes. The comparison supports descriptive movement in bank credit stocks.</p>
+</section>
+<section id="sec-wp044-049-03" class="level3">
+<h3 class="anchored" data-anchor-id="sec-wp044-049-03">First Republic, Silicon Valley Bank and attrition</h3>
+<p>First Republic is RSSD 4114567 / CERT 59017. December 2022 to March 2023 deposits fell $71.963bn, net loans rose $6.425bn, total assets rose $20.305bn, and cash and due rose $8.876bn. First Republic appears in the Fed’s March cohort and its own March financial statement. It accounts for 5.42% of March-cohort December assets and goes missing in June and September after its May 1 closure and transfer of deposits and substantially all assets to JPMorgan Chase Bank. The Federal Reserve assigned outstanding First Republic BTFP and discount-window lending to “Other credit extensions” after closure, a separate reporting change. First Republic’s assigned size-only peer is old Silicon Valley Bank, whose March 10 failure leaves its March statement unavailable. Fifth Third also uses the same Silicon Valley comparison. The matched Q1 estimate already excludes both recipient pairs while the raw Q1 borrower cohort includes First Republic. In the broader raw cohort, 301/302 March banks remain in June and 300/302 in September, covering 94.58% of December cohort assets. The broad no-disclosed-draw cohort drops from 3,372 to 3,339 in March, 3,311 in June and 3,280 in September. Some losses are mergers and other events besides failure. The bank-quarter misses and frozen weights are included for inspection. <a href="https://content.govdelivery.com/accounts/USFDIC/bulletins/3580652">FDIC First Republic closure and transfer</a>, <a href="https://www.fdic.gov/about/financial-reports/reports/2023annualreport/2023-arfinal.pdf">FDIC Silicon Valley Bank and 2023 resolutions</a>, <a href="https://www.federalreserve.gov/feeds/h41.html">Fed First Republic statistical reclassification</a>.</p>
+</section>
+<section id="sec-wp044-049-04" class="level3">
+<h3 class="anchored" data-anchor-id="sec-wp044-049-04">Ledger implications and replay</h3>
+<p>For IX.B this establishes the documented bridge from an identified reserve-facility advance to a charter’s observed balance-sheet history. For XI.02 it establishes a real comparison panel with a defined charter perimeter, pre-period weights, first-draw cohorts, visible failures and contemporaneous stock dates. Identifying a causal effect of reserve provision on private bank credit remains open. Observable pre-program moves, the size sensitivity and attrition all caution against a causal reading. A narrower follow-up would join quarter-native FFIEC identifiers, refine peer matching on pre-funding liabilities and collateral exposure, document mergers and failed charters in the outcome definition, and use a predetermined, independently defensible funding or eligibility shock if the research question is causal.</p>
+<p><a href="../chapters/archived-reproduction.html#sec-archive-procedure-01">Archived reproduction procedure</a>.</p>
+<p><a href="../chapters/evidence-access.html#ev-33b5209f18db01">Bank-quarter records</a> · <a href="../chapters/evidence-access.html#ev-bdab78118b91ff">Matched outcome comparisons</a> · <a href="../chapters/evidence-access.html#ev-876783a3a04dd3">FDIC source receipts</a>.</p>
+</section>
+</section>
+<section id="sec-wp044-058" class="level2">
+<h2 class="anchored" data-anchor-id="sec-wp044-058">Central-bank stocks and reported transactions on original release dates</h2>
+<p>This study compares the Federal Reserve, Eurosystem and Bank of Japan on their own publication dates and in their reporting currencies. It extends the <a href="../chapters/bank-balance-sheets.html#sec-wp044-060">original three-bank comparison</a> and the <a href="../chapters/credit-regimes.html#sec-wp044-048">Federal Reserve BTFP reconstruction</a>. The two Eurosystem blocks were selected to show the 2020 pandemic expansion and the recent portfolio runoff. Their different valuation and transaction contributions are measured within each block.</p>
+<section id="sec-wp044-058-01" class="level3">
+<h3 class="anchored" data-anchor-id="sec-wp044-058-01">Eurosystem transactions and quarter-end adjustments</h3>
+<p>The 25 archived statements and their contemporaneous commentaries cover every Friday from March 6 through May 29, 2020 and from September 11 through November 27, 2026. The reference date is the balance-sheet date. The release calendar comes from the original publication headings and includes Wednesday exceptions. Nine direct categories plus a constructed monetary base give 230 adjacent-week checks. Each change in the ending stock is reconciled to the ending week’s announced transactions, separately reported quarter-end adjustments, and a residual no larger than €3 million in absolute value. The measured base sums banknotes, credit institutions’ current accounts, and the deposit facility. The ECB’s user guide describes quarter-end adjustments as a separately presented reporting category that can encompass changes besides asset revaluation. <a href="https://www.ecb.europa.eu/pub/pdf/other/wfs-userguide.en.html">ECB weekly financial statement guide</a></p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 26%">
+<col style="width: 26%">
+<col style="width: 26%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Interval and measure</th>
+<th style="text-align: right;">Stock change, €bn</th>
+<th style="text-align: right;">Reported transactions, €bn</th>
+<th style="text-align: right;">Quarter-end adjustments, €bn</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>March 6–May 29, 2020, total assets</td>
+<td style="text-align: right;">893.856</td>
+<td style="text-align: right;">854.187</td>
+<td style="text-align: right;">39.669</td>
+</tr>
+<tr class="even">
+<td>March 6–May 29, 2020, refinancing loans</td>
+<td style="text-align: right;">381.105</td>
+<td style="text-align: right;">381.107</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="odd">
+<td>March 6–May 29, 2020, monetary-policy securities</td>
+<td style="text-align: right;">345.194</td>
+<td style="text-align: right;">352.955</td>
+<td style="text-align: right;">−7.762</td>
+</tr>
+<tr class="even">
+<td>March 6–May 29, 2020, measured monetary base</td>
+<td style="text-align: right;">437.162</td>
+<td style="text-align: right;">437.161</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="odd">
+<td>September 11–November 27, 2026, total assets</td>
+<td style="text-align: right;">6.243</td>
+<td style="text-align: right;">−50.276</td>
+<td style="text-align: right;">56.519</td>
+</tr>
+<tr class="even">
+<td>September 11–November 27, 2026, refinancing loans</td>
+<td style="text-align: right;">30.712</td>
+<td style="text-align: right;">30.712</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="odd">
+<td>September 11–November 27, 2026, monetary-policy securities</td>
+<td style="text-align: right;">−114.406</td>
+<td style="text-align: right;">−109.900</td>
+<td style="text-align: right;">−4.506</td>
+</tr>
+<tr class="even">
+<td>September 11–November 27, 2026, measured monetary base</td>
+<td style="text-align: right;">−114.846</td>
+<td style="text-align: right;">−114.848</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+<p>The 2020 pandemic emergency purchase programme (PEPP) balance first appears in the selected releases with €30.2 billion at April 3 and reaches €234.7 billion at May 29. A March 27 statement with zero holdings reflects the settlement accounting and its reference date. The 2026 PEPP book stock falls from €1,283.9 billion to €1,248.7 billion. The weekly commentaries show redemptions and quarter-end portfolio adjustments, with zero reported purchases during the measured runoff. A €53.398 billion gold quarter-end adjustment explains most of the difference between the 2026 total asset change and reported transactions. <a href="../chapters/evidence-access.html#ev-710a26e22ca952">Original release and capture registry</a></p>
+</section>
+<section id="sec-wp044-058-02" class="level3">
+<h3 class="anchored" data-anchor-id="sec-wp044-058-02">Bank of Japan accounts and JGB transactions</h3>
+<p>Ten original end-of-month statements cover February–June 2020 and July–November 2026. The September through November 2026 JGB transaction figures come from the November purchase and redemption report, published December 7. The stock in each month independently matches the corresponding Accounts release within the transaction report’s unit of ¥100 million. In 2020 from February through June, total assets rose from ¥584.921 trillion to ¥648.946 trillion, current deposits from ¥401.841 trillion to ¥447.020 trillion, and ETF book holdings from ¥28.872 trillion to ¥32.758 trillion. JGB book holdings fell from ¥479.764 trillion to ¥478.854 trillion. Total assets fell from ¥644.296 trillion in July 2026 to ¥627.463 trillion in November. The 2020 month-end accounts alone cannot classify JGB stock changes by type of flow. <a href="../chapters/evidence-access.html#ev-86050685d35fa6">Bank of Japan transaction statistics guide</a></p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 15%">
+<col style="width: 21%">
+<col style="width: 21%">
+<col style="width: 21%">
+<col style="width: 21%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>2026 reference month</th>
+<th style="text-align: right;">JGB stock, ¥tn</th>
+<th style="text-align: right;">Outright purchases, ¥tn</th>
+<th style="text-align: right;">Redemptions, ¥tn</th>
+<th style="text-align: right;">Net transactions, ¥tn</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>September</td>
+<td style="text-align: right;">504.0080</td>
+<td style="text-align: right;">2.3172</td>
+<td style="text-align: right;">−18.2369</td>
+<td style="text-align: right;">−15.9197</td>
+</tr>
+<tr class="even">
+<td>October</td>
+<td style="text-align: right;">505.2774</td>
+<td style="text-align: right;">2.1363</td>
+<td style="text-align: right;">−0.8669</td>
+<td style="text-align: right;">1.2694</td>
+</tr>
+<tr class="odd">
+<td>November</td>
+<td style="text-align: right;">506.6020</td>
+<td style="text-align: right;">2.1650</td>
+<td style="text-align: right;">−0.8404</td>
+<td style="text-align: right;">1.3246</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="sec-wp044-058-03" class="level3">
+<h3 class="anchored" data-anchor-id="sec-wp044-058-03">Federal Reserve releases and the broad-money clock</h3>
+<p>Three original H.4.1 releases identify their Wednesday reference points. Between March 25 and December 2, 2026, outright securities rose from $6,374.092 billion to $6,468.808 billion, with Treasuries rising from $4,375.064 billion to $4,596.870 billion and mortgage-backed securities falling from $1,996.680 billion to $1,869.590 billion. The December 3 release reported December 2 reserve balances of $2,911.233 billion and currency in circulation of $2,518.890 billion. H.4.1 Reserve Bank credit has a distinct measurement scope from the consolidated central-bank assets presented above. These matched point stocks preserve the Federal Reserve instrument mix. The separate dated BTFP study establishes the narrow facility transaction perimeter. <a href="https://www.federalreserve.gov/releases/h41/20261203/">Federal Reserve H.4.1 release of December 3</a></p>
+<p>The ECB reported October euro-area M3 up 3.6% year over year on November 26, 2026. The Bank of Japan reported October M3 up 0.9% on November 11. These release-time growth rates concern broad money held by their defined sectors. Central-bank total assets and these broad-money rates measure different balance sheets. The November Japanese release was published December 9 and falls outside the December 7 information cutoff. Its source is preserved with that exclusion recorded. <a href="../chapters/evidence-access.html#ev-22c24e65130cce">ECB October monetary developments</a> <a href="../chapters/evidence-access.html#ev-5faca7e27224e5">Bank of Japan October money stock release</a></p>
+</section>
+<section id="sec-wp044-058-04" class="level3">
+<h3 class="anchored" data-anchor-id="sec-wp044-058-04">Result and extension limits</h3>
+<p>Across the measured windows, credit lending, security holdings and currency revaluations can move independently. The 2026 Eurosystem asset headline would reverse the sign of the reported transaction contribution if used as a transaction proxy. The release-calendar evidence supports the distinctions specified by ledger III.03 and builds on the prior Fed work. Continuous historical publication vintages, matched and comparable instrument flows outside these windows, and harmonized sector balance sheets remain open. The selected windows establish accounting and availability. They provide no estimated effect on Bitcoin prices or on broad-money transmission.</p>
+</section>
+</section>
+<section id="sec-wp044-059" class="level2">
+<h2 class="anchored" data-anchor-id="sec-wp044-059">Central-bank accounting comparison</h2>
+<p>The annual comparison uses published Federal Reserve, Eurosystem and Bank of Japan sources from 2019–2025. The numbers are end-year accounting stocks in each institution’s domestic currency. Native-currency changes avoid summing currencies at arbitrary exchange rates. Cross-country amounts remain on different valuation and consolidation bases. Eurosystem policy securities are a narrower exposure measure than Eurosystem total assets. <a href="../chapters/evidence-access.html#ev-83f39de4b87f53">Source table with dates, series and units</a>, <a href="../chapters/evidence-access.html#ev-a1fcb99d49c903">reproducible changes</a>.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 15%">
+<col style="width: 21%">
+<col style="width: 21%">
+<col style="width: 21%">
+<col style="width: 21%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Year</th>
+<th style="text-align: right;">Fed total assets</th>
+<th style="text-align: right;">Eurosystem total assets</th>
+<th style="text-align: right;">Eurosystem policy securities</th>
+<th style="text-align: right;">Bank of Japan total assets</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2020</td>
+<td style="text-align: right;">+76.31%</td>
+<td style="text-align: right;">+49.37%</td>
+<td style="text-align: right;">+40.37%</td>
+<td style="text-align: right;">+22.60%</td>
+</tr>
+<tr class="even">
+<td>2022</td>
+<td style="text-align: right;">−2.14%</td>
+<td style="text-align: right;">−7.16%</td>
+<td style="text-align: right;">+4.75%</td>
+<td style="text-align: right;">−2.74%</td>
+</tr>
+<tr class="odd">
+<td>2023</td>
+<td style="text-align: right;">−8.56%</td>
+<td style="text-align: right;">−13.38%</td>
+<td style="text-align: right;">−4.92%</td>
+<td style="text-align: right;">+6.54%</td>
+</tr>
+<tr class="even">
+<td>2025</td>
+<td style="text-align: right;">−2.61%</td>
+<td style="text-align: right;">−2.16%</td>
+<td style="text-align: right;">−12.56%</td>
+<td style="text-align: right;">−9.39%</td>
+</tr>
+</tbody>
+</table>
+<p>In 2022, the Eurosystem’s total assets contracted while its monetary policy securities book grew. In 2023, its assets and the Fed’s both contracted while the Bank of Japan’s expanded. Such divergent paths rule out using one balance sheet as an accounting equivalent for all three. An annual stock change can combine acquisition, maturity, valuation, collateral arrangements and balance-sheet consolidation. This comparison cannot serve as a contemporaneous QE-flow measure or a predictor for market returns. Quarterly and high-frequency empirical tests need publication-date vintages, transaction decomposition and an identified surprise.</p>
+<p>The separate macro chapter includes the original BIS commentary dates for nine quarters. Their 117–122 day delays support using the third quarter after observation for an approximate chronology, across those releases only. For global private lending, credit-stock changes and the credit impulse differ. The latter conventionally includes the year-on-year change in newly extended credit relative to output under a specified flow boundary. Neither a changing valuation of an outstanding stock nor an increase in the debt-to-GDP ratio recovers that measure without supporting data. <a href="../chapters/liquidity.html#sec-wp044-041">Macro inference and BIS release timing</a>.</p>
+<p>Replay from the extraction root with ‘python iterations/01/macro/central_bank_balance.py’.</p>
+</section>
+<section id="sec-wp044-060" class="level2">
+<h2 class="anchored" data-anchor-id="sec-wp044-060">Federal Reserve asset composition through selected disruptions</h2>
+<section id="sec-wp044-060-01" class="level3">
+<h3 class="anchored" data-anchor-id="sec-wp044-060-01">Original balance-sheet releases distinguish lending from securities purchases</h3>
+<p>The H.4.1 column for the change since the preceding Wednesday is used throughout. March 2020 uses the consolidated statement then numbered Table 4. The other dates use Table 5. These are book and face-value positions under the release definitions. They measure changes in outstanding instruments with accounting conventions for inflation compensation, settlement timing, and amortized premiums and discounts. The residual includes all other assets and premiums. The four rows are selected institutional episodes, rather than an identified causal sample.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 13%">
+<col style="width: 17%">
+<col style="width: 17%">
+<col style="width: 17%">
+<col style="width: 17%">
+<col style="width: 17%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>H.4.1 report date</th>
+<th style="text-align: right;">Total assets change</th>
+<th style="text-align: right;">Securities held outright</th>
+<th style="text-align: right;">Repos</th>
+<th style="text-align: right;">Loans</th>
+<th style="text-align: right;">Remaining assets change</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2020-03-18</td>
+<td style="text-align: right;">356.301</td>
+<td style="text-align: right;">112.570</td>
+<td style="text-align: right;">199.570</td>
+<td style="text-align: right;">28.213</td>
+<td style="text-align: right;">15.948</td>
+</tr>
+<tr class="even">
+<td>2022-06-01</td>
+<td style="text-align: right;">0.769</td>
+<td style="text-align: right;">1.362</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">−0.454</td>
+<td style="text-align: right;">−0.139</td>
+</tr>
+<tr class="odd">
+<td>2022-09-28</td>
+<td style="text-align: right;">−21.235</td>
+<td style="text-align: right;">−18.800</td>
+<td style="text-align: right;">0.001</td>
+<td style="text-align: right;">−0.566</td>
+<td style="text-align: right;">−1.870</td>
+</tr>
+<tr class="even">
+<td>2023-03-15</td>
+<td style="text-align: right;">297.017</td>
+<td style="text-align: right;">−8.321</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">302.939</td>
+<td style="text-align: right;">2.399</td>
+</tr>
+</tbody>
+</table>
+<p>Amounts are billions of U.S. dollars. Of the $356.301 billion balance-sheet increase at the March 2020 observation, $199.570 billion came from repo balances, larger than the $112.570 billion increase in securities held outright. One first-week reading at the June 2022 start of the runoff still reported rising securities, in line with settlement and maturity timing. By September 28, outright securities had fallen by $108.219 billion since June 1. In March 2023 loans increased by $302.939 billion in a week while outright securities fell by $8.321 billion. That episode’s end-date BTFP stock was $11.943 billion of $318.148 billion in consolidated loans. Primary credit stood at $152.853 billion and other credit extensions at $142.800 billion. Assigning all loan growth to BTFP would misstate the facilities in use. The values from Table 1 are point-in-time Wednesday facility balances. They should not be combined with weekly averages or treated as disbursement flows. <a href="https://www.federalreserve.gov/releases/h41/20200319/">March 2020 H.4.1</a> · <a href="https://www.federalreserve.gov/releases/h41/20220602/">June 2022 H.4.1</a> · <a href="https://www.federalreserve.gov/releases/h41/20220929/">September 2022 H.4.1</a> · <a href="https://www.federalreserve.gov/releases/h41/20230316/">March 2023 H.4.1</a> · <a href="https://www.federalreserve.gov/econres/notes/feds-notes/who-buys-treasuries-when-the-fed-reduces-its-holdings-20240614.html">Runoff policy timing</a>.</p>
+<p>A rise in reported Federal Reserve total assets can therefore occur alongside lower securities holdings and ongoing runoff. WALCL is used as a size and broad instrument-mixture proxy in the forecast. A causal QE analysis needs identified intervention timing and separately measured transactions and accounting changes. Entries and arithmetic are in <a href="../chapters/evidence-access.html#ev-0fa980a9599606">h41_releases.csv</a> and <a href="../chapters/evidence-access.html#ev-bea9b23454f24a">h41_reconciliation.json</a>.</p>
+
+
+</section>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const toggle = window.document.createElement('button');
+      toggle.type = "button";
+      toggle.setAttribute("role", "switch");
+      toggle.setAttribute("aria-checked", "false");
+      toggle.classList.add('top-right');
+      toggle.classList.add('quarto-color-scheme-toggle');
+      toggle.setAttribute("aria-label", "Toggle dark mode");
+      toggle.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      toggle.appendChild(i);
+      // Put the toggle in a landmark of its own, so that landmark navigation
+      // can reach it.
+      //
+      // The container is always a fresh direct child of body, and the toggle is
+      // never moved into page furniture that the theme or the author controls.
+      // The toggle is positioned against the page, so any ancestor that
+      // establishes a containing block captures it: a positioned element or a
+      // grid for position: absolute, and transform, filter, will-change or
+      // contain for position: fixed. A direct child of body has none of these
+      // to inherit, and the shift when one appears is silent and visual.
+      //
+      // ARIA says a document should have at most one banner, and axe reports a
+      // duplicate whether or not the banners carry distinct labels. So use a
+      // header when the page has no banner yet, and a named region otherwise.
+      //
+      // A header is a banner wherever it sits, unless it is inside sectioning
+      // content, so this cannot just look at the children of body: a custom
+      // page layout wraps the title block header in a plain div. An explicit
+      // role="banner" always counts.
+      const sectioning = 'article, aside, main, nav, section, [role="article"], [role="complementary"], [role="main"], [role="navigation"], [role="region"]';
+      const hasBanner = Array.from(
+        window.document.querySelectorAll('header:not([role]), [role="banner"]')
+      ).some(function(el) {
+        return el.hasAttribute("role") || el.closest(sectioning) === null;
+      });
+      const container = window.document.createElement(hasBanner ? "div" : "header");
+      if (hasBanner) {
+        container.setAttribute("role", "region");
+        container.setAttribute("aria-label", "Toggle dark mode");
+      }
+      container.classList.add('quarto-color-scheme-toggle-container');
+      container.appendChild(toggle);
+      window.document.body.appendChild(container);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/samsteprojects\.github\.io\/ThePoliticalEconomyOfBitcoin\/");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
+  <div class="nav-page nav-page-previous">
+      <a href="../chapters/credit-countries.html" class="pagination-link" aria-label="Credit vintages in the euro area, UK, Canada and Australia">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-title">Credit vintages in the euro area, UK, Canada and Australia</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../chapters/offshore-dollar.html" class="pagination-link" aria-label="Dollar funding, international rates, FX and basis">
+        <span class="nav-page-text"><span class="chapter-title">Dollar funding, international rates, FX and basis</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

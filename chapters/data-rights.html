@@ -1,0 +1,1473 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en-US" xml:lang="en-US"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Data rights, lineages and release vintages – The Political Economy of Bitcoin</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../chapters/archived-reproduction.html" rel="next">
+<link href="../chapters/research-limitations.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-f7d12de7824f121f72e1fd98ae57caee.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-475962721e4b543cb5aa9f9c5f6bd9c7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-f7d12de7824f121f72e1fd98ae57caee.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+<link rel="stylesheet" href="../styles/book.css">
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          toggle.setAttribute("aria-checked", alternate ? "true" : "false");
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455).
+    // Not run on load: stylesheets are set before first paint there, and
+    // scrolling would undo the scroll to a URL fragment (#14973).
+    // The one pixel nudge keeps the reader where they were.
+    const refreshSafariScrollbar = () => {
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        const scrollY = window.scrollY;
+        window.scrollTo(0, scrollY > 0 ? scrollY - 1 : 1);
+        setTimeout(() => {
+          window.scrollTo(0, scrollY);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      refreshSafariScrollbar();
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/data-rights.html"><span class="chapter-title">Data rights, lineages and release vintages</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Site">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">The Political Economy of Bitcoin</a> 
+        <div class="sidebar-tools-main tools-wide">
+    <a href="https://github.com/SamSteProjects/ThePoliticalEconomyOfBitcoin" title="Source Code" class="quarto-navigation-tool px-1" aria-label="Source Code"><i class="bi bi-github"></i></a>
+    <div class="dropdown">
+      <a href="" title="Download" id="quarto-navigation-tool-dropdown-0" class="quarto-navigation-tool dropdown-toggle px-1" data-bs-toggle="dropdown" aria-expanded="false" role="link" aria-label="Download"><i class="bi bi-download"></i></a>
+      <ul class="dropdown-menu" aria-labelledby="quarto-navigation-tool-dropdown-0">
+          <li>
+            <a class="dropdown-item sidebar-tools-main-item" href="../the-political-economy-of-bitcoin-monograph.pdf">
+              <i class="bi bi-file-pdf pe-1"></i>
+            Download PDF
+            </a>
+          </li>
+          <li>
+            <a class="dropdown-item sidebar-tools-main-item" href="../the-political-economy-of-bitcoin-monograph.epub">
+              <i class="bi bi-journal pe-1"></i>
+            Download ePub
+            </a>
+          </li>
+      </ul>
+    </div>
+  <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode" aria-label="Toggle dark mode"><i class="bi"></i></button>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">The Political Economy of Bitcoin</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/literature.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Bitcoin in the economic literature</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/scope.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Evidence, scope, and reading plan</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/reader-summary.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Summary for general readers</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/edition-disclosure.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Authorship, assistance and review</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">Bitcoin as a monetary and economic institution</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/institution.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Bitcoin’s protocol and institutional architecture</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/history.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Monetary history, payments and units of account</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/authority.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Custody, beneficial ownership and mining-pool authority</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">Competing schools of economic thought</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/theory-intro.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Economic theories of Bitcoin</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/post-keynesian.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Post-Keynesian economics</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/austrian.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Austrian economics</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/marxian.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Marxian political economy</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/monetarism.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Monetarism</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/financial-economics.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Mainstream financial economics</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/institutional.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Institutional and evolutionary economics</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ecological-theory.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Ecological and biophysical economics</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/theoretical-synthesis.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Comparative mechanisms and falsifying evidence</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">Bitcoin and the global monetary economy</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/credit-accounts.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Private debt, financial transactions and global borrowing</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/credit-countries.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Credit vintages in the euro area, UK, Canada and Australia</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/bank-balance-sheets.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Central banks, balance sheets and funding facilities</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/offshore-dollar.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Dollar funding, international rates, FX and basis</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/market-claims.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Trusts, stablecoins, treasuries and derivatives</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-4-label">Bitcoin as a liquidity-sensitive asset</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/liquidity.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Global liquidity exposure, responses and forecasts</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/news.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Inflation, asset stress and policy announcement windows</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/valuation.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Adoption, scarcity, position data and Bitcoin’s relative value</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" aria-controls="quarto-sidebar-section-5" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-5-label">The industrial economy of Bitcoin</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/competition.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Competitive mining, costs and operating choices</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/hardware.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">ASIC procurement, hardware states and equipment finance</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/issuer-evidence.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Riot, CleanSpark and MARA: work, costs and corporate accounts</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/workouts.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Core Scientific and Keel: insolvency and closure</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" aria-controls="quarto-sidebar-section-6" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-6-label">Ecological and biophysical economics</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-6" aria-labelledby="quarto-sidebar-section-6-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/physical-accounting.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Primary energy, conversion, exergy and physical inventories</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/electricity-markets.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Grid prices, behind-the-meter use and curtailment</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/fleet-rebound.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Fleet turnover and rebound under alternative closures</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" aria-controls="quarto-sidebar-section-7" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-7-label">The stock-flow consistent framework</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-7" aria-labelledby="quarto-sidebar-section-7-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/sfc-core.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Monetary accounts and the expanded-sector model</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/sfc-matrices.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Transaction flows, stocks and equity rollforwards</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/credit-regimes.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Settlement reserves and monetary-system closures</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/public-external.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Fiscal production, external trade and mining settlement</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" aria-controls="quarto-sidebar-section-8" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-8-label">Financial fragility and debt-deflation</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-8" aria-labelledby="quarto-sidebar-section-8-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/collateral.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Collateral, holder puts and settlement arrears</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/clearing.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Market depth, liquidations and derivative clearing</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/runs.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Celsius, stablecoin runs and financial contagion</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" aria-controls="quarto-sidebar-section-9" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-9-label">Dynamic numerical experiments</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-9" aria-labelledby="quarto-sidebar-section-9-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/anchors.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Calibration, cohort ranges and chronological validation</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/stress.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Financing, price stress and conditional trajectories</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/fees.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Halvings, fees, retarget timing and model reachability</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-10" aria-controls="quarto-sidebar-section-10" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-10-label">Long-run viability and comparative synthesis</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-10" aria-labelledby="quarto-sidebar-section-10-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/viability.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Economic utility, ecological costs and network viability</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/independent-core.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Evidence audit and research acceptance</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/independent-accounts.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Model, accounting and protocol replays</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/independent-market.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Market depth, intermediation and settlement replays</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/independent-macro.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Monetary, policy and credit vintage replays</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/independent-industry.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Industrial, power and equipment evidence replays</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/independent-fees.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Fee timing, exposure and queue forecast replays</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/independent-synthesis.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Research design, monetary services and viability audit</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/research-limitations.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Research Limitations, Unresolved Questions and Conditions for Falsification</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/data-rights.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">Data rights, lineages and release vintages</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/archived-reproduction.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Archived study reproduction procedures</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/glossary.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Glossary and notation</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/references.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">References and archived editions</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/research-gates.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Research requirements and acceptance evidence</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../labs.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Economic laboratories</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/evidence-access.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Evidence access and redistribution</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul class="collapse">
+  <li><a href="#sec-final-evidence-gaps" id="toc-sec-final-evidence-gaps" class="nav-link active" data-scroll-target="#sec-final-evidence-gaps">Evidence gaps carried into the new analysis</a></li>
+  <li><a href="#sec-wp044-115" id="toc-sec-wp044-115" class="nav-link" data-scroll-target="#sec-wp044-115">Data and publication policy scope</a></li>
+  <li><a href="#sec-wp044-116" id="toc-sec-wp044-116" class="nav-link" data-scroll-target="#sec-wp044-116">Independent source-rights mapping audit</a></li>
+  <li><a href="#sec-wp044-119" id="toc-sec-wp044-119" class="nav-link" data-scroll-target="#sec-wp044-119">Variable-level code and source provenance</a></li>
+  <li><a href="#sec-wp044-123" id="toc-sec-wp044-123" class="nav-link" data-scroll-target="#sec-wp044-123">Fresh-directory replay and release hashes</a></li>
+  <li><a href="#sec-wp044-124" id="toc-sec-wp044-124" class="nav-link" data-scroll-target="#sec-wp044-124">Data rights and vintage conditions for the private archive</a></li>
+  <li><a href="#sec-wp044-125" id="toc-sec-wp044-125" class="nav-link" data-scroll-target="#sec-wp044-125">Runtime field lineage and the fresh v0.43 replay</a></li>
+  <li><a href="#sec-wp044-126" id="toc-sec-wp044-126" class="nav-link" data-scroll-target="#sec-wp044-126">Research data and source index</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title"><span id="sec-data-rights" class="quarto-section-identifier"><span class="chapter-title">Data rights, lineages and release vintages</span></span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="sec-final-evidence-gaps" class="level2">
+<h2 class="anchored" data-anchor-id="sec-final-evidence-gaps">Evidence gaps carried into the new analysis</h2>
+<p>The remaining historical identification question at VI.06 requires synchronized site work, facility and generator electricity, effective tariffs, actual curtailment thresholds, equipment commissioning and retirement dates, and independent price or efficiency variation. The public docket identifies the measurement design and access limits but contains no usable joint series. Generation less published sales at Greenidge includes other operating uses and meter perimeters. No additional round of data search was undertaken for those known omissions.</p>
+<p>Other limits remain distinct. Holdings and published pool records do not establish beneficial ownership or actually exercised network authority. Private borrower and creditor books, disbursed proceeds and settled liquidation sequences are incomplete. Contemporaneous market reactions and aggregate positions do not identify historical credit transmission into individual Bitcoin purchases. There is no observed BTC-denominated national economy or historical subsidy-free network in the archive. Comprehensive ASIC histories and realized lifecycle records remain unavailable for the relevant distributed population. Provider access and historical vintage recovery do not establish a redistribution right.</p>
+<p>The candidate reproduction bundle contains the versioned model code, scenario data, figures, tests and aggregate empirical outputs. The source-panel checks require authorized local reference inputs. The reconstruction preserves original observations, conditional paths that can go in opposite directions, and adverse forecast evidence. New theoretical and computational results do not change the recorded historical gate status. Refer to the consolidated register in the replication bundle for the exact missing evidence and inferential effect of each gap.</p>
+</section>
+<section id="sec-wp044-115" class="level2">
+<h2 class="anchored" data-anchor-id="sec-wp044-115">Data and publication policy scope</h2>
+<p>The source index records public URLs, retrieval metadata where present, and the archived analytical dependencies. These records describe data access. Reuse depends on the provider, the data product and the intended use. This audit maps source declarations to policy scopes without treating a host-level match as permission for an individual file. The audit includes 18 captured policy or access pages and narrower path rules for the publicly documented Coin Metrics Community archive. It preserves failures and does not publish or send the research archive.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Material</th>
+<th>Policy scope recorded</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Bank of England data</td>
+<td>The Database section references the Open Government Licence. Other website resources and third-party material have separate treatment.</td>
+</tr>
+<tr class="even">
+<td>Australian domestic credit and money publications</td>
+<td>The RBA generally licenses its own material under CC BY 4.0 with stated categories and exceptions. Source and underlying provider credits remain necessary.</td>
+</tr>
+<tr class="odd">
+<td>ECB and Bank of Japan</td>
+<td>The ESCB policy covers eligible unmodified statistics with source acknowledgment and excludes third-party material. The Bank of Japan policy has reproduction and alteration conditions.</td>
+</tr>
+<tr class="even">
+<td>BIS</td>
+<td>Covered Data Portal statistics and research publication figures have distinct rules. The FX chapter’s workbook cites Bloomberg and CLS.</td>
+</tr>
+<tr class="odd">
+<td>Federal Reserve Board, SEC and CFTC</td>
+<td>Public policy pages distinguish data or materials produced by the agency from third-party materials. The SEC’s FAQ separately addresses reuse of public EDGAR filings.</td>
+</tr>
+<tr class="even">
+<td>FRED and ALFRED</td>
+<td>Reuse differs across original providers and series. For example, API access alone does not settle third-party rights.</td>
+</tr>
+<tr class="odd">
+<td>Binance Vision and Coin Metrics</td>
+<td>Vision publishes specific noncommercial share-alike terms. Coin Metrics documents a noncommercial attribution licence for its Community archives. Both require checking the exact source and the applicable terms.</td>
+</tr>
+<tr class="even">
+<td>Tardis and Coinbase</td>
+<td>The reviewed terms contain restrictions on redistribution or specified uses. Tardis separately documents unauthenticated first-day samples, which establishes access on its own.</td>
+</tr>
+<tr class="odd">
+<td>Mempool and Blockchair</td>
+<td>The Mempool project describes its open software licence. The Blockchair page advertises direct dump access. The checked pages do not resolve the rights for hosted API or vendor dump records.</td>
+</tr>
+</tbody>
+</table>
+<p>The <a href="../chapters/evidence-access.html#ev-e0148d31a9ac3e">policy rules</a> name each group and its scope. The <a href="../chapters/evidence-access.html#ev-6b3f513401346f">capture ledger</a> preserves direct response statuses with the official publication links. The <a href="../chapters/evidence-access.html#ev-2d260ce9266179">per-declaration mapping</a> retains exact source manifest pointers and the link to each applicable reviewed policy. The <a href="../chapters/evidence-access.html#ev-97238a62d74ec5">host summaries</a> count individual links, which can repeat the same source file or share a declaration with another link. Unreviewed hosts and mixed-series conditions remain explicit. Blank permission fields mean no file-level permission was established by this audit.</p>
+<p>The licenses or terms documented here are publication facts. They are not a determination about a subscriber agreement, historical license version, third-party data rights, ownership, or compatibility of a future proposed release. Treating a source-specific policy as provenance evidence keeps the public release question tied to specific files. Different distributions of code, derived analysis and raw captures can have different dependencies. The private reproduction instructions use the retained inputs. An unaffiliated redistributor would also need to review the exact source and the chosen distribution contents.</p>
+<p>The original network CSV is named explicitly in the acquisition script as a Coin Metrics Community API extract. That source is scoped to the provider’s archived API page here. Its lineage is outside the historical iteration-manifest index and remains a separate evidence link. <a href="../chapters/evidence-access.html#ev-b08d41d6e1da62">Original network data provenance</a> · <a href="https://github.com/coinmetrics/product-docs/blob/master/docs/access-our-data/api/README.md">Coin Metrics Community API terms</a></p>
+<p>The source library still has unmatched original vintages and missing private microdata. The website policy review cannot recover those observations. It supports a future publication review by locating the remaining file- and series-level questions. <a href="../chapters/data-rights.html#sec-wp044-126">Research source catalogue</a> · <a href="../chapters/evidence-access.html#ev-849eecda586a93">Bitcoin source retrospective</a> · <a href="../chapters/evidence-access.html#ev-16f293a283e0b6">Offline reproduction</a></p>
+</section>
+<section id="sec-wp044-116" class="level2">
+<h2 class="anchored" data-anchor-id="sec-wp044-116">Independent source-rights mapping audit</h2>
+<p>The independent checker verifies each retained policy or access response by bytes and SHA-256, then compares its recorded status, URL, length and review basis with the capture listing. The checked snapshot contains 18 responses. Fifteen have HTTP 200, Coinbase and SEC return 403, and Blockchair returns 401. The status remains as captured. Mempool’s HTTP 200 response is a client application shell. The separate rendered About page establishes the software licence text. The official Coinbase market-data terms and SEC FAQ were readable in the web review. The indexed official Blockchair dumps page describes access and analysis. Those rendered pages and failed direct captures have distinct evidential roles. <a href="https://www.coinbase.com/legal/market_data">Coinbase market-data terms</a> · <a href="https://www.sec.gov/about/webmaster-frequently-asked-questions">SEC FAQ</a> · <a href="https://blockchair.com/dumps">Blockchair dumps</a> · <a href="https://mempool.space/about">Mempool About</a>.</p>
+<p>The corrected snapshot has 1,686 incoming manifest objects, of which 30 contain multiple URLs and 29 include more than one host. It maps them to 1,721 individually classified links on 124 hosts. Every ordinal resolves to the original URL at the stated pointer, and the independent matcher validates literal host and case-preserved path components. It checks adjacent-path and hostname exclusions as well as the exact Coin Metrics path. Known policy URLs and statuses match the rules, and aggregates are sums of individual links. A combined declaration can contain a known primary host and an unresolved mirror or redirect host, with distinct output rows. All permission fields are empty. The checker derives counts from its supplied index and can be rerun after new phase declarations are registered and the policy index is rebuilt.</p>
+<section id="sec-wp044-116-01" class="level3">
+<h3 class="anchored" data-anchor-id="sec-wp044-116-01">What the generic scope markers establish</h3>
+<p>The Bank of England Open Government Licence statement refers to its Database and carries separately identified site and third-party material. The RBA describes attribution for covered CC BY 4.0 materials and specific exclusions. The ESCB’s permission is conditioned on source credit and preservation of released statistics and excludes third-party data without permission. The Bank of Japan asks for attribution and states separate terms for commercial copying, marked materials and alteration. These are policies to inspect at the exact artifact and source before use. <a href="https://www.bankofengland.co.uk/legal">Bank of England</a> · <a href="https://www.rba.gov.au/copyright/">RBA</a> · <a href="https://www.ecb.europa.eu/stats/ecb_statistics/governance_and_quality_framework/html/usage_policy.en.html">ESCB</a> · <a href="https://www.boj.or.jp/en/about/copyright.htm">Bank of Japan</a>.</p>
+<p>FRED and ALFRED identify series-level dependencies on upstream providers. Federal Reserve Board, SEC and CFTC policies cover described government or filing material and contain exceptions or separate treatment for other content. BIS Data Portal statistics have source attribution and other stated conditions. A BIS research chart or its accompanying data workbook may use separately controlled inputs, as in the FX basis work credited to Bloomberg and CLS. Data Portal host scope does not settle the chart’s reuse. <a href="https://fred.stlouisfed.org/legal/terms/">FRED terms</a> · <a href="https://www.federalreserve.gov/disclaimer.htm">Federal Reserve Board</a> · <a href="https://www.sec.gov/about/webmaster-frequently-asked-questions">SEC FAQ</a> · <a href="https://www.cftc.gov/WebPolicy/index.htm">CFTC</a> · <a href="https://data.bis.org/help/legal">BIS Data Portal</a> · <a href="https://www.bis.org/about/legal/permission-request">BIS permission scope</a>.</p>
+<p>Binance Vision’s documented default licence is CC BY-NC-SA 4.0 subject to stated exceptions. Coinbase’s market-data terms require express consent for covered external dissemination, including defined derived works, with scope dependent on the exact product and agreements. Tardis customer terms restrict external data and manipulated-data distribution. Its CSV guide describes first-day samples as accessible without a data key. The reviewed pages establish sample access and do not supply a separate redistribution grant. Mempool’s AGPL describes the project software. Blockchair’s official dumps page advertises downloading for analysis. Neither checked page establishes affirmative redistribution permission for the archived hosted data files. <a href="https://raw.githubusercontent.com/binance/binance-public-data/master/TERMS_AND_CONDITIONS.md">Binance Vision terms</a> · <a href="https://www.coinbase.com/legal/market_data">Coinbase market data</a> · <a href="https://docs.tardis.dev/legal/terms-of-service">Tardis terms</a> · <a href="https://docs.tardis.dev/downloadable-csv-files/overview">Tardis CSV samples</a>.</p>
+</section>
+<section id="sec-wp044-116-02" class="level3">
+<h3 class="anchored" data-anchor-id="sec-wp044-116-02">Coin Metrics lineage</h3>
+<p>The original acquisition script explicitly assigns the Community API daily asset-metrics endpoint to <code>data/coinmetrics.csv</code>. The original data dictionary calls the rate a Community reference rate. The acquisition parameters and bundled CSV agree on BTC, daily frequency, six named metrics and the 4,725 consecutive dates from January 1, 2014 through December 8, 2026. The exact CSV, dictionary and script hashes agree with the v0.1 release manifest. This is stronger than a later guess based on columns. The capture does not supply a separate original request log or contractual agreement.</p>
+<p>Coin Metrics’ API documentation specifies <code>community-api.coinmetrics.io</code> and links to CC BY-NC 4.0 for Community data. This is a separate source from the GitHub archive README, which describes Community-derived archives under the same licence. The API documentation’s further terms link currently redirects to a Talos data overview. The standalone API lineage comes from the original release, outside the selected iteration-manifest index. The exact file and proposed distribution still need to be evaluated within the stated terms. <a href="https://github.com/coinmetrics/product-docs/blob/master/docs/access-our-data/api/README.md">Coin Metrics API documentation</a> · <a href="https://github.com/coinmetrics/data/blob/master/LICENSE">Community archive licence</a> · <a href="https://creativecommons.org/licenses/by-nc/4.0/">Creative Commons licence</a>.</p>
+<p>Run <code>python independent_replay.py &lt;intake-directory&gt; --root .</code> from the research root. Pass <code>--index &lt;declared-source-index.csv&gt;</code> if the source index is in a different location. The program reads only and requires a synchronized policy mapping for the specified index.</p>
+</section>
+</section>
+<section id="sec-wp044-119" class="level2">
+<h2 class="anchored" data-anchor-id="sec-wp044-119">Variable-level code and source provenance</h2>
+<p>The evidence index identifies manuscript-linked data files, storage and units hints and source manifest declarations. This supplement connects each field to the code that names it, the responsible methods links and the original archive’s module source manifests. It adds manually reviewed meanings, units and evidence qualifiers for 47 measurements, account rows and clocks whose labels alone are insufficient. <a href="../chapters/evidence-access.html#ev-f3ced8e312c59a">Reviewed definitions</a> · <a href="../chapters/data-rights.html#sec-wp044-126">Previous data index</a></p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Output</th>
+<th>Contents</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="../chapters/evidence-access.html#ev-fef3cb9b224044">Variable provenance</a></td>
+<td>Exact field and position, observed storage type, display unit, code locations, methods links, source manifest links, literal coverage, and curated definitions when available</td>
+</tr>
+<tr class="even">
+<td><a href="../chapters/evidence-access.html#ev-3767a8efea3bbd">Table provenance</a></td>
+<td>Literal filename code references, module fallback scripts and raw archive manifests around the table and its linked methods</td>
+</tr>
+<tr class="odd">
+<td><a href="../chapters/evidence-access.html#ev-9c84a4442b0a43">Module source crosswalk</a></td>
+<td>Source manifest object, file identifier and URL associated by the table’s module or a linked methods folder</td>
+</tr>
+<tr class="even">
+<td><a href="../chapters/evidence-access.html#ev-b5706e529545c4">Coverage</a></td>
+<td>Separate counts for indexed, reviewed and directly linked fields and workspaces</td>
+</tr>
+</tbody>
+</table>
+<p>A code pointer shows an exact literal or dictionary keyword occurrence. Some pointers record a reader or an independent check of an output. A match does not prove which script produced the table or that a particular input drives the value. Module associations show archived sources available for a calculation, keeping the original manifest pointer. They do not assign every module source to every field. A fallback remains explicit when a filename is built dynamically, retained only in policy notes or generated by a previous version. Paths use the research root. Dates reproduce literal source labels and still require the study’s release clock for time-sensitive interpretation.</p>
+<p>The verified definitions give the units and boundary needed to explain material differences in the economic and model evidence. The registry separates visible spot bids from executable volume, book revaluation from cash and collateral credit, day-ahead and signed real-time settlement from internal electrical use, and nominal and market debt. The dictionary records the exact source of each reviewed field’s methodological claim. Broader metrics continue to rely on their chapter, test definitions and raw source scope. <a href="../chapters/evidence-access.html#ev-be6c5d821728a9">Offline index</a> · <a href="../chapters/evidence-access.html#ev-bc938106710c02">Pointer and field audit</a></p>
+</section>
+<section id="sec-wp044-123" class="level2">
+<h2 class="anchored" data-anchor-id="sec-wp044-123">Fresh-directory replay and release hashes</h2>
+<p>The frozen release was copied to a new temporary directory. Before replay, <strong>4,061</strong> files matched the snapshot’s SHA-256 manifest. All <strong>209</strong> replay commands then completed, and all <strong>4,061</strong> original hashes matched again after replay. The original 60 handover files were verified separately. The rebuilt manuscript retained all 24 embedded figures, 159 contents entries and 1,218 checked local links.</p>
+<p>The run reused Python 3.14.0 and the installed dependency versions recorded in the <a href="../chapters/evidence-access.html#ev-ffa81951b9bf02">test results</a>. The temporary directory held an ordinary file copy. A startup hook rejected Python socket connection calls throughout replay. The check establishes offline reproduction from the saved sources and environment. No live provider credentials or data downloads were needed. Future fresh environments may need the dependencies described in the project’s reproduction guide and should record their versions.</p>
+<p>The <a href="../chapters/evidence-access.html#ev-54c43527ef6e08">earlier 0.41 rehearsal</a> also passed 203 commands, but seven indexes changed because an incoming source directory was already present in that copy. Its manuscript, research calculations and original source files still verified. The 0.42 test corrected the scope by freezing and copying the project before installing any files for the following edition. Its hashes matched throughout.</p>
+<p>This evidence covers the code, data, configuration, figures and test package maintained in the private project archive. Redistribution rights follow the separate provider terms and project source register.</p>
+</section>
+<section id="sec-wp044-124" class="level2">
+<h2 class="anchored" data-anchor-id="sec-wp044-124">Data rights and vintage conditions for the private archive</h2>
+<p>The research archive can be replayed from the saved data in the private project. Its source ledgers identify original releases and revised downloads separately. The refreshed <a href="../chapters/evidence-access.html#ev-795e0de9027f9a">file and provider register</a> supplements the <a href="../chapters/data-rights.html#sec-wp044-115">original provider policy review</a> for the new inputs. An open URL or successful download establishes access. Any further distribution depends on the identified data and the provider’s treatment of it.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Source family</th>
+<th>Identified condition</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>OECD debt and GDP data</td>
+<td>OECD data terms generally permit reuse with attribution, subject to exceptions and third-party rights. The financial accounts draw on national sources and carry explicit dataset and revision identifiers. The locally attempted terms-page request returned an error while the current official terms were readable in the browser evidence. <a href="https://www.oecd.org/en/about/terms-conditions.html">OECD data terms</a> · <a href="https://www.oecd.org/en/data/insights/data-explainers/2024/09/api.html">API scope</a>.</td>
+</tr>
+<tr class="even">
+<td>EIA fuel and generator records</td>
+<td>Agency-produced data may be shared with source and publication-date acknowledgment. The policy excludes material contributed by third parties where protected. The EIA original workbook and framework captures retain their own filenames and purchase-free source paths. <a href="https://www.eia.gov/about/copyrights_reuse.php">EIA reuse statement</a>.</td>
+</tr>
+<tr class="odd">
+<td>DefiLlama asset history</td>
+<td>Terms explicitly restrict republication without permission. The named USDT and USDC API payloads, matched observations and table-level exports remain in the private cache. A cited aggregate research finding and the full source rows are separate products. <a href="https://enterprise.defillama.com/terms">DefiLlama terms</a>.</td>
+</tr>
+<tr class="even">
+<td>Texas mining replication archive</td>
+<td>The archived Zenodo dataset declares CC BY 4.0. Source publication and code authorship are credited. Selected archive members were accessed with HTTP ranges and keep their original offsets, CRCs and byte hashes. <a href="https://zenodo.org/records/21597533">Datasets and authors</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</td>
+</tr>
+<tr class="odd">
+<td>FDIC BankFind</td>
+<td>The official public API supports retrieval of the bank and charter records used here. The FDIC Archives’ government-material statement concerns that site. It does not assign blanket rights to every product or linked third-party document. <a href="https://api.fdic.gov/banks/docs">BankFind API scope</a> · <a href="https://archive.fdic.gov/Content%20and%20Copyright">FDIC Archive content and copyright</a>.</td>
+</tr>
+<tr class="even">
+<td>SEC EDGAR, contracts and regulator attachments</td>
+<td>The research retains source accessions and rights evidence, including the published and redacted versions of material terms. Public filing availability is recorded separately from rights in issuer-authored exhibits and third-party material. <a href="../chapters/data-rights.html#sec-wp044-115">Earlier primary policy audit</a>.</td>
+</tr>
+</tbody>
+</table>
+<p>The prior audit includes source products with more restrictive or unresolved terms. Historical as-released states are preserved only where recovered from individual dated copies. A later capture may expose a vendor’s revised history without recovering what users could see at the time. The <a href="../chapters/data-rights.html#sec-wp044-123">fresh reproduction check</a> verifies requirements for the current local run and remains separate from the public availability of any future re-download.</p>
+<p>An unrestricted public copy of the combined raw-source archive would require rights for materials such as the DefiLlama captures and the referenced proprietary market data. Those rights were neither sought nor established in this private research project. The local package includes source citations and hash checks that support a distribution-specific review without implying a grant of rights. <a href="../chapters/evidence-access.html#ev-3393baa409aa67">Policy response manifest</a>.</p>
+<p>The Blockchain.com activity chart has a documented limited API license. The provider terms restrict circulation of Blockchain Content and limit copying or caching to allowed purposes. The private project retains the exact research receipt and independent analysis. External sharing calls for separate review of the permitted scope. The Celsius opinion is archived from GovInfo. The examiner report was retrieved from the examiner’s firm, and its third-party contents do not acquire a blanket redistribution license by appearing on the court docket. <a href="https://www.blockchain.com/legal/api-terms">Blockchain.com API terms</a> · <a href="https://www.govinfo.gov/app/details/USCOURTS-nysb-1_22-bk-10964/context">Court docket</a>.</p>
+</section>
+<section id="sec-wp044-125" class="level2">
+<h2 class="anchored" data-anchor-id="sec-wp044-125">Runtime field lineage and the fresh v0.43 replay</h2>
+<p>The field registry joins tabular variables to their definitions, units, storage type, observed date boundaries, method and textual code references. It records actual Python writers and source paths for the full isolated v0.43 replay, plus selected new analytical producers. A separate source table records direct reads and plausible upstream paths through intermediates. The table and field keys allow precise joins across these outputs. <a href="../chapters/evidence-access.html#ev-d739f6620bf11a">One variable registry</a> · <a href="../chapters/evidence-access.html#ev-897a7fc696b2c3">Input access and code locations</a> · <a href="../chapters/evidence-access.html#ev-5b23cdfcfde9fd">Observed upstream sources</a> · <a href="../chapters/evidence-access.html#ev-c7af0b563e1b24">Coverage counts</a></p>
+<p>The baseline trace recorded 225 subprocess executions in a fresh v0.43 copy with Python socket connections disabled. All 4,277 files in the frozen hash inventory were unchanged. Thirteen additional manifest entries correspond to the v0.43 snapshot files and dated manuscript created during the freeze itself. Two validation-parent receipts and one stdin preflight receipt are excluded from the subprocess count. The supplement records only the executed new producers and their checkers. Process IDs and analyst-specific paths are removed from both portable receipt archives. <a href="../chapters/evidence-access.html#ev-f552f4ac68b0f5">Baseline receipt</a> · <a href="../chapters/evidence-access.html#ev-83f672e15adb99">Baseline file-open records</a> · <a href="../chapters/evidence-access.html#ev-800dc5e63be3b2">Supplementary records</a></p>
+<p>The tracer records file-open intent in Python and the nearest visible project source location. A same-process raw read or transitive path indicates observed file access among scripts, with some producers reading sources for several outputs at once. It supplies neither a per-cell execution dependency nor the user-facing definition of an analytical variable. Some files are static inputs or publication outputs; reads using native libraries or network calls outside Python can also escape this trace. The consolidated registry distinguishes observed producer evidence, literal references, reviewed methods and unresolved metadata. A missing raw edge does not identify a source. In those cases the linked method or module manifest gives the next source of evidence when available. Traced scripts generated the archived results from local inputs. <a href="../chapters/data-rights.html#sec-wp044-119">Static field and method notes</a> · <a href="../chapters/evidence-access.html#ev-23b7e3b2b14755">Trace callback</a> · <a href="../chapters/evidence-access.html#ev-5799f6d1d171f8">Compiler</a> · <a href="../chapters/evidence-access.html#ev-a502d13ac052d4">Independent path and selected fact checks</a></p>
+</section>
+<section id="sec-wp044-126" class="level2">
+<h2 class="anchored" data-anchor-id="sec-wp044-126">Research data and source index</h2>
+<p>The continuation’s data dictionary describes the study designs and units. This index adds a machine-readable route from a manuscript-linked table to its chapter or methods note, the table’s preserved bytes and its individual column names. A separate index records URLs declared in the captured source manifests. The replay reads the existing release and writes only its own catalogues. <a href="../chapters/evidence-access.html#ev-8f8369110af37f">Continuation data dictionary</a> · <a href="../chapters/evidence-access.html#ev-a223f52ae3f2c4">Replayed coverage</a></p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>File</th>
+<th>Contents</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="../chapters/evidence-access.html#ev-19780a670eb55d">Analytical table index</a></td>
+<td>Local table path, supporting chapter and notes, record counts, byte size and exact file hash</td>
+</tr>
+<tr class="even">
+<td><a href="../chapters/evidence-access.html#ev-a727b93138c5f6">Analytical field index</a></td>
+<td>Column order, label, literal storage types, explicit unit hints from selected suffixes, covered date labels and missing-marker counts</td>
+</tr>
+<tr class="odd">
+<td><a href="../chapters/evidence-access.html#ev-cf9cc5d10fdbf5">Manifest index</a></td>
+<td>Source manifest path, preserved hash and count of objects with a declared URL</td>
+</tr>
+<tr class="even">
+<td><a href="../chapters/evidence-access.html#ev-fba3785d67efbc">Declared sources</a></td>
+<td>Manifest location, JSON pointer, available file identifier, declared origin, capture status, bytes and hash</td>
+</tr>
+</tbody>
+</table>
+<p>The enumeration reads local CSV, TSV and PSV links from the manuscript’s chapter list and core continuation methods and registry texts. Duplicate tables share an entry with all supporting text paths. The catalogues exclude their own tables from the analytical enumeration. Some intermediate and raw datasets are discovered through a manifest or a chapter reference to a directory. Those are not individually modelled as analytical tables by this replay. URL rows are source declarations and preserve the original manifest pointer. A duplicate URL, HTTP 200 response or recorded hash by itself does not establish the accuracy of a source. Failed acquisitions survive in the registry where the original manifest recorded them. The exported URLs omit values for credential-shaped query parameters.</p>
+<p>Column storage and date ranges describe file contents. A date-shaped label does not determine when a value was released, known or investable. A header suffix such as <code>_usd_million</code>, <code>_mwh</code> or <code>_bps</code> supplies an inspectable hint. Transform definitions, denominators, timezone choices and availability belong to the linked source and chapter. Fields lacking an explicit suffix continue to point to that evidence. The approximate semantic scope of some holdings, prices and alternate time fields remains unresolved. One preserved blank separator in the older exposure transcription is counted separately. Its fifteen populated records conform to the eight-field header.</p>
+<p>Local evidence retention and redistribution are separate gates. The manifest index carries source metadata through later chapters without granting publication rights. Contractual and provider conditions still govern redistribution of originals and derived data. Scope-specific licensing constraints are recorded where established. <a href="../chapters/evidence-access.html#ev-a5501add43e710">International rates rights notes</a> · <a href="../chapters/evidence-access.html#ev-4d281c893dda7b">Reproduction instructions</a></p>
+<p>The index strengthens X.02 and XII.06 with reproducible file and field evidence. Full semantic definitions and permissions would require checking each source and each chapter’s variables against a final publication scope.</p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const toggle = window.document.createElement('button');
+      toggle.type = "button";
+      toggle.setAttribute("role", "switch");
+      toggle.setAttribute("aria-checked", "false");
+      toggle.classList.add('top-right');
+      toggle.classList.add('quarto-color-scheme-toggle');
+      toggle.setAttribute("aria-label", "Toggle dark mode");
+      toggle.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      toggle.appendChild(i);
+      // Put the toggle in a landmark of its own, so that landmark navigation
+      // can reach it.
+      //
+      // The container is always a fresh direct child of body, and the toggle is
+      // never moved into page furniture that the theme or the author controls.
+      // The toggle is positioned against the page, so any ancestor that
+      // establishes a containing block captures it: a positioned element or a
+      // grid for position: absolute, and transform, filter, will-change or
+      // contain for position: fixed. A direct child of body has none of these
+      // to inherit, and the shift when one appears is silent and visual.
+      //
+      // ARIA says a document should have at most one banner, and axe reports a
+      // duplicate whether or not the banners carry distinct labels. So use a
+      // header when the page has no banner yet, and a named region otherwise.
+      //
+      // A header is a banner wherever it sits, unless it is inside sectioning
+      // content, so this cannot just look at the children of body: a custom
+      // page layout wraps the title block header in a plain div. An explicit
+      // role="banner" always counts.
+      const sectioning = 'article, aside, main, nav, section, [role="article"], [role="complementary"], [role="main"], [role="navigation"], [role="region"]';
+      const hasBanner = Array.from(
+        window.document.querySelectorAll('header:not([role]), [role="banner"]')
+      ).some(function(el) {
+        return el.hasAttribute("role") || el.closest(sectioning) === null;
+      });
+      const container = window.document.createElement(hasBanner ? "div" : "header");
+      if (hasBanner) {
+        container.setAttribute("role", "region");
+        container.setAttribute("aria-label", "Toggle dark mode");
+      }
+      container.classList.add('quarto-color-scheme-toggle-container');
+      container.appendChild(toggle);
+      window.document.body.appendChild(container);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/samsteprojects\.github\.io\/ThePoliticalEconomyOfBitcoin\/");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
+  <div class="nav-page nav-page-previous">
+      <a href="../chapters/research-limitations.html" class="pagination-link" aria-label="Research Limitations, Unresolved Questions and Conditions for Falsification">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-title">Research Limitations, Unresolved Questions and Conditions for Falsification</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../chapters/archived-reproduction.html" class="pagination-link" aria-label="Archived study reproduction procedures">
+        <span class="nav-page-text"><span class="chapter-title">Archived study reproduction procedures</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

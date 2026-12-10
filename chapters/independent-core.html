@@ -1,0 +1,2038 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en-US" xml:lang="en-US"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Evidence audit and research acceptance – The Political Economy of Bitcoin</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../chapters/independent-accounts.html" rel="next">
+<link href="../chapters/viability.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-f7d12de7824f121f72e1fd98ae57caee.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-475962721e4b543cb5aa9f9c5f6bd9c7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-f7d12de7824f121f72e1fd98ae57caee.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+<link rel="stylesheet" href="../styles/book.css">
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          toggle.setAttribute("aria-checked", alternate ? "true" : "false");
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455).
+    // Not run on load: stylesheets are set before first paint there, and
+    // scrolling would undo the scroll to a URL fragment (#14973).
+    // The one pixel nudge keeps the reader where they were.
+    const refreshSafariScrollbar = () => {
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        const scrollY = window.scrollY;
+        window.scrollTo(0, scrollY > 0 ? scrollY - 1 : 1);
+        setTimeout(() => {
+          window.scrollTo(0, scrollY);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      refreshSafariScrollbar();
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/independent-core.html"><span class="chapter-title">Evidence audit and research acceptance</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Site">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">The Political Economy of Bitcoin</a> 
+        <div class="sidebar-tools-main tools-wide">
+    <a href="https://github.com/SamSteProjects/ThePoliticalEconomyOfBitcoin" title="Source Code" class="quarto-navigation-tool px-1" aria-label="Source Code"><i class="bi bi-github"></i></a>
+    <div class="dropdown">
+      <a href="" title="Download" id="quarto-navigation-tool-dropdown-0" class="quarto-navigation-tool dropdown-toggle px-1" data-bs-toggle="dropdown" aria-expanded="false" role="link" aria-label="Download"><i class="bi bi-download"></i></a>
+      <ul class="dropdown-menu" aria-labelledby="quarto-navigation-tool-dropdown-0">
+          <li>
+            <a class="dropdown-item sidebar-tools-main-item" href="../the-political-economy-of-bitcoin-monograph.pdf">
+              <i class="bi bi-file-pdf pe-1"></i>
+            Download PDF
+            </a>
+          </li>
+          <li>
+            <a class="dropdown-item sidebar-tools-main-item" href="../the-political-economy-of-bitcoin-monograph.epub">
+              <i class="bi bi-journal pe-1"></i>
+            Download ePub
+            </a>
+          </li>
+      </ul>
+    </div>
+  <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode" aria-label="Toggle dark mode"><i class="bi"></i></button>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">The Political Economy of Bitcoin</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/literature.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Bitcoin in the economic literature</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/scope.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Evidence, scope, and reading plan</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/reader-summary.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Summary for general readers</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/edition-disclosure.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Authorship, assistance and review</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">Bitcoin as a monetary and economic institution</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/institution.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Bitcoin’s protocol and institutional architecture</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/history.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Monetary history, payments and units of account</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/authority.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Custody, beneficial ownership and mining-pool authority</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">Competing schools of economic thought</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/theory-intro.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Economic theories of Bitcoin</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/post-keynesian.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Post-Keynesian economics</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/austrian.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Austrian economics</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/marxian.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Marxian political economy</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/monetarism.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Monetarism</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/financial-economics.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Mainstream financial economics</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/institutional.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Institutional and evolutionary economics</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ecological-theory.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Ecological and biophysical economics</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/theoretical-synthesis.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Comparative mechanisms and falsifying evidence</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">Bitcoin and the global monetary economy</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/credit-accounts.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Private debt, financial transactions and global borrowing</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/credit-countries.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Credit vintages in the euro area, UK, Canada and Australia</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/bank-balance-sheets.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Central banks, balance sheets and funding facilities</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/offshore-dollar.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Dollar funding, international rates, FX and basis</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/market-claims.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Trusts, stablecoins, treasuries and derivatives</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-4-label">Bitcoin as a liquidity-sensitive asset</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/liquidity.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Global liquidity exposure, responses and forecasts</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/news.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Inflation, asset stress and policy announcement windows</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/valuation.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Adoption, scarcity, position data and Bitcoin’s relative value</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" aria-controls="quarto-sidebar-section-5" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-5-label">The industrial economy of Bitcoin</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/competition.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Competitive mining, costs and operating choices</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/hardware.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">ASIC procurement, hardware states and equipment finance</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/issuer-evidence.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Riot, CleanSpark and MARA: work, costs and corporate accounts</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/workouts.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Core Scientific and Keel: insolvency and closure</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" aria-controls="quarto-sidebar-section-6" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-6-label">Ecological and biophysical economics</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-6" aria-labelledby="quarto-sidebar-section-6-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/physical-accounting.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Primary energy, conversion, exergy and physical inventories</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/electricity-markets.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Grid prices, behind-the-meter use and curtailment</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/fleet-rebound.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Fleet turnover and rebound under alternative closures</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" aria-controls="quarto-sidebar-section-7" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-7-label">The stock-flow consistent framework</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-7" aria-labelledby="quarto-sidebar-section-7-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/sfc-core.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Monetary accounts and the expanded-sector model</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/sfc-matrices.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Transaction flows, stocks and equity rollforwards</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/credit-regimes.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Settlement reserves and monetary-system closures</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/public-external.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Fiscal production, external trade and mining settlement</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" aria-controls="quarto-sidebar-section-8" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-8-label">Financial fragility and debt-deflation</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-8" aria-labelledby="quarto-sidebar-section-8-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/collateral.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Collateral, holder puts and settlement arrears</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/clearing.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Market depth, liquidations and derivative clearing</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/runs.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Celsius, stablecoin runs and financial contagion</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" aria-controls="quarto-sidebar-section-9" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-9-label">Dynamic numerical experiments</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-9" aria-labelledby="quarto-sidebar-section-9-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/anchors.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Calibration, cohort ranges and chronological validation</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/stress.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Financing, price stress and conditional trajectories</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/fees.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Halvings, fees, retarget timing and model reachability</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-10" aria-controls="quarto-sidebar-section-10" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-10-label">Long-run viability and comparative synthesis</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-10" aria-labelledby="quarto-sidebar-section-10-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/viability.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Economic utility, ecological costs and network viability</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/independent-core.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">Evidence audit and research acceptance</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/independent-accounts.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Model, accounting and protocol replays</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/independent-market.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Market depth, intermediation and settlement replays</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/independent-macro.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Monetary, policy and credit vintage replays</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/independent-industry.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Industrial, power and equipment evidence replays</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/independent-fees.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Fee timing, exposure and queue forecast replays</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/independent-synthesis.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Research design, monetary services and viability audit</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/research-limitations.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Research Limitations, Unresolved Questions and Conditions for Falsification</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/data-rights.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Data rights, lineages and release vintages</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/archived-reproduction.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Archived study reproduction procedures</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/glossary.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Glossary and notation</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/references.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">References and archived editions</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/research-gates.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Research requirements and acceptance evidence</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../labs.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Economic laboratories</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/evidence-access.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Evidence access and redistribution</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul class="collapse">
+  <li><a href="#sec-wp044-108" id="toc-sec-wp044-108" class="nav-link active" data-scroll-target="#sec-wp044-108">Methodological review of the working paper</a></li>
+  <li><a href="#sec-wp044-109" id="toc-sec-wp044-109" class="nav-link" data-scroll-target="#sec-wp044-109">Independent historical chronology review</a></li>
+  <li><a href="#sec-wp044-110" id="toc-sec-wp044-110" class="nav-link" data-scroll-target="#sec-wp044-110">Independent UTXO accounting and accessibility review</a></li>
+  <li><a href="#sec-wp044-111" id="toc-sec-wp044-111" class="nav-link" data-scroll-target="#sec-wp044-111">Independent audit of econometric acceptance gates</a></li>
+  <li><a href="#sec-wp044-112" id="toc-sec-wp044-112" class="nav-link" data-scroll-target="#sec-wp044-112">Independent fixed-window vintage replay</a></li>
+  <li><a href="#sec-wp044-113" id="toc-sec-wp044-113" class="nav-link" data-scroll-target="#sec-wp044-113">Independent holder put and note settlement replay</a></li>
+  <li><a href="#sec-wp044-114" id="toc-sec-wp044-114" class="nav-link" data-scroll-target="#sec-wp044-114">Independent Keel transition and treasury review</a></li>
+  <li><a href="#sec-wp044-120" id="toc-sec-wp044-120" class="nav-link" data-scroll-target="#sec-wp044-120">Independent review of institution and macroeconomic gates</a></li>
+  <li><a href="#sec-wp044-121" id="toc-sec-wp044-121" class="nav-link" data-scroll-target="#sec-wp044-121">Original mining and monetary gate evidence</a></li>
+  <li><a href="#sec-wp044-133" id="toc-sec-wp044-133" class="nav-link" data-scroll-target="#sec-wp044-133">Independent review of all 78 original acceptance gates</a></li>
+  <li><a href="#sec-wp044-134" id="toc-sec-wp044-134" class="nav-link" data-scroll-target="#sec-wp044-134">Empirical limits of the final dispositions</a></li>
+  <li><a href="#sec-wp044-135" id="toc-sec-wp044-135" class="nav-link" data-scroll-target="#sec-wp044-135">Independent publication and accounting gate review</a></li>
+  <li><a href="#sec-wp044-136" id="toc-sec-wp044-136" class="nav-link" data-scroll-target="#sec-wp044-136">Independent empirical and modeled monetary gate review</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title"><span id="sec-independent-core" class="quarto-section-identifier"><span class="chapter-title">Evidence audit and research acceptance</span></span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="sec-wp044-108" class="level2">
+<h2 class="anchored" data-anchor-id="sec-wp044-108">Methodological review of the working paper</h2>
+<p>This review was performed separately from authoring the miner panel and sector model. It checks selected source values, date constraints, score arithmetic, exported journal entries and physical balances. It does not establish empirical validity of the models or constitute external peer review.</p>
+<section id="sec-wp044-108-01" class="level3">
+<h3 class="anchored" data-anchor-id="sec-wp044-108-01">Miner-quarter panel and holdout</h3>
+<p>The review matched ten selected panel cells to filing-table entries for the June 2026 quarter. Both CleanSpark reports with 2026 holdout outcomes explicitly define their operating hash-rate statistic as the final month’s average. MARA publishes energized capacity, and Riot distinguishes deployed capacity at period end from average hash rate provided during the period. CleanSpark’s 1,602,779,051 kWh and $85.309 million cover owned facilities. Riot’s gross power expense and separate demand-response credits are $73.499 million and $10.054 million. MARA’s $48.750 million purchased energy and 1,260 BTC use its owned-mining scope. <a href="https://www.sec.gov/Archives/edgar/data/827876/000119312526338382/clsk-20260630.htm">CleanSpark 10-Q</a> · <a href="https://www.sec.gov/Archives/edgar/data/827876/000119312526476040/clsk-20260930.htm">CleanSpark 10-K</a> · <a href="https://www.sec.gov/Archives/edgar/data/1507605/000150760526000022/mara-20260630.htm">MARA 10-Q</a> · <a href="https://www.sec.gov/Archives/edgar/data/1167419/000110465926093448/riot-20260630x10q.htm">Riot 10-Q</a></p>
+<p>All six forecast origins precede their target outcomes, and the recorded filing source of each forecast predates its origin. The independent Decimal calculation reproduces all common-support MAE and RMSE rows from target and prediction values. Each usable method gets at most two test quarters for a given issuer and metric. All cost-dispatch closure tests are on Riot. The thresholds and smooth cost curve use assumed fleet engineering parameters and an accounting tariff gross-up. The floor never binds in these tested cells, so they do not distinguish the two floor formulations. The quarterly closure forecasts collapse hourly curtailment and maintenance into a utilization fraction. Even the threshold method uses the last reported utilization in its margin band without estimating an observed shutdown and restart sequence. Only CleanSpark reported comparable physical energy in both quarters. Annual and comparative filing extracts, historical revisions, and every remaining panel cell were outside the independent source spot-check.</p>
+</section>
+<section id="sec-wp044-108-02" class="level3">
+<h3 class="anchored" data-anchor-id="sec-wp044-108-02">Sector model and physical balances</h3>
+<p>The check ties the control and stress closing positions to their corresponding journals over two sets of 180 daily transitions, including from the day-zero opening positions. It covers 16,171 instrument-sector changes and has a largest absolute discrepancy under 0.000000005 in native BTC units or USD millions. Aggregate financial claims cancel against named counterparties. Native supply and aggregate marked equity agree with the exported closing positions. All 2,340 generated daily scenario rows also pass the independently coded electricity, fuel, hardware and material balances for these outputs. Accounting consistency leaves the magnitudes dependent on scenario inputs.</p>
+<p>The fixed-difficulty closure changes difficulty, expected blocks and miner cash on day 5 before the shock on day 15. The legacy floor changes the pre-shock path beginning on day 1. Their contrasts are full-path comparisons. The reviewed pre-shock series are identical for the main stress, no-sales-feedback, shallow-bid and reserve-facility cases. The on-ledger loan write-off measures principal posted to other volume. Under in-kind recovery the model credits seized BTC at a 35% haircut against the debt while recording the new holding at spot, so a lender’s eventual economic loss also depends on spot revaluation and disposal proceeds. Loan write-offs provide a measure of the modeled default mechanism with this accounting definition.</p>
+</section>
+<section id="sec-wp044-108-03" class="level3">
+<h3 class="anchored" data-anchor-id="sec-wp044-108-03">Reproduction</h3>
+<p>Run at the extracted package root:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode sh code-with-copy"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> iterations/01/macro/review_miners.py</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> iterations/01/macro/review_sectors.py</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>The JSON outputs list tested source hashes. Re-run the checks after regenerating the reviewed tables whenever the sector or miner model changes.</p>
+</section>
+</section>
+<section id="sec-wp044-109" class="level2">
+<h2 class="anchored" data-anchor-id="sec-wp044-109">Independent historical chronology review</h2>
+<p>The review cross-checked the 14 additions against their event sources and the 20-entry chronology in <code>iterations/02/institutions/chronology.csv</code>. Together they supply 34 distinct date labels. The October 2008 paper announcement is an antecedent to the January 2009 Genesis block and software release. The Square report has publication precision of a month, so its date should remain November 2026 without implying its sequence relative to the November 24 CleanSpark filing. The series records selected milestones through the available November 2026 sources. The gaps between entries carry no information about event frequency or causal effects.</p>
+<section id="sec-wp044-109-01" class="level3">
+<h3 class="anchored" data-anchor-id="sec-wp044-109-01">Date and scope checks</h3>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Date</th>
+<th>Independent check</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>October 31, 2008</td>
+<td>The mailing-list archive shows 14:10 EDT (18:10 UTC) and contains the design announcement. The Institute mirror agrees. This is a public communication about the paper. <a href="https://www.metzdowd.com/pipermail/cryptography/2008-October/014810.html">Original mailing-list posting</a></td>
+</tr>
+<tr class="even">
+<td>May 22, 2010</td>
+<td>The dated post records the participant’s report that the 10,000 BTC exchange happened. It supports the report date and amount without establishing the exact payment settlement date or a defensible claim of the first commercial sale. <a href="https://bitcointalk.org/index.php?topic=137.msg1195#msg1195">Forum post</a></td>
+</tr>
+<tr class="odd">
+<td>March 11–12, 2013</td>
+<td>The alert puts the start on March 11 and describes rejection of a version 0.8.0 block at height 225,430 by earlier software. The statement that pool operators acted is supported independently by BIP 50, which identifies BTCGuild and Slush as downgrading their nodes. <a href="https://bitcoin.org/chainfork">Contemporary chain notice</a> · <a href="https://bitcoin.org/bip/50/">BIP 50</a></td>
+</tr>
+<tr class="even">
+<td>March 18, 2013</td>
+<td>The date on FIN-2013-G001 is the issuance date of FinCEN interpretation. Its application to users, exchangers and administrators differs under the money-services rules and activity-specific exceptions. <a href="https://www.fincen.gov/resources/statutes-regulations/guidance/application-fincens-regulations-persons-administering">FinCEN guidance</a></td>
+</tr>
+<tr class="odd">
+<td>February 28, 2014</td>
+<td>The administrator’s April 16 report documents the Tokyo District Court civil rehabilitation application on February 28. The same report says the application was dismissed April 16 and the court ordered provisional administration. Use the filing language to preserve that distinction. <a href="https://www.mtgox.com/img/pdf/20140416_002_announce_en.pdf#page=1">Administrator report, p.&nbsp;1</a></td>
+</tr>
+<tr class="even">
+<td>August 24, 2017</td>
+<td>The Bitcoin Core guide identifies block 481824 as the start of enforcement by SegWit-ready nodes. From the archived 80-byte header the review independently decoded the four little-endian timestamp bytes at offset 68 as 2017-08-24 01:57:37 UTC and recomputed the double-SHA-256 displayed block hash <code>0000000000000000001c8018d9cb3b742ef25114f27563e3fc4a1902167f9893</code>. The previous chronology’s October 27, 2016 event is the earlier Core 0.13.1 software release. <a href="https://bitcoincore.org/en/segwit_wallet_dev/">Bitcoin Core activation guidance</a> · <a href="https://mempool.space/block-height/481824">Block by height</a> · <a href="https://bitcoincore.org/en/2016/10/27/release-0.13.1/">Bitcoin Core 0.13.1 release</a></td>
+</tr>
+<tr class="odd">
+<td>February 18, 2021</td>
+<td>TMX announced that Purpose Bitcoin ETF units began trading on the Toronto Stock Exchange that day. The units gave exposure through the fund’s direct holdings of physically settled BTC. Purpose announced regulatory clearance February 12 and the prospectus is dated February 11. <a href="https://www.tmx.com/en/newsroom/press-releases?id=919&amp;year=2021">TMX launch</a> · <a href="https://documents.purposeinvest.com/Docs/BTCC/prospectus/en/Purpose%20Bitcoin%20ETF%20Prospectus%202021-02-11.pdf#page=1">Fund prospectus</a></td>
+</tr>
+<tr class="even">
+<td>September 24, 2021</td>
+<td>China’s SAFE page labels the date as publication and credits the People’s Bank of China. The joint signatories’ date on the notice is September 15. The release addresses virtual-currency trading and related financial activities. <a href="https://www.safe.gov.cn/safe/2021/0924/19911.html">SAFE notice</a></td>
+</tr>
+<tr class="odd">
+<td>November 11, 2022</td>
+<td>The Delaware confirmation order says its jointly administered debtors filed voluntary Chapter 11 petitions on November 11 except West Realm Shires Inc., which filed on November 14. This scope follows the order’s defined debtors. The 2024 sentence in the prior chronology concerns a separate criminal proceeding. The archived mirror and the claims-agent PDF agree on the petition dates and docket. <a href="https://document.epiq11.com/document/getdocumentbycode/?docId=4422733&amp;projectCode=FTX#page=1">Delaware confirmation order, p.&nbsp;1</a></td>
+</tr>
+<tr class="even">
+<td>December 30, 2024</td>
+<td>MiCA’s date of general application. Article 149 distinguishes publication in June 2023 and entry into force 20 days later from application. Titles III and IV apply from June 30, 2024, and Article 143 provides transitions. The archived ESMA alternate reproduces Article 149. The official Journal PDF gives both Articles 143 and 149. <a href="https://eur-lex.europa.eu/eli/reg/2023/1114/oj/eng/pdf#page=144">Official Journal, Art. 149</a> · <a href="https://eur-lex.europa.eu/eli/reg/2023/1114/oj/eng/pdf#page=141">Art. 143</a></td>
+</tr>
+<tr class="odd">
+<td>March 6, 2025</td>
+<td>Signature date of Executive Order 14233, published in the Federal Register March 11. It directs the reserve and non-BTC stockpile under separate rules. Section 3 includes qualifying Treasury BTC received by final forfeiture or in satisfaction of civil money penalties, subject to restrictions. The order establishes authority and direction without reporting a verified reserve balance or transfers completed. <a href="https://www.whitehouse.gov/presidential-actions/2025/03/establishment-of-the-strategic-bitcoin-reserve-and-united-states-digital-asset-stockpile/">Signed order</a> · <a href="https://www.federalregister.gov/documents/2025/03/11/2025-03992/establishment-of-the-strategic-bitcoin-reserve-and-united-states-digital-asset-stockpile">Federal Register record</a></td>
+</tr>
+<tr class="even">
+<td>July 18, 2025</td>
+<td>Public Law 119–27 approval and enactment date. Section 20 uses the earlier of 18 months after enactment and 120 days after issuance of final implementing regulations by the relevant regulators. This public-law milestone is about payment stablecoin issuance and remains distinct from the existing July 29 ETP in-kind rule change. <a href="https://www.govinfo.gov/content/pkg/PLAW-119publ27/html/PLAW-119publ27.htm">Enrolled public law</a></td>
+</tr>
+<tr class="odd">
+<td>March 17, 2026</td>
+<td>The SEC issued its federal securities-law interpretation for specified cryptoassets and transactions, with related CFTC guidance. March 23 is both the effective date and Federal Register publication date. The archived Federal Register PDF supports the latter dates and the roles of the agencies. The SEC docket independently supplies March 17. <a href="https://www.sec.gov/rules-regulations/2026/03/s7-2026-09">SEC docket</a> · <a href="https://www.govinfo.gov/content/pkg/FR-2026-03-23/pdf/2026-05635.pdf">Federal Register PDF</a></td>
+</tr>
+<tr class="even">
+<td>November 2026</td>
+<td>Block’s report is marked November 2026. The observed window runs November 1, 2025 through October 15, 2026. Its U.S. Square cohort excludes known tests, internal sellers and payments at or below $1. Repeat analysis identifies Cash App payers. No overall volume measurement or exact publication day should be imputed. <a href="https://block.xyz/bitcoin/payments-report">Block study</a></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="sec-wp044-109-02" class="level3">
+<h3 class="anchored" data-anchor-id="sec-wp044-109-02">Archive and use</h3>
+<p>The review independently checked the archived files against the manifest and confirmed the referenced files were present. Three alternates are material to offline interpretation. The FTX PDF is a mirror of the court’s filed order, the MiCA archive is ESMA’s copy of Article 149, and the securities interpretation is the Federal Register text. The legal dates and scope above were checked against the original docket or official publication where available. Citing the full MiCA regulation alongside the archived excerpt supports Article 143. Keep the provenance, file hashes and separate date labels in the merged table so later price or policy analysis can choose a date matching its identification question.</p>
+</section>
+</section>
+<section id="sec-wp044-110" class="level2">
+<h2 class="anchored" data-anchor-id="sec-wp044-110">Independent UTXO accounting and accessibility review</h2>
+<p>The <a href="../chapters/evidence-access.html#ev-dcbd251333ae7a">independent replay</a> verified all 19 payload hashes and reproduced the supply identity with exact integer satoshis. It sums each allowed block subsidy from height zero, starting at 5,000,000,000 satoshis per block and halving with integer truncation each 210,000 blocks. Through height 979,100, this yields 2,012,219,062,500,000 satoshis. Of these, the archived CoinStats response records 2,012,196,046,556,153 satoshis in the UTXO set and 23,015,943,847 excluded. The lifetime scheduled total under the rule is 2,099,999,997,690,000 satoshis, inclusive of the genesis subsidy. The scheduled total is a consensus maximum; actual UTXO value reflects permanently excluded or unclaimed amounts. <a href="https://github.com/bitcoin/bitcoin/blob/v30.0/src/validation.cpp">Bitcoin Core v30 subsidy rule</a> · <a href="https://gettxoutset.info/about">Historical index provenance</a></p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>python iterations<span class="op">/</span><span class="dv">18</span><span class="op">/</span>utxo-supply<span class="op">/</span>independent_replay<span class="op">.</span><span class="fu">py</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<section id="sec-wp044-110-01" class="level3">
+<h3 class="anchored" data-anchor-id="sec-wp044-110-01">Height and category checks</h3>
+<p>Every sampled block’s included coinbase value plus included new noncoinbase outputs minus spent prevouts equals that block’s change in UTXO value under the CoinStats convention. Adding the sum of per-block exclusion categories restores the scheduled subsidy. All eight sampled adjacent pairs also reproduce both changes by subtracting the archived previous-height amounts. The 50 BTC genesis allowance appears entirely in the cumulative and per-block genesis exclusion at height zero. At 420,000, the increase of 12.49999999 BTC in UTXO value and the 1-satoshi script exclusion sum to the scheduled 12.5 BTC. At 978,129, 3 satoshis are excluded by the script category in that block. <a href="https://bitcoincore.org/en/doc/30.0.0/rpc/blockchain/gettxoutsetinfo/">Bitcoin Core v30 RPC documentation</a> · <a href="https://github.com/bitcoin/bitcoin/blob/v30.0/src/index/coinstatsindex.cpp">Historical index implementation</a></p>
+<p>BIP30 accounting is retrospective. The two original coinbase transactions at 91,722 and 91,812 were duplicated respectively at 91,880 and 91,842. Bitcoin Core v30’s CoinStats index skips the earlier transactions and books a 50 BTC exclusion against each original height. The repeat blocks each increase the indexed UTXO value by 50 BTC and add zero BIP30 exclusion. This reconstructs modern Core’s accounting and cannot establish what a node or trader knew at the original heights. <a href="https://github.com/bitcoin/bitcoin/blob/v30.0/src/validation.cpp">Bitcoin Core v30 BIP30 definitions</a> · <a href="https://github.com/bitcoin/bitcoin/issues/612">Duplicate transaction pair record</a></p>
+<p>The review independently decoded the raw 80-byte headers, checked their double SHA-256 hashes against the CoinStats block hashes, and verified each meets the target encoded in its header. Height 978,129 encodes November 30, 2026 at 00:32:52 UTC, and height 979,100 encodes December 7, 2026 at 02:20:37 UTC. The 971 intervening reward credits total 3,034.375 BTC, partitioned into a 3,034.36790716 BTC increase in UTXO value and a 0.00709284 BTC increase in exclusions. Header time is the block’s timestamp. Identifying a pair of sampled headers and checking their individual proof of work neither independently recomputes the RPC MuHash nor establishes receipt times or the chain tip at a given time. <a href="../chapters/evidence-access.html#ev-da8cc6500cd001">November header</a> · <a href="../chapters/evidence-access.html#ev-32d60aaa81bef8">December header</a></p>
+<p>The cumulative exclusion total cannot be read as a key-loss estimate. It includes 150 BTC from genesis and the two duplicate coinbases. The remaining 80.15943847 BTC at 979,100 is cumulative script exclusions plus unclaimed rewards under this implementation. The archived block-level categories alone cannot split that remainder across the entire unsampled chain. Core’s script filter recognizes scripts beginning with OP_RETURN and oversized scripts. The remaining UTXO stock can still include outputs blocked by coinbase maturity or other script conditions, lost signing material and outputs worth less than their spending fees at a particular feerate. Dormancy or an address advertised as a burn address does not establish inability to spend under this accounting. Protocol fees from valid spends can be claimed in the coinbase without adding a second source of issuance. Holdings and revaluations further differ from both transaction fees and realized sales. <a href="https://github.com/bitcoin/bitcoin/blob/v30.0/src/script/script.h">Bitcoin Core v30 script filter</a> · <a href="https://github.com/bitcoin/bitcoin/blob/v30.0/src/consensus/consensus.h">Coinbase maturity rule</a></p>
+</section>
+<section id="sec-wp044-110-02" class="level3">
+<h3 class="anchored" data-anchor-id="sec-wp044-110-02">Sector-model replay and ledger disposition</h3>
+<p>The review independently read all eight published sensitivity cases and re-ran the legacy initialization and simulation using the archived UTXO amount and the stated opening fractions. The 0%, 5%, 10% and 20% assumptions remain separate from the 230.15943847 BTC in known index exclusions. Changing the assumption changes only the household residual at initialization. The non-household BTC opening allocations and all other original operating inputs remain fixed. No native BTC journal row names an issuer or obligor. The sum across both sides of the fee postings is zero, and subsidy postings account for the increase in aggregate BTC units. Closing accessible BTC plus the fixed inaccessible balance and the known index exclusions equals the scheduled opening amount plus simulated subsidy. The maximum numerical difference between opening accessible stock plus subsidy and the output’s closing figure is 0.00000002158 BTC. This is float rounding in the scenario model. Chain accounting is exact to one satoshi. <a href="../chapters/evidence-access.html#ev-ba8d707f774b8e">Legacy sector model</a> · <a href="../chapters/evidence-access.html#ev-ee7a013e69f184">Scenario outputs</a></p>
+<p>At 10%, the assumed inaccessible stock is 2,012,196.04655615 BTC and the accessible opening stock is 18,109,764.41900538 BTC. All four baseline cases add approximately 77,852.6791 BTC and all four price-credit stress cases add 6,063.9146 BTC under their own simulated block and difficulty paths. The model uses an earlier common operating anchor, and within each stress path the assumed inaccessible share leaves model price, fees and issuance unchanged. The experiment tests unit accounting and household opening exposure. It provides no estimate of present Bitcoin key loss, the allocation of such losses across sectors, or a causal response of Bitcoin price to accessibility.</p>
+<p>The original ledger already rates V.05 <strong>Validated and documented</strong> and calls for separating inaccessible BTC from protocol-recorded supply. The chain reconstruction and eight explicit accessibility scenarios meet that modeling requirement within the stated scope. The observed quantities are the archived index stocks and exclusions; accessibility is an assumption. Full historical UTXO reconstruction and population estimates of economic or signing access remain beyond this verification. <a href="../chapters/evidence-access.html#ev-5d89e3e873d56a">Original research ledger</a></p>
+</section>
+</section>
+<section id="sec-wp044-111" class="level2">
+<h2 class="anchored" data-anchor-id="sec-wp044-111">Independent audit of econometric acceptance gates</h2>
+<p>Reviewed the last-column requirements in <code>RESEARCH_LEDGER.md</code> against the active evidence through iteration 29. The charter limits inference to defensible data and identification. These dispositions concern the original methodological gates and the tested claims. The later phase 32 rolling exercise addresses the release-aware check left open at this audit cutoff. <a href="../chapters/liquidity.html#sec-wp044-061">Rolling extension</a> · <a href="../chapters/independent-core.html#sec-wp044-112">Independent rolling audit</a>.</p>
+<section id="sec-wp044-111-01" class="level3">
+<h3 class="anchored" data-anchor-id="sec-wp044-111-01">IV.01 Descriptive and rolling analysis</h3>
+<p>Original gate “Extend global scope and chronology; verify rolling outputs with release-aware data”.</p>
+<p><strong>Global coverage extended. The explicit release-aware rolling check remains open and is executable with existing data.</strong> Iteration 04 cross-assets covers 625 common weeks. Original releases used in the UK, euro-area and Canada continuations and the broader archives extend the macro scope. Iteration 29 aligns 2,749 common dates and 625 full weekly endpoints through 27 November 2026 across international rates and associated markets. The original 52-week rolling output computes BTC–Nasdaq correlation from market tape. The audited archived-vintage forecast scripts estimate expanding models. Their rolling GDP and flow transformations are inputs to a different exercise. A fixed-window trajectory pairing BTC with genuinely as-of NFCI or WALCL, followed by a same-date later-revision sensitivity and a stated missing-week rule, would address the remaining clause. The rate panel’s retrospective calendar and hypothetical publication lag cannot supply verified original rate vintages. See <code>macro/figures.py</code>, <code>iterations/04/cross-assets/CROSS_ASSETS.md</code>, <code>iterations/04/vintages/VINTAGE_FORECASTS.md</code> and <code>iterations/29/international-rates/GLOBAL_RATES.md</code>.</p>
+</section>
+<section id="sec-wp044-111-02" class="level3">
+<h3 class="anchored" data-anchor-id="sec-wp044-111-02">IV.02 Lead-lag, distributed lags and Granger predictability</h3>
+<p>Original gate “Joint restrictions and lag-budget sensitivity”.</p>
+<p><strong>Met for the specified conditional predictive system.</strong> The weekly baseline compares one, two and four lags on common support with eight-lag HAC Wald tests and Holm adjustment across three lag budgets. Joint macro p-values are .8273, .3153 and .000614. Across 465 common expanding forecasts, the full macro model loses to both BTC plus equity and the zero-return benchmark at every budget. The quarterly USD credit comparison has only 44 common targets and one- and two-term restrictions yield Holm-adjusted p-values of 1.000. The weekly p-values address in-sample conditional predictability on the studied calendar. Structural exogeneity is unnecessary for that null, while stationarity, lag restrictions and dependence assumptions remain material. “Real-time Granger” would additionally require an actual origin-time clock for each predictor. See <code>iterations/01/macro/MACRO.md</code> and <code>results.json</code>.</p>
+</section>
+<section id="sec-wp044-111-03" class="level3">
+<h3 class="anchored" data-anchor-id="sec-wp044-111-03">IV.03 VAR and local projections</h3>
+<p>Original gate “Feasibility by frequency; identify shocks or label descriptive”.</p>
+<p><strong>Met via the descriptive route at the supported weekly frequency.</strong> A three-variable weekly market-return VAR fits orders one, two and four. Maximum root moduli are .14, .34 and .56, residual whiteness tests give p-values about .78–.89, and both AIC and BIC favor order one. The prespecified order-two impact of the dollar innovation moves from −1.05 to −1.90 as the equity and dollar ordering switches. The generalized response shares the contemporaneous covariance dependence. Descriptive local projections hold common support over horizons through eight weeks and have pointwise HAC intervals. Every one- to eight-week interval includes zero. The short 44-quarter credit comparison supports parsimonious conditioning rather than an ambitious multivariate response model. Stability diagnostics, ordering sensitivity and conditional LP remain valid descriptive exercises. A causal response would require defended exogenous variation and a credible clock. See <code>iterations/01/macro/MACRO.md</code> and <code>PROTOCOL.md</code>.</p>
+</section>
+<section id="sec-wp044-111-04" class="level3">
+<h3 class="anchored" data-anchor-id="sec-wp044-111-04">IV.04 Cointegration and error correction</h3>
+<p>Original gate “Test integration, breaks and economic basis before fitting”.</p>
+<p><strong>Met as a negative feasibility assessment for the tested BTC/gold equilibrium, with limited break inference.</strong> The economic restriction is constant long-run relative value on the logged BTC-per-ounce scale. Across 143 months, the full fixed-spread intercept/three-lag test yields ADF p=.143, KPSS p≤.01 and the unrestricted Engle–Granger p=.424. In the locked pre-2021 training sample of 72 months, those values are .662, ≤.01 and .652. The 2020-onward intercept/six-lag unrestricted p=.0338 loses support with trend, sample or gold implementation changes. The IAU variant gives p=.096 under the corresponding promising setup. Subsamples and trend changes are stability sensitivities. A formal endogenous break-in-cointegration null remains untested. For the prespecified exercise the evidence gives no basis for an ECM. A broader claim about piecewise regimes would need an economic restriction and a break-specific test. The credit-stock exercise has weak integration-order evidence and an unspecified BTC price equilibrium. See <code>iterations/04/long-run-spread/RELATIVE_VALUE.md</code> and <code>iterations/01/macro/MACRO.md</code>.</p>
+</section>
+<section id="sec-wp044-111-05" class="level3">
+<h3 class="anchored" data-anchor-id="sec-wp044-111-05">IV.05 Structural breaks and regime-dependent estimates</h3>
+<p>Original gate “Formal break inference and stability with sample-size checks”.</p>
+<p><strong>Met as conditional coefficient-stability inference in two distinct designs.</strong> The weekly Nasdaq model uses fixed calendar windows with 259, 105 and 256 observations, covering pre-2020, 2020–21 and 2022 onward. The estimated BTC betas are .31, .85 and .81. HAC(8) tests give p=.249 for common slopes and p=.300 for common slopes and intercepts. These calendar interactions test the imposed cut dates. They leave other dates and gradual slope changes open.</p>
+<p>The exploratory CPI event design uses 140 releases and searches 69 boundaries with a minimum of 36 observations per segment. The maximum 30-minute slope statistic is 3.982. The split first places 10 February 2022 in the later sample, with counts 84 and 56 and slopes −.196 and −7.698. Bootstrap p=.0025 adjusts for the tested dates under the imposed single intercept and slope. An intercept shift with a stable slope can violate that bootstrap null. The 3,999 Rademacher draws use HC2 leverage-adjusted pooled residuals and repeat the full search using HC3 segment variance estimates. This addresses heteroskedasticity given conditional event independence. Serial clustering, specification-wide multiplicity, proxy measurement error and uncertainty about the location or number of breaks remain outside that calculation. The rounded-publication and matched before/after checks pertain to ten-minute responses and supply separate specification evidence. They do not independently replicate the 30-minute breakpoint result. Structural identification is unnecessary for stability testing. Dependent resampling, fixed-date rechecks and outcome or trimming sensitivities would address robustness rather than causal identification. See <code>iterations/01/macro/results.json</code> and <code>iterations/05/inflation-news/INFLATION_ROBUSTNESS.md</code>.</p>
+</section>
+<section id="sec-wp044-111-06" class="level3">
+<h3 class="anchored" data-anchor-id="sec-wp044-111-06">IV.06 Event studies and benchmark out-of-sample forecasting</h3>
+<p>Original gate “Revised-data pseudo-OOS only; test actual information vintages”.</p>
+<p><strong>Met for named series and archives.</strong> The ALFRED design matches 612 of 618 potential origins and scores 459 common held forecasts. Actual vintage NFCI and WALCL produce weekly BTC RMSE 9.088, later revised inputs 9.062 and zero return 8.690. Market outcomes and design remain retrospective. Later regional original-release studies broaden the exercise. The latest iteration 29 adds timed UK and euro-area OIS announcement windows and calendar-aligned market forecasts. The latter score 7.930 for the full model and 7.073 for zero across 256 held weeks using delayed revised data. Real publication vintages are established for the selected archival exercises. Prospective validation and international rate vintage coverage remain separate. See <code>iterations/04/vintages/VINTAGE_FORECASTS.md</code>, the release methods in iterations 09 and 13, and <code>iterations/29/international-rates/GLOBAL_RATES.md</code>.</p>
+</section>
+<section id="sec-wp044-111-07" class="level3">
+<h3 class="anchored" data-anchor-id="sec-wp044-111-07">IV.07 Dated crypto and institutional controls</h3>
+<p>Original gate “Build no-lookahead covariates with verified institutional dates”.</p>
+<p><strong>Partial with substantive coverage and timing gaps.</strong> The cross-asset event sensitivity uses seven dated windows, including halvings, FTX petitions, Grayscale, Binance and US spot ETP approval. A realized surprise may enter an event study as a contemporaneous or lagged indicator after public disclosure. Predictor construction would have to avoid identifying that surprise in advance. The 728 historical IBIT share observations and 229 held sessions produce a genuine one-trust test with lag sensitivity. All five checked EDGAR period-end share values align with the following workbook observation, and the daily historical availability clock remains uncertified. Share changes also combine cash and in-kind financing and cannot identify BTC cash purchases. The remaining work is a verified information clock and a sufficiently covered, parsimonious set of separate institutional adoption, ETP and stablecoin controls matched on the same forecast origins. Existing custody stock measurements or reserve/disclosure mechanisms cannot supply those flows. Verified dated predictive covariates are feasible without assuming specific exogeneity. See <code>iterations/04/cross-assets/CROSS_ASSETS.md</code> and <code>iterations/05/etp-source/ETP_FLOWS.md</code>.</p>
+</section>
+</section>
+<section id="sec-wp044-112" class="level2">
+<h2 class="anchored" data-anchor-id="sec-wp044-112">Independent fixed-window vintage replay</h2>
+<p>The rolling extension satisfies the remaining IV.01 release-aware verification gate for the archived US financial-conditions and Fed-assets controls. The evidence covers dated weekly associations and their revision sensitivity.</p>
+<p>The review reconstructed the 618 Friday target dates from 30 January 2015 through 27 November 2026 and independently checked the matched macro cells against the original iteration 04 archived ALFRED CSV payloads and SHA-256 manifests. The target is one week after the Friday measurement origin. NFCI refers to the prior Friday. WALCL growth compares Wednesday observations two and nine days before the origin. The historical columns use the origin’s release vintage and the comparator uses the fixed 28 November 2026 vintage. The BTC outcome and BTC and Nasdaq lagged returns retain their inherited market calendar and source. The last fitted outcome is dated 27 November 2026, with its macro controls measured as of 20 November 2026. This calendar check establishes weekly date eligibility. An intraday execution clock was outside the design.</p>
+<p>The calendar contains six incomplete paired targets. Historical WALCL growth is unavailable on 12 and 19 January 2018 and 1 January 2021. Historical NFCI is unavailable on 10 January 2020, 30 December 2022 and 6 January 2023. Each missing target excludes every window containing that week. At 52 weeks there are 358 retained and 209 omitted windows out of 567 eligible endpoints. Retained end-date spans are 22 January 2016–5 January 2018, 18 January 2019–3 January 2020, 31 December 2021–23 December 2022, and 5 January 2024–27 November 2026. At 104 weeks there are 151 retained and 364 omitted windows out of 515 eligible endpoints. Retained end-date spans are 20 January 2017–5 January 2018 and 3 January 2025–27 November 2026. The 104-week sensitivity contains no estimate with an endpoint between 12 January 2018 and 27 December 2024.</p>
+<p>The independent program uses a QR regression and directly constructs the Bartlett lag-four sandwich covariance in the orthonormalized design. It applies the pointwise 95% t critical value with window length minus five residual degrees of freedom and uses the uncorrected covariance as specified by the replay. It verifies all four reported macro slopes and both interval endpoints in each of the 509 fitted windows, as well as all fitted and skipped dates.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 27%">
+<col style="width: 36%">
+<col style="width: 36%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Window and control at final endpoint</th>
+<th style="text-align: right;">Historical input estimate [95% interval]</th>
+<th style="text-align: right;">Fixed later input estimate [95% interval]</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>52-week NFCI</td>
+<td style="text-align: right;">6.85 [−61.35, 75.05]</td>
+<td style="text-align: right;">−1.79 [−87.33, 83.76]</td>
+</tr>
+<tr class="even">
+<td>52-week WALCL growth</td>
+<td style="text-align: right;">−0.51 [−5.27, 4.24]</td>
+<td style="text-align: right;">−0.43 [−5.31, 4.44]</td>
+</tr>
+<tr class="odd">
+<td>104-week NFCI</td>
+<td style="text-align: right;">13.82 [−12.69, 40.33]</td>
+<td style="text-align: right;">23.21 [−8.83, 55.26]</td>
+</tr>
+<tr class="even">
+<td>104-week WALCL growth</td>
+<td style="text-align: right;">−0.45 [−5.03, 4.14]</td>
+<td style="text-align: right;">0.84 [−3.88, 5.57]</td>
+</tr>
+</tbody>
+</table>
+<p>NFCI signs differ in 38 of 358 paired 52-week fits and 24 of 151 paired 104-week fits. Median absolute coefficient differences are 4.515 and 5.567 respectively. The WALCL growth values agree across vintages on all 612 paired rows. Its conditional coefficient changes as the accompanying NFCI regressor changes. The estimates in neighboring windows share most observations, the intervals are pointwise, and the sign counts describe overlapping windows. Those counts do not establish break significance or a causal effect. The analysis verifies a release-aware rolling method for these controls and leaves other sources’ vintage availability unchanged.</p>
+<p>From the research root, run <code>python &lt;review-directory&gt;/independent_rolling.py --source iterations/04/vintages/matched_features.csv</code>. It reads the source data and the adjacent primary outputs without generating files.</p>
+</section>
+<section id="sec-wp044-113" class="level2">
+<h2 class="anchored" data-anchor-id="sec-wp044-113">Independent holder put and note settlement replay</h2>
+<p>An independent Decimal queue matches all fields of 144 summaries and 720 checkpoints in the expanded grid. It also matches the preserved 108 summaries and 540 checkpoints from the initial grid. The independent replay does not import the sector model. It checks the settlement order, remaining claims, accessible and designated cash, cumulative credit, and conservation of BTC and cash across the participant perimeter at every checkpoint.</p>
+<p>The September 30, 2026 report gives $946.545m of cash excluding the separate restricted-cash line. About 11% of cash was held by Exaion and designated for its operations for the next year. The designated-cash scenario starts at $842.42505m accessible cash and holds the remaining $104.11995m outside the payment waterfall. The no-designation case makes the full reported cash balance accessible as a sensitivity. The filing also gives 34,012 BTC, comprising 14,752 unrestricted, 1,408 loaned and 17,852 pledged, with a reference valuation of $83,556/BTC. The model permits sale of the unrestricted amount and holds loaned and pledged BTC outside the sale pool. Short-notice recall rights and collateral release are not modeled merely because they might be available in practice. <a href="https://ir.mara.com/sec-filings/all-sec-filings/content/0001507605-26-000028/mara-20260930.htm">MARA Q3 2026 Form 10-Q</a>.</p>
+<p>The queue uses the $48.077m December 1 maturity, annual lease minimums of $1.909m and $8.063m placed at the two calendar year-ends, $291.584m of June 2031 notes at the June 4, 2027 holder date, and up to $632.540m of March 2030 notes at the December 1, 2027 holder date. The June put is assumed fully exercised. The modeled December principal is exercised at zero, half or full face. Even when the December put is not exercised, the face balance exists outside this settlement horizon. The two lease dates are allocation conventions for disclosed buckets rather than observed payment dates. Only after existing cash is insufficient does the queue sell BTC at the case’s fixed price up to the smaller of the sale gap, on-date bid limit, available bid cash and unrestricted BTC marked at that price. Bank credit, where enabled, funds the remaining gap. The queue pays the oldest amounts first. <a href="https://ir.mara.com/sec-filings/all-sec-filings/content/0001507605-26-000028/mara-20260930.htm">MARA Q3 2026 Form 10-Q, Note 13</a> · <a href="https://ir.mara.com/sec-filings/all-sec-filings/content/0001493152-24-047078/0001493152-24-047078.pdf#page=98">March 2030 note indenture</a>.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 26%">
+<col style="width: 26%">
+<col style="width: 26%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Grid</th>
+<th style="text-align: right;">No arrears</th>
+<th style="text-align: right;">Interim arrears cleared by final date</th>
+<th style="text-align: right;">Terminal arrears</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Initial 108 cases</td>
+<td style="text-align: right;">99</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">6</td>
+</tr>
+<tr class="even">
+<td>Expanded 144 cases</td>
+<td style="text-align: right;">131</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">10</td>
+</tr>
+</tbody>
+</table>
+<p>All 13 expanded-grid arrears cases assume full December exercise and zero available new credit. With full exercise, scheduled payments sum to $982.173m. With zero bid and zero credit the terminal gap is $35.628m with no designation and $139.74795m with designation, irrespective of assumed price. At $8,355.60/BTC, selling all 14,752 unrestricted BTC raises $123.2618112m. The designated full-exercise cases still end $16.4861388m short with either $95m or $250m per-date bids. The $95m bid leaves $36.68495m unpaid on December 1, while the $250m bid removes the initial quote-size constraint and leaves a $16.4861388m peak gap after all obligations arrive. At $83,556/BTC, roughly 1,672.50646 BTC raises the full $139.74795m, but the $95m cap delays full settlement until the last modeled date. The $250m cap closes the gap without interim arrears. The funded $150m credit cases avoid modeled arrears, conditional on drawing that credit as assumed.</p>
+<p>These are conditional stress paths using a September opening balance, fixed grid prices and imposed bid and credit liquidity. They do not measure a probability of holder exercise or default. They omit subsequent company cash movements, operating flows, interest, collateral changes, loan amortization and endogenous execution pricing. The same Form 10-Q reports that after quarter-end MARA sold 13,597 BTC for about $1.1bn, used $750m to repay the secured term loans and recovered the BTC pledged under those facilities. The modeled sales and opening unrestricted BTC pool therefore must not be read as the company’s realized December 2026 or 2027 transactions. An instrument-specific arrear in the queue also does not determine legal remedies or payment priorities. <a href="https://ir.mara.com/sec-filings/all-sec-filings/content/0001507605-26-000028/mara-20260930.htm">MARA Q3 2026 Form 10-Q, Note 18</a>.</p>
+<p>Run <code>python iterations/38/holder-put/independent_replay.py iterations/38/holder-put</code>. The script reads the staged grid files without writing outputs.</p>
+</section>
+<section id="sec-wp044-114" class="level2">
+<h2 class="anchored" data-anchor-id="sec-wp044-114">Independent Keel transition and treasury review</h2>
+<p>The independent HTML parser reproduced the three originally filed quarterly treasury tables, both cumulative treasury tables, the digital asset sale cash-flow line, and continuing revenue categories for the current and comparison years. It checked the frozen file hashes and corroborated the May 11, August 10 and November 5 publication dates using the filing index or issuer release.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Treasury activity</th>
+<th style="text-align: right;">Q1 2026</th>
+<th style="text-align: right;">Q2 2026</th>
+<th style="text-align: right;">Q3 2026</th>
+<th style="text-align: right;">YTD Q3 2026</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Opening BTC</td>
+<td style="text-align: right;">2,060</td>
+<td style="text-align: right;">2,469</td>
+<td style="text-align: right;">2,261</td>
+<td style="text-align: right;">2,060</td>
+</tr>
+<tr class="even">
+<td>BTC earned in continuing activities</td>
+<td style="text-align: right;">388</td>
+<td style="text-align: right;">354</td>
+<td style="text-align: right;">259</td>
+<td style="text-align: right;">1,001</td>
+</tr>
+<tr class="odd">
+<td>BTC earned in discontinued activities</td>
+<td style="text-align: right;">78</td>
+<td style="text-align: right;">18</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">96</td>
+</tr>
+<tr class="even">
+<td>BTC received for hosting</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">9</td>
+</tr>
+<tr class="odd">
+<td>BTC settlement quantity adjustment</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr class="even">
+<td>BTC sold for cash</td>
+<td style="text-align: right;">64</td>
+<td style="text-align: right;">585</td>
+<td style="text-align: right;">2,520</td>
+<td style="text-align: right;">3,169</td>
+</tr>
+<tr class="odd">
+<td>Sale cash, USD millions</td>
+<td style="text-align: right;">4.373</td>
+<td style="text-align: right;">42.971</td>
+<td style="text-align: right;">192.236</td>
+<td style="text-align: right;">239.580</td>
+</tr>
+<tr class="even">
+<td>Closing BTC as printed</td>
+<td style="text-align: right;">2,469</td>
+<td style="text-align: right;">2,261</td>
+<td style="text-align: right;">Nominal</td>
+<td style="text-align: right;">Nominal</td>
+</tr>
+<tr class="odd">
+<td>Closing book value, USD millions</td>
+<td style="text-align: right;">168.481</td>
+<td style="text-align: right;">132.384</td>
+<td style="text-align: right;">0.036</td>
+<td style="text-align: right;">0.036</td>
+</tr>
+</tbody>
+</table>
+<p>The Q3 native roll gives 2,261 plus 259 minus 2,520, or zero at whole-BTC display precision. The filing says “nominal” and reports $36,000 of book value both before and after restricted-asset adjustment. That does not establish an exactly zero custodial balance. The book roll in USD millions is 132.384 opening + 18.655 earned − 0.097 earned-not-received value adjustment − 192.236 sales − 32.234 realized loss + 73.564 unrealized gain = 0.036 closing. The realized loss, current-period marks and cash proceeds are distinct reported measures. The $18.655m treasury addition is also distinct from the $18.915m continuing mining revenue. The Q3 statement identifies Canada as the remaining mining geography. The issuer states that Bitcoin from ongoing Québec operations would be sold daily going forward. The data verify the disclosed Q3 liquidation and intention. They do not supply daily execution records or guarantee the later practice. <a href="https://ir.keelinfra.com/node/12176/html">Q1 filing</a> · <a href="https://ir.keelinfra.com/node/12456/html">Q2 filing</a> · <a href="https://ir.keelinfra.com/node/12541/html">Q3 filing</a> · <a href="https://ir.keelinfra.com/news-releases/news-release-details/keel-infrastructure-reports-third-quarter-2026-results">Q3 issuer release</a>.</p>
+<p>Continuing revenue sums exactly across reports and categories for 2026 and the 2025 comparatives. Q1 + Q2 continuing turnover totals $67.422m for H1 2026 and $108.559m for H1 2025. Adding Q3 gives $95.025m and $176.528m respectively. At Q3 2026, $27.603m comprises $18.915m mining, $7.136m energy sales, $1.552m electrical services and zero hosting. These company-level lines exclude discontinued Paraguay operations. Their aggregation does not allocate revenue to individual US sites or measure HPC sales.</p>
+<p>Washington State stopped mining April 28, 2026. Panther Creek, Scrubgrass and Sharon in Pennsylvania stopped June 29. The filings continue to report energy sales at Panther Creek and Scrubgrass, with respective 60 gross MW and 63 gross MW energized capacity. Washington’s 18 gross MW was being converted and was under construction as of September 30. The Q3 filing says no revenue-generating HPC data center capacity was in service. Capacity and plans do not supply a metered load, power consumption attributable to HPC, or a causal estimate of the economics of exit. In a separately disclosed sale, the company transferred its 100% equity interest in the Paso Pe Paraguay subsidiary on April 21, 2026, with about $13.0m received that day. That asset-sale cash and the associated discontinued operations are separate from US site conversions and the Bitcoin sale cash. <a href="https://ir.keelinfra.com/node/12456/html">Q2 filing</a> · <a href="https://ir.keelinfra.com/node/12541/html">Q3 filing</a>.</p>
+<p>Run <code>python iterations/41/keel-transition/independent_replay.py iterations/41/keel-transition --source iterations/41/keel-transition/source</code>. The replay does not write files.</p>
+</section>
+<section id="sec-wp044-120" class="level2">
+<h2 class="anchored" data-anchor-id="sec-wp044-120">Independent review of institution and macroeconomic gates</h2>
+<p>The review compared the original Working Paper 0.1 acceptance ledger with the verified v0.39 manuscript, independent module replays and the v0.40 six-trust basket addendum. The quotations below reproduce the original last column. A recommendation of scoped Complete attaches to that gate and the described evidence. The separate analyses of representative rates, structural causation and prospective forecast performance require their own designs. At the v0.40 checkpoint, the three rows below still contained substantive unfinished work. The current dispositions appear in the <a href="../chapters/research-gates.html#sec-research-gates">frozen acceptance record</a>. Source limitations have evidence at the named perimeter. A whole-row blocker would require a dated search or replay failure and a specific reopening condition. <a href="../chapters/evidence-access.html#ev-5d89e3e873d56a">Original ledger</a> · <a href="../chapters/evidence-access.html#ev-045171baa500ae">Verified v0.39 manuscript</a> · <a href="../chapters/independent-market.html#sec-wp044-132">v0.40 trust evidence</a></p>
+<section id="sec-wp044-120-01" class="level3">
+<h3 class="anchored" data-anchor-id="sec-wp044-120-01">Institution and protocol</h3>
+<section id="sec-wp044-120-02" class="level4">
+<h4 class="anchored" data-anchor-id="sec-wp044-120-02">I.03. Proof-of-work coordination and security — scoped Complete</h4>
+<p>Original gate: “Separate expected work, censorship risk and economic security”.</p>
+<p>The active analysis explicitly treats them as different objects. The independent replay derives work from the target and verifies 3,839 archived stale headers, the March 2026 node-observed replacement and the August 2026 divergence under differing validation rules. The six separately reviewed 2023 observer alerts include plausible policy filtering, local propagation alternatives and eventual confirmations. Fee and subsidy archives measure gross compensation. The manuscript relates economic security to incremental resource and coordination costs, authority and counterparties’ acceptance. It makes clear that neither gross reward nor work measures security. This fulfils the original <strong>separation</strong>, even though iteration 20’s then-current status stayed Validated and documented. The census and market counterfactual cannot follow from the frozen sample. A representative estimate would need synchronized independent node/template observations with a known eligible transaction or block denominator and distinct corridor-specific evidence of dispatch/rental costs and capacity control. The observer detail endpoint’s failures, incomplete stale-header coverage and private policies are specific evidence constraints. <a href="../chapters/independent-accounts.html#sec-wp044-162">Branch work and omission audit</a> · <a href="../chapters/fees.html#sec-wp044-101">Fee evidence</a></p>
+</section>
+<section id="sec-wp044-120-03" class="level4">
+<h4 class="anchored" data-anchor-id="sec-wp044-120-03">I.04. Money, exchange, unit of account and store of value — scoped Complete</h4>
+<p>Original gate: “Use transaction-use and denomination evidence; separate investment demand”.</p>
+<p>Actual BTC payment evidence comes from the El Salvador study and the Square and CoinGate completed-payment samples. The Lugano invoice fixes prices and settlement in CHF after optional crypto payments. Five reproduced U.S. SHED waves and the matched 2024–25 panel distinguish purchases/payments from investment for cryptocurrency as a whole. Square’s repeat-payment bounds concern qualifying U.S. transactions, and CoinGate’s asset-defined orders and settlement shares use different denominators. The USD/EUR real-return and gold-tail comparisons address store of value with their own horizons. In v0.40, six trust filings add a direct investment channel, with 41 verified rows and separate cash/in-kind routes where disclosed. The same BTC unit transferred in a basket is investment settlement, while point-of-sale transactions provide separate use evidence. Those sources satisfy the original use and denomination comparisons. A population BTC-only prevalence test would require a survey naming the asset and a defined sampling frame. Recurring domestic pricing, payroll unit and retained BTC would require paired invoice and settlement microdata. Those are extensions to the examples, not inferred from processor volumes or fund stocks. <a href="../chapters/independent-synthesis.html#sec-wp044-164">Payment study independent replay</a> · <a href="../chapters/news.html#sec-wp044-072">Cross-currency comparisons</a></p>
+</section>
+<section id="sec-wp044-120-04" class="level4">
+<h4 class="anchored" data-anchor-id="sec-wp044-120-04">I.05. Network, native BTC and claims; BPM7 and 2025 SNA — remain Validated and documented</h4>
+<p>Original gate: “Extend full sector accounts and treatment of verifying services”.</p>
+<p>The asset classification, explicit protocol fee service at the mark, distinction between BTC and contractual claims, and no-issuer native stock are established. Iterations 44 and 52 extend accounts with all represented model sectors and verify 45,300 transaction lines and 37,440 marked net-worth closes. The 52 archive records protocol subsidy as other volume with no modeled obligor. That is appropriate for the model’s distinct native-unit register and leaves the statistical service-account extension incomplete. The SNA/BPM7 mapping requires the miner’s output and capital acquisition, explicit user payment, and imputed service use by existing holders associated with the implicit reward. Residence determines which of the service and capital entries enter the external accounts. The current matrix contains no matching collective-use allocation or resident/nonresident current and capital bridge. This gap persists even if V.04 is correctly Complete for the modeled Godley matrix.</p>
+<p>A feasible completion test is a separate standards overlay with a predeclared holder allocation (including a rest-of-world or unknown holder pool), validated production/use balancing and matched current/capital postings by residence. Check preservation of the native-unit register and test zero, high and unknown foreign-holder shares. That is implementable as a conditional account. An empirical residence allocation would require identifiable holder and fee-payer sectors, which a chain address or service listing does not provide. <a href="../chapters/institution.html#sec-wp044-010">Institutional treatment</a> · <a href="../chapters/independent-accounts.html#sec-wp044-137">Transaction-matrix audit</a> · <a href="https://unstats.un.org/unsd/nationalaccount/aeg/2025/M28/M28_9_Crypto_Assets.pdf">UN compilation guide, Box 2.2 and Annex 3.7</a></p>
+</section>
+<section id="sec-wp044-120-05" class="level4">
+<h4 class="anchored" data-anchor-id="sec-wp044-120-05">I.06. Ownership, custody, mining and governance decentralization — remain Validated and documented</h4>
+<p>Original gate: “Document comparable concentration metrics and attribution bounds”.</p>
+<p>The iteration 30 review verifies twelve filing-stock positions, fund HHI, provider allocation extrema under all-listed and more restrictive role definitions, and four provider-attributed block windows with alternative treatments for unknown labels. The common concentration formula does not make custody appointment, on-chain ownership, hash production and control comparable as a single aggregate. Filing assets belong to named vehicle balances while underlying beneficial investor splits and signing control remain unresolved. Provider tags measure attributed blocks. They do not report who owns or can redirect ASIC capacity or choose templates. The two rule episodes document divergence and adoption mechanisms without defining and comparing a denominator of governance control or providing decision-specific attribution bounds. Trust basket disclosure adds transfer routes without resolving that gap. The exact gate can be satisfied using separate conditional populations. It does not require a combined index or worldwide de-anonymization.</p>
+<p>A feasible next test would define one dated governance decision’s observable population and authority layers, such as signed code releases or verified active template selection under a named rule, then calculate concentration and unknown-attribution bounds for the traced actors and explicitly unassigned observations. Public pool tags alone cannot stand in for that denominator. Report observed signing, mining and service-control bounds separately from ultimate investor holdings and unknown nodes. <a href="../chapters/independent-market.html#sec-wp044-150">Custody and pool replay</a> · <a href="../chapters/independent-accounts.html#sec-wp044-162">Observed rule split</a></p>
+</section>
+</section>
+<section id="sec-wp044-120-06" class="level3">
+<h3 class="anchored" data-anchor-id="sec-wp044-120-06">Macro comparisons</h3>
+<section id="sec-wp044-120-07" class="level4">
+<h4 class="anchored" data-anchor-id="sec-wp044-120-07">III.01. Global total, household and corporate debt and credit impulses — remain open</h4>
+<p>Original gate: “Country panels, nominal flow/valuation separation, release dates”.</p>
+<p>Iteration 03 covers six major areas, with 900 revised observations per unit basis for market-valued all-lender private-sector credit. Its stock-increment proxy and debt/GDP are useful descriptors. The original U.S. Z.1 and ECB vintages distinguish transactions from stocks. U.S. household impulse in the original 2023 Q1 release was −1.920 points from transactions and −0.002 from stocks. Bank of England tables record distinct mortgage, consumer, corporate loan and issuance perimeters with an April 2024 source-scope break. Canada’s corporate series mixes stock changes and security transactions. Seventeen late release cohorts lack the corresponding original publication values, with the current WDS table a latest-date positive control. Australia’s 142 original releases identify reference and publication dates, but growth figures lack the full lender/valuation bridge. The v0.39 sovereign companion adds gross general-government stocks with cohort coverage and market/nominal caveats. These observations do not establish comparable sector flows and valuation across the actual set used for the global impulse. Independently validated local components coexist with the unresolved global gate.</p>
+<p>A feasible next test would fix a common quarterly borrower, instrument and lender perimeter, harmonize net transactions (gross originations are not required by this exact gate), and compare opening/closing stocks with separately recorded revaluations, write-offs, reclassifications and residuals in their original-release clocks. Freeze GDP by vintage, report each country’s denominator and coverage, and keep unobserved valuation/transaction cells missing. A wide global revised-stock comparison and a narrower release-aware nominal-flow panel need explicit distinct scopes. Canada’s documented archive shortfall applies to that publication channel and time window. It does not establish absence of all archival substitutes, committee records or original accounting tables across jurisdictions. <a href="../chapters/credit-accounts.html#sec-wp044-071">Regional credit proxy</a> · <a href="../chapters/credit-accounts.html#sec-wp044-066">Original Z.1</a> · <a href="../chapters/independent-macro.html#sec-wp044-167">UK releases</a> · <a href="../chapters/independent-macro.html#sec-wp044-168">Canada releases</a> · <a href="../chapters/independent-macro.html#sec-wp044-146">RBA releases</a></p>
+</section>
+<section id="sec-wp044-120-08" class="level4">
+<h4 class="anchored" data-anchor-id="sec-wp044-120-08">III.02. International dollar funding and cross-border bank/nonbank lending — scoped Complete</h4>
+<p>Original gate: “Bank lending, currency basis and dollar stress; avoid double counting”.</p>
+<p>Iteration 33 separates adjusted cross-border bank claims and flows, counterparty sectors, offshore GLI foreign-currency bank loans and international debt securities. It reproduces the 2026 Q2 official figures at documented vintage scope, retains the pre-break comparison, reports the GLI–LBS perimeter differences, and demonstrates why adding issuer debt securities to bank holdings can count overlapping exposures. NY Fed swap contracts reproduce 183 Wednesday stocks with separate event windows, gross contracts and counterparties. Iteration 43 supplies the previously missing basis: 57 observations of three-month USD synthetic basis, plus distinct forward-premium and estimated bank-to-nonbank derivative positions. Its independent ECB stress example observes EUR/USD swap-implied dollar funding above the central-bank swap rate in March 2023. Together these meet the original lending, price, stress and no-double-count gate. The anonymous currency inclusions in the covered BIS baskets, missing historical release vintages and sparse joint lens do not allow currency-specific matched borrower-level causal analysis. A feasible follow-up uses a named bilateral basis with a matched tenor, lender/borrower or bank reporting perimeter and archived timestamp. It should screen observed overlap before summing quantities. <a href="../chapters/independent-macro.html#sec-wp044-149">LBS/GLI replay</a> · <a href="../chapters/offshore-dollar.html#sec-wp044-065">Official funding transactions</a> · <a href="../chapters/independent-macro.html#sec-wp044-131">Basis and stress replay</a></p>
+</section>
+<section id="sec-wp044-120-09" class="level4">
+<h4 class="anchored" data-anchor-id="sec-wp044-120-09">III.03. Central bank balance sheets, broad money, QE/QT and regimes — scoped Complete</h4>
+<p>Original gate: “ECB, BOJ and other comparable panels; distinguish stocks from flows”.</p>
+<p>Original Fed H.4.1 distinguishes securities stock, loans and emergency facilities. The independent ECB snapshot panel checks 25 weekly statements and 230 stock/flow identities in two selected windows. Ten BOJ accounts and three 2026 JGB transaction reports distinguish purchases, maturities, net flows, stocks and timing. The RBA broad-money releases and ECB M3 supply money on separate clocks from central-bank assets or banking reserves. These panels satisfy the stock/flow and institutional comparison in observed windows. The 2020 BOJ transaction probes returned 404, so the older stock cannot identify gross JGB operations. Separate BOJ historical archives and further frozen original programme records would extend the comparison. A causal QE coefficient or continuous globally harmonized first-release series is a distinct project. <a href="../chapters/independent-macro.html#sec-wp044-148">Central-bank replay</a> · <a href="../chapters/bank-balance-sheets.html#sec-wp044-060">Fed release comparison</a> · <a href="../chapters/independent-macro.html#sec-wp044-146">RBA source replay</a></p>
+</section>
+<section id="sec-wp044-120-10" class="level4">
+<h4 class="anchored" data-anchor-id="sec-wp044-120-10">III.04. Rates, real yields, curve, spreads, dollar, FX and carry — scoped Complete</h4>
+<p>Original gate: “Add global indicators and event identification”.</p>
+<p>Iteration 29 independently aligns four benchmark sovereign curves, real rates where sourced, term and credit spread proxies, broad dollar and bilateral FX. Official UK/EA releases and their one-year OIS surprises identify dates and policy-news measures. The earlier US monetary-event factor adds a separate event source. In the British and euro-area design all four BTC intervals span zero. The August 2024 carry episode retains overlapping U.S., UK and BOJ news. Iteration 43 adds dollar basis and gross forward premium on separate BIS baskets, with different currencies and a retrospective publication clock. The exact gate calls for global indicators and event identification, met by the dated, measured news design. It supplies no separate structural BTC carry effect or clean policy/carry first stage. A predeclared follow-up could use same-venue, synchronized BTC/FX/OIS prices, explicit non-overlap screens and a named bilateral carry basket plus observable exposures. <a href="../chapters/independent-macro.html#sec-wp044-153">International rates replay</a> · <a href="../chapters/independent-macro.html#sec-wp044-131">BIS basis replay</a></p>
+</section>
+<section id="sec-wp044-120-11" class="level4">
+<h4 class="anchored" data-anchor-id="sec-wp044-120-11">III.06. Inflation hedge, safe haven, digital gold and liquidity beta across regimes — scoped Complete</h4>
+<p>Original gate: “Distinguish expected inflation, shocks, currencies and tail regimes”.</p>
+<p>The CPI replay fixes survey-independent Cleveland Fed prior-day nowcasts as an observed expectation and subtracts them from originally released CPI. It compares narrow response timing with a matched pre-release window in 140 cases. The joint headline contrast interval includes zero. The monthly USD/CPI and EUR/HICP panels test different-currency realized purchasing power, with explicit separate timing; they do not classify realized inflation as a surprise. The 39 equity-tail weeks and bottom-decile sensitivity compare BTC with gold under conditional stress. Regime-specific BTC equity exposure, headline release uncertainty, U.S./UK/euro-area policy-event measures and bundled 2020/2023 dollar-funding dates give distinct liquidity and stress diagnostics. The documented tests distinguish the terms of the gate without claiming that every expectation component has an independently estimated structural coefficient. Market consensus, survey disagreement, same-clock non-U.S. CPI releases and liquidity-policy news would support a stronger follow-up. Sampling and simultaneity limit those interpretations here. <a href="../chapters/news.html#sec-wp044-072">Purchasing power and tails</a> · <a href="../chapters/news.html#sec-wp044-063">CPI independent replay</a> · <a href="../chapters/offshore-dollar.html#sec-wp044-065">Funding event coverage</a></p>
+</section>
+</section>
+</section>
+<section id="sec-wp044-121" class="level2">
+<h2 class="anchored" data-anchor-id="sec-wp044-121">Original mining and monetary gate evidence</h2>
+<p>The 2023–26 SEC cohort covers 15 consecutive calendar quarter closes each for CleanSpark, MARA and Riot. The <a href="../chapters/evidence-access.html#ev-75aacae3ac3d70">panel checker</a> matches <strong>45</strong> accession records to archived reports and <strong>414</strong> coded source facts to those accession, acceptance and period keys. It checks production, power, delivered work and investment coverage for each issuer. The <a href="../chapters/evidence-access.html#ev-7fd7925dc020cc">coverage results</a> retain unreported observations. CleanSpark reports eligible meter data without a comparable delivered-work series in this panel. Seven MARA quarters have eligible owned production and purchased electricity in the dispersion table. Riot’s available gross and net power costs come from separate columns and apply to their own periods. <a href="../chapters/competition.html#sec-wp044-074">Recent miner panel and protocol</a> · <a href="../chapters/competition.html#sec-wp044-075">Earlier mining panel and protocol</a> · <a href="../chapters/competition.html#sec-wp044-025">Owned production and allocation</a>.</p>
+<p>Riot’s 2023 10-K provides a useful timestamp check. EDGAR accepted it at <strong>18:08:42 Eastern time on 22 February 2024</strong>, and lists <strong>23 February 2024</strong> as the filing date. The two dates stay in the panel. The SEC’s guidance on after-hours submissions makes the next-business-day availability meaningful for a filing-date forecast. Separate issuer releases, if archived, can support a different information clock. <a href="https://www.sec.gov/Archives/edgar/data/1167419/000155837024001550/0001558370-24-001550-index.htm">Riot filing index</a> · <a href="https://www.sec.gov/submit-filings/filer-support-resources/how-do-i-guides/determine-status-my-filing">SEC filing and dissemination guidance</a>.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Original requirement</th>
+<th>Evidence meeting the original scope</th>
+<th>Limit of inference</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>III.01 Country panels, nominal flow and valuation separation, release dates</td>
+<td>The BIS opening references give global and regional positions. Matched OECD transactions and stocks cover 34 nonconsolidated national household-loan samples, with separate benchmarks for corporate and all domestic nonfinancial debt. ECB QSA independently separates changes in stocks, nominal debt transactions, revaluation and other changes, and logs original dates and revised windows. <a href="../chapters/credit-accounts.html#sec-wp044-045">OECD and ECB panel</a>.</td>
+<td>The country impulse sample does not provide world weights, gross origination or all original country vintages.</td>
+</tr>
+<tr class="even">
+<td>VI.04 Investigate bills of materials, service lives and destinations, using bounds where necessary</td>
+<td>Observed shipment orders, manufacturer equipment mass ranges, reported accounting life changes, the S9 material inventory and measured aggregate recycling shipments are recorded with their separate units and populations. <a href="../chapters/hardware.html#sec-wp044-019">ASIC purchases and retirement</a> · <a href="../chapters/physical-accounting.html#sec-wp044-017">Material and recovery studies</a>.</td>
+<td>One actual mixed-lot destination and one model inventory do not establish a global physical balance or recycler metal yields.</td>
+</tr>
+<tr class="odd">
+<td>VII.01 Comparable SEC firm-quarter panel with scope notes</td>
+<td>The 45 firm-quarter filings, primary acceptance timestamps and the scope of their extracted operating and financing facts are indexed, with missing data recorded for each firm. <a href="../chapters/evidence-access.html#ev-7fd7925dc020cc">Coverage results</a>.</td>
+<td>Homogeneous site-level delivered work, contract costs and physical commissioning are needed for the distinct joint predictive test.</td>
+</tr>
+<tr class="even">
+<td>VII.02 Separate segment and group accounting and publish empirical dispersion</td>
+<td>The cost and financing note and the 28 distributions retain owned, hosted, segment and group measures and calculate per-BTC outcomes only with matching production scope. <a href="../chapters/hardware.html#sec-wp044-026">Mining and finance study</a> · <a href="../chapters/independent-accounts.html#sec-wp044-139">Dispersion and independent review</a>.</td>
+<td>Avoidable cost over a particular shift also depends on actual tariff, credits, obligations and alternate power receipts.</td>
+</tr>
+<tr class="odd">
+<td>VII.04 Firm-level cost can exceed production value</td>
+<td>Selected book layers exceed reported production value for CleanSpark in four of seven common-window quarters and for Riot in three of six comparable ones. <a href="../chapters/evidence-access.html#ev-662a5cbabc169f">Firm-level reproduction</a>.</td>
+<td>The selected book margins do not measure market liquidation proceeds or an operating shutdown threshold.</td>
+</tr>
+<tr class="even">
+<td>IX.I Dynamic real-economy closures, unemployment and explicit balance sheets</td>
+<td>Matching baseline and shock paths pair BTC and fiat reserve systems with labor, production and money balance sheets. The separate settlement sensitivity changes reserve size, refinancing availability and maturity, and the independent comparative review verifies the monetary claims and their observation boundaries. <a href="../chapters/credit-regimes.html#sec-wp044-048">Reserve and maturity closures</a> · <a href="../chapters/viability.html#sec-wp044-118">Comparison and empirical anchors</a>.</td>
+<td>An observed national BTC-base reserve economy using the same institutions and shocks is unavailable. The estimates are conditional model results.</td>
+</tr>
+<tr class="odd">
+<td>XI.01 Cross-model falsification and robustness</td>
+<td>The comparative review reports alternative models and source boundaries for all five claim families. It retains adverse forecasting comparisons, observed cost-basis changes and conditional settlement failures. <a href="../chapters/viability.html#sec-wp044-118">Comparative conclusions</a> · <a href="../chapters/sfc-matrices.html#sec-wp044-117">Derivations and empirical design</a>.</td>
+<td>In financial and mining markets the empirical causal requirements remain specific to each identified shock and available information set.</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="sec-wp044-133" class="level2">
+<h2 class="anchored" data-anchor-id="sec-wp044-133">Independent review of all 78 original acceptance gates</h2>
+<p><strong>Base edition v0.43, reviewed December 9, 2026 project date.</strong> The frozen ledger preserved every original row and reported 64 Complete, 8 Validated and documented, 5 Implemented but unvalidated and 1 Preliminary investigation. This audit supports the original gate for those 64 Complete entries at the reviewed scope. Sixteen require the stated scope to accompany any completion claim. Fourteen had not demonstrated full acceptance in that frozen edition. Several are addressed by material entering v0.44, which requires a separate final-version check. The replay accepts the research root explicitly and locates the original ledger and v0.43 snapshot within that root.</p>
+<p><a href="../chapters/evidence-access.html#ev-ce89178b672c5e">All 78 original decisions and evidence mapping</a> reproduces each original acceptance phrase, v0.43 status, original ID, individual decision and concrete archive location. The package is portable. Run <code>python -B replay.py --root &lt;research-package-directory&gt;</code> from any location to verify the ordered one-to-one mapping, the 223 directory references and the frozen validation records. The replay lists the exact original and frozen ledger SHA-256 values. Top-level package paths throughout the CSV start at the research root. Directory checks establish artifact location. They are not checks of financial interpretation.</p>
+<section id="sec-wp044-133-01" class="level3">
+<h3 class="anchored" data-anchor-id="sec-wp044-133-01">What the completed rows support</h3>
+<ul>
+<li><strong>I–II.</strong> Primary texts, falsifiable competing predictions, dated chronology and independent protocol evidence cover the original documentary/model criteria. Concentration, authority and coordination outcomes remain genuinely different mechanisms. In I.07 the independent rationale uses traced custody, stablecoin, secured credit, treasury and derivative balance entries as well as the chronology. For II.04 opening dispatch and free-entry predictions remain on their own clock and require joint evidence.</li>
+<li><strong>III–IV.</strong> The original descriptive and predictive routes are real and negative findings are retained. Financial instruments have named sector/currency perimeters, housing uses the reference-month clock, and conditional local projections and timed funding events carry identification boundaries. IV.04 appropriately stops when the stated ECM acceptance gate fails. IV.07 is the eligible dated six-class covariate artifact; its sparse release/indicator values are distinct from a common sample forecast of independent adoption and credit proxies.</li>
+<li><strong>V.</strong> The independently verified signed expanded-core matrices cover their model’s represented transactions. Fiscal and auction/default sleeves retain their own compatible but separate journals. Model and data scopes distinguish ownership from custody memorandum entries. Calling the work a unified empirical financial system or a single matrix of every optional sleeve would go beyond the actual outputs.</li>
+<li><strong>VI–VIII.</strong> Physical accounting uses verified generating inputs and named contracts, sample-bounded device records and independently checked scenario emissions. Dated production losses and continued operation need no single bankruptcy threshold. Futures and clearing papers document position/deadline and modeled default waterfalls. Their public position and price evidence cannot assign an actual charge-off to a hidden member or counterparty.</li>
+<li><strong>IX–XII.</strong> Original scenario gates separate executable closures, bounds and alternate histories from historical calibration. Strategy validates a conditional named financing comparator, not causal central-bank policy. Displayed books bound contemporaneous venue quotes, not daily executable cash. Fee simulations and ISO resource paths are conditional. Version/package gates validate immutability and the explicitly saved private payload. Final release acceptance still needs the exact final frozen edition rather than the old v0.42 clean replay alone.</li>
+</ul>
+</section>
+<section id="sec-wp044-133-02" class="level3">
+<h3 class="anchored" data-anchor-id="sec-wp044-133-02">Items requiring a final freeze decision</h3>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Gate or group</th>
+<th>What can be accepted</th>
+<th>Remaining condition and its character</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>II.04, III.07, IX.A</td>
+<td>Independently verified opening equilibrium, alternative proxy and dated observation components exist.</td>
+<td>Compare common-perimeter held real inputs and outcomes for II.04 and IX.A. IX.A may condition on observed price, difficulty or exogenous drivers if its scored targets and clocks are explicit and external quantities are not claimed as forecasts. III.07 needs independent proxies jointly scored on a common availability calendar. Candidate evidence is active, so avoid calling these data-blocked before the new work is read.</td>
+</tr>
+<tr class="even">
+<td>VI.02 and VI.03</td>
+<td>A gas and wind primary-energy comparison plus exact conversion/capacity and executable dispatch cases can close a bounded technology-specific generation gate. Hardware must separately record working, installed, idle, impaired and disposed when directly observable.</td>
+<td>Source restrictions belong to causal mining response and representative fleet extrapolation. A public dataset seldom observes a cross-firm serial-number lifecycle. Without asserting occurrence, scenario retirement does not replace observed known disposition.</td>
+</tr>
+<tr class="odd">
+<td>VI.06</td>
+<td>Original “seek independent meter and exogenous shocks” is an investigation standard, not a requirement to identify every direction causally. Verified independent utility/generator measurements, commissioning-side electricity-price comparisons and controlled reverse/efficiency alternatives support a bounded completed investigation, provided the chapter explicitly states which link is observed and which is conditional.</td>
+<td>A numerical causal BTC-price or efficiency-driven mine-energy rebound estimate is genuinely unresolved at the tested sites. Texas PUCT 57046’s seven examined public filings expose reporting design but withhold operational meter values, realized tariff and dispatch. The filed contract redacts the breaker trigger and identifies party-level access. Greenidge’s EQR/EIA/NYISO records measure electricity sold, generated and delivered, with no mine/cooling meter. Retain this as a caveat to the original investigation, or a documentary blocker only for the narrower separately claimed causal data product. <a href="https://interchange.puc.texas.gov/search/filings/?ControlNumber=57046">Public docket</a>.</td>
+</tr>
+<tr class="even">
+<td>VII.03</td>
+<td>Greenidge/Vulcan and PowerCompute validate actual maturity, financing, collateral, and group cash pathways. CleanSpark supplies directly replayed fiscal ROIC and standardized cash debt coverage at two annual roots, with the opening schedule and actual payments separate. The original wording does not require covenant-certified DSCR, site-level ROIC or an industry-wide bankruptcy rule.</td>
+<td>A cross-firm standardized return and cash coverage comparison is a closer fit for “harmonized panel,” which v0.43 lacked. Verify the current follow-up on a second archived issuer before claiming that extension. As an alternative, transparently mark the one-issuer ratio scope and keep broader settlement/ROIC coverage open. CleanSpark Sandersville’s first scheduled coupon April 2027, US Digital subsidiary cash flows absent from PowerCompute consolidated statements, and no recurring maintenance-capex split in the tested filings are concrete limitations for project/covenant variants.</td>
+</tr>
+<tr class="odd">
+<td>VII.05 and IX.E</td>
+<td>Core and Keel provide actual financing and capacity responses. Greenidge’s issuer-reported curtailment coincides with independently archived wholesale deliveries under a named agreement. Technical price/availability alternatives expose how documented contract terms can constrain dispatch.</td>
+<td>A restart from zero in the named firm samples, meter-level mining loads around the curtailment, and a representative unlisted miner response are distinct from the observed events. Independently measured onsite curtailment quantities cannot be recovered from gross minus sales residuals, and Briscoe’s actual import trigger is redacted. Avoid demanding a global causal coefficient when the original gate asks for some observable response plus bounds.</td>
+</tr>
+<tr class="even">
+<td>IX.01</td>
+<td>The new roster can cover all 35 original fields by observed, derived, contextual or assumed status and give named physical/financial cohorts. This is a defensible anchor selection with ranges.</td>
+<td>Recheck integration, dated source perimeters and links. No separate requirement in the old gate to estimate a jointly identified global model. One broken anchor link was reported and repaired before freeze.</td>
+</tr>
+<tr class="odd">
+<td>X.01</td>
+<td>Public provider rights, file-level restrictions and the exact private replay need different dispositions. The user explicitly requested a local artifact. A verified private release and defensible rights register can close that distribution scope without public publication.</td>
+<td>An unrestricted public redistribution bundle is concretely blocked for raw DefiLlama under its no-republication terms and for products lacking affirmative rights, unless permission or qualified substitute is obtained. Never silently omit source data from the private reproducibility claim. The module contains URLs, hashes and selected primary providers. <a href="https://enterprise.defillama.com/terms">DefiLlama terms</a>.</td>
+</tr>
+<tr class="even">
+<td>X.02</td>
+<td>The root artifacts already index 291 tables, 3,257 fields, 2,741 exact lexical references and 47 curated definitions.</td>
+<td>This is an internal completion check, not an unavailable-external-source blocker. The original asks for a registry linking variables to raw files, code, definitions, units, coverage, transformation and uncertainty. A filename/code token hit is not a derivation. Verify the core decision-critical cells and explicitly document fields with unresolved methodology; otherwise keep a material gap.</td>
+</tr>
+<tr class="odd">
+<td>XI.02</td>
+<td>The original gate is comparative, not a causal ensemble proof. Named actual comparators are available for every topic category once the Celsius/BTFP integration is assessed. The examiner BTC-equivalent values establish actual accessible vs nominal financial resources before and during the real freeze. Positive-subsidy realized fees and clocked work are suitable bounded empirical comparators for conditional fee rules.</td>
+<td>Zero-subsidy observed outcomes are necessarily unavailable in today’s Bitcoin regime and need not be a blocker to the original comparison with conditional future closures. Block only an added claim that sustained privately financed fee-only security has been observed. Celsius records are USD valuations within a BTC-equivalent bucket, not complete native-BTC balances or origination/repayment flows. A real national BTC fixed-base economy with identified credit and labor outcomes is also unobserved, and separated as a scope limit. No universal attribution of financial control from pool labels.</td>
+</tr>
+<tr class="even">
+<td>XII.07</td>
+<td>Check the finalized whole ledger for only proved complete or specifically supported blocked rows, rerun the exact package in a fresh directory, and record before/after hashes, command exits, portable inputs, manuscript/figure/link checks and supported distribution scope.</td>
+<td>Remains open in frozen v0.43. This audit, historical package replays and partial staged research do not authorize a completed status. Do not infer an empirical blocker solely from an engineering task still feasible within project scope. A blocker entry should name the affected scope, acquisition attempt, institutional reason, current substitute and a clear reopening condition.</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="sec-wp044-133-03" class="level3">
+<h3 class="anchored" data-anchor-id="sec-wp044-133-03">Verification and handoff</h3>
+<p>The v0.43 <code>validation.json</code> records 225 successful commands. This review independently reran the core six unit tests, the fee timing/funding arithmetic audit and reserve workbook cross-check. The related focused review separately reran Core’s original events and financial sources, Strategy’s 165 underlying source-cell matches and 27 cash rolls, the 30 filed cash and balance-sheet fields in iteration 72, and the BTFP substantive check on 23,348 bank-quarter rows and 80 matched gaps. These are complementary reruns at their named scopes. The frozen package report records tests already run and the patch/freeze handoff records changes. No live source was edited by this audit.</p>
+<p>The v0.44 addendum should re-evaluate changed original gates rather than declaring success from a shrinking row count. The report flags the exact currently material perceptions. VII.03, XI.02 and IX.B have separate detailed scope comparisons in the acceptance notes and relevant adopted modules.</p>
+<p>The post-frozen CleanSpark test was independently extended to Riot FY2024–FY2025, yielding a harmonized two-issuer consolidated comparison. The staged Riot source replay verifies 49 filing cells and both derived annual ratios. Exact dated opening principal is available for Riot FY2025; the prior FY2023 file supplies no numeric maturity schedule for FY2024, so that specific comparator remains blank. The identified cash repayments and cash interest remain available for both periods. This resolves the original bounded cross-firm ROIC and cash-service panel without requiring covenant certification or extrapolating to whole-industry bankruptcy. <a href="../chapters/issuer-evidence.html#sec-wp044-024">Riot comparator</a>.</p>
+</section>
+</section>
+<section id="sec-wp044-134" class="level2">
+<h2 class="anchored" data-anchor-id="sec-wp044-134">Empirical limits of the final dispositions</h2>
+<p>The study carries forward all 78 original ledger rows. For each original gate the acceptance standard is the named construction or comparison at a reproducible scope. A predictive failure remains a result when its observations, cutoff and comparison criteria are preserved. The old and new dispositions and the linked evidence are retained. <a href="../chapters/evidence-access.html#ev-5d89e3e873d56a">Original ledger</a> · <a href="../chapters/evidence-access.html#ev-dd3b3a83aef617">Active disposition ledger</a> · <a href="../chapters/independent-core.html#sec-wp044-133">Independent v0.43 audit</a></p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Gate</th>
+<th>Demonstrated result or specific inability to complete</th>
+<th>Reopening condition</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>VI.06</td>
+<td>Independent generation and export records, county wholesale comparisons and conditional turnover experiments identify different sides of the energy question. The seven public Texas filing bundles contain the measurement design and no actual linked intervals. The contract redacts the price cap. At Greenidge, gross generation minus separately reported electric sales also includes other uses and measurement perimeters. A matched historical reverse-direction and efficiency-rebound check remains blocked. <a href="../chapters/physical-accounting.html#sec-wp044-079">Generation and metering audit</a></td>
+<td>A matched wind, import, site load and work record with contract threshold or known rule, historically observed capacity/device changes, and a credible price or efficiency shock at comparable dates.</td>
+</tr>
+<tr class="even">
+<td>II.04 and IX.A</td>
+<td>Two completed public comparisons include a rejection of lagged reported incurred costs as a sufficient shutdown rule and mixed forecast results on eight outcomes against persistence. The observed equipment series is cash payments including deposits. <a href="../chapters/competition.html#sec-wp044-040">Competitive and historical tests</a></td>
+<td>Realized capacity acceptance, alternative power revenue, avoidable costs and uniform facility clocks would expand the evaluation from the named accounting boundaries into plant-level entry/shutdown and investment.</td>
+</tr>
+<tr class="odd">
+<td>VII.03 and VII.05</td>
+<td>Consolidated returns, identified service and three scheduled-principal comparisons across two issuers supplement the named cash, power and restructuring cases. The end-2024 Texas bounds concern a sample of reported facility capacity. <a href="../chapters/issuer-evidence.html#sec-wp044-024">Consolidated ratios</a> · <a href="../chapters/hardware.html#sec-wp044-023">Sample capacity bounds</a></td>
+<td>Subsidiary-only cash, obligatory capex, exact note payment dates and metered unlisted utilization would extend the reported comparisons.</td>
+</tr>
+<tr class="even">
+<td>XI.02</td>
+<td>Actual market, bank charter, credit intermediary, miner and pool cases compare the mechanisms using the named perimeters and dated outcomes. Fee data observe a network still paying a subsidy. <a href="../chapters/bank-balance-sheets.html#sec-wp044-049">Reserve access</a> · <a href="../chapters/runs.html#sec-wp044-050">Inside claims and withdrawals</a> · <a href="../chapters/fees.html#sec-wp044-101">Fees and funding paths</a></td>
+<td>Historical national BTC-denominated payroll and credit accounts, full transactional native BTC liability books, and observed subsidy-free states would support wider claims. Post-subsidy observations cannot be constructed from the current network regime.</td>
+</tr>
+<tr class="odd">
+<td>X.01</td>
+<td>The private package has its archived sources, clocks, checksums and documented conditions, and verifies in a fresh local path. Some provider payloads carry explicit conditions against external raw republication. <a href="../chapters/data-rights.html#sec-wp044-124">Rights and access</a></td>
+<td>A public bundle would require permission or suitable replacement of restricted raw inputs and separate clearance of the remaining sources.</td>
+</tr>
+</tbody>
+</table>
+<p><a href="../chapters/evidence-access.html#ev-420035e645fff0">Independent v0.44 preflight decisions</a> · <a href="../chapters/evidence-access.html#ev-9240842e23ff6c">Frozen comparison script</a> · <a href="../chapters/evidence-access.html#ev-62424fc5321c5c">Fresh-copy replay</a>.</p>
+</section>
+<section id="sec-wp044-135" class="level2">
+<h2 class="anchored" data-anchor-id="sec-wp044-135">Independent publication and accounting gate review</h2>
+<p>The frozen Working Paper 0.37 and its output manifest are the baseline review. The newer evidence under iterations 51–54 is an integration addendum, with actual module directories controlling the links. This review concerns the original ledger wording. It does not substitute for final acceptance of unresolved requirements.</p>
+<section id="sec-wp044-135-01" class="level3">
+<h3 class="anchored" data-anchor-id="sec-wp044-135-01">Publication gates</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Original requirement and gate</th>
+<th>Evidence through the independent audit</th>
+<th>Recommendation</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>XII.01. Working-paper structure including title, abstract, JEL, keywords, summary, methods, results, discussion and conclusions. “Deepen to monograph with primary theoretical citations and derivation appendices.”</td>
+<td>v0.37 has the front matter, findings and scope, methods inside the authored chapters, dedicated discussion and conclusions, and a separately linked bibliography. The seven mechanisms have developed chapters, comparative predictions and primary references. The added methods crosswalk supplies central derivations and links evidence to the original model archive, tests and figures.</td>
+<td><strong>Complete for structure and depth after integrating the methods appendix.</strong> The final status of empirical/model gates remains a XII.07 matter. Navigation to methods and appendices should remain explicit.</td>
+</tr>
+<tr class="even">
+<td>XII.02. Godley, mathematical and econometric appendices and bibliography. “Cross-reference extended models, tests, exact result provenance and derivations.”</td>
+<td>The existing appendices have core balances, physical conversions and empirical clocks. The crosswalk adds the Godley–Lavoie primary chapter, sign derivation, ranked-cost proof, separate physical and monetary capital, conditional power offset, derivative and collateral claims, historical stock/flow reconciliation and exact empirical scoring/response provenance. It links separate live rules, output rows and reviewers.</td>
+<td><strong>Complete for exact appendix construction after insertion and link validation.</strong> An appendix can document remaining accounting scope and historical nonidentification. This gate does not require the appendix to solve all empirical limits.</td>
+</tr>
+<tr class="odd">
+<td>XII.03. Publication figures for history, flow diagrams, costs, feedback, impulse responses, validation and sensitivity. “Add missing diagrams, empirical cost distributions and qualified impulse responses.”</td>
+<td>v0.37 has 20 embedded figures. Relevant examples include the matched BTC/gold series, U.S. survey time series, operating-release holdout, conditional local projections with pointwise bands, stress paths and sensitivity ranges. It presents a chronological institutional event inventory. The subsequent matrix module provides a rendered bank/miner/payments relationship diagram and the cost module provides a rendered observed within-issuer cost distribution preserving gross/net and owned-scope differences.</td>
+<td><strong>Complete after both addendum figures render in the integrated edition and remain linked to the chronology and source tables.</strong> The cost figure is a bounded three-issuer sample, not an industry distribution. Conditional local projections and generalized residual responses are not identified structural shocks. As of standalone v0.37, the diagram and cost-dispersion portions were still pending.</td>
+</tr>
+<tr class="even">
+<td>XII.07. Final audit, monograph and independently reproducible release. “No unresolved rows except defensible, documented blockers.”</td>
+<td>v0.37 records reproducible commands, embedded figures, checksums, and repeated independent reviews; the 51–54 modules add further numerical review. The release-rights inventory distinguishes offline access to privately retained evidence from permission to redistribute provider payloads. The active ledger still contains preliminary or partially validated rows.</td>
+<td><strong>Remain open</strong> until each original gate is closed or has a concrete documented blocker and the exact proposed release bundle is validated. A fresh-copy replay and source-rights coverage for the actual distributable file set would verify the final package. External peer review can be valuable but is not an additional gate stated in the original ledger.</td>
+</tr>
+</tbody>
+</table>
+<p>Primary bibliography warrants adding Godley and Lavoie to the consolidated references as well as retaining the chapter citation inside the methods appendix. <a href="../chapters/sfc-matrices.html#sec-wp044-117">Methods crosswalk</a>, <a href="../chapters/evidence-access.html#ev-5d89e3e873d56a">original ledger</a>, <a href="../chapters/evidence-access.html#ev-35428c2bb24cb0">baseline frozen reproduction instructions</a>, <a href="../chapters/data-rights.html#sec-wp044-115">source rights</a>, <a href="../chapters/sfc-matrices.html#sec-wp044-034">model diagram</a>, <a href="../chapters/competition.html#sec-wp044-025">cost distribution</a>.</p>
+</section>
+<section id="sec-wp044-135-02" class="level3">
+<h3 class="anchored" data-anchor-id="sec-wp044-135-02">Expanded account gates</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Original gate</th>
+<th>Implementation and remaining concrete gap</th>
+<th>Recommendation</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>V.02. Named sectors integrated. “Give each a dynamic ledger, behavioural closure and counterparties.”</td>
+<td>The core keeps households, institutions, mining cohorts, energy and equipment suppliers, commercial bank, nonbank, government, central bank and external buyer on common accounts. Mining, energy procurement, capacity investment, credit and budget constraints change balance sheets. Households receive modeled wages and supplier income, use claims and consume from a stated share in iteration 06. The government has debt ceiling, subscription, coupon, spending and tax choices; the central bank’s purchase rule changes reserves in the stablecoin closure. The external sector buys from finite USD deposits and trades services under the coupled policy; energy and ASIC outputs follow work and capex demand and share supplier payroll accounting. Full separate producer input/investment behavior, external currency conversion and a national income model are absent. The original named sectors each have an explicit dynamic rule, however parsimonious, and counterparties.</td>
+<td><strong>Complete in original modeled sector and behavioral-closure scope.</strong> Do not describe it as an estimated national macroeconomic closure. If a broader open-economy model is intended, the concrete missing extensions are foreign-currency assets and an exchange-market settlement rule, plus supplier investment and separate intermediate-input balance sheets.</td>
+</tr>
+<tr class="even">
+<td>V.03. Exchanges, custody, stablecoin and treasury without duplicate BTC. “Dynamic claims, reserves, redemptions, leverage and custody attribution.”</td>
+<td>Core reserve/claim settlement, treasury bank collateral and sale/fee journals are dynamic. Native BTC stays with its beneficial owner and the custodian’s aggregate memorandum follows modeled holdings dynamically by designated buyers while earning an actual modeled fee. The direct trusts, reserve and basket clocks, collateral contracts, actual reported custody and distinct loss waterfalls have independent scope checks in iterations 12, 16, 23, 24, 30 and 35. The model has one omnibus memo rather than provider/customer subledgers, so it cannot resolve custody insolvency, legal custody porting or address-level ownership under a provider outage.</td>
+<td><strong>Complete within the original no-double-count, leverage and attribution gate.</strong> Custody access and liability priority under a real provider failure remain unidentified. A separately specified multi-provider custody model would be an extension.</td>
+</tr>
+<tr class="odd">
+<td>V.04. Full Godley balance-sheet and transaction-flow matrices. “Generate every row from extended ledger; balances reconcile every period.”</td>
+<td>Iteration 44 archives all original-case bilateral claims and sector closing stocks, holding gains, physical units and gross postings. The new wide matrix explicitly applies standard sources-and-uses conventions and separates other-volume and valuation. Its 45,300 transaction lines and 37,440 marked equity closings are independently reconciled. Fiscal extensions already preserve separate current transaction and full statement reconciliations for the represented service sleeve. Legal and behavioral extensions retain their separately auditable journals. The wide 13-case matrix does not incorporate extension-only entries into baseline trajectories, and it is not a measured national production matrix.</td>
+<td><strong>Complete for full matrix rows and every-period balances in the modeled expanded-core perimeter.</strong> If the final manuscript claims a single unified matrix including opt-in fiscal, derivative or recovery extensions, a separate event mapping and regenerated matrix covering those opt-in perimeters would be needed.</td>
+</tr>
+</tbody>
+</table>
+<p>Evidence for the scoped accounting dispositions is attached by model and instrument. <a href="../chapters/sfc-core.html#sec-wp044-035">Expanded ledgers</a>, <a href="../chapters/public-external.html#sec-wp044-094">coupled behavior and fiscal financing</a>, <a href="../chapters/authority.html#sec-wp044-007">custody rights and bounds</a>, <a href="../chapters/market-claims.html#sec-wp044-057">issuer and fund clocks</a>, <a href="../chapters/independent-accounts.html#sec-wp044-137">transaction-flow audit</a>, <a href="../chapters/bank-balance-sheets.html#sec-wp044-044">opening variable and sovereign scope</a>.</p>
+</section>
+</section>
+<section id="sec-wp044-136" class="level2">
+<h2 class="anchored" data-anchor-id="sec-wp044-136">Independent empirical and modeled monetary gate review</h2>
+<p>Reviewed Working Paper 0.35, the original ledger and charter, archived empirical modules and model outputs, and the current acceptance ledger. This is a read-only assessment of the release. The original acceptance column does not prescribe causal identification of all five programme items. The broader continuation still asks for historical validation where the required observations exist. The review uses “validated and documented” for a reproducibly checked claim or comparison at its stated scope, and keep wider market identification open. <a href="../chapters/evidence-access.html#ev-5d89e3e873d56a">Original ledger</a> · <a href="../chapters/evidence-access.html#ev-39927e2066dead">Charter</a> · <a href="../chapters/evidence-access.html#ev-d11cd37ca705ae">Working Paper 0.35</a> · <a href="../chapters/evidence-access.html#ev-dd3b3a83aef617">Current ledger</a>.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Ledger row</th>
+<th>Original next acceptance gate</th>
+<th>Assessment</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>IX.B</td>
+<td>“Validate financing pass-through and alternative demand closures”</td>
+<td>Alternative demand and financing assumptions are executed and the accounting is validated. Financing through to private lending and BTC purchasing is unidentified. Retain Implemented but unvalidated.</td>
+</tr>
+<tr class="even">
+<td>IX.C</td>
+<td>“Connect to credit and market-liquidity measures with bounds”</td>
+<td>The constrained settlement comparison and source series exist, but the modeled cap still has no empirically measured bid-side counterpart. Retain Implemented but unvalidated for the integrated scenario.</td>
+</tr>
+<tr class="odd">
+<td>IX.I</td>
+<td>“Add dynamic real economy, unemployment and explicit balance sheets”</td>
+<td>All three original additions are present and independently verified, alongside the four named economic disturbances. Promote to Validated and documented with explicit limits on historical calibration.</td>
+</tr>
+<tr class="even">
+<td>XI.01</td>
+<td>“Cross-model falsification and robustness”</td>
+<td>Several important universal claims are contradicted and conditional conclusions survive published alternate models or market comparisons. Promote to Validated and documented as an evidence-bounded synthesis if the manuscript consolidates the five conclusions and their distinct validation scopes.</td>
+</tr>
+<tr class="odd">
+<td>XI.02</td>
+<td>“Compare matched closures with real balance sheets and observed outcomes”</td>
+<td>The five subjects have substantive, tested evidence. Joint matches are strong for selected named exposures and weak for the economies, long-run entry and transferable economic control. The synthesis is beyond preliminary, while the full comparative gate remains partial. Promote to Implemented but unvalidated at the whole-row scope.</td>
+</tr>
+</tbody>
+</table>
+<section id="sec-wp044-136-01" class="level3">
+<h3 class="anchored" data-anchor-id="sec-wp044-136-01">IX.B Liquidity expansion</h3>
+<p>The archived 180-day run now has a common control and paired demand-only, financing-only and joint choices. The expansion lowers nominal annual borrowing from 9% to 5.5% and sets the refinance share to 0.55. The demand-only run moves end BTC from $47,362 to $68,675 and active work from 727.23 to 882.58 EH/s. Financing only leaves the modeled price unchanged and moves work to 728.52 EH/s. Joint ends at 884.94 EH/s. These are controlled responses to imposed targets and funding parameters. The small financing response here does not estimate weak market pass-through. Scenario sensitivity to positive bids, use of reserves, contract maturity and refinancing is separately visible in the later bank and workout studies. <a href="../chapters/evidence-access.html#ev-39c20e02b1f057">Stress outputs</a> · <a href="../chapters/credit-regimes.html#sec-wp044-048">Reserve experiment</a>.</p>
+<p>Primary intervention evidence has common dates and separable channels. Official seven-day swap stocks rise $145.570 billion around the March 20, 2020 frequency announcement and $0.120 billion around the March 19, 2023 announcement. Counterparty data stop at the receiving foreign central bank. Five intraday BTC windows contain rate news, pandemic stress, FIMA or the Credit Suisse rescue. The BTFP records identify 9,812 draws and 1,806 institutions, and pin program-specific weekly balances. March 15–22 BTFP stock rises $41.726 billion while total reserve balances fall $74.222 billion. The program and systemic-risk exception share a date. Even the Fed working paper explicitly declines to disentangle them. Contracts and filing-based ETF net flow also cannot trace credit-financed BTC purchases. In IBIT’s 2026 nine-month data, net share contributions coexist with negative net cash purchases, making gross subscriptions or custody inflows unsuitable as funding quantities. <a href="../chapters/offshore-dollar.html#sec-wp044-065">Official swaps and event windows</a> · <a href="../chapters/independent-macro.html#sec-wp044-156">BTFP workbook and H.4.1 reconciliation</a> · <a href="https://www.federalreserve.gov/econres/feds/the-federal-reserves-response-to-the-2023-banking-turmoil-the-bank-term-funding-program.htm">Fed working paper</a> · <a href="../chapters/market-claims.html#sec-wp044-095">IBIT channels</a>.</p>
+<p>Next executable check. Join BTFP borrower RSSD to FFIEC 2022 Q4 and 2023 Q1–Q3 Call Report balance sheets. Freeze pre-March uninsured deposit dependence, eligible securities proxies and unrealized losses. Compare bank asset, deposit and loan-stock changes after first draw with matched peers, checking pretrends, acquisitions, nonmatched credit unions and First Republic. Report loan stocks as stocks and late-2023 refinancing/rate arbitrage separately. This observes a bank-level association and first-stage take-up. Borrower credit decisions and coin purchases would require a separate identification link. <a href="https://cdr.ffiec.gov/public/pws/downloadbulkdata.aspx">FFIEC Call Report archive</a> · <a href="../chapters/independent-macro.html#sec-wp044-156">Borrower identifiers and term definitions</a>.</p>
+</section>
+<section id="sec-wp044-136-02" class="level3">
+<h3 class="anchored" data-anchor-id="sec-wp044-136-02">IX.C Global debt-deflation</h3>
+<p>The common scenario decomposes adverse demand and financing. The joint case ends at $28,016.86 with $30.76 million in modeled loan losses. Shallower settlement increases the marked terminal price to $28,587.89 and losses to $70.59 million because the model treats cash auctions and in-kind collateral as distinct. The 35% collateral haircut and cash bids are chosen, with paired designs rather than empirical frequency. The workout and holder-put cases extend this direction and distinguish contractual cash need, modeled credit, asset encumbrance, liquidity and releases. They remain scenario responses. <a href="../chapters/stress.html#sec-wp044-092">Stress output</a> · <a href="../chapters/workouts.html#sec-wp044-027">Workout paths</a> · <a href="../chapters/collateral.html#sec-wp044-015">Holder-put settlement</a>.</p>
+<p>BIS claims and liabilities supply internationally scoped levels and FX- and break-adjusted changes. The later 2026 Q2 stock extract cannot retroactively identify all original vintages, and official advances, LBS and GLI scopes remain different. March 2023 USDC gives a realized price and settlement disruption with a verified posting and reopening clock. Post-reopening issuer totals do not identify weekend submitted claims. Recent derivative files time selected forced-order reports and mark changes. Their coverage, order-price semantics and tiny pooled held forecast differences do not produce executable depth or market-wide forced sales. The miner filings separately bound collateral principal and date-specific positions. None of these sources joins lender’s collateral, realized bids, loans and same-account losses through a common macro contraction. <a href="../chapters/offshore-dollar.html#sec-wp044-046">International credit evidence</a> · <a href="../chapters/runs.html#sec-wp044-098">USDC episode</a> · <a href="../chapters/clearing.html#sec-wp044-014">Liquidation observations</a> · <a href="../chapters/collateral.html#sec-wp044-097">Miner covenants</a>.</p>
+<p>Next executable check. Archive the public first-of-month Binance futures BTCUSDT level-two snapshots for the same four held days as iteration 22. Use collector time and the last whole snapshot before each window, retain gaps and check best bid/ask. Sum displayed bids within 25, 50 and 100 basis points at fixed lags, and compare them with the observed subset of forced selling and the modeled cash-auction caps. Report displayed venue depth and age rather than guaranteed fill capacity. Then replay C and the holder-put comparable settlement sensitivities over those measured ranges. Keep spot BTC/USD versus BTCUSDT contracts, withdrawal restrictions, cash maker bids and notional distinct. An initial spot same-date snapshot comparison gives a scope sensitivity. Generic global credit declines and selected venue sales remain insufficient for a causal coefficient. <a href="https://docs.tardis.dev/downloadable-csv-files">Provider free sample and snapshot schema</a> · <a href="../chapters/evidence-access.html#ev-9455f13a591b13">Existing dated event panel</a>.</p>
+</section>
+<section id="sec-wp044-136-03" class="level3">
+<h3 class="anchored" data-anchor-id="sec-wp044-136-03">IX.I BTC-base and endogenous-credit fiat economies</h3>
+<p>The opening gap is closed at the original model-delivery scope. There are 24 published paths, six disturbance states per regime, and four banks/settlement regimes. Productivity per worker, population/labour supply, confidence demand and funding shocks run individually and jointly over 72 periods. Production, sticky prices, payroll, endogenous spendable deposits and term funding feed back on demand. Underemployment is recorded as an hours-equivalent shortage. Initial regime balances, loans, demand deposits, bank reserves, term liabilities, named balance-sheet counterparties and monetary facility advances close. The matched fiat and BTC deposit-credit systems show the same normalized real outcome under the original nonbinding calibration even though only fiat base expands. The no-loan narrow case intentionally starts with no loans. The other closures vary institutional operating rules. <a href="../chapters/credit-regimes.html#sec-wp044-099">Monetary dynamics</a> · <a href="../chapters/evidence-access.html#ev-3b6415b55ddcb5">Original output</a>.</p>
+<p>The later model observes binding as well as nonbinding settlement. Its 48 paired cases and 1,728 periods vary withdrawal pressure, term maturity, private lending and fixed, payment-only or buffer reserve access. Under one four-unit early-maturity stress, simulated output is 84.54 fixed-base, 89.50 payment-only and 91.47 buffer with inside credit. With new credit disabled, both facilities yield the same 81.75 despite different reserve advances. These rule contrasts support the conditional monetary distinction. BTFP grounds a fiat funding mechanism in real accounts. The observed facility cannot reveal otherwise-identical BTC-base economic outcomes. No evidence identifies normalized model productivity, employment, consumption, cash redeposit or loan demand as actual economy coefficients. <a href="../chapters/credit-regimes.html#sec-wp044-048">Matched model and empirical analog</a>.</p>
+<p>Next executable check. Use the IX.B bank-level match to test separately whether paid-out liquidity changes deposit and loan stocks and test the signed queue/credit distinction under named terms. Set numerical policy-independent input ranges for payout delays, advance-size-to-pre-run-assets ratios and maturities from distributions. Replay the matched fixed and elastic closures on those ranges, including prices, underemployment and labor assumptions. For a fiscal/external linkage sensitivity, map bank advances, reserves and pending withdrawals to the existing sector and fiscal accounts with an accounting bridge. Record it as a structural stress comparison. Matched real outcomes under an economy using BTC-priced wages and debt remain unobserved. <a href="../chapters/independent-macro.html#sec-wp044-156">Bank workbook/replay</a> · <a href="../chapters/public-external.html#sec-wp044-093">Existing parallel fiscal extension</a>.</p>
+</section>
+<section id="sec-wp044-136-04" class="level3">
+<h3 class="anchored" data-anchor-id="sec-wp044-136-04">XI.01 Value, accounting floors, fiat elasticity, hedging and deleveraging</h3>
+<p>A consolidated section should register five conclusions, each with the specific competing model or bound that survives or fails.</p>
+<ul>
+<li><strong>Value.</strong> The executed equilibrium and competing theory chapters distinguish production break-even, asset demand, security service and possible differential rents. Long-run supply comparison with gold and conditional equilibrium comparisons cannot settle a market valuation equation. Dollar-funding, credit, rate, macro and cointegration results reject some specific stable/predictive closures at the studied horizons. Their forecast failures do not make an unobserved demand channel zero. <a href="../chapters/theoretical-synthesis.html#sec-wp044-038">Comparative theory</a> · <a href="../chapters/valuation.html#sec-wp044-073">Long-run spread</a>.</li>
+<li><strong>Cost floor.</strong> CleanSpark FY2026 realized mining revenue of $79,489 per BTC falls below $99,548 in same-perimeter direct cost including depreciation, while exceeding $47,196 in power and non-energy utilities. This directly rebuts an unconditional floor based on that reported accounting cost. It leaves avoidable costs, investment and market-clearing marginal cost different objects. The competitive model and held operation comparisons supply robustness and limit the inference. <a href="../chapters/hardware.html#sec-wp044-026">Mining financing and costs</a> · <a href="../chapters/issuer-evidence.html#sec-wp044-081">Retrospective miner comparison</a>.</li>
+<li><strong>Fiat elasticity.</strong> Issuer balance sheets, as-published aggregate facilities and the matched reserve/credit experiments establish that reserves, bank claims and stablecoin cash are different mechanisms. BTFP joins observed nonunit aggregate reserve movements and explicitly normalized bank comparisons. Directed institutional credit experiments do not establish the elasticity of BTC demand to changes in fiat funding. <a href="../chapters/credit-regimes.html#sec-wp044-048">Reserve elasticity</a>.</li>
+<li><strong>Hedge.</strong> The price comparison records BTC lagging gold by 4.79 log points across 39 observed equity sell-offs. The robustness check after 140 identified CPI time releases changes sensitivity with headline rounding and core control. Its paired headline response interval includes zero with both controls. A weak or adverse result for named horizons cannot conclusively dismiss all future hedge efficacy or establish a consensus-expectations coefficient. Keep cash-flow and equity-tail conclusions separate. <a href="../chapters/news.html#sec-wp044-072">Cross-asset result</a> · <a href="../chapters/evidence-access.html#ev-24d8608fd6d474">Inflation news</a>.</li>
+<li><strong>Deleveraging.</strong> The price impact, cash bid, workout, holder put and reserve rail models generate opposite directions under empirically plausible constraints. Observed issuer actions and trades distinguish some channels, while account-level realized loss and causal elasticity remain open. <a href="../chapters/stress.html#sec-wp044-092">Stress comparison</a> · <a href="../chapters/collateral.html#sec-wp044-097">Contract stress</a> · <a href="../chapters/collateral.html#sec-wp044-015">Holder put</a>.</li>
+</ul>
+<p>Next executable check. Generate a five-row manuscript appendix using exact output cells and independent audit links, with proposition, reference cohort/time, competing models, executed rejector, unresolved stronger interpretation and the smallest patch or analysis that could move it. Use the present papers and matrices rather than design new tests for already documented identities. Reconcile the abstract’s up-CPI language with the core-controlled interval in the volatility robustness section. Extend the market evidence with predeclared clocks and competing models under each relevant matter if data support it. A robustness result can be negative, mixed or scope-dependent and still meet a synthesis gate. <a href="../chapters/viability.html#sec-wp044-105">Detailed falsification criteria</a> · <a href="../chapters/market-claims.html#sec-wp044-057">Cash and valuation evidence</a>.</p>
+</section>
+<section id="sec-wp044-136-05" class="level3">
+<h3 class="anchored" data-anchor-id="sec-wp044-136-05">XI.02 Stability, endogenous credit, mining equilibrium, fee-funded work and concentration</h3>
+<p>Fixed issuance coexists with unstable modeled price, broad-credit contraction and observed liquidity interruptions. Term-funded BTC loans and private credit backed by a fixed settlement base are accounting-feasible in the matched monetary cases. Actual examples contain BTC collateral against dollar debt and dollar stablecoin claims. They do not observe a sustained economy priced, indebted and settled in BTC. Competitive mining equilibrium contrasts installed, expandable and low-cost cohorts and separates reachability from a positive equilibrium calculation. Held issuer work and electricity can falsify particular operating closures, but annual margin exceptions and scope mismatches do not estimate long-term marginal replacement investment. Mining and risk in positive-subsidy regimes cannot identify the post-subsidy source of sustained fee demand, transferable hashrate or guarantee of timely settlement. Archives document fee bursts, work/retarget transitions, actual stale branches and event mechanisms. In elevated-fee runs private fee-only checkpoints follow modeled external bridging, so a post-bridge outcome cannot prove privately financed recovery across the full path. Separately the twelve-trust filing and conditional concentration bounds establish appointing and eligible provider perimeters, while block pool shares establish label frequency in observed rolling windows. They do not identify beneficial ownership, outage co-dependence, independent template authority or the share of readily redirected work. <a href="../chapters/credit-regimes.html#sec-wp044-099">Fixed-base monetary extension</a> · <a href="../chapters/fees.html#sec-wp044-101">Fee paths</a> · <a href="../chapters/institution.html#sec-wp044-012">Proof of work cases</a> · <a href="../chapters/authority.html#sec-wp044-007">Named provider concentration</a>.</p>
+<p>Next executable check. Build a table linking each matched closure to its strongest same-scope observed balance sheet and realized outcome. Start with USDC opening reserve and cash status, clean monthly treasury transitions, known contractual dates and named cash/bid scenario bounds. Join the November block-fee/receipt holdout to the same curve’s fee and elapsed-time state, preserve out-of-sample clock, and score a limited near-term implication of the competitive and legacy fee rules across the same covered blocks. Leave zero subsidy and redirection a separate conditional stress. Encode every company payer, holder, custodian and pool role independently. Capture template-network states by original dates if they can validate delegated template authority without treating a pooled coinbase label as equipment share. This can meet additional documented comparisons even if evidence of a long-run alternate macro regime remains missing. <a href="../chapters/fees.html#sec-wp044-104">November receipt coverage</a> · <a href="../chapters/collateral.html#sec-wp044-097">Lender and escrow terms</a> · <a href="../chapters/workouts.html#sec-wp044-016">Issuer capital change</a>.</p>
+</section>
+<section id="sec-wp044-136-06" class="level3">
+<h3 class="anchored" data-anchor-id="sec-wp044-136-06">Read-only verification</h3>
+<p><code>python -B iterations/02/stress/audit_stress.py -v</code> passed both stress output checks. <code>python -B iterations/01/sectors/audit_sector_outputs.py -v</code> passed four independent checks including the monthly regime matrices. <code>python -B iterations/26/reserve-elasticity/independent_replay.py</code> reproduced the source workbook, 14 H.4.1 positions and the 1,728 modeled account periods. The executions did not change release files. These are replication results and source reconciliations within specified perimeters.</p>
+</section>
+<section id="sec-wp044-136-07" class="level3">
+<h3 class="anchored" data-anchor-id="sec-wp044-136-07">Follow-up evidence</h3>
+<p>The subsequent order-book study executed the proposed matched public acquisition on four first-of-month dates. The opening book limits apply to the five displayed quotes by market and cannot identify a daily cash-sale cap. The later secondary-default and buyer-concentration studies execute transparent scenario sensitivity at those distinct horizons. <a href="../chapters/clearing.html#sec-wp044-013">Displayed depth</a> · <a href="../chapters/runs.html#sec-wp044-032">Second-link settlement</a> · <a href="../chapters/clearing.html#sec-wp044-033">Conditional concentration</a></p>
+
+
+</section>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const toggle = window.document.createElement('button');
+      toggle.type = "button";
+      toggle.setAttribute("role", "switch");
+      toggle.setAttribute("aria-checked", "false");
+      toggle.classList.add('top-right');
+      toggle.classList.add('quarto-color-scheme-toggle');
+      toggle.setAttribute("aria-label", "Toggle dark mode");
+      toggle.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      toggle.appendChild(i);
+      // Put the toggle in a landmark of its own, so that landmark navigation
+      // can reach it.
+      //
+      // The container is always a fresh direct child of body, and the toggle is
+      // never moved into page furniture that the theme or the author controls.
+      // The toggle is positioned against the page, so any ancestor that
+      // establishes a containing block captures it: a positioned element or a
+      // grid for position: absolute, and transform, filter, will-change or
+      // contain for position: fixed. A direct child of body has none of these
+      // to inherit, and the shift when one appears is silent and visual.
+      //
+      // ARIA says a document should have at most one banner, and axe reports a
+      // duplicate whether or not the banners carry distinct labels. So use a
+      // header when the page has no banner yet, and a named region otherwise.
+      //
+      // A header is a banner wherever it sits, unless it is inside sectioning
+      // content, so this cannot just look at the children of body: a custom
+      // page layout wraps the title block header in a plain div. An explicit
+      // role="banner" always counts.
+      const sectioning = 'article, aside, main, nav, section, [role="article"], [role="complementary"], [role="main"], [role="navigation"], [role="region"]';
+      const hasBanner = Array.from(
+        window.document.querySelectorAll('header:not([role]), [role="banner"]')
+      ).some(function(el) {
+        return el.hasAttribute("role") || el.closest(sectioning) === null;
+      });
+      const container = window.document.createElement(hasBanner ? "div" : "header");
+      if (hasBanner) {
+        container.setAttribute("role", "region");
+        container.setAttribute("aria-label", "Toggle dark mode");
+      }
+      container.classList.add('quarto-color-scheme-toggle-container');
+      container.appendChild(toggle);
+      window.document.body.appendChild(container);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/samsteprojects\.github\.io\/ThePoliticalEconomyOfBitcoin\/");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
+  <div class="nav-page nav-page-previous">
+      <a href="../chapters/viability.html" class="pagination-link" aria-label="Economic utility, ecological costs and network viability">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-title">Economic utility, ecological costs and network viability</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../chapters/independent-accounts.html" class="pagination-link" aria-label="Model, accounting and protocol replays">
+        <span class="nav-page-text"><span class="chapter-title">Model, accounting and protocol replays</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

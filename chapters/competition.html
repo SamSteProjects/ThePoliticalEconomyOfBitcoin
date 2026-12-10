@@ -1,0 +1,1784 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en-US" xml:lang="en-US"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Competitive mining, costs and operating choices – The Political Economy of Bitcoin</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../chapters/hardware.html" rel="next">
+<link href="../chapters/valuation.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-f7d12de7824f121f72e1fd98ae57caee.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-475962721e4b543cb5aa9f9c5f6bd9c7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-f7d12de7824f121f72e1fd98ae57caee.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+<link rel="stylesheet" href="../styles/book.css">
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          toggle.setAttribute("aria-checked", alternate ? "true" : "false");
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455).
+    // Not run on load: stylesheets are set before first paint there, and
+    // scrolling would undo the scroll to a URL fragment (#14973).
+    // The one pixel nudge keeps the reader where they were.
+    const refreshSafariScrollbar = () => {
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        const scrollY = window.scrollY;
+        window.scrollTo(0, scrollY > 0 ? scrollY - 1 : 1);
+        setTimeout(() => {
+          window.scrollTo(0, scrollY);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      refreshSafariScrollbar();
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/competition.html">The industrial economy of Bitcoin</a></li><li class="breadcrumb-item"><a href="../chapters/competition.html"><span class="chapter-title">Competitive mining, costs and operating choices</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Site">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">The Political Economy of Bitcoin</a> 
+        <div class="sidebar-tools-main tools-wide">
+    <a href="https://github.com/SamSteProjects/ThePoliticalEconomyOfBitcoin" title="Source Code" class="quarto-navigation-tool px-1" aria-label="Source Code"><i class="bi bi-github"></i></a>
+    <div class="dropdown">
+      <a href="" title="Download" id="quarto-navigation-tool-dropdown-0" class="quarto-navigation-tool dropdown-toggle px-1" data-bs-toggle="dropdown" aria-expanded="false" role="link" aria-label="Download"><i class="bi bi-download"></i></a>
+      <ul class="dropdown-menu" aria-labelledby="quarto-navigation-tool-dropdown-0">
+          <li>
+            <a class="dropdown-item sidebar-tools-main-item" href="../the-political-economy-of-bitcoin-monograph.pdf">
+              <i class="bi bi-file-pdf pe-1"></i>
+            Download PDF
+            </a>
+          </li>
+          <li>
+            <a class="dropdown-item sidebar-tools-main-item" href="../the-political-economy-of-bitcoin-monograph.epub">
+              <i class="bi bi-journal pe-1"></i>
+            Download ePub
+            </a>
+          </li>
+      </ul>
+    </div>
+  <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode" aria-label="Toggle dark mode"><i class="bi"></i></button>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">The Political Economy of Bitcoin</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/literature.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Bitcoin in the economic literature</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/scope.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Evidence, scope, and reading plan</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/reader-summary.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Summary for general readers</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/edition-disclosure.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Authorship, assistance and review</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">Bitcoin as a monetary and economic institution</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/institution.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Bitcoin’s protocol and institutional architecture</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/history.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Monetary history, payments and units of account</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/authority.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Custody, beneficial ownership and mining-pool authority</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">Competing schools of economic thought</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/theory-intro.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Economic theories of Bitcoin</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/post-keynesian.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Post-Keynesian economics</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/austrian.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Austrian economics</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/marxian.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Marxian political economy</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/monetarism.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Monetarism</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/financial-economics.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Mainstream financial economics</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/institutional.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Institutional and evolutionary economics</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ecological-theory.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Ecological and biophysical economics</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/theoretical-synthesis.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Comparative mechanisms and falsifying evidence</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">Bitcoin and the global monetary economy</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/credit-accounts.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Private debt, financial transactions and global borrowing</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/credit-countries.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Credit vintages in the euro area, UK, Canada and Australia</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/bank-balance-sheets.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Central banks, balance sheets and funding facilities</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/offshore-dollar.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Dollar funding, international rates, FX and basis</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/market-claims.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Trusts, stablecoins, treasuries and derivatives</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-4-label">Bitcoin as a liquidity-sensitive asset</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/liquidity.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Global liquidity exposure, responses and forecasts</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/news.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Inflation, asset stress and policy announcement windows</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/valuation.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Adoption, scarcity, position data and Bitcoin’s relative value</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" aria-controls="quarto-sidebar-section-5" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-5-label">The industrial economy of Bitcoin</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/competition.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">Competitive mining, costs and operating choices</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/hardware.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">ASIC procurement, hardware states and equipment finance</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/issuer-evidence.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Riot, CleanSpark and MARA: work, costs and corporate accounts</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/workouts.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Core Scientific and Keel: insolvency and closure</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" aria-controls="quarto-sidebar-section-6" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-6-label">Ecological and biophysical economics</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-6" aria-labelledby="quarto-sidebar-section-6-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/physical-accounting.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Primary energy, conversion, exergy and physical inventories</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/electricity-markets.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Grid prices, behind-the-meter use and curtailment</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/fleet-rebound.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Fleet turnover and rebound under alternative closures</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" aria-controls="quarto-sidebar-section-7" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-7-label">The stock-flow consistent framework</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-7" aria-labelledby="quarto-sidebar-section-7-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/sfc-core.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Monetary accounts and the expanded-sector model</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/sfc-matrices.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Transaction flows, stocks and equity rollforwards</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/credit-regimes.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Settlement reserves and monetary-system closures</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/public-external.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Fiscal production, external trade and mining settlement</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" aria-controls="quarto-sidebar-section-8" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-8-label">Financial fragility and debt-deflation</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-8" aria-labelledby="quarto-sidebar-section-8-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/collateral.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Collateral, holder puts and settlement arrears</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/clearing.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Market depth, liquidations and derivative clearing</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/runs.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Celsius, stablecoin runs and financial contagion</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" aria-controls="quarto-sidebar-section-9" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-9-label">Dynamic numerical experiments</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-9" aria-labelledby="quarto-sidebar-section-9-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/anchors.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Calibration, cohort ranges and chronological validation</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/stress.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Financing, price stress and conditional trajectories</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/fees.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Halvings, fees, retarget timing and model reachability</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-10" aria-controls="quarto-sidebar-section-10" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-10-label">Long-run viability and comparative synthesis</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-10" aria-labelledby="quarto-sidebar-section-10-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/viability.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Economic utility, ecological costs and network viability</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/independent-core.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Evidence audit and research acceptance</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/independent-accounts.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Model, accounting and protocol replays</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/independent-market.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Market depth, intermediation and settlement replays</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/independent-macro.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Monetary, policy and credit vintage replays</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/independent-industry.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Industrial, power and equipment evidence replays</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/independent-fees.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Fee timing, exposure and queue forecast replays</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/independent-synthesis.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Research design, monetary services and viability audit</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/research-limitations.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Research Limitations, Unresolved Questions and Conditions for Falsification</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/data-rights.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Data rights, lineages and release vintages</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/archived-reproduction.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Archived study reproduction procedures</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/glossary.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Glossary and notation</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/references.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">References and archived editions</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/research-gates.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Research requirements and acceptance evidence</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../labs.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Economic laboratories</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/evidence-access.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Evidence access and redistribution</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul class="collapse">
+  <li><a href="#sec-wp044-025" id="toc-sec-wp044-025" class="nav-link active" data-scroll-target="#sec-wp044-025">Observed mining cost distributions and accounting boundaries</a></li>
+  <li><a href="#sec-wp044-040" id="toc-sec-wp044-040" class="nav-link" data-scroll-target="#sec-wp044-040">Competitive dispatch comparisons and joint mining holdouts</a></li>
+  <li><a href="#sec-wp044-074" id="toc-sec-wp044-074" class="nav-link" data-scroll-target="#sec-wp044-074">Observed mining industry</a></li>
+  <li><a href="#sec-wp044-075" id="toc-sec-wp044-075" class="nav-link" data-scroll-target="#sec-wp044-075">Additional miner coverage and electricity benchmarks</a></li>
+  <li><a href="#sec-wp044-076" id="toc-sec-wp044-076" class="nav-link" data-scroll-target="#sec-wp044-076">Operating release vintages, work and production</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/competition.html">The industrial economy of Bitcoin</a></li><li class="breadcrumb-item"><a href="../chapters/competition.html"><span class="chapter-title">Competitive mining, costs and operating choices</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span id="sec-competition" class="quarto-section-identifier"><span class="chapter-title">Competitive mining, costs and operating choices</span></span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>Market marks affect expected mining revenue. Operating, entry and shutdown choices also depend on power contracts, access to equipment and financing. The issuer comparisons show what can be learned separately from those expenditures and contractual arrangements.</p>
+<section id="sec-wp044-025" class="level2">
+<h2 class="anchored" data-anchor-id="sec-wp044-025">Observed mining cost distributions and accounting boundaries</h2>
+<p>The original miner panel separates reported electricity, curtailment credits, BTC produced, depreciation and financing across filings. This extension reports within-issuer ranges and quantiles on a common filing-quarter window from March 2025 through September 2026. Earlier available quarters are also tabulated by issuer and metric. It does not pool incompatible accounting lines into an industry cost curve. <a href="../chapters/competition.html#sec-wp044-074">Original issuer-quarter panel</a> · <a href="../chapters/competition.html#sec-wp044-075">Earlier evidence</a> · <a href="../chapters/hardware.html#sec-wp044-026">Recent miner cost and finance evidence</a></p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 15%">
+<col style="width: 21%">
+<col style="width: 21%">
+<col style="width: 21%">
+<col style="width: 21%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Reported measure in common-date sample</th>
+<th style="text-align: right;">Quarters</th>
+<th style="text-align: right;">Minimum, USD/BTC</th>
+<th style="text-align: right;">Median, USD/BTC</th>
+<th style="text-align: right;">Maximum, USD/BTC</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>CleanSpark owned-site electricity</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">42,656</td>
+<td style="text-align: right;">45,385</td>
+<td style="text-align: right;">52,463</td>
+</tr>
+<tr class="even">
+<td>Riot gross mining power</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">40,412</td>
+<td style="text-align: right;">46,313</td>
+<td style="text-align: right;">58,585</td>
+</tr>
+<tr class="odd">
+<td>Riot gross less reported power credits</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">30,657</td>
+<td style="text-align: right;">36,797</td>
+<td style="text-align: right;">49,128</td>
+</tr>
+<tr class="even">
+<td>MARA owned-site purchased electricity</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">33,735</td>
+<td style="text-align: right;">39,235</td>
+<td style="text-align: right;">48,611</td>
+</tr>
+</tbody>
+</table>
+<p>Riot’s power-credit treatment moves the median and the spread. It represents invoiced or recognized offsets and leaves the value of the next avoidable MWh under a particular tariff open. CleanSpark’s estimated electricity cost divides power by the owned BTC denominator. MARA has a distinct issuer-wide BTC count across owned and other channels. Dividing owned purchased energy by the wider denominator would place the median at $20,093 per BTC in this sample. The source’s owned denominator yields $39,235. The mismatch is preserved as a check on accounting perimeter. <a href="../chapters/evidence-access.html#ev-662a5cbabc169f">Observation-level filing references and formulas</a> · <a href="../chapters/evidence-access.html#ev-febf7a2b2cbc16">Within-issuer distribution values</a></p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../figures/02-observed-cost-dispersion.png" class="img-fluid figure-img"></p>
+<figcaption>Within-issuer costs for the common quarters. Lines span the sample minima and maxima, points are quarters, and diamonds are medians.</figcaption>
+</figure>
+</div>
+<p>The lower chart uses separate cost layers. CleanSpark’s reported owned-site revenue minus electricity, miner depreciation and directly reported miner financing has a median of −$5,170 per BTC and is negative in four of seven common quarters. Riot’s reported BTC production value minus reported segment cost and mining D&amp;A has a median of −$197 across the six available quarters and is negative in three. Neither subtraction adds all corporate overhead. Price and financial accounting can change the margin without changing immediate profitability at an hourly electricity decision. MARA’s reported aggregate mining revenue is not used for an owned-site margin where the matching numerator is missing.</p>
+<p>These are issuer and period observations. They support the original empirical dispersion comparison and preserve gross and net inputs for comparative calibrations. Comparable hours, contract opportunity costs, delivered work at the same sites and disclosed installed fleet would be needed to estimate site shutdown and capital-entry thresholds in a competitive model. <a href="../chapters/theoretical-synthesis.html#sec-wp044-039">Competitive model benchmark</a> · <a href="../chapters/electricity-markets.html#sec-wp044-080">Measured Greenidge wholesale quantities</a> · <a href="../chapters/evidence-access.html#ev-65b578f4588dd9">Replay</a></p>
+</section>
+<section id="sec-wp044-040" class="level2">
+<h2 class="anchored" data-anchor-id="sec-wp044-040">Competitive dispatch comparisons and joint mining holdouts</h2>
+<p>The original II.04 gate asks for a heterogeneous-cost free-entry and shutdown solution and comparison on matched data. IX.A asks for calibration to be frozen, complete joint outcomes to be held out, and a persistence benchmark. The archive supplies a conditional heterogeneous-cost solver and partial operating validation. This intake adds two calendar-aligned quarters of original Greenidge/Vulcan mining disclosures and discovers a directly distinguished CleanSpark mining-equipment cash series. The CleanSpark panel measures all six requested headings at a useful public-data resolution. The CleanSpark benchmark now includes two market-input versions of one frozen eight-output candidate with an independent replay. Neither version improves all outcomes in the two-quarter public sample.</p>
+<section id="sec-wp044-040-01" class="level3">
+<h3 class="anchored" data-anchor-id="sec-wp044-040-01">Sources and clocks</h3>
+<ul>
+<li>Use April 1 and July 1, 2026 as strict information cutoffs. All source publication dates used in the predictions strictly precede the relevant clock. The first full Greenidge quarterly operating panel available on April 1 was September 2025, and the latest on July 1 was March 2026. The 2025 annual report was published March 31 and is eligible for an inferred fourth-quarter sensitivity. Recovered market series observations are gated by the issuer’s filing date in this replay, even though independent daily market providers may have published more current observations. The fee calculation uses the 30 archived daily dated Bitcoin observations before the clock. Archive vintage comparability for those protocol fees is an assumption. <a href="https://www.sec.gov/Archives/edgar/data/1844971/000184497126000011/gree-20251231.htm">Greenidge FY2025</a> · <a href="https://www.sec.gov/Archives/edgar/data/1844971/000162828025051859/gree-20250930.htm">2025 Q3</a> · <a href="https://www.sec.gov/Archives/edgar/data/1844971/000162828026035547/gree-20260331.htm">2026 Q1</a></li>
+<li>Greenidge Q2 and Q3 original filings report company-owned mean active hashrate and company mining energy, BTC, revenue and incurred cost excluding depreciation and amortization. Hosting is presented in separate rows. Average market BTC price and network difficulty are different observations in the same original report. The original early filings print work on an implausible scale, including 578,130 under an EH/s label in Q2. Dividing those digits by one million is consistent with the stated roughly 1.0 EH/s installed company fleet and the later vintage’s rounded 0.8 EH/s 2025 comparison and 0.6 EH/s 2026Q3. The extraction preserves original scale and adds an explicit normalized value. The recent rounded 0.6 EH/s was used as published. <a href="https://www.sec.gov/Archives/edgar/data/1844971/000162828026057159/gree-20260630.htm">Greenidge 2026 Q2</a> · <a href="https://www.sec.gov/Archives/edgar/data/1844971/000162828026074207/gree-20260930.htm">Vulcan 2026 Q3</a></li>
+<li>CleanSpark separately reports payments on miners and mining equipment, including deposits, as a consolidated investing cash flow. Fiscal year-to-date values for December 2025 and March, June and September 2026 are $18.497m, $14.808m, $32.374m and $42.340m, respectively, with December at the fiscal year start in calendar 2025. The signed quarter change in March is an implied −$3.689m. The archive does not establish the reason for this sign. March independently reports positive $27.402m in miners acquired over six months. The latter documents a difference between timing of payments and recognition of mining assets. The held June and September incremental payments were $17.566m and $9.966m. Do not infer completed plant capital, capital per installed EH/s, or payments excluding deposits from this row. Exact locators and source hashes are persisted. <a href="https://www.sec.gov/Archives/edgar/data/827876/000119312526217036/clsk-20260331.htm">CleanSpark March 2026 filing</a></li>
+</ul>
+</section>
+<section id="sec-wp044-040-02" class="level3">
+<h3 class="anchored" data-anchor-id="sec-wp044-040-02">Exact II.04 benchmark and held dispatch diagnostic</h3>
+<p>The model-side source is the cost-stack solver in project iteration 01, epoch_equilibrium.py and COMPETITIVE_AND_GOLD.md. Its free-entry/shutdown comparator is conditional on expected protocol revenue and stated cost schedules. The fresh matched diagnostic isolates the operating decision for one owned fleet with 1 EH/s rated capacity. Holding opening difficulty and BTC price fixed, implied daily expected BTC per EH/s equals 86,400 × 10^18 divided by difficulty in levels × 2^32, multiplied by subsidy plus preclock fees per block. The cost proxy divides previously reported mining cost by previously delivered EH-days. The desired activity fraction is 0.5 plus the proportional return-on-cost gap divided by 0.58, clipped to the interval from zero to one. Daily realized activity moves 0.16 of the way toward that target. Those coefficients come from the project’s original parameter file. A fixed-work protocol forecast and observed-quarter persistence are paired with that dispatch rule. Cost and electricity remain linear in work within each prediction and the assumed observed intensities are constant. This diagnostic was designed retrospectively with deterministic dated rules. There is no contemporaneous forecast registration and the empirical test addresses incurred-cost dispatch.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 15%">
+<col style="width: 21%">
+<col style="width: 21%">
+<col style="width: 21%">
+<col style="width: 21%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Outcome</th>
+<th style="text-align: right;">Q2 2026 held</th>
+<th style="text-align: right;">Q3 2026 held</th>
+<th style="text-align: right;">Direct persistence MAE</th>
+<th style="text-align: right;">Incurred-cost dispatch MAE</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Owned active work, EH/s</td>
+<td style="text-align: right;">0.57813</td>
+<td style="text-align: right;">0.6</td>
+<td style="text-align: right;">0.12493</td>
+<td style="text-align: right;">0.48885</td>
+</tr>
+<tr class="even">
+<td>Company mining energy, MWh</td>
+<td style="text-align: right;">32,712</td>
+<td style="text-align: right;">34,357</td>
+<td style="text-align: right;">4,959</td>
+<td style="text-align: right;">22,215</td>
+</tr>
+<tr class="odd">
+<td>Company mining BTC</td>
+<td style="text-align: right;">24</td>
+<td style="text-align: right;">25</td>
+<td style="text-align: right;">6.04</td>
+<td style="text-align: right;">21.70</td>
+</tr>
+<tr class="even">
+<td>Mining revenue, USD millions</td>
+<td style="text-align: right;">1.685</td>
+<td style="text-align: right;">1.802</td>
+<td style="text-align: right;">1.244</td>
+<td style="text-align: right;">2.511</td>
+</tr>
+<tr class="odd">
+<td>Mining cost ex D&amp;A, USD millions</td>
+<td style="text-align: right;">2.738</td>
+<td style="text-align: right;">2.439</td>
+<td style="text-align: right;">0.554</td>
+<td style="text-align: right;">1.256</td>
+</tr>
+<tr class="even">
+<td>Common BTC price, USD</td>
+<td style="text-align: right;">71,750</td>
+<td style="text-align: right;">70,901</td>
+<td style="text-align: right;">24,236</td>
+<td style="text-align: right;">24,236</td>
+</tr>
+<tr class="odd">
+<td>Common network difficulty, trillions</td>
+<td style="text-align: right;">134.7</td>
+<td style="text-align: right;">128.4</td>
+<td style="text-align: right;">8.55</td>
+<td style="text-align: right;">8.55</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>March’s preclock incurred cost is $60,216 per EH-day and modeled subsidy-plus-fee revenue is $34,511 per EH-day. The rule projects desired work at zero and ends near zero in September. The company actually continued producing 25 BTC with a reported $637,000 mining gross deficit excluding depreciation and amortization. The comparable June gross deficit is $1.053 million on 24 BTC. The June filing identifies around 35 days of Dresden outage for switchgear replacement and maintenance. The September filing also discusses constraints, repair costs and hosting curtailment. Those separate scope, outage and contract effects can move work independently of the accounting signal. <a href="https://www.sec.gov/Archives/edgar/data/1844971/000162828026057159/gree-20260630.htm">June 2026 filing</a> · <a href="https://www.sec.gov/Archives/edgar/data/1844971/000162828026074207/gree-20260930.htm">September 2026 filing</a></li>
+<li>The eligible fiscal Q4 bridge uses annual minus filed nine-month flows, with day-weighted differences for mean price, difficulty and work. It moves the June dispatch work error to 0.072 EH/s versus 0.096 for inferred-Q4 persistence, while its 6,044 MWh energy error exceeds 2,827 MWh persistence. Consolidated PPE cash was $2.459m for all 2025 versus $2.477m in the previously filed nine-month 2025 statement. A simple subtraction gives −$18,000 and cannot recover a matched mine investment. The same broad line stands at $168,000 each of Q1, Q2 and Q3 fiscal 2026. Zero incremental published broad cash in June and September carries only the consolidated cash-line meaning. <a href="https://www.sec.gov/Archives/edgar/data/1844971/000184497126000011/gree-20251231.htm">FY2025 filing</a></li>
+<li>The demonstrated result disfavors lagged reported incurred cost as sufficient to govern shutdown. For the exact economic shutdown comparison, match avoidable cost, on-site alternative power revenue, contractual credit eligibility, capacity availability, expected fee and price information, and actual ownership-specific work. For free entry, include dated equipment and plant commitment, lead times, outside option and financing and sustained costs. Actual financial and restructuring evidence from Core Scientific supplies a different possible response to financing stress. It supplies no Greenidge counterfactual or tariff estimate.</li>
+</ul>
+<p>Disposition for II.04. Accept the conditional numerical equilibrium benchmark and matched rejection of the accounting-cost proxy. Retain a clearly named validation residual for the economic free-entry and shutdown interpretation. A small multi-operator public aggregate comparison cannot observe state-contingent, site-level opportunity costs or distinguish financial continuity, outage repair and marginal dispatch.</p>
+</section>
+<section id="sec-wp044-040-03" class="level3">
+<h3 class="anchored" data-anchor-id="sec-wp044-040-03">Exact IX.A and public capital bridge</h3>
+<p>CleanSpark now offers eight measured headings across both strict clocks. The outcomes are own mining BTC, mining revenue, self-mining electricity quantity and power bills, day-weighted public mean work, equipment cash payments including deposits, and the common price and difficulty proxy from the Greenidge filings. The latter two are paired market observations and have their own later release clocks. No outcome is benchmarked with current-period inputs. Energy and work are comparable at company quarter level, while meter attribution, hosting exceptions, intraquarter ownership and work overlap remain limits. The comparison uses published disclosures as targets and a reproducible persistence vector against the structural candidate presented below.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 21%">
+<col style="width: 28%">
+<col style="width: 28%">
+<col style="width: 21%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>CleanSpark held metric</th>
+<th style="text-align: right;">June actual</th>
+<th style="text-align: right;">September actual</th>
+<th>Persistence predictions</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Owned mean work, EH/s</td>
+<td style="text-align: right;">45.013</td>
+<td style="text-align: right;">37.651</td>
+<td>47.063 and 44.406</td>
+</tr>
+<tr class="even">
+<td>Self-mining electricity, GWh</td>
+<td style="text-align: right;">1,602.779</td>
+<td style="text-align: right;">1,352.650</td>
+<td>1,701.678 and 1,589.972</td>
+</tr>
+<tr class="odd">
+<td>Mining revenue, USD millions</td>
+<td style="text-align: right;">138.006</td>
+<td style="text-align: right;">120.940</td>
+<td>179.211 and 139.439</td>
+</tr>
+<tr class="even">
+<td>Mining BTC</td>
+<td style="text-align: right;">1,925</td>
+<td style="text-align: right;">1,708</td>
+<td>1,801.21 and 1,838.98</td>
+</tr>
+<tr class="odd">
+<td>Mining power spending, USD millions</td>
+<td style="text-align: right;">85.309</td>
+<td style="text-align: right;">79.337</td>
+<td>94.498 and 83.462</td>
+</tr>
+<tr class="even">
+<td>Mining equipment payments incl.&nbsp;deposits, USD millions</td>
+<td style="text-align: right;">17.566</td>
+<td style="text-align: right;">9.966</td>
+<td>18.296 and −3.771</td>
+</tr>
+</tbody>
+</table>
+<p>The two-quarter MAE in mining equipment payments is $7.233m for signed latest-quarter daily persistence and $68.463m for previous corresponding quarter levels. Additive separate broad fixed-asset payments are excluded. The observed 2026 June and September separate broad cash purchases of property and equipment were $6.098m and $237.643m excluding the disclosed miner payment line. The large difference in late-2026 development investment underscores the benefit of retaining both classifications.</p>
+<p>The archived two-quarter portfolio checks replay 126 predictions across Riot, CleanSpark and MARA. Riot Q4-adjusted work improves energy RMSE to 172.854 GWh against 194.641 GWh persistence but gross-power-cost RMSE deteriorates to $7.480m from $5.677m. The inherited gross cost floor rule has 10.987 EH/s work RMSE against 4.177 EH/s direct-work persistence. CleanSpark latest month work worsens quarter work RMSE to 6.179 EH/s from 4.991 EH/s and worsens electricity RMSE to 215.185 GWh from 181.800 GWh, while improving dollar power-cost RMSE to $5.398m from $7.122m. MARA reported owned power bills and portfolio output and nameplate cannot supply an equivalent owned energetic-work pair. Neither company cash PPE nor energy-exhibit dollars should take the place of the narrower published outcomes. Check the keyed in-scope and missing records and keep scopes separate when joining the variables.</p>
+<p>Disposition for IX.A. The original procedure is achieved in this scoped public holdout. One frozen model with two market-origin variants produces each required outcome for two held periods, and both variants use the same targets as persistence vectors. The failed cells remain in the scores. This evidence diagnoses candidate performance and does not validate network-wide investment or work, forecast identifiability, or the cash-to-commissioning bridge. Those stronger claims need more matched quarters, asset and meter identity, capacity additions and retirements by interval, financing, ownership changes and equipment payment and acceptance dates.</p>
+</section>
+<section id="sec-wp044-040-04" class="level3">
+<h3 class="anchored" data-anchor-id="sec-wp044-040-04">Replay</h3>
+<p>From the staged folder run python replay.py, python archive_join.py, then python cleanspark_investment.py, giving the Bitcoin project root as the first argument to each. Then run python joint_structural.py with the project root, python independent_joint_replay.py with no arguments, and python -B competitive_matched.py with the project root. Run locally without network for the scored artifacts. Python requires BeautifulSoup. The source manifest records archived SEC transport and hashes, and replay verifies ten capture artifacts. The main replay reports 56 prediction rows, the archive comparison 126 rows and 48 keyed scope/status rows, and the CleanSpark join reports 18 forecasts over 16 unique measured outcomes and two seasonal payment alternatives. The source hash and accession ledger identifies the original CleanSpark archive and directions. Earlier release files remain intact.</p>
+</section>
+<section id="sec-wp044-040-05" class="level3">
+<h3 class="anchored" data-anchor-id="sec-wp044-040-05">Frozen candidate specification and independent checks</h3>
+<p>The structural rules and numeric constants are fixed in joint_structural_manifest.json, with the original parameters, market data, opening filings, public observation ledger and model code independently hashed. The retrospective design uses a strict information clock and does not fit to held outcomes. The model starts from filed historical mean work and last disclosed month’s run rate as a proxy for feasible fleet capacity. Its site energy intensity and effective tariff are last eligible CleanSpark electricity and power bill divided by the corresponding delivered work and electricity. The archival $3,200 per EH-day other variable cost and 0.16 dispatch adjustment determine the operating fraction. A 0.0009 daily gross addition rate applies when operating utilization is over 70% and unit mining revenue exceeds 1.35 times assumed variable cost. The nameplate proxy changes with planned additions and 10% annual physical retirement. The original $14 million per EH/s rate values modeled new capacity, producing an equipment cash observation equation that assumes same-day payment and capacity recognition. Actual deposit timing, contract commitments, asset prices, financing and completion lags can break that identity. Structural draws omit those timing features.</p>
+<p>Both market variants hold external price and difficulty at the opening level. The first uses the latest eligible original Greenidge market aggregates. The second uses the 30 days ending the day before each cutoff. The daily-price sample is Coin Metrics archived PriceUSD, and daily difficulty is inferred from Coin Metrics hashrate and block count. Forecast and outcome sources differ for those market series. The inferred difficulty is algebraic and lacks an independent work measurement. The observed target for market price and difficulty remains the same filed quarter average. Both variants take opening-known fees, apply a constant 3.125 BTC subsidy, and derive production and revenue per EH-day from protocol difficulty. Short horizon loss of market share, facility outages and mining-accounting adjustments remain omitted. Daily source observations carry their recorded dates, without a claim that every provider-file revision was archived as it happened.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 26%">
+<col style="width: 26%">
+<col style="width: 26%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Matched two-quarter MAE</th>
+<th style="text-align: right;">Persistence with recent market inputs</th>
+<th style="text-align: right;">Candidate with recent markets</th>
+<th style="text-align: right;">Candidate with issuer-filed markets</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Price, USD</td>
+<td style="text-align: right;">5,010</td>
+<td style="text-align: right;">5,010</td>
+<td style="text-align: right;">24,236</td>
+</tr>
+<tr class="even">
+<td>Difficulty, trillions</td>
+<td style="text-align: right;">4.930</td>
+<td style="text-align: right;">4.930</td>
+<td style="text-align: right;">8.550</td>
+</tr>
+<tr class="odd">
+<td>Owned work, EH/s</td>
+<td style="text-align: right;">4.402</td>
+<td style="text-align: right;">5.155</td>
+<td style="text-align: right;">7.146</td>
+</tr>
+<tr class="even">
+<td>Owned electricity, GWh</td>
+<td style="text-align: right;">168.110</td>
+<td style="text-align: right;">170.346</td>
+<td style="text-align: right;">266.611</td>
+</tr>
+<tr class="odd">
+<td>Power cost, USD millions</td>
+<td style="text-align: right;">6.657</td>
+<td style="text-align: right;">3.278</td>
+<td style="text-align: right;">11.904</td>
+</tr>
+<tr class="even">
+<td>Production, BTC</td>
+<td style="text-align: right;">127.386</td>
+<td style="text-align: right;">241.992</td>
+<td style="text-align: right;">259.396</td>
+</tr>
+<tr class="odd">
+<td>Mining revenue, USD millions</td>
+<td style="text-align: right;">29.852</td>
+<td style="text-align: right;">11.116</td>
+<td style="text-align: right;">70.193</td>
+</tr>
+<tr class="even">
+<td>Mining equipment cash, USD millions</td>
+<td style="text-align: right;">7.233</td>
+<td style="text-align: right;">13.766</td>
+<td style="text-align: right;">42.222</td>
+</tr>
+</tbody>
+</table>
+<p>The structural recent-market case predicts zero equipment cash in both quarters, and the issuer-origin structural case predicts $55.555m and $56.422m. The actual $17.566m and $9.966m sit between the two structural branches. Both share fee, engineering and decision coefficients. Opening market values alone move investment across the dispatch and investment thresholds. Persistence beats both model variants on delivered work, physical electricity, produced BTC and equipment cash. Holding central market values fixed across comparison methods clarifies which differences arise from the conditional firm mechanism. The separate arithmetic replay derives cumulative work and gross capital from a geometric closed form and verifies 366 daily stock records, all 32 structural target scores and 64 common-target method cells.</p>
+<p>The directly matched II.04 comparator calls the already archived exact fixed-difficulty merit-order function in iterations/01/theory/competitive.py. Two equal 0.5 EH/s Greenidge fleet blocks have incurred-cost proxy values equally spaced around the filed mean by 0%, 20% or 40%. The equal ownership shares and dispersion are sensitivity assumptions. Independent arithmetic verifies both allocation inequalities and the original capital recovery formula over twelve cases. The September quoted-market and recent-market paths both reject keeping even the assumed cheap capacity throughout that dispersion grid and predict zero. September actually reports 0.6 EH/s and 25 BTC. June predicts 1.0 EH/s from the filing origin at all assumed spreads and 0, 0.5 and 0.5 with recent markets as assumed spread rises against 0.57813 observed. On the recent daily market path, retaining any work in September with the proxy threshold requires a low-cost block at least about 50% below the opening incurred mean. Under the issuer-filing benchmark it requires just over 42.7%. These are model-implied distances from an average accounting proxy. The actual avoided portion and within-fleet distribution are not disclosed. Adding the original 9% five-year hardware annuity of approximately $9,861 per EH-day leaves the proxy marginal entrant unprofitable in all September cases, while the June entry sign changes across market origin and dispersion. No public site data match those modeled project-specific entry thresholds to contractually feasible additions.</p>
+<p><a href="../chapters/evidence-access.html#ev-d75200cfe1f75b">Scored structural and persistence outcomes</a> · <a href="../chapters/evidence-access.html#ev-2e6d868b1a4309">Daily structural transitions</a> · <a href="../chapters/evidence-access.html#ev-d688e603a645d1">Model and input hashes</a> · <a href="../chapters/evidence-access.html#ev-71473d0bc3cf41">Competitive comparator</a> · <a href="../chapters/evidence-access.html#ev-90ad9b6cdf00e1">Original filing receipts</a> · <a href="../chapters/evidence-access.html#ev-470fb5838eac95">Equipment observations</a>.</p>
+</section>
+</section>
+<section id="sec-wp044-074" class="level2">
+<h2 class="anchored" data-anchor-id="sec-wp044-074">Observed mining industry</h2>
+<p>The panel uses 24 original 10-K and 10-Q filings for Riot, CleanSpark and MARA. Three December 2024 filings provide reference stocks; the analytical panel covers 21 issuer-quarters from March 2025 to September 2026. All SEC inputs are cached below this directory. <a href="../chapters/evidence-access.html#ev-c3f06836b6060e">Filing dates and accessions</a> identify the original filing available at each origin. <a href="../chapters/evidence-access.html#ev-761b73d443e8a6">Source facts</a> retain reported precision, source table and column, furnishing a trace from the facts through the <a href="../chapters/evidence-access.html#ev-5fd7bf5c942a76">panel</a>. <a href="../chapters/evidence-access.html#ev-7dc3e4c87cc59a">Coverage</a> reports the missing target cells. Consolidated PP&amp;E cash purchases can include non-mining operations, and separate asset acquisitions usually sit outside that line. Miner cash purchases and deposits, depreciation, and changes in deployed capacity have distinct timing.</p>
+<ul>
+<li>Riot delivers a quarter-average work measure. Its June 2026 form reports 37.2 EH/s delivered, 44.4 EH/s deployed at quarter end, 1,587 BTC, $73.499 million gross power expense and $10.054 million curtailment credits. Gross expense less credits is $63.445 million, before other mining costs. The March 2025 table calls the capacity measure deployed, but its footnote indicates a period average. That capacity observation is outside the holdout origin inputs. <a href="https://www.sec.gov/Archives/edgar/data/1167419/000110465926093448/riot-20260630x10q.htm">Riot June 2026 Form 10-Q</a>.</li>
+<li>CleanSpark reports electricity on an owned-facilities basis. June 2026 use was 1,602,779,051 kWh and expense was $85.309 million. Its 42.6 EH/s is a final-month operating average. September fiscal year-end quarterly flows use full-year less first-nine-month totals. Its September 2026 annual report separately discloses 7,253 gross owned BTC and 7,236 BTC after pool fees for the year. BTC used in the panel follows the named filing table and its vintage, with no conversion from network to pool-net output. <a href="https://www.sec.gov/Archives/edgar/data/827876/000119312526338382/clsk-20260630.htm">CleanSpark June 2026 Form 10-Q</a>, <a href="https://www.sec.gov/Archives/edgar/data/827876/000119312526476040/clsk-20260930.htm">CleanSpark FY2026 Form 10-K</a>.</li>
+<li>MARA reports energized nameplate and issuer-wide and owned-site BTC separately. Its June 2026 filing reports 70.3 energized EH/s, 2,422 issuer-wide BTC, 1,260 owned BTC and $48.750 million in purchased energy. Third-party hosting and other energy expense is a separate line. Its September balance sheet shows 19,260 BTC receivable. The same-date shareholder letter resolves this into 17,852 pledged plus 1,408 loaned, separate from 14,752 unrestricted units. Do not apply the split to other quarters without the relevant disclosure. <a href="https://www.sec.gov/Archives/edgar/data/1507605/000150760526000022/mara-20260630.htm">MARA June 2026 Form 10-Q</a>, <a href="https://www.sec.gov/Archives/edgar/data/1507605/000150760526000028/mara-20260930.htm">MARA September 2026 Form 10-Q</a>, <a href="https://www.sec.gov/Archives/edgar/data/1507605/000150760526000026/q326shareholderletter.htm">MARA September shareholder letter</a>.</li>
+</ul>
+<section id="sec-wp044-074-01" class="level3">
+<h3 class="anchored" data-anchor-id="sec-wp044-074-01">Compared on the two held quarters</h3>
+<p>The forecasts start on April 1 and July 1, 2026. In each case the last quarter with an available original filing ended two quarters before the target. Only the original revision of each issuer filing supplies a predictor. Network work and hashprice use the prior 30 complete UTC days of the frozen Coin Metrics revision. The original dispatch shape is used as a static, one-cohort transfer function here. The separate archived baseline audit reproduces the dynamic 180-day network paths. The miner forecast uses the original middle-cohort fleet efficiency, overhead and variable cost, with an expense-implied tariff. Such a tariff cannot identify marginal curtailment revenue or hourly input costs. BTC-per-unit-work is adjusted from the 2025 observations. No model selection follows the comparison.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 26%">
+<col style="width: 26%">
+<col style="width: 26%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Riot forecast</th>
+<th style="text-align: right;">Delivered EH/s RMSE</th>
+<th style="text-align: right;">BTC RMSE</th>
+<th style="text-align: right;">Gross power expense RMSE in USD millions</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Filing-lagged persistence</td>
+<td style="text-align: right;">4.17</td>
+<td style="text-align: right;">217.00</td>
+<td style="text-align: right;">0.826</td>
+</tr>
+<tr class="even">
+<td>Latest constant capacity</td>
+<td style="text-align: right;">4.55</td>
+<td style="text-align: right;">169.32</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="odd">
+<td>Original-floor transfer function</td>
+<td style="text-align: right;">10.99</td>
+<td style="text-align: right;">501.54</td>
+<td style="text-align: right;">14.54</td>
+</tr>
+<tr class="even">
+<td>Original transfer function with zero floor</td>
+<td style="text-align: right;">10.99</td>
+<td style="text-align: right;">501.54</td>
+<td style="text-align: right;">14.54</td>
+</tr>
+<tr class="odd">
+<td>Threshold with re-entry band</td>
+<td style="text-align: right;">5.35</td>
+<td style="text-align: right;">238.35</td>
+<td style="text-align: right;">10.22</td>
+</tr>
+<tr class="even">
+<td>Smooth heterogeneous zero-floor response</td>
+<td style="text-align: right;">10.75</td>
+<td style="text-align: right;">487.24</td>
+<td style="text-align: right;">13.88</td>
+</tr>
+</tbody>
+</table>
+<p>Persistence won for delivered work and gross power spending. Constant deployed capacity and lagged network reward yield scored best for Riot BTC within this comparison. The original floor never bound at the two Riot forecast origins. The three dispatch rules were beaten by an unfit benchmark for each available target. With two quarters from one issuer this ranking supplies a specific model failure and no reliable population ranking. Mine work, engineering electricity, and gross modeled power expense reconcile by construction. The holdout has no independently observed Riot electricity target for these same forecast cells.</p>
+<p>CleanSpark owned kWh has two observed targets. Its persistence RMSE is 181.8 million kWh; its power expense persistence RMSE is $7.12 million. MARA purchased energy persistence RMSE is $1.98 million. Quarter cash PP&amp;E persistence RMSE is $142.50 million for CleanSpark, $104.86 million for MARA and $50.48 million for Riot. This measures how poor a simple investment benchmark can be when scope includes data-centre investment. It does not validate an ASIC buying rule. Missing miner-specific investment, missing capacity for CleanSpark, missing MARA delivered work, and any numerator with a different scope cannot be inferred from a different target. Filed quarters alone cannot identify dispatch/re-entry speed or the distribution of hourly short-run opportunity costs.</p>
+</section>
+<section id="sec-wp044-074-02" class="level3">
+<h3 class="anchored" data-anchor-id="sec-wp044-074-02">Reproduction</h3>
+<p>With Python and Beautiful Soup, run <code>python filing_tables.py</code>, <code>python miner_panel.py</code>, then <code>python score_miners.py</code> from this directory. Existing rows and outputs use the cached original public filings; network access and an SEC User-Agent contact are needed only for a fresh fetch. The CSV parsers keep unavailable values empty. True disclosed zeros remain zero. Company metric names, reporting vintage and units qualify cross-firm comparisons. An identical short label can have a different issuer boundary.</p>
+<p>Next evidence required for broad validation includes matched site and time observations of installed and operating work, fleet efficiency, contractual gross electricity and any dispatch compensation, plus miner-specific equipment receipts and cash commitments. At firm-quarter resolution, report the observed aggregates and their bounds even if those site records cannot be obtained.</p>
+</section>
+</section>
+<section id="sec-wp044-075" class="level2">
+<h2 class="anchored" data-anchor-id="sec-wp044-075">Additional miner coverage and electricity benchmarks</h2>
+<p>The comparison adds 21 original filings from the iteration 03 source archive, one per issuer-quarter from March 2023 through September 2024. With the 24 already archived, the files now span 45 company-period records. The narrower earlier schema stores only specifically checked outcomes. CleanSpark yields seven owned-facility kWh and expense observations. MARA reports seven energized nameplate cells and five quarter-average operational observations in the earlier files; the later holdout reports energized capacity on its available comparison table. Riot yields one comparable operating average under the earlier original-report mapping, September 2024 (16.7 EH/s). Its 28.2 EH/s potential work in that report is averaged deployed capacity rather than the ending nameplate. Its June 2024 cost and production table uses six months and cannot be carried into a quarter directly. <a href="https://www.sec.gov/Archives/edgar/data/1167419/000155837024014179/riot-20240930x10q.htm">Riot September 2024 original filing</a>, <a href="https://www.sec.gov/Archives/edgar/data/1507605/000162828024047148/mara-20240930.htm">MARA September 2024 original filing</a>.</p>
+<p>The extraction retains issuer-period, source row, original SEC date, document, units and as-reported values. Raw files remain separate from later originals and the previously scored miner-quarter panel. A field skipped for time-basis or definition differences remains empty. Earlier observed quarterly work at MARA demonstrates that comparable observations can exist during one reporting regime and disappear after a disclosure change.</p>
+<p>A small retrospective exercise uses measured CleanSpark kWh. At the start of each target quarter, forecasts can only use previously filed original data. Both benchmarks forecast constant daily use from the available reference. Persistence uses the latest filed measurement. The seasonal benchmark uses the same quarter in the most recent filed calendar year. Across five additional retrospective tests ending March 2025 through March 2026, persistent RMSE is 285.8 million kWh versus 626.0 million kWh for the seasonal comparison. On the original two held quarters, the figures are 181.8 and 203.8 million kWh, while the seasonal forecast has lower absolute error (146.3 versus 168.1 million kWh). Growth in deployed facilities and different reporting scopes make the seasonal benchmark fragile. Neither comparison measures electricity-response elasticity.</p>
+<p>The earlier filing pass does not create joint site data. Riot ended its monthly operational releases after December 2025 and began announcing quarterly production. The first Q1 2026 operational release was April 2, after the April 1 strict forecast cut. A separately defined post-origin nowcast could use it. It would answer a different timing question. A finer model test still needs comparable measured utilization and cost histories on facilities that operated under the stated power contracts. <a href="https://www.globenewswire.com/news-release/2026/01/06/3213697/0/en/Riot-Announces-December-2025-Production-and-Operations-Updates.html">Riot final monthly release</a>, <a href="https://finviz.com/news/342283/riot-announces-first-quarter-2026-production-and-operations-updates">Riot first quarterly operational release</a>.</p>
+<p>From this folder run ‘python build_earlier.py’ followed by ‘python early_scores.py’. Tables use cached sources. ‘python fetch_earlier.py’ refreshes missing filings only, with a public SEC User-Agent.</p>
+</section>
+<section id="sec-wp044-076" class="level2">
+<h2 class="anchored" data-anchor-id="sec-wp044-076">Operating release vintages, work and production</h2>
+<p>The original miner holdout used only filings and froze April 1 and July 1, 2026 as forecast origins. The new comparison caches 34 original operating releases for Riot, CleanSpark and MARA. Nine more original CleanSpark releases form a separate 2025 training supplement. Each extracted figure links to the date, literal figure, row, document and SHA-256. A report with a date but no verified timestamp must precede the origin date. A separate nowcast uses releases published before April 9 and July 9. It forecasts the same two full quarters, including the opening days that have already elapsed, with no reported target-period observations at that time. <a href="../chapters/evidence-access.html#ev-98ab91eb3750b4">Primary-source index</a>, <a href="../chapters/evidence-access.html#ev-a3eb7f88f7f3f0">extraction</a>, <a href="../chapters/evidence-access.html#ev-8bd7ff12177a53">locked design</a>.</p>
+<p>A Bloomberg or pool-implied aggregate cannot change a company’s known disclosure date. Riot announced the end of its monthly reporting in January 2026 and released its first 2026 quarterly operating results on April 2. CleanSpark reported March and June on April 7 and July 7. Its September release announced the end of monthly reporting, so the estimated information benefit cannot be carried forward automatically. MARA’s September 2025 shareholder letter moved production reporting to quarterly. Its May 11 and August 6, 2026 letters do not precede either early-quarter nowcast for the most recently closed quarter. <a href="https://www.riotplatforms.com/riot-announces-december-2025-production-and-operations-updates/">Riot last monthly update</a>, <a href="https://www.riotplatforms.com/riot-announces-first-quarter-2026-production-and-operations-updates/">Riot first quarterly operating update</a>, <a href="https://investors.cleanspark.com/news/news-details/2026/CleanSpark-Releases-March-2026-Operational-Update/default.aspx">CleanSpark March</a>, <a href="https://investors.cleanspark.com/news/news-details/2026/CleanSpark-Releases-June-2026-Operational-Update/default.aspx">CleanSpark June</a>, <a href="https://investors.cleanspark.com/news/news-details/2026/CleanSpark-Releases-September-2026-Operational-Update/default.aspx">CleanSpark final monthly update</a>, <a href="https://ir.mara.com/sec-filings/all-sec-filings/content/0001507605-25-000026/q325shareholderletter.htm">MARA reporting change</a>.</p>
+<section id="sec-wp044-076-01" class="level3">
+<h3 class="anchored" data-anchor-id="sec-wp044-076-01">Matched holdout</h3>
+<p>The comparisons use persistence of the most recent comparable reported measure. BTC is divided by the number of days in the source period and then scaled to the target quarter. Reported average work for a full quarter can come from three consecutive monthly averages weighted by calendar days. This requires all three reports. A calendar quarter’s terminal-month activity is a different outcome. A separate forecast uses the most recent available monthly average or daily production. Published revisions and reporting differences are preserved. Riot’s 2025Q2 monthlies imply 30.214 EH/s, while the original 10-Q reports 31.7 EH/s. The difference of 1.486 EH/s exceeds plausible monthly rounding. The documented published measures are retained separately because no underlying work series resolves the revision or measurement basis. CleanSpark quarter BTC sums reconcile to the 2026Q1–Q3 owned-site numbers in the original filings. Riot’s Q4 2025 unaudited monthly releases sum to 1,325 BTC while the original filing-based quarterly calculation gives 1,324. <a href="../chapters/evidence-access.html#ev-9e91c7e72ee0c5">Release-to-filing reconciliation</a>, <a href="https://www.sec.gov/Archives/edgar/data/1167419/000155837025009896/riot-20250630x10q.htm">Riot 2025Q2 filing</a>, <a href="https://www.sec.gov/Archives/edgar/data/827876/000119312526338382/clsk-20260630.htm">CleanSpark 2026Q2 filing</a>.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 26%">
+<col style="width: 26%">
+<col style="width: 26%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Issuer and target</th>
+<th style="text-align: right;">Filing-only RMSE</th>
+<th style="text-align: right;">Release-aware at opening</th>
+<th style="text-align: right;">Release-aware by day 9</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Riot average work, EH/s</td>
+<td style="text-align: right;">4.17</td>
+<td style="text-align: right;">2.11</td>
+<td style="text-align: right;">0.58</td>
+</tr>
+<tr class="even">
+<td>Riot self-mined production, BTC</td>
+<td style="text-align: right;">217.00</td>
+<td style="text-align: right;">217.00</td>
+<td style="text-align: right;">115.68</td>
+</tr>
+<tr class="odd">
+<td>CleanSpark final-month work, EH/s</td>
+<td style="text-align: right;">8.60</td>
+<td style="text-align: right;">8.60</td>
+<td style="text-align: right;">5.73</td>
+</tr>
+<tr class="even">
+<td>CleanSpark owned-site production, BTC</td>
+<td style="text-align: right;">127.44</td>
+<td style="text-align: right;">127.44</td>
+<td style="text-align: right;">184.33</td>
+</tr>
+<tr class="odd">
+<td>MARA company-wide production, BTC</td>
+<td style="text-align: right;">308.11</td>
+<td style="text-align: right;">308.11</td>
+<td style="text-align: right;">308.11</td>
+</tr>
+</tbody>
+</table>
+<p>Each score uses the same two held target quarters. Availability improves some predictions and worsens CleanSpark’s quarter-BTC persistence. The latest-month-only CleanSpark comparison had a day-9 BTC RMSE of 123.78 and a strict-origin RMSE of 208.00. MARA’s latest monthly production happened to beat stale filing persistence by RMSE, but that report was seven to nine months old at the two origins. It does not solve the cadence gap. No release supplied a new measured electricity, expenditure or investment predictor in comparable units. MARA’s September 2026 total includes 30 BTC attributed to its share of an equity-method investee, as specified in its supplemental production disclosure. No same-scope delivered-work target was recovered for MARA in these holdouts. <a href="../chapters/evidence-access.html#ev-f2e0cfd17aec15">All forecast cells</a>, <a href="../chapters/evidence-access.html#ev-c5e09d3cf566c8">paired scores and age</a>.</p>
+<p><a href="../chapters/evidence-access.html#wp-figure-14">Two reporting clocks and observed work and production for Riot and CleanSpark</a></p>
+</section>
+<section id="sec-wp044-076-02" class="level3">
+<h3 class="anchored" data-anchor-id="sec-wp044-076-02">Work-to-production translation</h3>
+<p>A separate model multiplies latest dated company work by the last 30 complete days of network BTC per unit of aggregate work and the target’s calendar days. The provider’s daily hashrate is in TH/s. Division by one million turns the sum into EH/s-days. Network reward is issued BTC plus reported block fees. Training uses 12 paired months per issuer in 2025. Measured company production divided by the resulting estimated share of network production gives a multiplier close to one for both issuers. All 24 ratios are between 0.9968 and 1.0017. Hashrate estimation, pool yields and issuer reporting can share the same underlying work-to-payment accounting. The ratio is an arithmetic bridge and cannot corroborate independent machine operation, true marginal work effort or network cost. <a href="../chapters/evidence-access.html#ev-644fc17c6794a9">Training inputs</a>, <a href="../chapters/evidence-access.html#ev-e4c0a83ef0f303">forecasts</a>.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 26%">
+<col style="width: 26%">
+<col style="width: 26%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Sample and clock</th>
+<th style="text-align: right;">Production persistence RMSE, BTC</th>
+<th style="text-align: right;">Uncalibrated work translation</th>
+<th style="text-align: right;">Calibrated work translation</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>CleanSpark 8 months, strict</td>
+<td style="text-align: right;">49.36</td>
+<td style="text-align: right;">52.69</td>
+<td style="text-align: right;">52.42</td>
+</tr>
+<tr class="even">
+<td>CleanSpark 8 months, day 9</td>
+<td style="text-align: right;">33.84</td>
+<td style="text-align: right;">33.60</td>
+<td style="text-align: right;">33.46</td>
+</tr>
+<tr class="odd">
+<td>CleanSpark 2 quarters, strict</td>
+<td style="text-align: right;">208.00</td>
+<td style="text-align: right;">262.57</td>
+<td style="text-align: right;">261.76</td>
+</tr>
+<tr class="even">
+<td>CleanSpark 2 quarters, day 9</td>
+<td style="text-align: right;">123.78</td>
+<td style="text-align: right;">137.99</td>
+<td style="text-align: right;">136.32</td>
+</tr>
+<tr class="odd">
+<td>Riot 2 quarters, strict</td>
+<td style="text-align: right;">191.37</td>
+<td style="text-align: right;">115.80</td>
+<td style="text-align: right;">117.07</td>
+</tr>
+<tr class="even">
+<td>Riot 2 quarters, day 9</td>
+<td style="text-align: right;">115.68</td>
+<td style="text-align: right;">55.78</td>
+<td style="text-align: right;">57.12</td>
+</tr>
+</tbody>
+</table>
+<p>Quarter persistence in this table uses the latest individual eligible operating report, which can be monthly. The previous table uses the filing only or latest complete quarter and answers a different question. The work-to-BTC link predicts Riot better on the two dates and does not establish consistent improvement for CleanSpark. The remaining work-input error is illustrated with realized target work in an explicitly ex post diagnostic. It does not enter any reported forecast comparison.</p>
+</section>
+<section id="sec-wp044-076-03" class="level3">
+<h3 class="anchored" data-anchor-id="sec-wp044-076-03">Riot dispatch with observed opening inputs</h3>
+<p>For 12 monthly training periods the ratio of average operating work to month-end nameplate is a proxy for activity, affected by capacity additions and outages. The expense signal uses the stated <strong>net</strong> tariff with the archived power overhead and variable operating cost. It is only a conditional signal. It does not measure the power bill or underutilization caused by market prices. The fitted slope of the activity proxy on the relative margin proxy is −0.040 before imposing nonnegativity, and zero with that restriction. On the four tested origins all four legacy merit responses choose full available capacity under the lower disclosed net-cost proxy. Their strict and day-9 work RMSEs are 4.55 and 5.82 EH/s. Holding the most recent reported work, regardless of publication frequency, yields 1.63 and 0.58 EH/s. The calibrated median activity gives 2.52 and 0.81 EH/s, with BTC RMSE 146.49 and 34.10. Latest work yields BTC RMSE 117.07 and 57.12 under the same network translation. The most useful model depends on the measurement objective. The net-tariff signal and apparent null slope do not identify a shutdown or re-entry cost distribution. <a href="../chapters/evidence-access.html#ev-f8c073eb507671">Dispatch forecast cells</a>, <a href="../chapters/evidence-access.html#ev-87f4666c4ae7e8">calibration</a>, <a href="../chapters/evidence-access.html#ev-01b073b270cef0">cost and input clocks</a>.</p>
+</section>
+<section id="sec-wp044-076-04" class="level3">
+<h3 class="anchored" data-anchor-id="sec-wp044-076-04">MARA Pool as an alternative disclosure signal</h3>
+<p>The provider’s historical endpoint labels each week by its ending UTC Monday. It estimates the named pool’s work by multiplying network work by the fraction of blocks attributed to that pool. That statistic can be read as a pool-tagged reward signal. Pool attribution does not identify the beneficial miner, a third-party payment, or company work outside the pool. The quarterly diagnostic includes only complete weeks, 84 of 90–92 days per quarter. It assigns the pool its observed block share of gross network BTC and scales the covered daily rate to a full-quarter equivalent. This makes proportional fees an assumption. <a href="../chapters/evidence-access.html#ev-b2848651b960b3">Archived historical series</a>, <a href="https://github.com/mempool/mempool/blob/master/backend/src/api/mining/mining.ts#L2345">provider indexing code</a>, <a href="https://ir.mara.com/sec-filings/all-sec-filings/content/0001507605-26-000007/0001507605-26-000007.pdf#page=83">MARA accounting for participation in other pools</a>.</p>
+<p>The 2025 issuer totals were 6.5–9.9% higher than the pool-based equivalent. The held-period differences were 9.7% and 10.5%. A forecast using the latest four completed weeks has strict-origin RMSE of 255 BTC, or 305 BTC with a fixed 2025 company-to-pool calibration. Filing persistence gives 308 BTC. The day-9 pool variants have RMSEs of 406 and 431 BTC, worse than the unchanged 308 BTC filing benchmark. By day 9 a completed weekly bin can include early target-quarter blocks, so this test is a nowcast. Historical provider attribution is reconstructed, not a real-time provider vintage. The independent series permits an observed-pool comparison, with no dependable improvement for corporate production at this sample size. <a href="../chapters/evidence-access.html#ev-30d77993f2f0d4">Full-quarter bridge</a>, <a href="../chapters/evidence-access.html#ev-c7ea81708a2dc5">dated forecast cells</a>, <a href="../chapters/evidence-access.html#ev-5c95c9ea141e55">paired scores</a>.</p>
+</section>
+<section id="sec-wp044-076-05" class="level3">
+<h3 class="anchored" data-anchor-id="sec-wp044-076-05">Reproduction and limits</h3>
+<p>From the extraction root run the scripts in this order. Original raw inputs are cached. The source registry lists the retrieval endpoints.</p>
+<pre><code>python iterations/04/operating-releases/extract_releases.py
+python iterations/04/operating-releases/asof_operating.py
+python iterations/04/operating-releases/audit_asof.py
+python iterations/04/operating-releases/extract_training.py
+python iterations/04/operating-releases/work_to_btc.py
+python iterations/04/operating-releases/riot_dispatch.py
+python iterations/04/operating-releases/audit_translation.py
+python iterations/04/operating-releases/plot_releases.py
+python iterations/04/operating-releases/mara_pool.py</code></pre>
+<p>The independent scalar audit checks all fitted ratios, input dates and computed scores. The auditable ledger documents the held-out dating and useful counterexamples. Joint calibration of site work, power price, load and commissioning still needs data at the same site and time boundary.</p>
+
+
+</section>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const toggle = window.document.createElement('button');
+      toggle.type = "button";
+      toggle.setAttribute("role", "switch");
+      toggle.setAttribute("aria-checked", "false");
+      toggle.classList.add('top-right');
+      toggle.classList.add('quarto-color-scheme-toggle');
+      toggle.setAttribute("aria-label", "Toggle dark mode");
+      toggle.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      toggle.appendChild(i);
+      // Put the toggle in a landmark of its own, so that landmark navigation
+      // can reach it.
+      //
+      // The container is always a fresh direct child of body, and the toggle is
+      // never moved into page furniture that the theme or the author controls.
+      // The toggle is positioned against the page, so any ancestor that
+      // establishes a containing block captures it: a positioned element or a
+      // grid for position: absolute, and transform, filter, will-change or
+      // contain for position: fixed. A direct child of body has none of these
+      // to inherit, and the shift when one appears is silent and visual.
+      //
+      // ARIA says a document should have at most one banner, and axe reports a
+      // duplicate whether or not the banners carry distinct labels. So use a
+      // header when the page has no banner yet, and a named region otherwise.
+      //
+      // A header is a banner wherever it sits, unless it is inside sectioning
+      // content, so this cannot just look at the children of body: a custom
+      // page layout wraps the title block header in a plain div. An explicit
+      // role="banner" always counts.
+      const sectioning = 'article, aside, main, nav, section, [role="article"], [role="complementary"], [role="main"], [role="navigation"], [role="region"]';
+      const hasBanner = Array.from(
+        window.document.querySelectorAll('header:not([role]), [role="banner"]')
+      ).some(function(el) {
+        return el.hasAttribute("role") || el.closest(sectioning) === null;
+      });
+      const container = window.document.createElement(hasBanner ? "div" : "header");
+      if (hasBanner) {
+        container.setAttribute("role", "region");
+        container.setAttribute("aria-label", "Toggle dark mode");
+      }
+      container.classList.add('quarto-color-scheme-toggle-container');
+      container.appendChild(toggle);
+      window.document.body.appendChild(container);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/samsteprojects\.github\.io\/ThePoliticalEconomyOfBitcoin\/");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
+  <div class="nav-page nav-page-previous">
+      <a href="../chapters/valuation.html" class="pagination-link" aria-label="Adoption, scarcity, position data and Bitcoin’s relative value">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-title">Adoption, scarcity, position data and Bitcoin’s relative value</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../chapters/hardware.html" class="pagination-link" aria-label="ASIC procurement, hardware states and equipment finance">
+        <span class="nav-page-text"><span class="chapter-title">ASIC procurement, hardware states and equipment finance</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

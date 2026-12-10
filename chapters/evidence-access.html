@@ -1,0 +1,2033 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en-US" xml:lang="en-US"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Evidence access and redistribution – The Political Economy of Bitcoin</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../labs.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-f7d12de7824f121f72e1fd98ae57caee.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-475962721e4b543cb5aa9f9c5f6bd9c7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-f7d12de7824f121f72e1fd98ae57caee.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+<link rel="stylesheet" href="../styles/book.css">
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          toggle.setAttribute("aria-checked", alternate ? "true" : "false");
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455).
+    // Not run on load: stylesheets are set before first paint there, and
+    // scrolling would undo the scroll to a URL fragment (#14973).
+    // The one pixel nudge keeps the reader where they were.
+    const refreshSafariScrollbar = () => {
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        const scrollY = window.scrollY;
+        window.scrollTo(0, scrollY > 0 ? scrollY - 1 : 1);
+        setTimeout(() => {
+          window.scrollTo(0, scrollY);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      refreshSafariScrollbar();
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/evidence-access.html"><span class="chapter-title">Evidence access and redistribution</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Site">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">The Political Economy of Bitcoin</a> 
+        <div class="sidebar-tools-main tools-wide">
+    <a href="https://github.com/SamSteProjects/ThePoliticalEconomyOfBitcoin" title="Source Code" class="quarto-navigation-tool px-1" aria-label="Source Code"><i class="bi bi-github"></i></a>
+    <div class="dropdown">
+      <a href="" title="Download" id="quarto-navigation-tool-dropdown-0" class="quarto-navigation-tool dropdown-toggle px-1" data-bs-toggle="dropdown" aria-expanded="false" role="link" aria-label="Download"><i class="bi bi-download"></i></a>
+      <ul class="dropdown-menu" aria-labelledby="quarto-navigation-tool-dropdown-0">
+          <li>
+            <a class="dropdown-item sidebar-tools-main-item" href="../the-political-economy-of-bitcoin-monograph.pdf">
+              <i class="bi bi-file-pdf pe-1"></i>
+            Download PDF
+            </a>
+          </li>
+          <li>
+            <a class="dropdown-item sidebar-tools-main-item" href="../the-political-economy-of-bitcoin-monograph.epub">
+              <i class="bi bi-journal pe-1"></i>
+            Download ePub
+            </a>
+          </li>
+      </ul>
+    </div>
+  <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode" aria-label="Toggle dark mode"><i class="bi"></i></button>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">The Political Economy of Bitcoin</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/literature.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Bitcoin in the economic literature</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/scope.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Evidence, scope, and reading plan</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/reader-summary.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Summary for general readers</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/edition-disclosure.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Authorship, assistance and review</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">Bitcoin as a monetary and economic institution</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/institution.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Bitcoin’s protocol and institutional architecture</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/history.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Monetary history, payments and units of account</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/authority.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Custody, beneficial ownership and mining-pool authority</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">Competing schools of economic thought</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/theory-intro.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Economic theories of Bitcoin</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/post-keynesian.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Post-Keynesian economics</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/austrian.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Austrian economics</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/marxian.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Marxian political economy</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/monetarism.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Monetarism</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/financial-economics.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Mainstream financial economics</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/institutional.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Institutional and evolutionary economics</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ecological-theory.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Ecological and biophysical economics</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/theoretical-synthesis.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Comparative mechanisms and falsifying evidence</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">Bitcoin and the global monetary economy</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/credit-accounts.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Private debt, financial transactions and global borrowing</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/credit-countries.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Credit vintages in the euro area, UK, Canada and Australia</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/bank-balance-sheets.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Central banks, balance sheets and funding facilities</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/offshore-dollar.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Dollar funding, international rates, FX and basis</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/market-claims.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Trusts, stablecoins, treasuries and derivatives</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-4-label">Bitcoin as a liquidity-sensitive asset</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/liquidity.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Global liquidity exposure, responses and forecasts</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/news.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Inflation, asset stress and policy announcement windows</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/valuation.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Adoption, scarcity, position data and Bitcoin’s relative value</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" aria-controls="quarto-sidebar-section-5" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-5-label">The industrial economy of Bitcoin</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/competition.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Competitive mining, costs and operating choices</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/hardware.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">ASIC procurement, hardware states and equipment finance</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/issuer-evidence.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Riot, CleanSpark and MARA: work, costs and corporate accounts</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/workouts.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Core Scientific and Keel: insolvency and closure</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" aria-controls="quarto-sidebar-section-6" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-6-label">Ecological and biophysical economics</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-6" aria-labelledby="quarto-sidebar-section-6-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/physical-accounting.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Primary energy, conversion, exergy and physical inventories</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/electricity-markets.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Grid prices, behind-the-meter use and curtailment</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/fleet-rebound.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Fleet turnover and rebound under alternative closures</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" aria-controls="quarto-sidebar-section-7" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-7-label">The stock-flow consistent framework</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-7" aria-labelledby="quarto-sidebar-section-7-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/sfc-core.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Monetary accounts and the expanded-sector model</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/sfc-matrices.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Transaction flows, stocks and equity rollforwards</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/credit-regimes.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Settlement reserves and monetary-system closures</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/public-external.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Fiscal production, external trade and mining settlement</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" aria-controls="quarto-sidebar-section-8" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-8-label">Financial fragility and debt-deflation</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-8" aria-labelledby="quarto-sidebar-section-8-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/collateral.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Collateral, holder puts and settlement arrears</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/clearing.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Market depth, liquidations and derivative clearing</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/runs.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Celsius, stablecoin runs and financial contagion</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" aria-controls="quarto-sidebar-section-9" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-9-label">Dynamic numerical experiments</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-9" aria-labelledby="quarto-sidebar-section-9-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/anchors.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Calibration, cohort ranges and chronological validation</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/stress.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Financing, price stress and conditional trajectories</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/fees.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Halvings, fees, retarget timing and model reachability</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-10" aria-controls="quarto-sidebar-section-10" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-10-label">Long-run viability and comparative synthesis</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-10" aria-labelledby="quarto-sidebar-section-10-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/viability.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Economic utility, ecological costs and network viability</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/independent-core.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Evidence audit and research acceptance</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/independent-accounts.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Model, accounting and protocol replays</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/independent-market.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Market depth, intermediation and settlement replays</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/independent-macro.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Monetary, policy and credit vintage replays</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/independent-industry.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Industrial, power and equipment evidence replays</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/independent-fees.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Fee timing, exposure and queue forecast replays</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/independent-synthesis.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Research design, monetary services and viability audit</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/research-limitations.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Research Limitations, Unresolved Questions and Conditions for Falsification</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/data-rights.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Data rights, lineages and release vintages</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/archived-reproduction.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Archived study reproduction procedures</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/glossary.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Glossary and notation</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/references.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">References and archived editions</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/research-gates.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Research requirements and acceptance evidence</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../labs.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Economic laboratories</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/evidence-access.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">Evidence access and redistribution</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul class="collapse">
+  <li><a href="#figure-reproduction-instructions" id="toc-figure-reproduction-instructions" class="nav-link active" data-scroll-target="#figure-reproduction-instructions">Figure reproduction instructions</a></li>
+  <li><a href="#independently-portable-scenario-output" id="toc-independently-portable-scenario-output" class="nav-link" data-scroll-target="#independently-portable-scenario-output">Independently portable scenario output</a></li>
+  <li><a href="#sec-authorized-empirical-replay" id="toc-sec-authorized-empirical-replay" class="nav-link" data-scroll-target="#sec-authorized-empirical-replay">Authorized historical panel reconstruction</a></li>
+  <li><a href="#provider-source-receipts" id="toc-provider-source-receipts" class="nav-link" data-scroll-target="#provider-source-receipts">Provider source receipts</a></li>
+  <li><a href="#records-retained-in-the-research-archive" id="toc-records-retained-in-the-research-archive" class="nav-link" data-scroll-target="#records-retained-in-the-research-archive">Records retained in the research archive</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title"><span id="sec-evidence-access" class="quarto-section-identifier"><span class="chapter-title">Evidence access and redistribution</span></span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>The file register records archived evidence supporting the study text. Access to a provider does not establish reuse rights or availability of the same historical vintage.</p>
+<p>The HTML edition contains <a href="../third-party-notices.txt">third-party software and font notices</a>. This edition records source-specific terms. The author approved release of the original manuscript and eligible companion materials. This publication grants no new reuse license.</p>
+<section id="figure-reproduction-instructions" class="level2">
+<h2 class="anchored" data-anchor-id="figure-reproduction-instructions">Figure reproduction instructions</h2>
+<section id="wp-figure-08" class="level3">
+<h3 class="anchored" data-anchor-id="wp-figure-08">credit-impulse-comparison.png</h3>
+<p>The book preserves the US and UK comparison, discrepancy counts and formula. The figure plots consecutive values of provider series and compiled measures. Recreate the matched impulses from the named Financial Accounts and Bank of England releases using the published stock-to-flow method. Review the exact source product terms before republishing the graph.</p>
+</section>
+<section id="wp-figure-12" class="level3">
+<h3 class="anchored" data-anchor-id="wp-figure-12">credit_vintages.svg</h3>
+<p>The study retains matched forecast losses and stock-to-flow diagnostics. The monthly UK plot may reveal sample values from official vintages. Recreate the study from original Bank of England releases and the named euro-area release archive, preserving both publication and reference periods.</p>
+</section>
+<section id="wp-figure-11" class="level3">
+<h3 class="anchored" data-anchor-id="wp-figure-11">dollar_funding.svg</h3>
+<p>The chapter table preserves the event estimates and window timings. The figure combines Federal Reserve positions and standardized market observations. Obtain the swap series from the Federal Reserve and an authorized set of matched market bars to reproduce the stated event windows.</p>
+</section>
+<section id="wp-figure-13" class="level3">
+<h3 class="anchored" data-anchor-id="wp-figure-13">relative_price.svg</h3>
+<p>The curve is a transformed price panel. The manuscript keeps its sample definition, reported changes and monetary interpretation. Recreate from authorized BTC and gold histories at identical month-end times and rebase the log ratio to January 2015.</p>
+</section>
+<section id="wp-figure-14" class="level3">
+<h3 class="anchored" data-anchor-id="wp-figure-14">holdout_release_clocks.svg</h3>
+<p>The dated operating-release study retains the known-before-use input clock and matched errors. Replay the held examples from the named issuer reports and the separately identified network benchmark, using the original observed and release time distinction.</p>
+</section>
+<section id="wp-figure-16" class="level3">
+<h3 class="anchored" data-anchor-id="wp-figure-16">greenidge-settlement.png</h3>
+<p>The Greenidge study retains its measurements, sign conventions and comparisons. The original figure plots signed NYISO settlement records alongside EPA hourly generation. Rebuild from the identified settlement records and EPA input at their common local/UTC interval boundary before applying a provider-specific review.</p>
+</section>
+<section id="wp-figure-19" class="level3">
+<h3 class="anchored" data-anchor-id="wp-figure-19">greenidge-electricity.png</h3>
+<p>The Greenidge chapter reports the agency-based totals and ratios separately from wholesale prices. Reproduce the annual reconciliation using EIA Form 923 and the matched hourly comparison using EPA generation and NYISO published prices. This chapter does not distribute the underlying combined hourly series.</p>
+</section>
+<section id="wp-figure-23" class="level3">
+<h3 class="anchored" data-anchor-id="wp-figure-23">traded_usdc.svg</h3>
+<p>The figure includes consecutive transformed Bitstamp market observations. The chapter documents the event times, peak and trough estimates, settlement gates and venue. Use an authorized minute-level trade series and the stated pre- and post-event window to reconstruct the market path.</p>
+</section>
+<section id="wp-figure-24" class="level3">
+<h3 class="anchored" data-anchor-id="wp-figure-24">fee_windows_and_work.svg</h3>
+<p>The original chart joins an observed fee distribution and simulated work by subsidy regime. The fees chapter retains both methods and tables. Compare the separate scenario paths in the simulation bundle and use the chapter’s interval, units and sample eligibility rules to reproduce the historical fee distribution from authorized Bitcoin block data.</p>
+</section>
+</section>
+<section id="independently-portable-scenario-output" class="level2">
+<h2 class="anchored" data-anchor-id="independently-portable-scenario-output">Independently portable scenario output</h2>
+<section id="ev-8976d8f83ac685" class="level3">
+<h3 class="anchored" data-anchor-id="ev-8976d8f83ac685">all_sector_accounts.zip</h3>
+<p>Download the <a href="../downloads/expanded-sector-replication.zip">expanded-sector simulation bundle</a> from the HTML edition. Its reference ZIP and standalone replay cover all 13 original scenarios.</p>
+</section>
+</section>
+<section id="sec-authorized-empirical-replay" class="level2">
+<h2 class="anchored" data-anchor-id="sec-authorized-empirical-replay">Authorized historical panel reconstruction</h2>
+<p>The <a href="../downloads/authorized-empirical-methods.zip">historical panel methods bundle</a> contains the archived transformation scripts, a public event design and acquisition steps for the original market and ALFRED panels. Its expected hashes identify the historical inputs used by the asymmetry test. The methods can be paired with separately authorized source records. Availability of the exact input versions depends on the provider and archive.</p>
+</section>
+<section id="provider-source-receipts" class="level2">
+<h2 class="anchored" data-anchor-id="provider-source-receipts">Provider source receipts</h2>
+<p>The named provider links come from a matching archived declaration or an exact source receipt.</p>
+<ul>
+<li><span id="ev-137b2c4e02350e"><code>iterations/60/validation-services/source/bpm7-white-cover.pdf</code></span> · <a href="https://www.imf.org/-/media/files/data/statistics/bpm6/draft-bpm7-wcv.pdf">www.imf.org</a></li>
+<li><span id="ev-5ebb9703a9867b"><code>iterations/60/validation-services/source/imf-f18.pdf</code></span> · <a href="https://www.imf.org/-/media/files/data/statistics/bpm6/approved-guidance-notes/f18-the-recording-of-fungible-crypto-assets-in-macroeconomic-statisticsapproved-final-version.pdf">www.imf.org</a></li>
+<li><span id="ev-97deba057f2296"><code>iterations/60/validation-services/source/un-compilation-guidance.pdf</code></span> · <a href="https://unstats.un.org/unsd/nationalaccount/aeg/2025/M28/M28_9_Crypto_Assets.pdf">unstats.un.org</a></li>
+<li><span id="ev-25337132c103f2"><code>iterations/20/pow-coordination/source/march-discussion.json</code></span> · <a href="https://bnoc.xyz/t/two-block-reorg-at-height-941880/97.json">bnoc.xyz</a></li>
+<li><span id="ev-9ba64eebcd1c43"><code>iterations/17/bitcoin-chronology/source/segwit-block-header.hex</code></span> · <a href="https://mempool.space/api/block/0000000000000000001c8018d9cb3b742ef25114f27563e3fc4a1902167f9893/header">mempool.space</a></li>
+<li><span id="ev-0d80f271a9f614"><code>iterations/17/bitcoin-chronology/source/ftx-confirmation-order.pdf</code></span> · <a href="https://document.epiq11.com/document/getdocumentbycode/?docId=4422733&amp;projectCode=FTX">document.epiq11.com</a> · <a href="https://www.heise.de/downloads/18/4/6/8/5/5/6/2/e8742d32-358e-45b3-986a-1e328d2b18ff.pdf">www.heise.de</a></li>
+<li><span id="ev-71ca381cd15c1f"><code>iterations/64/governance-control/source/bip-0110.mediawiki</code></span> · <a href="https://raw.githubusercontent.com/bitcoin/bips/ff39733e70a237d3472af68ddf68441e6ecbab51/bip-0110.mediawiki">raw.githubusercontent.com</a></li>
+<li><span id="ev-901ff33f65a617"><code>iterations/64/governance-control/source/bip-0110-closed.mediawiki</code></span> · <a href="https://raw.githubusercontent.com/bitcoin/bips/master/bip-0110.mediawiki">raw.githubusercontent.com</a></li>
+<li><span id="ev-de7745ad6c97b6"><code>iterations/64/governance-control/source/intent.json</code></span> · <a href="https://bitcoin-forks.org/archive/split/intent.json">bitcoin-forks.org</a></li>
+<li><span id="ev-974053c33acea5"><code>iterations/37/rba-vintages/source/rba-2026-10.html</code></span> · <a href="https://www.rba.gov.au/statistics/frequency/fin-agg/2026/fin-agg-1026.html">www.rba.gov.au</a></li>
+<li><span id="ev-858c0dc8cc5a2b"><code>iterations/37/rba-vintages/source/rba-2019-07.html</code></span> · <a href="https://www.rba.gov.au/statistics/frequency/fin-agg/2019/fin-agg-0719.html">www.rba.gov.au</a></li>
+<li><span id="ev-d9fd5a6beb2c65"><code>iterations/37/rba-vintages/source/rba-2023-03.html</code></span> · <a href="https://www.rba.gov.au/statistics/frequency/fin-agg/2023/fin-agg-0323.html">www.rba.gov.au</a></li>
+<li><span id="ev-c72af2b58d0e53"><code>iterations/53/sovereign-anchor/source/bis-government-method.pdf</code></span> · <a href="https://www.bis.org/pages/statistics/credit-government-documentation.pdf">www.bis.org</a></li>
+<li><span id="ev-86050685d35fa6"><code>iterations/34/central-bank-vintages/source/boj-transactions-guide.pdf</code></span> · <a href="https://www.boj.or.jp/en/statistics/outline/exp/data/exmbt01.pdf">www.boj.or.jp</a></li>
+<li><span id="ev-22c24e65130cce"><code>iterations/34/central-bank-vintages/source/ecb-money-202610.html</code></span> · <a href="https://www.ecb.europa.eu/press/stats/md/html/ecb.md2610~4bad1d63b5.en.html">www.ecb.europa.eu</a></li>
+<li><span id="ev-5faca7e27224e5"><code>iterations/34/central-bank-vintages/source/boj-money-stock202610.pdf</code></span> · <a href="https://www.boj.or.jp/en/statistics/money/ms/ms2610.pdf">www.boj.or.jp</a></li>
+<li><span id="ev-258934538c5015"><code>iterations/43/fx-basis/source/bis-fx-2025.html</code></span> · <a href="https://www.bis.org/publications/qr-202512/global-fx-markets-when-hedging-takes-centre-stage">www.bis.org</a></li>
+<li><span id="ev-104d145ad673bf"><code>iterations/43/fx-basis/source/bis-fx-graph5.jpg</code></span> · <a href="https://www.bis.org/sites/default/files/migrated/qr/publ_qtrpdf_r_qt2512/publ_qtrpdf_r_qt2512_images_chap2-gra5.jpg">www.bis.org</a></li>
+<li><span id="ev-6c8bbde3416804"><code>iterations/43/fx-basis/source/ecb-mm-2024.html</code></span> · <a href="https://www.ecb.europa.eu/press/euromoneymarket/html/ecb.euromoneymarket202504.en.html">www.ecb.europa.eu</a></li>
+<li><span id="ev-dd2a7cdd72df56"><code>iterations/33/cross-border-credit/source/bis-release-2026q2.html</code></span> · <a href="https://www.bis.org/publications/202610-commentary-ibs-gli">www.bis.org</a></li>
+<li><span id="ev-97e44f09f77501"><code>iterations/33/cross-border-credit/source/lbs-dataflow.xml</code></span> · <a href="https://stats.bis.org/api/v1/dataflow/BIS/WS_LBS_D_PUB/1.0?references=all">stats.bis.org</a></li>
+<li><span id="ev-99b1a6ececf6a2"><code>iterations/29/international-rates/source/us-yields-fx.zip</code></span> · <a href="https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2%2CDGS10%2CDFII10%2CDTWEXBGS%2CDEXUSEU%2CDEXUSUK%2CDEXJPUS%2CDFF%2CDGS3MO%2CT10Y2Y&amp;cosd=2014-12-01&amp;coed=2026-12-07">fred.stlouisfed.org</a></li>
+<li><span id="ev-6b70093da05ca2"><code>iterations/29/international-rates/source/boe-curve-method.html</code></span> · <a href="https://www.bankofengland.co.uk/statistics/yield-curves">www.bankofengland.co.uk</a></li>
+<li><span id="ev-2abddb2f613150"><code>iterations/29/international-rates/source/mof-curve-method.html</code></span> · <a href="https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/qa.htm">www.mof.go.jp</a></li>
+<li><span id="ev-872a040be50b2b"><code>iterations/29/international-rates/source/ecb-policy-appendix.pdf</code></span> · <a href="https://www.ecb.europa.eu/pub/pdf/annex/Appendix_Measuring_Euro_Area_Monetary_Policy.pdf">www.ecb.europa.eu</a></li>
+<li><span id="ev-0d86800159065b"><code>iterations/29/international-rates/source/boe-policy-appendix.pdf</code></span> · <a href="https://www.bankofengland.co.uk/-/media/boe/files/working-paper/2023/measuring-monetary-policy-in-the-uk-ukmpd-appendix.pdf">www.bankofengland.co.uk</a></li>
+<li><span id="ev-5e9b57a96928ba"><code>iterations/29/international-rates/source/boj-july2024.html</code></span> · <a href="https://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2024/g240731.htm">www.boj.or.jp</a></li>
+<li><span id="ev-8b982071e69a92"><code>iterations/29/international-rates/source/bis-aug2024.html</code></span> · <a href="https://www.bis.org/publications/qr-202409/carry-off-carry-on">www.bis.org</a></li>
+<li><span id="ev-6f818276d0833c"><code>iterations/21/derivative-exposures/source/tff-notes.pdf</code></span> · <a href="https://www.cftc.gov/sites/default/files/idc/groups/public/%40commitmentsoftraders/documents/file/tfmexplanatorynotes.pdf">www.cftc.gov</a></li>
+<li><span id="ev-79503aa775b573"><code>iterations/21/derivative-exposures/source/offset-rule.pdf</code></span> · <a href="https://www.cftc.gov/filings/orgrules/rules08192618509.pdf">www.cftc.gov</a></li>
+<li><span id="ev-fefbd8ba7657e3"><code>iterations/21/derivative-exposures/source/nano-listing.pdf</code></span> · <a href="https://www.cftc.gov/sites/default/files/filings/ptc/25/06/ptc06262524818.pdf">www.cftc.gov</a></li>
+<li><span id="ev-3e1cf1e7484c7b"><code>iterations/21/derivative-exposures/source/nano-expiry-removal.pdf</code></span> · <a href="https://www.cftc.gov/filings/orgrules/rules0617266784.pdf">www.cftc.gov</a></li>
+<li><span id="ev-23369b1353eee7"><code>iterations/56/trust-baskets/source/BITB-PDF.raw</code></span> · <a href="https://s3.us-east-1.amazonaws.com/static.bitwiseinvestments.com/BITB/BITB-Bitwise-Bitcoin-ETF-Form-10Q-Q3-2026.pdf">s3.us-east-1.amazonaws.com</a></li>
+<li><span id="ev-6e7928bce1669e"><code>iterations/35/disclosure-clocks/source/arkb-q3-2026.pdf</code></span> · <a href="https://cdn.21shares.com/uploads/product_documents/10-Q/ARKB_10-Q_Sep26.pdf">cdn.21shares.com</a></li>
+<li><span id="ev-ebc7c0c5c6fb2e"><code>iterations/30/custody-concentration/source/GBTC-filing.pdf</code></span> · <a href="https://dnhj6igwtb6pj.cloudfront.net/1/1a072d99-7b1f-437d-9a3f-10a845ad602b">dnhj6igwtb6pj.cloudfront.net</a></li>
+<li><span id="ev-87e6f0783f99e9"><code>iterations/35/disclosure-clocks/source/tether-q3-2026.pdf</code></span> · <a href="https://assets.ctfassets.net/vyse88cgwfbl/7nQYtcoP9GxIUFSyro2dGK/8d0521470b9e99c8c0831019cabea4ee/ISAE_3000R_-_Opinion_Tether_International_Financial_Figure_30-09-2026.pdf">assets.ctfassets.net</a></li>
+<li><span id="ev-4d237204dc8d43"><code>iterations/35/disclosure-clocks/source/tether-q3-2026.html</code></span> · <a href="https://tether.io/news/tether-generates-1-5-billion-in-q3-net-operating-profit-as-reserve-buffer-doubles-to-almost-8-billion/">tether.io</a></li>
+<li><span id="ev-f286829d73f402"><code>iterations/35/disclosure-clocks/source/arkb-q3-2025.pdf</code></span> · <a href="https://cdn.21shares.com/uploads/current-documents/products/ARKB/ARKB_10-Q_Sept25.pdf">cdn.21shares.com</a></li>
+<li><span id="ev-b311b7afa1d418"><code>iterations/35/disclosure-clocks/source/fed-20250730.html</code></span> · <a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20250730a.htm">www.federalreserve.gov</a></li>
+<li><span id="ev-c4b9ad3359ea33"><code>iterations/39/asic-capital/source/clsk-jan2024-8k.pdf</code></span> · <a href="https://d18rn0p25nwr6d.cloudfront.net/CIK-0000827876/5fb03686-1133-4f92-a607-87bb1ccd2c2c.pdf">d18rn0p25nwr6d.cloudfront.net</a></li>
+<li><span id="ev-6d2f0c3f06c4af"><code>iterations/39/asic-capital/source/clsk-apr2024-8k.pdf</code></span> · <a href="https://d18rn0p25nwr6d.cloudfront.net/CIK-0000827876/d83c4978-61d0-42f2-ad03-3ed795a1e029.pdf">d18rn0p25nwr6d.cloudfront.net</a></li>
+<li><span id="ev-cac016f504c0f3"><code>iterations/39/asic-capital/source/clsk-jun2024-10q.pdf</code></span> · <a href="https://d18rn0p25nwr6d.cloudfront.net/CIK-0000827876/510ff340-46ef-4519-977a-672b92347599.pdf">d18rn0p25nwr6d.cloudfront.net</a></li>
+<li><span id="ev-4b7e84a97b544c"><code>iterations/39/asic-capital/source/clsk-2024-10k.pdf</code></span> · <a href="https://pdf.dfcfw.com/pdf/H2_AN202501231642468753_1.pdf">pdf.dfcfw.com</a></li>
+<li><span id="ev-ada2cee25fcd16"><code>iterations/39/asic-capital/source/clsk-dec2024-release.html</code></span> · <a href="https://www.prnewswire.com/news-releases/cleanspark-releases-december-2024-bitcoin-mining-update-302342700.html">www.prnewswire.com</a></li>
+<li><span id="ev-4d923886d336e8"><code>iterations/39/asic-capital/source/clsk-fy2025.html</code></span> · <a href="https://d18rn0p25nwr6d.cloudfront.net/CIK-0000827876/86da4190-c8e0-4fb1-bc7a-f44214282df9.html">d18rn0p25nwr6d.cloudfront.net</a></li>
+<li><span id="ev-41d9f5804495f6"><code>iterations/36/miner-financing/source/mara-q3-2026-quarterly.html</code></span> · <a href="https://ir.mara.com/sec-filings/all-sec-filings/content/0001507605-26-000028/mara-20260930.htm">ir.mara.com</a></li>
+<li><span id="ev-d7eb151d7ba482"><code>iterations/36/miner-financing/source/clsk-10k-2026.pdf</code></span> · <a href="https://d18rn0p25nwr6d.cloudfront.net/CIK-0000827876/bf933d17-8741-403a-8fd7-1924fac029ca.pdf">d18rn0p25nwr6d.cloudfront.net</a></li>
+<li><span id="ev-2cd4b55664e913"><code>iterations/36/miner-financing/source/mara-q3-2026-letter.html</code></span> · <a href="https://ir.mara.com/sec-filings/all-sec-filings/content/0001507605-26-000026/q326shareholderletter.htm">ir.mara.com</a></li>
+<li><span id="ev-ec76782ce8fdb3"><code>iterations/41/keel-transition/source/keel-q2-en.html</code></span> · <a href="https://ir.keelinfra.com/node/12456/html">ir.keelinfra.com</a></li>
+<li><span id="ev-96aa5bd4ac79af"><code>iterations/41/keel-transition/source/keel-q3-en.html</code></span> · <a href="https://ir.keelinfra.com/node/12541/html">ir.keelinfra.com</a></li>
+<li><span id="ev-c18dfc99cd3a71"><code>iterations/41/keel-transition/source/keel-q1-2026-original.html</code></span> · <a href="https://ir.keelinfra.com/node/12176/html">ir.keelinfra.com</a></li>
+<li><span id="ev-e3b6cdaa617a70"><code>iterations/40/material-flows/source/keel-recycling.html</code></span> · <a href="https://www.keelinfra.com/news/bitcoin-mining-e-waste-recycling-220-tons-landfill">www.keelinfra.com</a></li>
+<li><span id="ev-082a3d2e6516be"><code>iterations/40/material-flows/source/keel-q3-2026.pdf</code></span> · <a href="https://ir.keelinfra.com/fr/static-files/2d37d8a8-27cc-44a2-a901-0b7b087fa92d">ir.keelinfra.com</a></li>
+<li><span id="ev-d7b970e29b0766"><code>iterations/40/material-flows/source/ontario-eca.pdf</code></span> · <a href="https://ero.ontario.ca/public/2026-06/Approved%20ECA%20NUMBER%200325-8F8HLY%20May%2029%2C2026.pdf">ero.ontario.ca</a></li>
+<li><span id="ev-e1718b896b65c3"><code>iterations/40/material-flows/source/ers-toronto-cert.pdf</code></span> · <a href="https://cdn.prod.website-files.com/678fccc27886ae2c92e97cf7/6a3d824e48987f59c10c1ecc_ERS-AmtivoCertificate-252912-R2v3.pdf">cdn.prod.website-files.com</a></li>
+<li><span id="ev-546aa0fd0310d3"><code>iterations/40/material-flows/source/s9-lca.pdf</code></span> · <a href="https://arxiv.org/pdf/2401.17512v2">arxiv.org</a></li>
+<li><span id="ev-fdf4bb6dc595f0"><code>iterations/40/material-flows/source/s9-foreground.pdf</code></span> · <a href="https://arxiv.org/src/2401.17512v2/anc/SuppInfo-2-Foreground-modeling.pdf">arxiv.org</a></li>
+<li><span id="ev-8df737a3b198f0"><code>iterations/40/material-flows/source/s9-inventory.xlsx</code></span> · <a href="https://arxiv.org/src/2401.17512v2/anc/SuppInfo-1-Life-Cycle-Inventory.xlsx">arxiv.org</a></li>
+<li><span id="ev-6964e657a3cc63"><code>iterations/40/material-flows/source/s9-results.xlsx</code></span> · <a href="https://arxiv.org/src/2401.17512v2/anc/SuppInfo-3-Data-figures.xlsx">arxiv.org</a></li>
+<li><span id="ev-239a6371fc52b1"><code>iterations/68/texas-power-evidence/source/zenodo/output/honestdid_breakdown.csv</code></span> · <a href="https://zenodo.org/api/records/21597533/files/Flexibility_Illusion_Gill_Stinner_Tyrell_Replication_R.zip/content">zenodo.org</a></li>
+<li><span id="ev-1fda8686552a9d"><code>iterations/68/texas-power-evidence/source/zenodo/output/curtailment_eventstudy_summary.csv</code></span> · <a href="https://zenodo.org/api/records/21597533/files/Flexibility_Illusion_Gill_Stinner_Tyrell_Replication_R.zip/content">zenodo.org</a></li>
+<li><span id="ev-44a72d82266023"><code>iterations/50/greenidge-settlement/source/pudl.html</code></span> · <a href="https://docs.catalyst.coop/pudl/en/stable/data_access.html">docs.catalyst.coop</a></li>
+<li><span id="ev-90fd736137a8b0"><code>iterations/50/greenidge-settlement/source/ferc-da-rt.pdf</code></span> · <a href="https://www.ferc.gov/sites/default/files/2020-05/real-time.pdf">www.ferc.gov</a></li>
+<li><span id="ev-0e28ea0cd13c02"><code>iterations/27/greenidge-energy/source/ny-permit-review.pdf</code></span> · <a href="https://extapps.dec.ny.gov/docs/permits_ej_operations_pdf/greenidgeprr.pdf">extapps.dec.ny.gov</a></li>
+<li><span id="ev-ee95906ac56e59"><code>iterations/27/greenidge-energy/source/nyiso-gold-book-2026.pdf</code></span> · <a href="https://www.nysrc.org/wp-content/uploads/2026/11/I.3-R2-2026-Load-and-Capacity-Data-Report.pdf">www.nysrc.org</a></li>
+<li><span id="ev-44a9ae48a1719e"><code>iterations/27/greenidge-energy/source/epa-power-data-guide.pdf</code></span> · <a href="https://www.epa.gov/system/files/documents/2022-07/CAMD%27s%20Power%20Sector%20Emissions%20Data%20Guide%20-%2007182022.pdf">www.epa.gov</a></li>
+<li><span id="ev-904f5f8c7f0169"><code>iterations/26/reserve-elasticity/source/btfp-initial-terms.pdf</code></span> · <a href="https://www.federalreserve.gov/newsevents/pressreleases/files/monetary20230312a1.pdf">www.federalreserve.gov</a></li>
+<li><span id="ev-5bf5c46ec382dd"><code>iterations/26/reserve-elasticity/source/btfp-loans.xlsx</code></span> · <a href="https://www.federalreserve.gov/publications/files/section-11s-btfp-transaction-specific-disclosures-03-12-25.xlsx">www.federalreserve.gov</a></li>
+<li><span id="ev-fa42e0cc3cbd53"><code>iterations/26/reserve-elasticity/source/btfp-final-report.pdf</code></span> · <a href="https://www.federalreserve.gov/publications/files/13-3-report-btfp-20250411.pdf">www.federalreserve.gov</a></li>
+<li><span id="ev-35aec6e360dc17"><code>iterations/26/reserve-elasticity/source/h41-20230504.html</code></span> · <a href="https://www.federalreserve.gov/releases/h41/20230504/">www.federalreserve.gov</a></li>
+<li><span id="ev-2a76e6468caeb0"><code>iterations/26/reserve-elasticity/source/btfp-fed-study.html</code></span> · <a href="https://www.federalreserve.gov/econres/feds/the-federal-reserves-response-to-the-2023-banking-turmoil-the-bank-term-funding-program.htm">www.federalreserve.gov</a></li>
+<li><span id="ev-8cfd9bba1a9f48"><code>iterations/22/liquidation-tape/source/mapper-binance.ts</code></span> · <a href="https://raw.githubusercontent.com/tardis-dev/tardis-node/master/src/mappers/binance.ts">raw.githubusercontent.com</a></li>
+<li><span id="ev-ce0ae4ae85b07a"><code>iterations/22/liquidation-tape/source/mapper-bybit.ts</code></span> · <a href="https://raw.githubusercontent.com/tardis-dev/tardis-node/master/src/mappers/bybit.ts">raw.githubusercontent.com</a></li>
+<li><span id="ev-6c15231db11fc7"><code>iterations/24/clearing-waterfall/source/pfmi.html</code></span> · <a href="https://www.bis.org/committees/cpmi/pfmi/overview">www.bis.org</a></li>
+<li><span id="ev-46457ed4931d9d"><code>iterations/23/bank-crypto-exposures/source/osfi-disclosure-curl.html</code></span> · <a href="https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/pillar-3-disclosure-guidelines-crypto-asset-exposures-letter">www.osfi-bsif.gc.ca</a></li>
+<li><span id="ev-7cd779efb831dc"><code>iterations/23/bank-crypto-exposures/source/bmo-q4.pdf</code></span> · <a href="https://www.bmo.com/ir/qtrinfo/1/2026-q4/RegSuppQ426-en.pdf">www.bmo.com</a></li>
+<li><span id="ev-a075e74c157e5c"><code>iterations/23/bank-crypto-exposures/source/cibc-q4.pdf</code></span> · <a href="https://www.cibc.com/content/dam/cibc-public-assets/about-cibc/investor-relations/pdfs/quarterly-results/2026/q426disclosure-en.pdf">www.cibc.com</a></li>
+<li><span id="ev-d826c694e374c5"><code>iterations/23/bank-crypto-exposures/source/national-q4.pdf</code></span> · <a href="https://www.nbc.ca/content/dam/bnc/a-propos-de-nous/relations-investisseurs/resultats-trimestriels/2026/suppack-regulatory-capital-q4-2026.pdf">www.nbc.ca</a></li>
+<li><span id="ev-171c526e71a292"><code>iterations/23/bank-crypto-exposures/source/scotia-q4.pdf</code></span> · <a href="https://www.scotiabank.com/content/dam/scotiabank/corporate/quarterly-reports/2026/q4/Q426_Supplementary_Regulatory_Capital_Disclosures-EN.pdf">www.scotiabank.com</a></li>
+<li><span id="ev-5ed047eaed208d"><code>iterations/23/bank-crypto-exposures/source/td-q4.pdf</code></span> · <a href="https://www.td.com/content/dam/tdcom/canada/about-td/pdf/quarterly-results/2026/q4/2026-q4-supp-regulatory-disc-en.pdf">www.td.com</a></li>
+<li><span id="ev-b2ab8950a003bd"><code>iterations/23/bank-crypto-exposures/source/rbc-q4.pdf</code></span> · <a href="https://www.rbc.com/investor-relations/_assets-custom/pdf/2026q4pillar3.pdf">www.rbc.com</a></li>
+<li><span id="ev-298ec5c2c207cc"><code>iterations/23/bank-crypto-exposures/source/osfi-consultation.html</code></span> · <a href="https://www.osfi-bsif.gc.ca/en/consultations/consultation-summaries/what-we-heard-consultation-draft-amendments-pillar-3-disclosure-guidelines-crypto-asset-exposures">www.osfi-bsif.gc.ca</a></li>
+<li><span id="ev-fda480652a0907"><code>iterations/78/credit-closure/source/celsius-examiner-d1956.pdf</code></span> · <a href="https://www.jenner.com/a/web/aag4HeVaPPyEsfWyTp9N5G/4SaB6v/celsius-final-report-shoba-pillay.pdf">www.jenner.com</a></li>
+<li><span id="ev-ff934591ff37a3"><code>iterations/78/credit-closure/source/earn-opinion-d1822.pdf</code></span> · <a href="https://www.govinfo.gov/content/pkg/USCOURTS-nysb-1_22-bk-10964/pdf/USCOURTS-nysb-1_22-bk-10964-7.pdf">www.govinfo.gov</a></li>
+<li><span id="ev-84863e4dfe1d8b"><code>iterations/53/sovereign-anchor/source/bis-total-credit.zip</code></span> · <a href="https://data.bis.org/static/bulk/WS_TC_csv_flat.zip">data.bis.org</a></li>
+<li><span id="ev-a2bfe98b5c4f3e"><code>iterations/23/bank-crypto-exposures/source/osfi-treatment-2026-curl.html</code></span> · <a href="https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/capital-liquidity-treatment-crypto-asset-exposures-banking-guideline-2026">www.osfi-bsif.gc.ca</a></li>
+<li><span id="ev-d0b5c38d01b810"><code>iterations/21/derivative-exposures/source/offset-notice.html</code></span> · <a href="https://www.cmegroup.com/notices/clearing/2026/08/26-278.html">www.cmegroup.com</a></li>
+<li><span id="ev-89cf3d1ee85f21"><code>iterations/21/derivative-exposures/source/futures-coverage.json</code></span> · <a href="https://publicreporting.cftc.gov/resource/gpe5-46if.json?%24where=report_date_as_yyyy_mm_dd+between+%272024-01-01T00%3A00%3A00%27+and+%272026-12-01T00%3A00%3A00%27+AND+upper%28market_and_exchange_names%29+like+%27%25BITCOIN%25%27&amp;%24select=cftc_contract_market_code%2Cmarket_and_exchange_names%2Ccount%28%2A%29+as+rows%2Cmin%28report_date_as_yyyy_mm_dd%29+as+start%2Cmax%28report_date_as_yyyy_mm_dd%29+as+end&amp;%24group=cftc_contract_market_code%2Cmarket_and_exchange_names&amp;%24order=cftc_contract_market_code&amp;%24limit=500">publicreporting.cftc.gov</a></li>
+<li><span id="ev-b9c518dacc0e7b"><code>iterations/21/derivative-exposures/source/combined-coverage.json</code></span> · <a href="https://publicreporting.cftc.gov/resource/yw9f-hn96.json?%24where=report_date_as_yyyy_mm_dd+between+%272024-01-01T00%3A00%3A00%27+and+%272026-12-01T00%3A00%3A00%27+AND+upper%28market_and_exchange_names%29+like+%27%25BITCOIN%25%27&amp;%24select=cftc_contract_market_code%2Cmarket_and_exchange_names%2Ccount%28%2A%29+as+rows%2Cmin%28report_date_as_yyyy_mm_dd%29+as+start%2Cmax%28report_date_as_yyyy_mm_dd%29+as+end&amp;%24group=cftc_contract_market_code%2Cmarket_and_exchange_names&amp;%24order=cftc_contract_market_code&amp;%24limit=500">publicreporting.cftc.gov</a></li>
+<li><span id="ev-31e24a5d738cc8"><code>iterations/21/derivative-exposures/source/nano-product.html</code></span> · <a href="https://help.coinbase.com/en/derivatives/perpetual-style-futures/contract-specifications">help.coinbase.com</a></li>
+</ul>
+</section>
+<section id="records-retained-in-the-research-archive" class="level2">
+<h2 class="anchored" data-anchor-id="records-retained-in-the-research-archive">Records retained in the research archive</h2>
+<p>These records support the named study sections. The original materials remain in the research archive while file-level access or reuse is open.</p>
+<ul>
+<li><span id="ev-aaedab0b231628"><code>continuation/RESEARCH_LEDGER.csv</code></span> · wp044-003, wp044-106</li>
+<li><span id="ev-c836439402c1fd"><code>continuation/CHECKPOINT.md</code></span> · wp044-003</li>
+<li><span id="ev-fe9f05a27c975d"><code>iterations/60/validation-services/bpm7_worked_example.csv</code></span> · wp044-009-02</li>
+<li><span id="ev-9c61fe2f873bff"><code>iterations/60/validation-services/validation_service_entries.csv.gz</code></span> · wp044-009-02</li>
+<li><span id="ev-c9febe2eea09ad"><code>iterations/60/validation-services/validation_services_daily.csv</code></span> · wp044-009-02</li>
+<li><span id="ev-385f75f29a8995"><code>iterations/60/validation-services/validation_services_summary.csv</code></span> · wp044-009-02</li>
+<li><span id="ev-14f7031932ff8c"><code>iterations/60/validation-services/replay.py</code></span> · wp044-009-02</li>
+<li><span id="ev-5b21897a701799"><code>iterations/01/institutions/halving_records.csv</code></span> · wp044-010</li>
+<li><span id="ev-30ce8b803d51b8"><code>iterations/01/institutions/verify_issuance.py</code></span> · wp044-010</li>
+<li><span id="ev-dc3f1d95a64c8b"><code>iterations/01/institutions/issuance_results.json</code></span> · wp044-010</li>
+<li><span id="ev-fbb42d649cab22"><code>iterations/18/utxo-supply/utxo_reconciliation.csv</code></span> · wp044-011-01</li>
+<li><span id="ev-e2d32501dd8ceb"><code>iterations/18/utxo-supply/source/source_manifest.json</code></span> · wp044-011-01</li>
+<li><span id="ev-32d60aaa81bef8"><code>iterations/18/utxo-supply/source/header-979100.hex</code></span> · wp044-011-01, wp044-110-01</li>
+<li><span id="ev-ba8d707f774b8e"><code>iterations/01/sectors/sector_model.py</code></span> · wp044-011-02, wp044-117-03, wp044-098-02, wp044-110-02, wp044-157-01, wp044-158-03</li>
+<li><span id="ev-ee7a013e69f184"><code>iterations/18/utxo-supply/accessibility_scenarios.csv</code></span> · wp044-011-02, wp044-110-02</li>
+<li><span id="ev-276eae0a85e913"><code>iterations/18/utxo-supply/replay.py</code></span> · wp044-011-02</li>
+<li><span id="ev-f21f32f9f4489c"><code>iterations/20/pow-coordination/archive_coverage.csv</code></span> · wp044-012-01</li>
+<li><span id="ev-eb315045628498"><code>iterations/20/pow-coordination/source/source_manifest.json</code></span> · wp044-012-01</li>
+<li><span id="ev-5af509f5c796f3"><code>iterations/20/pow-coordination/paired_branches.csv</code></span> · wp044-012-01</li>
+<li><span id="ev-637054a3a1c3e1"><code>iterations/20/pow-coordination/omission_cases.csv</code></span> · wp044-012-02</li>
+<li><span id="ev-cf48efcd9b6108"><code>iterations/20/pow-coordination/replay.py</code></span> · wp044-012-02</li>
+<li><span id="ev-e1e2527afb712e"><code>iterations/04/retarget-history/headers.csv</code></span> · wp044-087, wp044-020-03</li>
+<li><span id="ev-027ebdac443348"><code>iterations/04/retarget-history/epoch_results.csv</code></span> · wp044-087, wp044-117-02</li>
+<li><span id="ev-33e1e47e0cf5e8"><code>iterations/04/retarget-history/verification.json</code></span> · wp044-087</li>
+<li><span id="ev-6743281b4373de"><code>iterations/02/institutions/chronology.csv</code></span> · wp044-005</li>
+<li><span id="ev-f385b1265cc1a9"><code>iterations/17/bitcoin-chronology/chronology.csv</code></span> · wp044-005</li>
+<li><span id="ev-46e79a782d6878"><code>iterations/17/bitcoin-chronology/results.json</code></span> · wp044-005</li>
+<li><span id="ev-877d422facd3c2"><code>iterations/17/bitcoin-chronology/source_manifest.json</code></span> · wp044-005-03</li>
+<li><span id="ev-3207d5f03d5752"><code>iterations/15/payment-use/cross_sections.csv</code></span> · wp044-006-01</li>
+<li><span id="ev-0d6ad199f4e870"><code>iterations/15/payment-use/results.json</code></span> · wp044-006-01, wp044-006-02</li>
+<li><span id="ev-98bf9bd281ef45"><code>iterations/15/payment-use/transitions.csv</code></span> · wp044-006-01</li>
+<li><span id="ev-c3dad1e317a244"><code>iterations/15/payment-use/source_manifest.json</code></span> · wp044-006-02</li>
+<li><span id="ev-a7ebc9ef5ec71f"><code>iterations/30/custody-concentration/funds.csv</code></span> · wp044-007</li>
+<li><span id="ev-d0ad4ae8b08371"><code>iterations/30/custody-concentration/results.json</code></span> · wp044-007, wp044-007-02</li>
+<li><span id="ev-dfe20c516c4140"><code>iterations/30/custody-concentration/source/source_manifest.json</code></span> · wp044-007-01, wp044-007-04</li>
+<li><span id="ev-6efd704465215c"><code>iterations/30/custody-concentration/source/sept-2026-six-funds.json</code></span> · wp044-007-01</li>
+<li><span id="ev-f8e03bd9998d27"><code>iterations/64/governance-control/governance_results.json</code></span> · wp044-008-01</li>
+<li><span id="ev-3017f1bd7c6165"><code>iterations/64/governance-control/pool_concentration.csv</code></span> · wp044-008-01</li>
+<li><span id="ev-b0c31a3cbd87ac"><code>iterations/64/governance-control/prior_epochs.csv</code></span> · wp044-008-01</li>
+<li><span id="ev-d1f8eb3dfb2eb1"><code>iterations/64/governance-control/source/source_manifest.json</code></span> · wp044-008-02</li>
+<li><span id="ev-c16d0237034a5a"><code>FEE_BUDGET_NOTE.md</code></span> · wp044-038, wp044-105-01, wp044-152</li>
+<li><span id="ev-6a40d1152c0524"><code>iterations/65/debt-transactions/as_published_four_quarter_impulses.csv.gz</code></span> · wp044-045-02</li>
+<li><span id="ev-0fb31a388e31f2"><code>iterations/65/debt-transactions/as_published_impulse_summary.csv.gz</code></span> · wp044-045-02</li>
+<li><span id="ev-bcf10b34b40085"><code>iterations/65/debt-transactions/ecb_debt_reconciliation.csv</code></span> · wp044-045-04</li>
+<li><span id="ev-a3b715bf170c68"><code>iterations/65/debt-transactions/ecb_digest.json</code></span> · wp044-045-04</li>
+<li><span id="ev-aaec067c74e3f8"><code>iterations/65/debt-transactions/source/ecb_retrieval.csv</code></span> · wp044-045-04</li>
+<li><span id="ev-8abbde3f53564c"><code>iterations/65/debt-transactions/quarterly_reconciliation.csv</code></span> · wp044-045-05</li>
+<li><span id="ev-319c5e6601de4a"><code>iterations/65/debt-transactions/four_quarter_impulses.csv</code></span> · wp044-045-05</li>
+<li><span id="ev-24cb1a20b3225f"><code>iterations/65/debt-transactions/impulse_summary.csv</code></span> · wp044-045-05</li>
+<li><span id="ev-3c02f0d85125d3"><code>iterations/65/debt-transactions/us_fed_timing_bridge.csv</code></span> · wp044-045-05</li>
+<li><span id="ev-a55395bfa55b19"><code>iterations/65/debt-transactions/counterpart_scope.csv</code></span> · wp044-045-05</li>
+<li><span id="ev-cffc346898b067"><code>iterations/65/debt-transactions/replay.py</code></span> · wp044-045-05</li>
+<li><span id="ev-cb2c86f2e1d849"><code>iterations/65/debt-transactions/independent_replay.py</code></span> · wp044-045-05</li>
+<li><span id="ev-462a64937a4bc6"><code>iterations/65/debt-transactions/source/panel_retrieval.csv</code></span> · wp044-045-05</li>
+<li><span id="ev-a8779636d73002"><code>iterations/65/debt-transactions/source/extra_retrieval.csv</code></span> · wp044-045-05</li>
+<li><span id="ev-59276b2bc5f3b5"><code>iterations/65/debt-transactions/source/official_release_retrieval.csv</code></span> · wp044-045-05</li>
+<li><span id="ev-a1501049570ffd"><code>iterations/04/vintages/z1_credit_panel.csv</code></span> · wp044-066</li>
+<li><span id="ev-78a27837ef5345"><code>iterations/04/vintages/z1_claims.csv</code></span> · wp044-066</li>
+<li><span id="ev-031b82b8d1a668"><code>iterations/03/credit/provenance.json</code></span> · wp044-071</li>
+<li><span id="ev-284c73deaa0622"><code>iterations/03/credit/forecast_cells.csv</code></span> · wp044-071</li>
+<li><span id="ev-075c93c415b8b7"><code>iterations/03/credit/forecast_scores.csv</code></span> · wp044-071</li>
+<li><span id="ev-90677ae31c111e"><code>iterations/03/credit/country_sector_features.csv</code></span> · wp044-071</li>
+<li><span id="ev-4275f54eab9e95"><code>iterations/37/rba-vintages/release_cells.csv</code></span> · wp044-051-01</li>
+<li><span id="ev-40e1fa28b110f9"><code>iterations/37/rba-vintages/first_to_next.csv</code></span> · wp044-051-01</li>
+<li><span id="ev-908674fe5178d5"><code>iterations/37/rba-vintages/held_forecasts.csv</code></span> · wp044-051-02</li>
+<li><span id="ev-712e5c0d32df00"><code>iterations/37/rba-vintages/results.json</code></span> · wp044-051-02</li>
+<li><span id="ev-198efa9e5575a1"><code>continuation/ecb_credit_cells.csv</code></span> · wp044-067</li>
+<li><span id="ev-8220e06afcfc83"><code>continuation/ecb_credit_vintage_comparison.csv</code></span> · wp044-067</li>
+<li><span id="ev-05e315115bb120"><code>continuation/review_ecb_credit.py</code></span> · wp044-067</li>
+<li><span id="ev-182ee7d64fd472"><code>iterations/06/ecb-history/api_trial.json</code></span> · wp044-068-01</li>
+<li><span id="ev-f2bf26b9e42820"><code>iterations/06/ecb-history/source_manifest.json</code></span> · wp044-068-01</li>
+<li><span id="ev-00ca9e738c3d1a"><code>iterations/06/ecb-history/credit_vintages.csv</code></span> · wp044-068-01</li>
+<li><span id="ev-b06a3f69aa85cb"><code>iterations/06/ecb-history/forecast_panel.csv</code></span> · wp044-068-01</li>
+<li><span id="ev-5707c8e20644d6"><code>iterations/06/ecb-history/DESIGN.md</code></span> · wp044-068-02</li>
+<li><span id="ev-5e669148dc81dd"><code>iterations/06/ecb-history/held_predictions.csv</code></span> · wp044-068-02</li>
+<li><span id="ev-830517c4dcd9fb"><code>iterations/06/ecb-history/held_predictions_prior.csv</code></span> · wp044-068-02</li>
+<li><span id="ev-c0bdb6a33a0269"><code>iterations/06/ecb-history/results.json</code></span> · wp044-068-02</li>
+<li><span id="ev-ee1fa18b8dfe9a"><code>iterations/09/uk-vintages/source_manifest.json</code></span> · wp044-069</li>
+<li><span id="ev-288392e48f0a2d"><code>iterations/09/uk-vintages/credit_vintages.csv</code></span> · wp044-069</li>
+<li><span id="ev-405cbafb24897a"><code>iterations/09/uk-vintages/DESIGN.md</code></span> · wp044-069, wp044-167</li>
+<li><span id="ev-dcbe77c5a05886"><code>iterations/09/uk-vintages/results.json</code></span> · wp044-069, wp044-069-01, wp044-069-02</li>
+<li><span id="ev-fd1ab01dfc80a9"><code>iterations/09/uk-vintages/workbook.py</code></span> · wp044-069-01</li>
+<li><span id="ev-a3ea3fe4549bb7"><code>iterations/09/uk-vintages/corporate_finance_reconciliation.csv</code></span> · wp044-069-01</li>
+<li><span id="ev-e32c6a8c8f5985"><code>iterations/09/uk-vintages/next_release_revisions.csv</code></span> · wp044-069-01</li>
+<li><span id="ev-0ebbacbe662fa4"><code>iterations/09/uk-vintages/stock_flow_comparison.csv</code></span> · wp044-069-01</li>
+<li><span id="ev-f242f4e8a58a71"><code>iterations/09/uk-vintages/held_uk.csv</code></span> · wp044-069-02</li>
+<li><span id="ev-7300ebe5d02750"><code>iterations/09/uk-vintages/held_common.csv</code></span> · wp044-069-02</li>
+<li><span id="ev-ce09e335d68349"><code>iterations/13/canada-credit/releases.json</code></span> · wp044-070</li>
+<li><span id="ev-37e41594bec9d2"><code>iterations/13/canada-credit/charts.json</code></span> · wp044-070</li>
+<li><span id="ev-1720f3b5c60f01"><code>iterations/13/canada-credit/original_chart_cells.csv</code></span> · wp044-070</li>
+<li><span id="ev-40f2fbf91dd057"><code>iterations/13/canada-credit/next_release_revisions.csv</code></span> · wp044-070-01</li>
+<li><span id="ev-8215dbb5c81977"><code>iterations/13/canada-credit/DESIGN.md</code></span> · wp044-070-02</li>
+<li><span id="ev-8fcd0b5f05f8ef"><code>iterations/13/canada-credit/common_origin_panel.csv</code></span> · wp044-070-02</li>
+<li><span id="ev-0f72d9248d1c5c"><code>iterations/13/canada-credit/held_forecasts.csv</code></span> · wp044-070-02</li>
+<li><span id="ev-c13925b165076c"><code>iterations/13/canada-credit/results.json</code></span> · wp044-070-02</li>
+<li><span id="ev-16f9ea4db3f84e"><code>iterations/53/sovereign-anchor/protocol_anchor.csv</code></span> · wp044-044-01, wp044-138-02</li>
+<li><span id="ev-849eecda586a93"><code>DATA.md</code></span> · wp044-044-01, wp044-138-02, wp044-115</li>
+<li><span id="ev-41ad4f7938c092"><code>iterations/53/sovereign-anchor/source/source_manifest.json</code></span> · wp044-044-02, wp044-138-01</li>
+<li><span id="ev-ce274433758d72"><code>iterations/53/sovereign-anchor/sovereign_quarterly.csv</code></span> · wp044-044-02</li>
+<li><span id="ev-e6835a1a6db2e5"><code>iterations/53/sovereign-anchor/sovereign_latest.csv</code></span> · wp044-044-02, wp044-138-01</li>
+<li><span id="ev-e56e4c7649c3e4"><code>iterations/53/sovereign-anchor/calibration_evidence.csv</code></span> · wp044-044-03, wp044-138-02</li>
+<li><span id="ev-d1ecd888cad5a1"><code>iterations/53/sovereign-anchor/replay.py</code></span> · wp044-044-03</li>
+<li><span id="ev-33b5209f18db01"><code>iterations/74/btfp-bank-panel/bank_panel.csv</code></span> · wp044-049-04</li>
+<li><span id="ev-bdab78118b91ff"><code>iterations/74/btfp-bank-panel/matched_changes.csv</code></span> · wp044-049-04</li>
+<li><span id="ev-876783a3a04dd3"><code>iterations/74/btfp-bank-panel/source/fdic_source_manifest.json</code></span> · wp044-049-04</li>
+<li><span id="ev-710a26e22ca952"><code>iterations/34/central-bank-vintages/source/source_manifest.json</code></span> · wp044-058-01</li>
+<li><span id="ev-83f39de4b87f53"><code>iterations/01/macro/central_bank_annual.csv</code></span> · wp044-059</li>
+<li><span id="ev-a1fcb99d49c903"><code>iterations/01/macro/central_bank_annual_changes.csv</code></span> · wp044-059</li>
+<li><span id="ev-0fa980a9599606"><code>iterations/04/vintages/h41_releases.csv</code></span> · wp044-060-01</li>
+<li><span id="ev-bea9b23454f24a"><code>iterations/04/vintages/h41_reconciliation.json</code></span> · wp044-060-01</li>
+<li><span id="ev-1fda63cad8ad2b"><code>iterations/43/fx-basis/basis_3m_monthly.csv</code></span> · wp044-042-01</li>
+<li><span id="ev-d66b7712f223a0"><code>iterations/43/fx-basis/forward_3m_monthly.csv</code></span> · wp044-042-01</li>
+<li><span id="ev-04d3a9c49d78fc"><code>iterations/43/fx-basis/offbalance_lending.csv</code></span> · wp044-042-01</li>
+<li><span id="ev-8653a2fddf47e1"><code>iterations/43/fx-basis/monthly_market_alignment.csv</code></span> · wp044-042-02</li>
+<li><span id="ev-a7b7ed9097ac23"><code>iterations/43/fx-basis/descriptive_associations.csv</code></span> · wp044-042-02</li>
+<li><span id="ev-218beae61fd8e7"><code>iterations/33/cross-border-credit/results.json</code></span> · wp044-046</li>
+<li><span id="ev-3ed9df281aae53"><code>iterations/33/cross-border-credit/borrowers.csv</code></span> · wp044-046-01</li>
+<li><span id="ev-da91ae4204415a"><code>iterations/33/cross-border-credit/gli_outside_area.csv</code></span> · wp044-046-01</li>
+<li><span id="ev-0708cfecd21cfc"><code>iterations/33/cross-border-credit/source/source_manifest.json</code></span> · wp044-046-02, wp044-046-03</li>
+<li><span id="ev-e644179e68dd7d"><code>iterations/33/cross-border-credit/global_claims_and_liabilities.csv</code></span> · wp044-046-02</li>
+<li><span id="ev-31da65942a4aab"><code>iterations/33/cross-border-credit/crossborder_scopes.csv</code></span> · wp044-046-03</li>
+<li><span id="ev-5a155368364cd5"><code>iterations/29/international-rates/results.json</code></span> · wp044-047, wp044-047-02, wp044-047-03</li>
+<li><span id="ev-4fd2f905c0ef3f"><code>iterations/29/international-rates/PROTOCOL.md</code></span> · wp044-047-01</li>
+<li><span id="ev-13d08d5434d81c"><code>iterations/29/international-rates/weekly.csv</code></span> · wp044-047-01</li>
+<li><span id="ev-51a1742ebed190"><code>iterations/29/international-rates/holdout.csv</code></span> · wp044-047-03</li>
+<li><span id="ev-0829ef5cd02e64"><code>iterations/29/international-rates/policy_events.csv</code></span> · wp044-047-04</li>
+<li><span id="ev-9e448bc3e94086"><code>iterations/29/international-rates/yen_episode.csv</code></span> · wp044-047-04</li>
+<li><span id="ev-a5501add43e710"><code>iterations/29/international-rates/RIGHTS.md</code></span> · wp044-047-04, wp044-126</li>
+<li><span id="ev-43987b7af133f0"><code>iterations/29/international-rates/source/source_manifest.json</code></span> · wp044-047-04</li>
+<li><span id="ev-cae3a3099e2d75"><code>iterations/05/dollar-funding/funding_event_stocks.csv</code></span> · wp044-065, wp044-166</li>
+<li><span id="ev-5226413640022f"><code>iterations/05/dollar-funding/funding_counterparties.csv</code></span> · wp044-065</li>
+<li><span id="ev-91663442230ef6"><code>iterations/05/dollar-funding/wednesday_reconciliation.csv</code></span> · wp044-065, wp044-166</li>
+<li><span id="ev-d6e9b94d1d9a6f"><code>iterations/05/dollar-funding/intraday_event_returns.csv</code></span> · wp044-065, wp044-166, wp044-166-01</li>
+<li><span id="ev-d6174c939e1fcf"><code>iterations/05/dollar-funding/daily_market_sensitivity.csv</code></span> · wp044-065, wp044-166-01</li>
+<li><span id="ev-7b29ae07797a07"><code>iterations/05/dollar-funding/DESIGN.md</code></span> · wp044-065</li>
+<li><span id="ev-c0487b16b575fc"><code>iterations/05/dollar-funding/events.csv</code></span> · wp044-065, wp044-166</li>
+<li><span id="ev-9c40051a58b97a"><code>iterations/05/dollar-funding/source_manifest.json</code></span> · wp044-065</li>
+<li><span id="ev-0dcad7760e136b"><code>iterations/21/derivative-exposures/source/source_manifest.json</code></span> · wp044-030-01, wp044-161</li>
+<li><span id="ev-f58bddf9be8edf"><code>iterations/21/derivative-exposures/positions_by_product.csv</code></span> · wp044-030-01</li>
+<li><span id="ev-3f4a65454eaf59"><code>iterations/21/derivative-exposures/positions_btc_equivalent.csv</code></span> · wp044-030-01</li>
+<li><span id="ev-96c1df86f77724"><code>iterations/21/derivative-exposures/offset_week_context.csv</code></span> · wp044-030-01</li>
+<li><span id="ev-4a0cad38a2e36f"><code>iterations/21/derivative-exposures/coinbase_nano_futures.csv</code></span> · wp044-030-02</li>
+<li><span id="ev-846ff17ebdab35"><code>iterations/21/derivative-exposures/settlement_sensitivity.csv</code></span> · wp044-030-03</li>
+<li><span id="ev-0b2953fbace5e7"><code>iterations/21/derivative-exposures/replay.py</code></span> · wp044-030-03</li>
+<li><span id="ev-c4cc1acedbfe94"><code>iterations/56/trust-baskets/basket_facts.csv</code></span> · wp044-052</li>
+<li><span id="ev-a88ab81cd717fd"><code>iterations/56/trust-baskets/trust_basket_comparisons.csv</code></span> · wp044-052-01</li>
+<li><span id="ev-9b3cd680e89afc"><code>iterations/56/trust-baskets/source/source_manifest.json</code></span> · wp044-052-02, wp044-132-02</li>
+<li><span id="ev-6fd66badf527c3"><code>iterations/56/trust-baskets/source/filing_clocks.json</code></span> · wp044-052-02, wp044-132-02</li>
+<li><span id="ev-185739b3ac0526"><code>iterations/56/trust-baskets/replay.py</code></span> · wp044-052-02</li>
+<li><span id="ev-c5a1b944f66ee1"><code>iterations/67/strategy-financing/quarterly_sale_clocks.csv</code></span> · wp044-053-03</li>
+<li><span id="ev-43e3e7b6cc9bac"><code>iterations/67/strategy-financing/filing_timing.json</code></span> · wp044-053-03</li>
+<li><span id="ev-9bcc6d4b95e1cc"><code>iterations/67/strategy-financing/issuer_quarter_cash.csv</code></span> · wp044-053-03</li>
+<li><span id="ev-68c34c0526bd08"><code>iterations/67/strategy-financing/issuer_annual_cash.csv</code></span> · wp044-053-03</li>
+<li><span id="ev-9bde8f83fa01e8"><code>iterations/67/strategy-financing/source_cashflow_cells.csv</code></span> · wp044-053-03</li>
+<li><span id="ev-17dc052e98b9f7"><code>iterations/67/strategy-financing/financing_classification.csv</code></span> · wp044-053-03</li>
+<li><span id="ev-8696bacb308cf2"><code>iterations/67/strategy-financing/independent_replay.py</code></span> · wp044-053-03</li>
+<li><span id="ev-2d44fa542a4eb4"><code>iterations/67/strategy-financing/held_conditional_purchase_rules.csv</code></span> · wp044-053-03</li>
+<li><span id="ev-1f4d3c01531170"><code>iterations/62/stablecoin-supply/DESIGN.md</code></span> · wp044-054</li>
+<li><span id="ev-1abca62d32d6bb"><code>iterations/62/stablecoin-supply/results.json</code></span> · wp044-054</li>
+<li><span id="ev-2c94e920cb5762"><code>iterations/62/stablecoin-supply/independent_audit.py</code></span> · wp044-054</li>
+<li><span id="ev-2455aac004e0d4"><code>iterations/62/stablecoin-supply/vendor_manifest.json</code></span> · wp044-054-01</li>
+<li><span id="ev-0f45822c6afe63"><code>iterations/62/stablecoin-supply/circle_comparison.csv</code></span> · wp044-054-02</li>
+<li><span id="ev-a68af57e772a9d"><code>iterations/35/disclosure-clocks/source/source_manifest.json</code></span> · wp044-057-01, wp044-057-03</li>
+<li><span id="ev-5f28509516fd58"><code>iterations/35/disclosure-clocks/circle_quarters.csv</code></span> · wp044-057-01</li>
+<li><span id="ev-84d1f815750d6d"><code>iterations/35/disclosure-clocks/source/sec_clock_observations.json</code></span> · wp044-057-02</li>
+<li><span id="ev-a13babfa7926a0"><code>iterations/35/disclosure-clocks/arkb_basket_flows.csv</code></span> · wp044-057-02, wp044-117-04</li>
+<li><span id="ev-f15d0fb35bfc88"><code>iterations/35/disclosure-clocks/dated_events.csv</code></span> · wp044-057-03</li>
+<li><span id="ev-921e3d306b3d69"><code>iterations/05/etp-source/filing_flows.csv</code></span> · wp044-095, wp044-165</li>
+<li><span id="ev-11acfdad67fb28"><code>iterations/05/etp-source/ibit_daily.csv</code></span> · wp044-095-01</li>
+<li><span id="ev-60babab4e19372"><code>iterations/05/etp-source/missing_share_dates.csv</code></span> · wp044-095-01</li>
+<li><span id="ev-af96c33a2f44cd"><code>iterations/05/etp-source/filing_reconciliation.csv</code></span> · wp044-095-01, wp044-165</li>
+<li><span id="ev-a2fc8fd0293ce6"><code>iterations/05/etp-source/filing_date_sensitivity.csv</code></span> · wp044-095-01, wp044-165</li>
+<li><span id="ev-8a36a93941c39a"><code>iterations/05/etp-source/source_manifest.json</code></span> · wp044-095-01</li>
+<li><span id="ev-8483c97c1e87e2"><code>iterations/05/etp-source/DESIGN.md</code></span> · wp044-095-02</li>
+<li><span id="ev-a32eabc1026bc0"><code>iterations/05/etp-source/results.json</code></span> · wp044-095-02</li>
+<li><span id="ev-e9c4bf21634e28"><code>iterations/05/etp-source/holdout_scores.csv</code></span> · wp044-095-02, wp044-165</li>
+<li><span id="ev-c8cf37bd69c3b3"><code>iterations/05/etp-source/initial-fit/results.json</code></span> · wp044-095-02</li>
+<li><span id="ev-a908f5e2e76269"><code>iterations/32/rolling-vintages/rolling.csv</code></span> · wp044-061</li>
+<li><span id="ev-e6d74d1c0910ea"><code>iterations/32/rolling-vintages/results.json</code></span> · wp044-061</li>
+<li><span id="ev-7255ea74c117f7"><code>iterations/04/vintages/matched_features.csv</code></span> · wp044-061-01</li>
+<li><span id="ev-16491776a38309"><code>iterations/04/vintages/results.json</code></span> · wp044-061-01, wp044-062</li>
+<li><span id="ev-2515d9e5d289cd"><code>iterations/04/vintages/PROTOCOL.md</code></span> · wp044-062</li>
+<li><span id="ev-dba3d4f8e0516c"><code>iterations/04/vintages/forecasts.csv</code></span> · wp044-062</li>
+<li><span id="ev-0febcbd9123e44"><code>continuation/review_inflation.py</code></span> · wp044-063</li>
+<li><span id="ev-f53072fa908064"><code>continuation/inflation_events_review.csv</code></span> · wp044-063</li>
+<li><span id="ev-9b433a8e52f208"><code>continuation/inflation_window_review.json</code></span> · wp044-063</li>
+<li><span id="ev-1a5707200af6ce"><code>iterations/05/inflation-news/matched_windows.csv</code></span> · wp044-064</li>
+<li><span id="ev-271d8b2fd6abbd"><code>iterations/05/inflation-news/robustness_results.json</code></span> · wp044-064</li>
+<li><span id="ev-f770e0e89d91c7"><code>iterations/05/inflation-news/break_path.csv</code></span> · wp044-064-01</li>
+<li><span id="ev-7e77c5896b1997"><code>iterations/04/cross-assets/events.csv</code></span> · wp044-072-02</li>
+<li><span id="ev-0d26faa1fd190e"><code>iterations/04/cross-assets/crypto_event_returns.csv</code></span> · wp044-072-02</li>
+<li><span id="ev-39e276bef84b5c"><code>iterations/04/cross-assets/fund_monthly_reconciliation.csv</code></span> · wp044-072-03</li>
+<li><span id="ev-4a92f24aa1c0af"><code>iterations/04/cross-assets/source_manifest.json</code></span> · wp044-072-03</li>
+<li><span id="ev-f4b5effcf1f83a"><code>iterations/04/cross-assets/agency_manifest.json</code></span> · wp044-072-03</li>
+<li><span id="ev-14e4e4f1545db8"><code>iterations/04/cross-assets/input_hashes.json</code></span> · wp044-072-03</li>
+<li><span id="ev-5d89e3e873d56a"><code>RESEARCH_LEDGER.md</code></span> · wp044-055, wp044-056-03, wp044-105-03, wp044-110-02, wp044-120, wp044-134, wp044-135-01, wp044-136, wp044-162-04, wp044-151-01, wp044-152</li>
+<li><span id="ev-44a849b9a95bf9"><code>iterations/71/adoption-controls/eligibility_register.csv</code></span> · wp044-055-01</li>
+<li><span id="ev-e3044054d41f8e"><code>iterations/71/adoption-controls/dated_control_pulses.csv</code></span> · wp044-055-01</li>
+<li><span id="ev-f49ddc92445a56"><code>iterations/81/proxy-comparison/DESIGN.md</code></span> · wp044-056-01</li>
+<li><span id="ev-3b502fa3a0d74c"><code>iterations/81/proxy-comparison/source/manifest.json</code></span> · wp044-056-01</li>
+<li><span id="ev-2fa597fff1d662"><code>iterations/81/proxy-comparison/core_major_release_calendar.csv</code></span> · wp044-056-01</li>
+<li><span id="ev-664cca3e04708e"><code>iterations/81/proxy-comparison/weekly_proxies.csv</code></span> · wp044-056-01</li>
+<li><span id="ev-2f19b2d2b0cd70"><code>iterations/81/proxy-comparison/results.json</code></span> · wp044-056-02</li>
+<li><span id="ev-27af87c26ccdf8"><code>iterations/81/proxy-comparison/held_predictions.csv</code></span> · wp044-056-02</li>
+<li><span id="ev-7146670749c6b5"><code>iterations/04/long-run-spread/PROTOCOL.md</code></span> · wp044-073</li>
+<li><span id="ev-a19e49ca7a5128"><code>iterations/04/long-run-spread/monthly_prices.csv</code></span> · wp044-073</li>
+<li><span id="ev-f32fe5a60329a2"><code>iterations/04/long-run-spread/spread_results.json</code></span> · wp044-073</li>
+<li><span id="ev-5fd6907b370690"><code>iterations/04/long-run-spread/monthly_iau_sensitivity.csv</code></span> · wp044-073</li>
+<li><span id="ev-3d6080a25a27ce"><code>iterations/04/long-run-spread/iau_sensitivity.json</code></span> · wp044-073</li>
+<li><span id="ev-662a5cbabc169f"><code>iterations/54/cost-dispersion/issuer_cost_observations.csv</code></span> · wp044-025, wp044-121, wp044-139</li>
+<li><span id="ev-febf7a2b2cbc16"><code>iterations/54/cost-dispersion/issuer_cost_dispersion.csv</code></span> · wp044-025, wp044-139</li>
+<li><span id="ev-65b578f4588dd9"><code>iterations/54/cost-dispersion/replay.py</code></span> · wp044-025</li>
+<li><span id="ev-d75200cfe1f75b"><code>iterations/82/matched-mining/joint_structural_scores.csv</code></span> · wp044-040-05</li>
+<li><span id="ev-2e6d868b1a4309"><code>iterations/82/matched-mining/joint_structural_daily.csv</code></span> · wp044-040-05</li>
+<li><span id="ev-d688e603a645d1"><code>iterations/82/matched-mining/joint_structural_manifest.json</code></span> · wp044-040-05</li>
+<li><span id="ev-71473d0bc3cf41"><code>iterations/82/matched-mining/competitive_matched_comparator.csv</code></span> · wp044-040-05</li>
+<li><span id="ev-90ad9b6cdf00e1"><code>iterations/82/matched-mining/source/manifest.json</code></span> · wp044-040-05</li>
+<li><span id="ev-470fb5838eac95"><code>iterations/82/matched-mining/cleanspark_equipment_source_cells.csv</code></span> · wp044-040-05</li>
+<li><span id="ev-c3f06836b6060e"><code>iterations/01/miners/sec_filings.csv</code></span> · wp044-074</li>
+<li><span id="ev-761b73d443e8a6"><code>iterations/01/miners/filing_facts.csv</code></span> · wp044-074, wp044-139</li>
+<li><span id="ev-5fd7bf5c942a76"><code>iterations/01/miners/miner_quarters.csv</code></span> · wp044-074</li>
+<li><span id="ev-7dc3e4c87cc59a"><code>iterations/01/miners/coverage.csv</code></span> · wp044-074</li>
+<li><span id="ev-98ab91eb3750b4"><code>iterations/04/operating-releases/parsed_releases.csv</code></span> · wp044-076</li>
+<li><span id="ev-a3eb7f88f7f3f0"><code>iterations/04/operating-releases/operating_facts.csv</code></span> · wp044-076</li>
+<li><span id="ev-8bd7ff12177a53"><code>iterations/04/operating-releases/PROTOCOL.md</code></span> · wp044-076</li>
+<li><span id="ev-9e91c7e72ee0c5"><code>iterations/04/operating-releases/release_filing_bridge.csv</code></span> · wp044-076-01</li>
+<li><span id="ev-f2e0cfd17aec15"><code>iterations/04/operating-releases/forecast_cells.csv</code></span> · wp044-076-01</li>
+<li><span id="ev-c5e09d3cf566c8"><code>iterations/04/operating-releases/paired_scores.csv</code></span> · wp044-076-01</li>
+<li><span id="ev-644fc17c6794a9"><code>iterations/04/operating-releases/historical_translation.csv</code></span> · wp044-076-02</li>
+<li><span id="ev-e4c0a83ef0f303"><code>iterations/04/operating-releases/translation_scores.csv</code></span> · wp044-076-02</li>
+<li><span id="ev-f8c073eb507671"><code>iterations/04/operating-releases/dispatch_cells.csv</code></span> · wp044-076-03</li>
+<li><span id="ev-87f4666c4ae7e8"><code>iterations/04/operating-releases/dispatch_calibration.csv</code></span> · wp044-076-03</li>
+<li><span id="ev-01b073b270cef0"><code>iterations/04/operating-releases/dispatch_origins.csv</code></span> · wp044-076-03</li>
+<li><span id="ev-b2848651b960b3"><code>iterations/04/operating-releases/marapool_history.json</code></span> · wp044-076-04</li>
+<li><span id="ev-30d77993f2f0d4"><code>iterations/04/operating-releases/mara_pool_quarter_bridge.csv</code></span> · wp044-076-04</li>
+<li><span id="ev-c7ea81708a2dc5"><code>iterations/04/operating-releases/mara_pool_forecast_cells.csv</code></span> · wp044-076-04</li>
+<li><span id="ev-5c95c9ea141e55"><code>iterations/04/operating-releases/mara_pool_forecast_scores.csv</code></span> · wp044-076-04</li>
+<li><span id="ev-380622334c4198"><code>iterations/39/asic-capital/shipping_schedules.csv</code></span> · wp044-019-01</li>
+<li><span id="ev-6813e905cc21f8"><code>iterations/39/asic-capital/cash_commitments.csv</code></span> · wp044-019-01</li>
+<li><span id="ev-b7393f633f3aa4"><code>iterations/39/asic-capital/fleet_specs.csv</code></span> · wp044-019-02</li>
+<li><span id="ev-94e32f1848700f"><code>iterations/39/asic-capital/mix_totals.csv</code></span> · wp044-019-02</li>
+<li><span id="ev-2bc1865f6686d3"><code>iterations/39/asic-capital/nameplate_comparison.csv</code></span> · wp044-019-02, wp044-018-01, wp044-117-02</li>
+<li><span id="ev-2840b0e0061117"><code>iterations/10/miner-q3/site_filing_facts.csv</code></span> · wp044-023, wp044-081-01, wp044-117-02</li>
+<li><span id="ev-82c94483e41ebc"><code>iterations/63/miner-reorganization/financing_panel.csv</code></span> · wp044-023, wp044-020-02</li>
+<li><span id="ev-be2ac26ac65503"><code>iterations/80/fleet-disposition/source/riot-fy2024-10k.htm</code></span> · wp044-023-01</li>
+<li><span id="ev-4f3997cc98d394"><code>iterations/80/fleet-disposition/texas_listed_capacity_bounds.csv</code></span> · wp044-023-01</li>
+<li><span id="ev-8f74766af1379d"><code>iterations/80/fleet-disposition/results.json</code></span> · wp044-023-01</li>
+<li><span id="ev-645fe0ccb77c5b"><code>iterations/80/fleet-disposition/replay.py</code></span> · wp044-023-01</li>
+<li><span id="ev-a736c4cc3f1d5d"><code>iterations/36/miner-financing/clsk_owned_costs.csv</code></span> · wp044-026-01</li>
+<li><span id="ev-7ca5b5edc31628"><code>iterations/36/miner-financing/mara_owned_costs.csv</code></span> · wp044-026-01</li>
+<li><span id="ev-f83b6313692b7f"><code>iterations/36/miner-financing/consolidated_cash_bridges.csv</code></span> · wp044-026-02</li>
+<li><span id="ev-1691ff87ed5088"><code>iterations/36/miner-financing/holder_puts.csv</code></span> · wp044-026-03</li>
+<li><span id="ev-a16ab13ce8c8a4"><code>iterations/36/miner-financing/maturity_buckets.csv</code></span> · wp044-026-03</li>
+<li><span id="ev-74b697d097b041"><code>iterations/36/miner-financing/cash_coverage_comparisons.csv</code></span> · wp044-026-03</li>
+<li><span id="ev-e901c4958723d5"><code>iterations/36/miner-financing/sandersville_project_notes.csv</code></span> · wp044-026-04</li>
+<li><span id="ev-b6cdda2bdc65b6"><code>iterations/36/miner-financing/source/source_manifest.json</code></span> · wp044-026-04</li>
+<li><span id="ev-a674f0ab7fe24a"><code>iterations/72/cash-service/primary_source_manifest.json</code></span> · wp044-021-04</li>
+<li><span id="ev-125fc0d8510e8f"><code>iterations/72/cash-service/independent_source_audit.py</code></span> · wp044-021-04</li>
+<li><span id="ev-80080049fcbc90"><code>iterations/79/cleanspark-roic-dscr/annual_returns_coverage.csv</code></span> · wp044-022-02</li>
+<li><span id="ev-b29126dc14cba4"><code>iterations/79/cleanspark-roic-dscr/source_cells.csv</code></span> · wp044-022-02</li>
+<li><span id="ev-607157e66ae240"><code>iterations/79/cleanspark-roic-dscr/source_register.csv</code></span> · wp044-022-02</li>
+<li><span id="ev-1d192e1b228d4a"><code>iterations/84/riot-roic-dscr/riot_annual_returns_coverage.csv</code></span> · wp044-024</li>
+<li><span id="ev-e6242598d454a4"><code>iterations/84/riot-roic-dscr/source_cells.csv</code></span> · wp044-024</li>
+<li><span id="ev-5f6b4ade4d88f5"><code>iterations/10/miner-q3/DESIGN.md</code></span> · wp044-081</li>
+<li><span id="ev-1f6c903aba4d1d"><code>iterations/10/miner-q3/site_forecasts.csv</code></span> · wp044-081</li>
+<li><span id="ev-525f00e40c3e7b"><code>iterations/10/miner-q3/energy_forecasts.csv</code></span> · wp044-081</li>
+<li><span id="ev-c9cc89cd869b81"><code>iterations/10/miner-q3/cleanspark_forecasts.csv</code></span> · wp044-081</li>
+<li><span id="ev-f0b082d4d34517"><code>iterations/10/miner-q3/corporate_sums.csv</code></span> · wp044-081-01</li>
+<li><span id="ev-3b0bda24ab746b"><code>iterations/10/miner-q3/site_origins.csv</code></span> · wp044-081-01</li>
+<li><span id="ev-a141159af0b2a3"><code>iterations/10/miner-q3/q4_work_bounds.csv</code></span> · wp044-081-01</li>
+<li><span id="ev-6c4918654341ea"><code>iterations/10/miner-q3/site_scores.csv</code></span> · wp044-081-01</li>
+<li><span id="ev-b5dd3ae8cfb3cd"><code>iterations/10/miner-q3/electricity_vintages.csv</code></span> · wp044-081-02</li>
+<li><span id="ev-d549462b50be0b"><code>iterations/10/miner-q3/electricity_cumulative_checks.csv</code></span> · wp044-081-02</li>
+<li><span id="ev-40634a21ab40da"><code>iterations/10/miner-q3/conditional_invoice_power.csv</code></span> · wp044-081-02</li>
+<li><span id="ev-9df5ec5e7dd277"><code>iterations/10/miner-q3/energy_scores.csv</code></span> · wp044-081-02</li>
+<li><span id="ev-4eca9f655c4c6b"><code>iterations/10/miner-q3/cleanspark_quarter_work.csv</code></span> · wp044-081-03</li>
+<li><span id="ev-75fedc24abd07f"><code>iterations/10/miner-q3/cleanspark_scores.csv</code></span> · wp044-081-03</li>
+<li><span id="ev-8a7459e83838ab"><code>continuation/ercot_contract_cases.csv</code></span> · wp044-085</li>
+<li><span id="ev-fd5957934ed45a"><code>continuation/ercot_contract_bounds.csv</code></span> · wp044-085</li>
+<li><span id="ev-aef142dc3c9e73"><code>iterations/11/rockdale-history/fixed_block_bounds.csv</code></span> · wp044-086</li>
+<li><span id="ev-4b46fbf8cf5708"><code>iterations/11/rockdale-history/letter_energy.csv</code></span> · wp044-086-01</li>
+<li><span id="ev-8cbaddd594e333"><code>iterations/11/rockdale-history/self_mining_scope_sensitivity.csv</code></span> · wp044-086-02</li>
+<li><span id="ev-2e210c15319c81"><code>iterations/11/rockdale-history/source_manifest.json</code></span> · wp044-086-02</li>
+<li><span id="ev-5f023517911014"><code>iterations/11/rockdale-history/audit_bounds.py</code></span> · wp044-086-02</li>
+<li><span id="ev-37d0d31e3597ce"><code>iterations/41/keel-transition/continuing_revenue_mix.csv</code></span> · wp044-016-01</li>
+<li><span id="ev-0eeb9a31a66acb"><code>iterations/41/keel-transition/dated_operating_changes.csv</code></span> · wp044-016-01</li>
+<li><span id="ev-26669005791412"><code>iterations/41/keel-transition/btc_treasury_rollforward.csv</code></span> · wp044-016-02</li>
+<li><span id="ev-ba14e2e93e1f2a"><code>iterations/63/miner-reorganization/source/petition_8k.html</code></span> · wp044-020-01</li>
+<li><span id="ev-68c9dd36c7f285"><code>iterations/63/miner-reorganization/source/fy2023_10k.html</code></span> · wp044-020-01, wp044-020-02</li>
+<li><span id="ev-fbbdc7c522dc89"><code>iterations/63/miner-reorganization/source/confirmation_8k.pdf</code></span> · wp044-020-01</li>
+<li><span id="ev-6be03fa185c1ef"><code>iterations/63/miner-reorganization/source/effective_8k.html</code></span> · wp044-020-01, wp044-020-02</li>
+<li><span id="ev-189c7e0cce6a38"><code>iterations/63/miner-reorganization/event_timeline.csv</code></span> · wp044-020-01</li>
+<li><span id="ev-df359bbf568223"><code>iterations/63/miner-reorganization/source/fy2024_10k.html</code></span> · wp044-020-01, wp044-020-03</li>
+<li><span id="ev-40efc20eada0c7"><code>iterations/63/miner-reorganization/source/q12024_10q.html</code></span> · wp044-020-02, wp044-020-03</li>
+<li><span id="ev-68ff5c471cfca3"><code>iterations/63/miner-reorganization/operating_panel.csv</code></span> · wp044-020-03</li>
+<li><span id="ev-eb1dd92db0b9ce"><code>iterations/63/miner-reorganization/source/production_dec2022.pdf</code></span> · wp044-020-03</li>
+<li><span id="ev-34af14ca2123e8"><code>iterations/63/miner-reorganization/source/production_jan2024.html</code></span> · wp044-020-03</li>
+<li><span id="ev-9aa5a677d98d15"><code>iterations/63/miner-reorganization/source/production_mar2024.html</code></span> · wp044-020-03</li>
+<li><span id="ev-a0b7e264bff72a"><code>iterations/63/miner-reorganization/source/manifest.json</code></span> · wp044-020-04</li>
+<li><span id="ev-0ba5a7636e68cb"><code>iterations/63/miner-reorganization/checks.json</code></span> · wp044-020-04</li>
+<li><span id="ev-8e4426fce1432d"><code>iterations/25/restructuring/sector_model_before_workout.py</code></span> · wp044-027, wp044-157-01</li>
+<li><span id="ev-1aa2ae5a7d5719"><code>iterations/25/restructuring/workout_events.csv</code></span> · wp044-027-01, wp044-157-01</li>
+<li><span id="ev-c613a6f203938f"><code>iterations/25/restructuring/scheduled_principal_deferrals.csv</code></span> · wp044-027-01, wp044-157-01</li>
+<li><span id="ev-f98a0efe43b575"><code>iterations/25/restructuring/workout_summary.csv</code></span> · wp044-027-02, wp044-157-02</li>
+<li><span id="ev-37ba4d1d63bc91"><code>iterations/25/restructuring/workout_daily.csv</code></span> · wp044-027-02, wp044-157-01</li>
+<li><span id="ev-e0f0fdac1a041e"><code>iterations/25/restructuring/replay.py</code></span> · wp044-027-02</li>
+<li><span id="ev-7728eaf392f39f"><code>iterations/40/material-flows/keel_reported_routing.csv</code></span> · wp044-017-01</li>
+<li><span id="ev-6ddca52b2dd904"><code>iterations/40/material-flows/s9_selected_inventory.csv</code></span> · wp044-017-02</li>
+<li><span id="ev-949e4a4610b40c"><code>iterations/40/material-flows/production_impacts.csv</code></span> · wp044-017-02</li>
+<li><span id="ev-487b03197758fb"><code>iterations/40/material-flows/production_share_scenarios.csv</code></span> · wp044-017-02</li>
+<li><span id="ev-70c37427636d30"><code>iterations/27/greenidge-energy/source/source_manifest.json</code></span> · wp044-077, wp044-090-01, wp044-090-02, wp044-090-03, wp044-155</li>
+<li><span id="ev-79688667eff2c7"><code>iterations/61/thermal-validation/technical_parameters.json</code></span> · wp044-077</li>
+<li><span id="ev-20f5f76d381805"><code>iterations/61/thermal-validation/held_thermal_scores.csv</code></span> · wp044-077</li>
+<li><span id="ev-0e452ff6f70f41"><code>iterations/61/thermal-validation/held_plant_hourly.csv</code></span> · wp044-077</li>
+<li><span id="ev-d46a56ff4a8621"><code>iterations/61/thermal-validation/replay.py</code></span> · wp044-077</li>
+<li><span id="ev-3ebfe029f0a896"><code>iterations/61/thermal-validation/independent_replay.py</code></span> · wp044-077</li>
+<li><span id="ev-ee5516af9ff47e"><code>iterations/75/primary-energy/observed_unit_capacities.csv</code></span> · wp044-079</li>
+<li><span id="ev-ecdd0a1ec4e0da"><code>iterations/75/primary-energy/annual_power_accounts.csv</code></span> · wp044-079</li>
+<li><span id="ev-2f81220d46c0e7"><code>iterations/75/primary-energy/monthly_power_accounts.csv</code></span> · wp044-079</li>
+<li><span id="ev-c83c53f3358c78"><code>iterations/75/primary-energy/import_cap_sensitivity.csv</code></span> · wp044-079-01</li>
+<li><span id="ev-fd3b3fa7b878e7"><code>iterations/75/primary-energy/public_docket_members.csv</code></span> · wp044-079-01</li>
+<li><span id="ev-ab274472a9b44b"><code>iterations/68/texas-power-evidence/dorothy_power_coverage.csv</code></span> · wp044-079-01, wp044-078-02</li>
+<li><span id="ev-5b15b32bb5e297"><code>iterations/75/primary-energy/source_manifest.json</code></span> · wp044-079-01</li>
+<li><span id="ev-7efdd76ad656ea"><code>iterations/75/primary-energy/puct_source_manifest.json</code></span> · wp044-079-01</li>
+<li><span id="ev-e94021d2e63450"><code>iterations/75/primary-energy/underlying_monthly_fuel_rows.csv</code></span> · wp044-079-01</li>
+<li><span id="ev-3ef1e352a35e77"><code>iterations/75/primary-energy/independent_replay.py</code></span> · wp044-079-01</li>
+<li><span id="ev-5007cb9386735c"><code>iterations/04/physical-evidence/method_summary.json</code></span> · wp044-091-06</li>
+<li><span id="ev-7f272e681c8375"><code>iterations/04/physical-evidence/metered_quarters.csv</code></span> · wp044-091-06</li>
+<li><span id="ev-09ea90c798a84a"><code>iterations/04/physical-evidence/average_grid_cases.csv</code></span> · wp044-091-06</li>
+<li><span id="ev-2bc46f78787294"><code>iterations/04/physical-evidence/marginal_load_cases.csv</code></span> · wp044-091-06</li>
+<li><span id="ev-56e6f5c2be70fc"><code>iterations/04/physical-evidence/survey_retirement_sensitivity.csv</code></span> · wp044-091-06</li>
+<li><span id="ev-b5ec09fe5ba88b"><code>iterations/04/physical-evidence/predecessor_routing_sensitivity.csv</code></span> · wp044-091-06</li>
+<li><span id="ev-8c53d0f397fda3"><code>iterations/68/texas-power-evidence/event_time_effects.csv</code></span> · wp044-078-01</li>
+<li><span id="ev-18fda7cbab53b5"><code>iterations/68/texas-power-evidence/independent_replay.py</code></span> · wp044-078-01</li>
+<li><span id="ev-a86a257594c26a"><code>iterations/68/texas-power-evidence/dorothy_replay.py</code></span> · wp044-078-02</li>
+<li><span id="ev-bc504b42ac9b13"><code>iterations/68/texas-power-evidence/zenodo_member_manifest.json</code></span> · wp044-078-03</li>
+<li><span id="ev-d61e06b462687d"><code>iterations/68/texas-power-evidence/replay.py</code></span> · wp044-078-03</li>
+<li><span id="ev-44d8af536d7da9"><code>iterations/68/texas-power-evidence/county_robustness.csv</code></span> · wp044-078-03</li>
+<li><span id="ev-997c2f9f90afbf"><code>iterations/68/texas-power-evidence/power_evidence_digest.json</code></span> · wp044-078-03</li>
+<li><span id="ev-7cbf9d9633392f"><code>iterations/68/texas-power-evidence/site_source_manifest.json</code></span> · wp044-078-03</li>
+<li><span id="ev-a65cd09585a9cf"><code>iterations/50/greenidge-settlement/source/source_manifest.json</code></span> · wp044-080, wp044-154-03</li>
+<li><span id="ev-87623e17c7d4a6"><code>iterations/50/greenidge-settlement/quarterly_coverage.csv</code></span> · wp044-080-01, wp044-154-01</li>
+<li><span id="ev-2d41cea3706595"><code>iterations/50/greenidge-settlement/price_clock_reconciliation.csv</code></span> · wp044-080-01, wp044-154-02</li>
+<li><span id="ev-e6b675583ac3f8"><code>iterations/50/greenidge-settlement/annual_settlement.csv</code></span> · wp044-080-02, wp044-154-01</li>
+<li><span id="ev-3bf1344bacf9f5"><code>iterations/50/greenidge-settlement/non_energy_products.csv</code></span> · wp044-080-02</li>
+<li><span id="ev-1253e93d8fba02"><code>iterations/50/greenidge-settlement/january_daily_settlement.csv</code></span> · wp044-080-02, wp044-154-02</li>
+<li><span id="ev-0679355683e3dd"><code>iterations/50/greenidge-settlement/january_hourly.csv</code></span> · wp044-080-02</li>
+<li><span id="ev-90e8f7da9769de"><code>iterations/50/greenidge-settlement/replay.py</code></span> · wp044-080-02</li>
+<li><span id="ev-d80c8f28b03dc9"><code>iterations/04/power-source-audit/source_audit.json</code></span> · wp044-083</li>
+<li><span id="ev-42226577014a42"><code>continuation/review_ercot_crosswalk.py</code></span> · wp044-084</li>
+<li><span id="ev-fc2be2119fb3c4"><code>continuation/ercot_dme_crosswalk_review.json</code></span> · wp044-084</li>
+<li><span id="ev-d090a3e23efc1e"><code>iterations/27/greenidge-energy/annual_reconciliation.csv</code></span> · wp044-090-01, wp044-155, wp044-151-02</li>
+<li><span id="ev-8591fb3c61761a"><code>iterations/27/greenidge-energy/source/epa-annual-2022.json</code></span> · wp044-090-01, wp044-155</li>
+<li><span id="ev-97befcaa35fa26"><code>iterations/27/greenidge-energy/source/epa-annual-2025.json</code></span> · wp044-090-01, wp044-155</li>
+<li><span id="ev-49f20ee4675a52"><code>iterations/27/greenidge-energy/january_daily.csv</code></span> · wp044-090-02</li>
+<li><span id="ev-ab195a93515e38"><code>iterations/27/greenidge-energy/results.json</code></span> · wp044-090-02</li>
+<li><span id="ev-b913d7e1136ddf"><code>iterations/46/capital-recovery/capital_rollforward.csv</code></span> · wp044-031, wp044-117-02</li>
+<li><span id="ev-59e43750cadaa0"><code>iterations/46/capital-recovery/capital_gross_postings.csv</code></span> · wp044-031</li>
+<li><span id="ev-b2237c2ae37268"><code>iterations/46/capital-recovery/recovery_summaries.csv</code></span> · wp044-031</li>
+<li><span id="ev-3730f3834477e8"><code>iterations/46/capital-recovery/replay.py</code></span> · wp044-031</li>
+<li><span id="ev-8f1f7c88074731"><code>iterations/44/expanded-accounts/account_export_summary.csv</code></span> · wp044-035</li>
+<li><span id="ev-e715b096083f09"><code>iterations/44/expanded-accounts/coverage.json</code></span> · wp044-035</li>
+<li><span id="ev-16e22a2a3ac9ea"><code>iterations/44/expanded-accounts/replay.py</code></span> · wp044-035</li>
+<li><span id="ev-34a98b13f3e932"><code>iterations/19/core-transition/opening_bridge.csv</code></span> · wp044-036-01, wp044-163-02</li>
+<li><span id="ev-8d685d4369f63b"><code>iterations/19/core-transition/aligned_day_one.csv</code></span> · wp044-036-02, wp044-163-03</li>
+<li><span id="ev-cd0b0b00a7cf9e"><code>iterations/19/core-transition/aligned_operating_path.csv</code></span> · wp044-036-02, wp044-163-03</li>
+<li><span id="ev-7aaf2967a4fcc8"><code>iterations/19/core-transition/daily_rollforward.csv</code></span> · wp044-036-02, wp044-163-03</li>
+<li><span id="ev-3b63a5d9957543"><code>iterations/19/core-transition/replay.py</code></span> · wp044-036-02</li>
+<li><span id="ev-ae1d212ee627e4"><code>iterations/52/transaction-matrix/transaction_matrix.csv</code></span> · wp044-034, wp044-117-01</li>
+<li><span id="ev-dcce9e69fbf6c9"><code>iterations/52/transaction-matrix/nontransaction_changes.csv</code></span> · wp044-034</li>
+<li><span id="ev-efb9f9d3e4d707"><code>iterations/52/transaction-matrix/sector_transaction_checks.csv</code></span> · wp044-034</li>
+<li><span id="ev-8452f61583fb63"><code>iterations/52/transaction-matrix/equity_rollforward.csv</code></span> · wp044-034</li>
+<li><span id="ev-9d6d6c50eda969"><code>iterations/52/transaction-matrix/replay.py</code></span> · wp044-034</li>
+<li><span id="ev-b01474054a0a95"><code>iterations/01/sectors/outputs/control_balances.csv</code></span> · wp044-107-01</li>
+<li><span id="ev-01b4ab9aae28f5"><code>iterations/01/sectors/outputs/stress_balances.csv</code></span> · wp044-107-01</li>
+<li><span id="ev-15c85bb4f9c3f6"><code>iterations/01/sectors/outputs/control_journal.csv</code></span> · wp044-107-01</li>
+<li><span id="ev-fa4f21921ade66"><code>iterations/01/sectors/outputs/stress_journal.csv</code></span> · wp044-107-01</li>
+<li><span id="ev-3f753abb9fee33"><code>iterations/01/sectors/outputs/monetary_matrices.csv</code></span> · wp044-107-01</li>
+<li><span id="ev-493da9518094f5"><code>iterations/01/sectors/audit_sector_outputs.py</code></span> · wp044-107-01</li>
+<li><span id="ev-c01a666ea398c6"><code>iterations/03/fiscal/audit_fiscal.py</code></span> · wp044-107-01</li>
+<li><span id="ev-8f8369110af37f"><code>continuation/DATA_DICTIONARY.md</code></span> · wp044-107-03, wp044-126</li>
+<li><span id="ev-4d281c893dda7b"><code>continuation/REPRODUCE.md</code></span> · wp044-107-03, wp044-126</li>
+<li><span id="ev-242fd602624a57"><code>iterations/52/transaction-matrix/independent_replay.py</code></span> · wp044-117-01</li>
+<li><span id="ev-3a0c064124cca9"><code>iterations/44/expanded-accounts/independent_replay.py</code></span> · wp044-117-01</li>
+<li><span id="ev-867f486f7d5c56"><code>iterations/03/fiscal/outputs/fiscal_transaction_matrix.csv</code></span> · wp044-117-01</li>
+<li><span id="ev-ce4ac9517b4529"><code>iterations/06/coupled-accounts/coupled_policy.py</code></span> · wp044-117-01, wp044-094-01</li>
+<li><span id="ev-09abd8750ee7dd"><code>iterations/06/coupled-accounts/daily.csv</code></span> · wp044-117-01, wp044-094-02</li>
+<li><span id="ev-0e67de11487a9c"><code>iterations/06/coupled-accounts/audit_coupled.py</code></span> · wp044-117-01, wp044-094-03, wp044-178</li>
+<li><span id="ev-b5b1e8e362f9a5"><code>iterations/01/sectors/epoch_equilibrium.py</code></span> · wp044-117-02</li>
+<li><span id="ev-13c02d67d76443"><code>iterations/01/sectors/outputs/epoch_equilibrium.csv</code></span> · wp044-117-02</li>
+<li><span id="ev-a51e8c93295b51"><code>iterations/51/efficiency-turnover/paired_power_daily.csv</code></span> · wp044-117-02</li>
+<li><span id="ev-83f61c91539112"><code>iterations/51/efficiency-turnover/horizon_summary.csv</code></span> · wp044-117-02</li>
+<li><span id="ev-9a5e9528ad3864"><code>iterations/51/efficiency-turnover/replay.py</code></span> · wp044-117-02</li>
+<li><span id="ev-4b1fc522963337"><code>iterations/51/efficiency-turnover/independent_replay.py</code></span> · wp044-117-02</li>
+<li><span id="ev-c28c8f48bab4cf"><code>iterations/47/second-link/cascade_cases.csv</code></span> · wp044-117-03, wp044-032-01</li>
+<li><span id="ev-a9eea87be03969"><code>iterations/24/clearing-waterfall/clearing_intervals.csv</code></span> · wp044-117-03, wp044-028-02, wp044-158-01</li>
+<li><span id="ev-b9e35f5169d5e2"><code>iterations/24/clearing-waterfall/clearing_journal.csv</code></span> · wp044-117-03, wp044-028-02, wp044-158-01</li>
+<li><span id="ev-fd1008fde3c0e2"><code>iterations/24/clearing-waterfall/independent_replay.py</code></span> · wp044-117-03, wp044-158-01</li>
+<li><span id="ev-7fe485d2117b29"><code>iterations/47/second-link/cascade_postings.csv</code></span> · wp044-117-03, wp044-032-01</li>
+<li><span id="ev-2521cd3021702b"><code>iterations/47/second-link/independent_replay.py</code></span> · wp044-117-03</li>
+<li><span id="ev-b99bea3452b16d"><code>iterations/48/bid-concentration/concentration_summary.csv</code></span> · wp044-117-03</li>
+<li><span id="ev-ffc8ae444490d2"><code>iterations/45/displayed-depth/snapshots_at_origins.csv</code></span> · wp044-117-03, wp044-013-01</li>
+<li><span id="ev-c3ff518a7cc520"><code>iterations/34/central-bank-vintages/eurosystem_rollforward.csv</code></span> · wp044-117-04</li>
+<li><span id="ev-5a7da47ab55216"><code>iterations/14/receipt-coverage/independent_audit.py</code></span> · wp044-117-04, wp044-177</li>
+<li><span id="ev-c9994ea6a3109e"><code>iterations/01/macro/analyze.py</code></span> · wp044-117-04</li>
+<li><span id="ev-dd469e6afba06d"><code>iterations/01/macro/results.json</code></span> · wp044-117-04</li>
+<li><span id="ev-9691effcb2e0cf"><code>iterations/01/macro/btc_dollar_local_projections.svg</code></span> · wp044-117-04</li>
+<li><span id="ev-c5192151befa45"><code>iterations/26/reserve-elasticity/source/source_manifest.json</code></span> · wp044-048</li>
+<li><span id="ev-0f83a7191e764e"><code>iterations/26/reserve-elasticity/btfp_workbook_summary.csv</code></span> · wp044-048-01</li>
+<li><span id="ev-1feaa27e76e764"><code>iterations/26/reserve-elasticity/btfp_point_in_time.csv</code></span> · wp044-048-01</li>
+<li><span id="ev-c554293bff7243"><code>iterations/26/reserve-elasticity/reserve_model.py</code></span> · wp044-048-02, wp044-152-01</li>
+<li><span id="ev-ef4a466ed89056"><code>iterations/26/reserve-elasticity/reserve_threshold_summary.csv</code></span> · wp044-048-02, wp044-156-03</li>
+<li><span id="ev-cd645a6440101d"><code>iterations/26/reserve-elasticity/reserve_threshold_daily.csv</code></span> · wp044-048-02, wp044-156-03</li>
+<li><span id="ev-2962e5a40ec4fb"><code>iterations/26/reserve-elasticity/empirical.py</code></span> · wp044-048-02</li>
+<li><span id="ev-7d4a6d926238d5"><code>iterations/06/coupled-accounts/parameters.json</code></span> · wp044-094-01</li>
+<li><span id="ev-d19a3bbd1b8721"><code>iterations/06/coupled-accounts/summary.csv</code></span> · wp044-094-02</li>
+<li><span id="ev-91c45370218ef7"><code>iterations/06/coupled-accounts/check_legacy.py</code></span> · wp044-094-03, wp044-178</li>
+<li><span id="ev-cab44c1b07cf66"><code>iterations/06/coupled-accounts/initial-scenarios.zip</code></span> · wp044-094-03</li>
+<li><span id="ev-a70f92943a4d75"><code>iterations/06/coupled-accounts/full-repeat-sensitivity.zip</code></span> · wp044-094-03</li>
+<li><span id="ev-dca02ec6b0821a"><code>iterations/38/holder-put/case_summary-initial-grid.csv</code></span> · wp044-015-01</li>
+<li><span id="ev-56b04bbeb9e2b0"><code>iterations/38/holder-put/case_summary.csv</code></span> · wp044-015-02</li>
+<li><span id="ev-4318e084e027f6"><code>iterations/38/holder-put/event_paths.csv</code></span> · wp044-015-02</li>
+<li><span id="ev-2b4b3fb1624e42"><code>iterations/16/collateral-terms/source/clsk-two-prime-2025.pdf</code></span> · wp044-097-01, wp044-173-01</li>
+<li><span id="ev-b5749643efc603"><code>iterations/16/collateral-terms/results.json</code></span> · wp044-097-01, wp044-097-03, wp044-173</li>
+<li><span id="ev-de3825f52ae631"><code>iterations/16/collateral-terms/principal_coverage.csv</code></span> · wp044-097-01, wp044-173</li>
+<li><span id="ev-1a205890bccec1"><code>iterations/16/collateral-terms/coinbase_hourly.csv</code></span> · wp044-097-01, wp044-173-02</li>
+<li><span id="ev-58498ed47ead5b"><code>iterations/16/collateral-terms/source/riot-coinbase-2026.html</code></span> · wp044-097-02</li>
+<li><span id="ev-2ea5bbd3735672"><code>iterations/16/collateral-terms/six_confirmation_spans.csv</code></span> · wp044-097-03, wp044-173-02</li>
+<li><span id="ev-b404a160935d9d"><code>iterations/16/collateral-terms/intake.json</code></span> · wp044-097-03</li>
+<li><span id="ev-e8ecb1538107c7"><code>iterations/16/collateral-terms/exhibit_intake.json</code></span> · wp044-097-03</li>
+<li><span id="ev-5000eb2aec9d2a"><code>iterations/45/displayed-depth/source/source_manifest.json</code></span> · wp044-013</li>
+<li><span id="ev-589e55a7c900b8"><code>iterations/45/displayed-depth/raw_coverage.csv</code></span> · wp044-013-01</li>
+<li><span id="ev-1ad0b3c15ec9c1"><code>iterations/45/displayed-depth/displayed_depth_summary.csv</code></span> · wp044-013-01</li>
+<li><span id="ev-6898c29b1ee0e6"><code>iterations/45/displayed-depth/following_liquidation_comparison.csv</code></span> · wp044-013-02</li>
+<li><span id="ev-7aaad2c5e76135"><code>iterations/22/liquidation-tape/source/source_manifest.json</code></span> · wp044-014</li>
+<li><span id="ev-bbed2bf87ac555"><code>iterations/22/liquidation-tape/liquidation_message_coverage.csv</code></span> · wp044-014-01</li>
+<li><span id="ev-0ff7cefbfa0c4b"><code>iterations/22/liquidation-tape/open_interest_clock_checks.csv</code></span> · wp044-014-02</li>
+<li><span id="ev-9455f13a591b13"><code>iterations/22/liquidation-tape/five_minute_panel.csv</code></span> · wp044-014-02, wp044-136-02</li>
+<li><span id="ev-690fda9330e473"><code>iterations/22/liquidation-tape/classification_and_returns.csv</code></span> · wp044-014-03</li>
+<li><span id="ev-a204ed852e1026"><code>iterations/22/liquidation-tape/held_forecast_scores.csv</code></span> · wp044-014-03, wp044-158-03</li>
+<li><span id="ev-0a751a92f937fc"><code>iterations/22/liquidation-tape/replay.py</code></span> · wp044-014-03</li>
+<li><span id="ev-70e2a8e41310ba"><code>iterations/24/clearing-waterfall/source/source_manifest.json</code></span> · wp044-028-01, wp044-158-02</li>
+<li><span id="ev-9dac47763bb7e5"><code>iterations/24/clearing-waterfall/replay.py</code></span> · wp044-028-03</li>
+<li><span id="ev-6c5a759b9e77d5"><code>iterations/23/bank-crypto-exposures/published_cells.csv</code></span> · wp044-029, wp044-159-01</li>
+<li><span id="ev-2b7c4b6e429bb7"><code>iterations/23/bank-crypto-exposures/bank_capital_scales.csv</code></span> · wp044-029-01</li>
+<li><span id="ev-24fd7820222d85"><code>iterations/23/bank-crypto-exposures/disclosure_totals.csv</code></span> · wp044-029-01</li>
+<li><span id="ev-0b6bd20fb7b505"><code>iterations/23/bank-crypto-exposures/conditional_directional_scales.csv</code></span> · wp044-029-02</li>
+<li><span id="ev-0b935ffc70e1f2"><code>iterations/23/bank-crypto-exposures/replay.py</code></span> · wp044-029-02</li>
+<li><span id="ev-008484071938cf"><code>iterations/47/second-link/replay.py</code></span> · wp044-032-01</li>
+<li><span id="ev-3e2f5c104d8baa"><code>iterations/78/credit-closure/btc_liquidity_panel.csv</code></span> · wp044-050</li>
+<li><span id="ev-5661ce78914b6b"><code>iterations/78/credit-closure/source_manifest.json</code></span> · wp044-050</li>
+<li><span id="ev-62d943e4ae49c6"><code>iterations/78/credit-closure/replay.py</code></span> · wp044-050</li>
+<li><span id="ev-1f6ff55c1f10aa"><code>iterations/12/usdc-weekend/DESIGN.md</code></span> · wp044-098</li>
+<li><span id="ev-b7533ee78f4cfc"><code>iterations/12/usdc-weekend/results.json</code></span> · wp044-098</li>
+<li><span id="ev-1fe14ae170c8db"><code>iterations/12/usdc-weekend/source_candles.csv</code></span> · wp044-098-01, wp044-174-04</li>
+<li><span id="ev-122d7032ce4051"><code>iterations/12/usdc-weekend/source_manifest.json</code></span> · wp044-098-01</li>
+<li><span id="ev-1cb12c2cbdac69"><code>iterations/12/usdc-weekend/event_windows.csv</code></span> · wp044-098-01, wp044-174-04</li>
+<li><span id="ev-e4740c66a8f0c9"><code>iterations/12/usdc-weekend/cash_accessibility.csv</code></span> · wp044-098-02</li>
+<li><span id="ev-8ee3e9adcad933"><code>iterations/12/usdc-weekend/settlement_timing_cases.csv</code></span> · wp044-098-02</li>
+<li><span id="ev-679f712f722ecb"><code>iterations/12/usdc-weekend/audit.py</code></span> · wp044-098-02</li>
+<li><span id="ev-a22dd0886a6658"><code>iterations/12/usdc-weekend/prior_model_differences.json</code></span> · wp044-098-02</li>
+<li><span id="ev-5251b212b880ef"><code>parameters.json</code></span> · wp044-043</li>
+<li><span id="ev-a9b53a0f87a53a"><code>iterations/77/anchor-coverage/all_anchor_fields.csv</code></span> · wp044-043</li>
+<li><span id="ev-2cc1791c0fd700"><code>iterations/77/anchor-coverage/observed_cohort_ranges.csv</code></span> · wp044-043</li>
+<li><span id="ev-00692ebca2510e"><code>iterations/77/anchor-coverage/replay.py</code></span> · wp044-043</li>
+<li><span id="ev-83856b776675da"><code>iterations/69/stress-balance-audit/stress_balance_index.csv</code></span> · wp044-122</li>
+<li><span id="ev-0424cbee40ad8a"><code>iterations/69/stress-balance-audit/stress_event_coverage.csv</code></span> · wp044-122</li>
+<li><span id="ev-dd02e2a4cffef6"><code>iterations/69/stress-balance-audit/stress_balance_coverage.json</code></span> · wp044-122</li>
+<li><span id="ev-a4512fdb1ec2ed"><code>iterations/69/stress-balance-audit/all_stress_balance_cases.zip</code></span> · wp044-122</li>
+<li><span id="ev-f93c9c38616dbf"><code>iterations/69/stress-balance-audit/independent_replay.py</code></span> · wp044-122</li>
+<li><span id="ev-cfc7b4340027f4"><code>iterations/69/stress-balance-audit/replay.py</code></span> · wp044-122</li>
+<li><span id="ev-580b1a854c4f0b"><code>iterations/07/fee-econometrics/DESIGN.md</code></span> · wp044-101</li>
+<li><span id="ev-c65ad4d4785fb5"><code>iterations/07/fee-econometrics/results.json</code></span> · wp044-101</li>
+<li><span id="ev-157ddb6c02ac37"><code>iterations/07/fee-econometrics/source_manifest.json</code></span> · wp044-101-01, wp044-175</li>
+<li><span id="ev-ab544c74531315"><code>iterations/07/fee-econometrics/gap_manifest.json</code></span> · wp044-101-01, wp044-175</li>
+<li><span id="ev-a95116784cdfab"><code>iterations/07/fee-econometrics/all_block_observations.csv</code></span> · wp044-101-01</li>
+<li><span id="ev-cac0ca56b96396"><code>iterations/07/fee-econometrics/delay_bins.csv</code></span> · wp044-101-01</li>
+<li><span id="ev-b5aaf0ab58326d"><code>iterations/07/fee-econometrics/held_predictions.csv</code></span> · wp044-101-02</li>
+<li><span id="ev-43f54c2a854a72"><code>iterations/07/fee-econometrics/held_ex_ante_all.csv</code></span> · wp044-101-02</li>
+<li><span id="ev-83bf8023b3d9e4"><code>iterations/07/fee-econometrics/fee_scenarios.py</code></span> · wp044-101-03</li>
+<li><span id="ev-6e00b4311eda38"><code>iterations/07/fee-econometrics/path_summary.csv</code></span> · wp044-101-03, wp044-175, wp044-151-02</li>
+<li><span id="ev-a0e978a57b6f3a"><code>iterations/07/fee-econometrics/paths.csv</code></span> · wp044-101-03, wp044-175</li>
+<li><span id="ev-e42c57d1bc299b"><code>iterations/07/fee-econometrics/audit_fees.py</code></span> · wp044-101-03, wp044-175</li>
+<li><span id="ev-c6fe9d8ffdaa34"><code>iterations/07/obm-daily/block_panel_reconciliation.csv</code></span> · wp044-102</li>
+<li><span id="ev-fddbd18d44e5d5"><code>iterations/07/obm-daily/daily_comparison.csv</code></span> · wp044-102</li>
+<li><span id="ev-b6dee06e61dda9"><code>iterations/07/obm-daily/source_manifest.json</code></span> · wp044-102</li>
+<li><span id="ev-416d1a9e71fe8f"><code>iterations/07/obm-daily/audit_summary.json</code></span> · wp044-102</li>
+<li><span id="ev-20739dbe0820fb"><code>iterations/07/obm-daily/yearly_fee_share.csv</code></span> · wp044-102</li>
+<li><span id="ev-c4ef1646449ae7"><code>iterations/08/mempool-forecast/DESIGN.md</code></span> · wp044-103</li>
+<li><span id="ev-81bed614d8114d"><code>iterations/08/mempool-forecast/results.json</code></span> · wp044-103, wp044-103-02, wp044-176</li>
+<li><span id="ev-84d6e1c8c04596"><code>iterations/08/mempool-forecast/held_5s.csv</code></span> · wp044-103</li>
+<li><span id="ev-7e8b4097b97cec"><code>iterations/08/mempool-forecast/held_60s.csv</code></span> · wp044-103</li>
+<li><span id="ev-a86ede3fbcf263"><code>iterations/08/mempool-forecast/source_manifest.json</code></span> · wp044-103-01, wp044-176</li>
+<li><span id="ev-9409cb73e64b58"><code>iterations/08/mempool-forecast/asof_5s.csv</code></span> · wp044-103-01</li>
+<li><span id="ev-f85d12443f733a"><code>iterations/08/mempool-forecast/daily_coverage.csv</code></span> · wp044-103-01</li>
+<li><span id="ev-b7a00535f05ac6"><code>iterations/14/receipt-coverage/DESIGN.md</code></span> · wp044-104</li>
+<li><span id="ev-acb140a9937fe7"><code>iterations/14/receipt-coverage/source_manifest.json</code></span> · wp044-104-01, wp044-177</li>
+<li><span id="ev-d5b560f3bc58b5"><code>iterations/14/receipt-coverage/daily_coverage.csv</code></span> · wp044-104-01, wp044-177</li>
+<li><span id="ev-938b6b401c413e"><code>iterations/14/receipt-coverage/block_receipts.csv</code></span> · wp044-104-01</li>
+<li><span id="ev-b715d8f2eba0bf"><code>iterations/14/receipt-coverage/held_5s.csv</code></span> · wp044-104-01, wp044-177</li>
+<li><span id="ev-650a6f62c5faeb"><code>iterations/14/receipt-coverage/held_60s.csv</code></span> · wp044-104-01, wp044-177</li>
+<li><span id="ev-917838e3b7a85a"><code>iterations/14/receipt-coverage/results.json</code></span> · wp044-104-02</li>
+<li><span id="ev-dcbd251333ae7a"><code>iterations/18/utxo-supply/independent_replay.py</code></span> · wp044-110</li>
+<li><span id="ev-da8cc6500cd001"><code>iterations/18/utxo-supply/source/header-978129.hex</code></span> · wp044-110-01</li>
+<li><span id="ev-045171baa500ae"><code>continuation/PAPER-v0.39.md</code></span> · wp044-120</li>
+<li><span id="ev-75aacae3ac3d70"><code>iterations/66/original-gate-evidence/check_miner_panels.py</code></span> · wp044-121</li>
+<li><span id="ev-7fd7925dc020cc"><code>iterations/66/original-gate-evidence/miner_panel_checks.json</code></span> · wp044-121</li>
+<li><span id="ev-ce89178b672c5e"><code>iterations/83/final-methods-audit/all_78_original_gates.csv</code></span> · wp044-133</li>
+<li><span id="ev-dd3b3a83aef617"><code>continuation/RESEARCH_LEDGER.md</code></span> · wp044-134, wp044-136</li>
+<li><span id="ev-420035e645fff0"><code>iterations/83/final-methods-audit/V044_DRAFT_RECHECK.md</code></span> · wp044-134</li>
+<li><span id="ev-9240842e23ff6c"><code>iterations/83/final-methods-audit/compare_release.py</code></span> · wp044-134</li>
+<li><span id="ev-62424fc5321c5c"><code>iterations/83/final-methods-audit/fresh_replay.ps1</code></span> · wp044-134</li>
+<li><span id="ev-35428c2bb24cb0"><code>continuation/snapshots/v0.37/REPRODUCE.md</code></span> · wp044-135-01</li>
+<li><span id="ev-39927e2066dead"><code>RESEARCH-CHARTER.md</code></span> · wp044-136</li>
+<li><span id="ev-d11cd37ca705ae"><code>continuation/PAPER-v0.35.md</code></span> · wp044-136</li>
+<li><span id="ev-39c20e02b1f057"><code>iterations/02/stress/outputs/deterministic_summary.csv</code></span> · wp044-136-01</li>
+<li><span id="ev-3b6415b55ddcb5"><code>iterations/01/sectors/outputs/monetary_summary.csv</code></span> · wp044-136-03</li>
+<li><span id="ev-24d8608fd6d474"><code>iterations/05/inflation-news</code></span> · wp044-136-04</li>
+<li><span id="ev-f0adcc4284b524"><code>RESEARCH_LEDGER.csv</code></span> · wp044-157, wp044-158, wp044-159-03</li>
+<li><span id="ev-2f2ad816183e3f"><code>continuation/snapshots/v0.23/RESEARCH_SHA256SUMS</code></span> · wp044-157-01</li>
+<li><span id="ev-3480e3c5dac6e7"><code>iterations/25/restructuring/independent_replay.py</code></span> · wp044-157-01</li>
+<li><span id="ev-fc9e329db9d165"><code>iterations/20/pow-coordination/independent_replay.py</code></span> · wp044-162</li>
+<li><span id="ev-fcb941b748fce4"><code>iterations/06/coupled-accounts/review_coupling.py</code></span> · wp044-178</li>
+<li><span id="ev-ce1eff9909c37b"><code>iterations/30/custody-concentration/independent_replay.py</code></span> · wp044-150, wp044-151-02</li>
+<li><span id="ev-e9ac1dd69409a1"><code>iterations/01/sectors/outputs/sector_daily.csv</code></span> · wp044-158-03</li>
+<li><span id="ev-3768849c8847d2"><code>iterations/22/liquidation-tape/independent_replay.py</code></span> · wp044-160</li>
+<li><span id="ev-2758e3a8cdf599"><code>iterations/05/etp-source/holdout_scores_without_launch.csv</code></span> · wp044-165</li>
+<li><span id="ev-702ad77c7fd7c2"><code>iterations/05/etp-source/audit_ibit.py</code></span> · wp044-165</li>
+<li><span id="ev-9078d57386ec06"><code>iterations/26/reserve-elasticity/independent_replay.py</code></span> · wp044-156</li>
+<li><span id="ev-7dff58c9c09a3b"><code>iterations/05/dollar-funding/audit_funding.py</code></span> · wp044-166</li>
+<li><span id="ev-4b7623c0121680"><code>iterations/27/greenidge-energy/replay.py</code></span> · wp044-155</li>
+<li><span id="ev-c99c67df8731de"><code>iterations/27/greenidge-energy/crosscheck.py</code></span> · wp044-155</li>
+<li><span id="ev-962ba15bf72826"><code>iterations/01/miners/PROTOCOL.md</code></span> · wp044-170-04</li>
+<li><span id="ev-432aa382091059"><code>iterations/10/miner-q3/independent_audit.py</code></span> · wp044-170-07</li>
+<li><span id="ev-b84f2ce55d8981"><code>iterations/16/collateral-terms/independent_audit.py</code></span> · wp044-173</li>
+<li><span id="ev-14c351a992adb1"><code>iterations/07/fee-econometrics/paired_score_check.py</code></span> · wp044-175</li>
+<li><span id="ev-802acc51a1b749"><code>iterations/07/fee-econometrics/conditional_score_intervals.json</code></span> · wp044-175</li>
+<li><span id="ev-8d03f1cd8cf4f2"><code>iterations/08/mempool-forecast/independent_audit.py</code></span> · wp044-176</li>
+<li><span id="ev-c7ca946f9fce4d"><code>PAPER.md</code></span> · wp044-151-01</li>
+<li><span id="ev-4120d2a06a5d52"><code>PERSISTENT-OBJECTIVE.md</code></span> · wp044-152</li>
+<li><span id="ev-30cec0c350a2e8"><code>continuation/PAPER.md</code></span> · wp044-152</li>
+<li><span id="ev-e0148d31a9ac3e"><code>iterations/49/source-rights/policy_rules.csv</code></span> · wp044-115</li>
+<li><span id="ev-6b3f513401346f"><code>iterations/49/source-rights/policy_capture_status.csv</code></span> · wp044-115</li>
+<li><span id="ev-2d260ce9266179"><code>iterations/49/source-rights/rights_by_declaration.csv</code></span> · wp044-115</li>
+<li><span id="ev-97238a62d74ec5"><code>iterations/49/source-rights/rights_by_host.csv</code></span> · wp044-115</li>
+<li><span id="ev-b08d41d6e1da62"><code>retrieve.py</code></span> · wp044-115</li>
+<li><span id="ev-16f293a283e0b6"><code>iterations/49/source-rights/replay.py</code></span> · wp044-115</li>
+<li><span id="ev-f3ced8e312c59a"><code>iterations/59/field-provenance/definitions.csv</code></span> · wp044-119</li>
+<li><span id="ev-fef3cb9b224044"><code>iterations/59/field-provenance/variable_provenance.csv</code></span> · wp044-119</li>
+<li><span id="ev-3767a8efea3bbd"><code>iterations/59/field-provenance/table_provenance.csv</code></span> · wp044-119</li>
+<li><span id="ev-9c84a4442b0a43"><code>iterations/59/field-provenance/module_source_crosswalk.csv</code></span> · wp044-119</li>
+<li><span id="ev-b5706e529545c4"><code>iterations/59/field-provenance/coverage.json</code></span> · wp044-119</li>
+<li><span id="ev-be6c5d821728a9"><code>iterations/59/field-provenance/replay.py</code></span> · wp044-119</li>
+<li><span id="ev-bc938106710c02"><code>iterations/59/field-provenance/independent_replay.py</code></span> · wp044-119</li>
+<li><span id="ev-ffa81951b9bf02"><code>iterations/70/clean-replay/fresh_replay_v042.json</code></span> · wp044-123</li>
+<li><span id="ev-54c43527ef6e08"><code>iterations/70/clean-replay/fresh_replay_v041.json</code></span> · wp044-123</li>
+<li><span id="ev-795e0de9027f9a"><code>iterations/76/release-rights/release_use_inventory.csv</code></span> · wp044-124</li>
+<li><span id="ev-3393baa409aa67"><code>iterations/76/release-rights/source_manifest.json</code></span> · wp044-124</li>
+<li><span id="ev-d739f6620bf11a"><code>iterations/73/runtime-provenance/runtime_variable_registry.csv</code></span> · wp044-125</li>
+<li><span id="ev-897a7fc696b2c3"><code>iterations/73/runtime-provenance/producer_input_links.csv</code></span> · wp044-125</li>
+<li><span id="ev-5b23cdfcfde9fd"><code>iterations/73/runtime-provenance/observed_upstream_sources.csv</code></span> · wp044-125</li>
+<li><span id="ev-c7af0b563e1b24"><code>iterations/73/runtime-provenance/registry_coverage.json</code></span> · wp044-125</li>
+<li><span id="ev-f552f4ac68b0f5"><code>iterations/73/runtime-provenance/v043_clean_replay.json</code></span> · wp044-125</li>
+<li><span id="ev-83f672e15adb99"><code>iterations/73/runtime-provenance/v043_normalized_receipts.json.gz</code></span> · wp044-125</li>
+<li><span id="ev-800dc5e63be3b2"><code>iterations/73/runtime-provenance/v044_supplemental_receipts.json.gz</code></span> · wp044-125</li>
+<li><span id="ev-23b7e3b2b14755"><code>iterations/73/runtime-provenance/sitecustomize.py</code></span> · wp044-125</li>
+<li><span id="ev-5799f6d1d171f8"><code>iterations/73/runtime-provenance/build_runtime_registry.py</code></span> · wp044-125</li>
+<li><span id="ev-a502d13ac052d4"><code>iterations/73/runtime-provenance/verify_registry.py</code></span> · wp044-125</li>
+<li><span id="ev-a223f52ae3f2c4"><code>iterations/42/evidence-index/coverage.json</code></span> · wp044-126</li>
+<li><span id="ev-19780a670eb55d"><code>iterations/42/evidence-index/analytical_tables.csv</code></span> · wp044-126</li>
+<li><span id="ev-a727b93138c5f6"><code>iterations/42/evidence-index/analytical_fields.csv</code></span> · wp044-126</li>
+<li><span id="ev-cf9cc5d10fdbf5"><code>iterations/42/evidence-index/source_manifest_index.csv</code></span> · wp044-126</li>
+<li><span id="ev-fba3785d67efbc"><code>iterations/42/evidence-index/declared_source_urls.csv</code></span> · wp044-126</li>
+<li><span id="ev-27b83b70e54919"><code>The-Political-Economy-of-Bitcoin.html</code></span> · wp044-181</li>
+<li><span id="ev-a6c3c767296661"><code>continuation/The-Political-Economy-of-Bitcoin-v0.2.html</code></span> · wp044-181</li>
+<li><span id="ev-9abba71518d619"><code>continuation/The-Political-Economy-of-Bitcoin-v0.3.html</code></span> · wp044-181</li>
+<li><span id="ev-0b9eee012edf61"><code>continuation/The-Political-Economy-of-Bitcoin-v0.4.html</code></span> · wp044-181</li>
+<li><span id="ev-647c24170e8434"><code>continuation/The-Political-Economy-of-Bitcoin-v0.5.html</code></span> · wp044-181</li>
+<li><span id="ev-ea3cdbc0d14105"><code>continuation/The-Political-Economy-of-Bitcoin-v0.6.html</code></span> · wp044-181</li>
+<li><span id="ev-52239600a35316"><code>continuation/The-Political-Economy-of-Bitcoin-v0.7.html</code></span> · wp044-181</li>
+<li><span id="ev-90911f7a5cd82d"><code>continuation/The-Political-Economy-of-Bitcoin-v0.8.html</code></span> · wp044-181</li>
+<li><span id="ev-eb2d5dc4442c47"><code>continuation/The-Political-Economy-of-Bitcoin-v0.9.html</code></span> · wp044-181</li>
+<li><span id="ev-27abdf7bb99023"><code>continuation/The-Political-Economy-of-Bitcoin-v0.10.html</code></span> · wp044-181</li>
+<li><span id="ev-ed48ca87ee8227"><code>continuation/The-Political-Economy-of-Bitcoin-v0.11.html</code></span> · wp044-181</li>
+<li><span id="ev-8694211f1eb1ce"><code>continuation/The-Political-Economy-of-Bitcoin-v0.12.html</code></span> · wp044-181</li>
+<li><span id="ev-4b4fe1352deff4"><code>continuation/The-Political-Economy-of-Bitcoin-v0.13.html</code></span> · wp044-181</li>
+<li><span id="ev-fc2e4811cd09a7"><code>continuation/The-Political-Economy-of-Bitcoin-v0.14.html</code></span> · wp044-181</li>
+<li><span id="ev-7e8f480f2a2b97"><code>continuation/The-Political-Economy-of-Bitcoin-v0.15.html</code></span> · wp044-181</li>
+<li><span id="ev-fc413fb6bb24e3"><code>continuation/The-Political-Economy-of-Bitcoin-v0.16.html</code></span> · wp044-181</li>
+<li><span id="ev-8e4da9ce0b751d"><code>continuation/The-Political-Economy-of-Bitcoin-v0.17.html</code></span> · wp044-181</li>
+<li><span id="ev-7a73583f896e7d"><code>continuation/The-Political-Economy-of-Bitcoin-v0.18.html</code></span> · wp044-181</li>
+<li><span id="ev-90349d33498f6f"><code>continuation/The-Political-Economy-of-Bitcoin-v0.19.html</code></span> · wp044-181</li>
+<li><span id="ev-4c17f906fb6ec5"><code>continuation/The-Political-Economy-of-Bitcoin-v0.20.html</code></span> · wp044-181</li>
+<li><span id="ev-00e1b7907f2a7c"><code>continuation/The-Political-Economy-of-Bitcoin-v0.21.html</code></span> · wp044-181</li>
+<li><span id="ev-060f8df2355314"><code>continuation/The-Political-Economy-of-Bitcoin-v0.22.html</code></span> · wp044-181</li>
+<li><span id="ev-79a5b003ec12ed"><code>continuation/The-Political-Economy-of-Bitcoin-v0.23.html</code></span> · wp044-181</li>
+<li><span id="ev-0a88a48ece403c"><code>continuation/The-Political-Economy-of-Bitcoin-v0.24.html</code></span> · wp044-181</li>
+<li><span id="ev-84d60f6c7d2afe"><code>continuation/The-Political-Economy-of-Bitcoin-v0.25.html</code></span> · wp044-181</li>
+<li><span id="ev-1144eaa7cb0df2"><code>continuation/The-Political-Economy-of-Bitcoin-v0.26.html</code></span> · wp044-181</li>
+<li><span id="ev-084ab177c09ac6"><code>continuation/The-Political-Economy-of-Bitcoin-v0.27.html</code></span> · wp044-181</li>
+<li><span id="ev-d264d5db8158d9"><code>continuation/The-Political-Economy-of-Bitcoin-v0.28.html</code></span> · wp044-181</li>
+<li><span id="ev-5d28ec76b59432"><code>continuation/The-Political-Economy-of-Bitcoin-v0.29.html</code></span> · wp044-181</li>
+<li><span id="ev-b7733b80ffc3f3"><code>continuation/The-Political-Economy-of-Bitcoin-v0.30.html</code></span> · wp044-181</li>
+<li><span id="ev-0e47a9541aae90"><code>continuation/The-Political-Economy-of-Bitcoin-v0.31.html</code></span> · wp044-181</li>
+<li><span id="ev-50a3c0cfb729c3"><code>continuation/The-Political-Economy-of-Bitcoin-v0.32.html</code></span> · wp044-181</li>
+<li><span id="ev-7a770eefcf8562"><code>continuation/The-Political-Economy-of-Bitcoin-v0.33.html</code></span> · wp044-181</li>
+<li><span id="ev-9d7975ec621bea"><code>continuation/The-Political-Economy-of-Bitcoin-v0.34.html</code></span> · wp044-181</li>
+<li><span id="ev-0125ea3c13cfd0"><code>continuation/The-Political-Economy-of-Bitcoin-v0.35.html</code></span> · wp044-181</li>
+<li><span id="ev-43ffffe6f93e19"><code>continuation/The-Political-Economy-of-Bitcoin-v0.36.html</code></span> · wp044-181</li>
+<li><span id="ev-1ef170a0ac0ec5"><code>continuation/The-Political-Economy-of-Bitcoin-v0.37.html</code></span> · wp044-181</li>
+<li><span id="ev-1debcc7a43078b"><code>continuation/The-Political-Economy-of-Bitcoin-v0.38.html</code></span> · wp044-181</li>
+<li><span id="ev-8d8fb0cd6ee412"><code>continuation/The-Political-Economy-of-Bitcoin-v0.39.html</code></span> · wp044-181</li>
+<li><span id="ev-85fbe69e65c634"><code>continuation/The-Political-Economy-of-Bitcoin-v0.40.html</code></span> · wp044-181</li>
+<li><span id="ev-d582372a9bca0a"><code>continuation/The-Political-Economy-of-Bitcoin-v0.41.html</code></span> · wp044-181</li>
+</ul>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const toggle = window.document.createElement('button');
+      toggle.type = "button";
+      toggle.setAttribute("role", "switch");
+      toggle.setAttribute("aria-checked", "false");
+      toggle.classList.add('top-right');
+      toggle.classList.add('quarto-color-scheme-toggle');
+      toggle.setAttribute("aria-label", "Toggle dark mode");
+      toggle.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      toggle.appendChild(i);
+      // Put the toggle in a landmark of its own, so that landmark navigation
+      // can reach it.
+      //
+      // The container is always a fresh direct child of body, and the toggle is
+      // never moved into page furniture that the theme or the author controls.
+      // The toggle is positioned against the page, so any ancestor that
+      // establishes a containing block captures it: a positioned element or a
+      // grid for position: absolute, and transform, filter, will-change or
+      // contain for position: fixed. A direct child of body has none of these
+      // to inherit, and the shift when one appears is silent and visual.
+      //
+      // ARIA says a document should have at most one banner, and axe reports a
+      // duplicate whether or not the banners carry distinct labels. So use a
+      // header when the page has no banner yet, and a named region otherwise.
+      //
+      // A header is a banner wherever it sits, unless it is inside sectioning
+      // content, so this cannot just look at the children of body: a custom
+      // page layout wraps the title block header in a plain div. An explicit
+      // role="banner" always counts.
+      const sectioning = 'article, aside, main, nav, section, [role="article"], [role="complementary"], [role="main"], [role="navigation"], [role="region"]';
+      const hasBanner = Array.from(
+        window.document.querySelectorAll('header:not([role]), [role="banner"]')
+      ).some(function(el) {
+        return el.hasAttribute("role") || el.closest(sectioning) === null;
+      });
+      const container = window.document.createElement(hasBanner ? "div" : "header");
+      if (hasBanner) {
+        container.setAttribute("role", "region");
+        container.setAttribute("aria-label", "Toggle dark mode");
+      }
+      container.classList.add('quarto-color-scheme-toggle-container');
+      container.appendChild(toggle);
+      window.document.body.appendChild(container);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/samsteprojects\.github\.io\/ThePoliticalEconomyOfBitcoin\/");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
+  <div class="nav-page nav-page-previous">
+      <a href="../labs.html" class="pagination-link" aria-label="Economic laboratories">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-title">Economic laboratories</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

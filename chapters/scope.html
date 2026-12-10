@@ -1,0 +1,1364 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en-US" xml:lang="en-US"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Evidence, scope, and reading plan – The Political Economy of Bitcoin</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../chapters/reader-summary.html" rel="next">
+<link href="../chapters/literature.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-f7d12de7824f121f72e1fd98ae57caee.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-475962721e4b543cb5aa9f9c5f6bd9c7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-f7d12de7824f121f72e1fd98ae57caee.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+<link rel="stylesheet" href="../styles/book.css">
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          toggle.setAttribute("aria-checked", alternate ? "true" : "false");
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455).
+    // Not run on load: stylesheets are set before first paint there, and
+    // scrolling would undo the scroll to a URL fragment (#14973).
+    // The one pixel nudge keeps the reader where they were.
+    const refreshSafariScrollbar = () => {
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        const scrollY = window.scrollY;
+        window.scrollTo(0, scrollY > 0 ? scrollY - 1 : 1);
+        setTimeout(() => {
+          window.scrollTo(0, scrollY);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      refreshSafariScrollbar();
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/scope.html"><span class="chapter-title">Evidence, scope, and reading plan</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Site">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">The Political Economy of Bitcoin</a> 
+        <div class="sidebar-tools-main tools-wide">
+    <a href="https://github.com/SamSteProjects/ThePoliticalEconomyOfBitcoin" title="Source Code" class="quarto-navigation-tool px-1" aria-label="Source Code"><i class="bi bi-github"></i></a>
+    <div class="dropdown">
+      <a href="" title="Download" id="quarto-navigation-tool-dropdown-0" class="quarto-navigation-tool dropdown-toggle px-1" data-bs-toggle="dropdown" aria-expanded="false" role="link" aria-label="Download"><i class="bi bi-download"></i></a>
+      <ul class="dropdown-menu" aria-labelledby="quarto-navigation-tool-dropdown-0">
+          <li>
+            <a class="dropdown-item sidebar-tools-main-item" href="../the-political-economy-of-bitcoin-monograph.pdf">
+              <i class="bi bi-file-pdf pe-1"></i>
+            Download PDF
+            </a>
+          </li>
+          <li>
+            <a class="dropdown-item sidebar-tools-main-item" href="../the-political-economy-of-bitcoin-monograph.epub">
+              <i class="bi bi-journal pe-1"></i>
+            Download ePub
+            </a>
+          </li>
+      </ul>
+    </div>
+  <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode" aria-label="Toggle dark mode"><i class="bi"></i></button>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">The Political Economy of Bitcoin</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/literature.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Bitcoin in the economic literature</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/scope.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">Evidence, scope, and reading plan</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/reader-summary.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Summary for general readers</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/edition-disclosure.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Authorship, assistance and review</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">Bitcoin as a monetary and economic institution</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/institution.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Bitcoin’s protocol and institutional architecture</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/history.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Monetary history, payments and units of account</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/authority.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Custody, beneficial ownership and mining-pool authority</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">Competing schools of economic thought</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/theory-intro.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Economic theories of Bitcoin</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/post-keynesian.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Post-Keynesian economics</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/austrian.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Austrian economics</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/marxian.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Marxian political economy</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/monetarism.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Monetarism</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/financial-economics.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Mainstream financial economics</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/institutional.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Institutional and evolutionary economics</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ecological-theory.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Ecological and biophysical economics</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/theoretical-synthesis.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Comparative mechanisms and falsifying evidence</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">Bitcoin and the global monetary economy</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/credit-accounts.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Private debt, financial transactions and global borrowing</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/credit-countries.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Credit vintages in the euro area, UK, Canada and Australia</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/bank-balance-sheets.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Central banks, balance sheets and funding facilities</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/offshore-dollar.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Dollar funding, international rates, FX and basis</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/market-claims.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Trusts, stablecoins, treasuries and derivatives</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-4-label">Bitcoin as a liquidity-sensitive asset</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/liquidity.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Global liquidity exposure, responses and forecasts</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/news.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Inflation, asset stress and policy announcement windows</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/valuation.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Adoption, scarcity, position data and Bitcoin’s relative value</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" aria-controls="quarto-sidebar-section-5" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-5-label">The industrial economy of Bitcoin</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/competition.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Competitive mining, costs and operating choices</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/hardware.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">ASIC procurement, hardware states and equipment finance</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/issuer-evidence.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Riot, CleanSpark and MARA: work, costs and corporate accounts</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/workouts.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Core Scientific and Keel: insolvency and closure</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" aria-controls="quarto-sidebar-section-6" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-6-label">Ecological and biophysical economics</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-6" aria-labelledby="quarto-sidebar-section-6-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/physical-accounting.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Primary energy, conversion, exergy and physical inventories</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/electricity-markets.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Grid prices, behind-the-meter use and curtailment</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/fleet-rebound.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Fleet turnover and rebound under alternative closures</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" aria-controls="quarto-sidebar-section-7" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-7-label">The stock-flow consistent framework</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-7" aria-labelledby="quarto-sidebar-section-7-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/sfc-core.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Monetary accounts and the expanded-sector model</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/sfc-matrices.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Transaction flows, stocks and equity rollforwards</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/credit-regimes.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Settlement reserves and monetary-system closures</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/public-external.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Fiscal production, external trade and mining settlement</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" aria-controls="quarto-sidebar-section-8" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-8-label">Financial fragility and debt-deflation</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-8" aria-labelledby="quarto-sidebar-section-8-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/collateral.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Collateral, holder puts and settlement arrears</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/clearing.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Market depth, liquidations and derivative clearing</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/runs.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Celsius, stablecoin runs and financial contagion</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" aria-controls="quarto-sidebar-section-9" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-9-label">Dynamic numerical experiments</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-9" aria-labelledby="quarto-sidebar-section-9-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/anchors.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Calibration, cohort ranges and chronological validation</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/stress.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Financing, price stress and conditional trajectories</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/fees.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Halvings, fees, retarget timing and model reachability</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-10" aria-controls="quarto-sidebar-section-10" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-10-label">Long-run viability and comparative synthesis</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-10" aria-labelledby="quarto-sidebar-section-10-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/viability.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Economic utility, ecological costs and network viability</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/independent-core.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Evidence audit and research acceptance</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/independent-accounts.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Model, accounting and protocol replays</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/independent-market.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Market depth, intermediation and settlement replays</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/independent-macro.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Monetary, policy and credit vintage replays</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/independent-industry.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Industrial, power and equipment evidence replays</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/independent-fees.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Fee timing, exposure and queue forecast replays</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/independent-synthesis.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Research design, monetary services and viability audit</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/research-limitations.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Research Limitations, Unresolved Questions and Conditions for Falsification</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/data-rights.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Data rights, lineages and release vintages</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/archived-reproduction.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Archived study reproduction procedures</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/glossary.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Glossary and notation</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/references.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">References and archived editions</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/research-gates.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Research requirements and acceptance evidence</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../labs.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Economic laboratories</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/evidence-access.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Evidence access and redistribution</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul class="collapse">
+  <li><a href="#sec-wp044-001" id="toc-sec-wp044-001" class="nav-link active" data-scroll-target="#sec-wp044-001">Abstract</a></li>
+  <li><a href="#sec-executive-summary" id="toc-sec-executive-summary" class="nav-link" data-scroll-target="#sec-executive-summary">Executive summary for economists</a></li>
+  <li><a href="#sec-wp044-002" id="toc-sec-wp044-002" class="nav-link" data-scroll-target="#sec-wp044-002">Findings and scope</a></li>
+  <li><a href="#sec-wp044-003" id="toc-sec-wp044-003" class="nav-link" data-scroll-target="#sec-wp044-003">Interpretation</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title"><span id="sec-scope" class="quarto-section-identifier"><span class="chapter-title">Evidence, scope, and reading plan</span></span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="sec-wp044-001" class="level2">
+<h2 class="anchored" data-anchor-id="sec-wp044-001">Abstract</h2>
+<p>Bitcoin’s issuance and settlement rules coexist with an elastic financial system and an industry whose capacity, power purchases and obligations change over time. This book compares those mechanisms using public records, release-aware empirical tests, signed sector accounts and controlled numerical experiments.</p>
+<p>The accounting framework follows how a fixed native base can support expandable private claims and how collateral settlement and dated cash obligations affect repayment. In the mining models, existence and local stability of a positive operating equilibrium are separate from reaching it. Inherited difficulty, progress through the current block epoch and usable finance shape that transition. Conditional support budgets quantify the expected operating cost of reaching the next-target calculation under prescribed work and arrival assumptions. Matched energy and fleet accounts distinguish fixed-work savings from realized electricity use when dispatch and investment respond. In weekly market data, Bitcoin’s Nasdaq exposure is larger in negative equity weeks in the fitted sample. The evidence weakens after adjustment for related comparisons, and zero return outperforms the tested lagged macro forecasts at 459 common origins.</p>
+<p>The accounts establish transaction counterparts at explicit boundaries. The experiments identify mechanisms under stated assumptions. The historical evidence leaves several causal magnitudes open, including mining efficiency rebound and the transmission of credit to executed trades.</p>
+<p>JEL classifications E31, E44, E51, G12, G23, L94, Q41 and Q56. Keywords include Bitcoin, endogenous money, mining, stock-flow consistency, electricity and financial fragility.</p>
+</section>
+<section id="sec-executive-summary" class="level2">
+<h2 class="anchored" data-anchor-id="sec-executive-summary">Executive summary for economists</h2>
+<ol type="1">
+<li><strong>Monetary rule and institutional finance.</strong> Native issuance defines one asset. Credit, collateral and other contractual claims can grow around it. The signed accounts distinguish deposits created with bank loans, secondary transfers, collateral marks and realized settlement. The choice of reserve access and maturity changes the payment paths from common opening positions.</li>
+<li><strong>Equilibrium and transition.</strong> A positive operating root and a locally stable approximation after retarget leave open whether activity continues long enough to reach that adjustment. Working capacity, inherited difficulty, elapsed epoch and funding deadlines are joint state variables. The long transitions preserve these distinctions, including cases where similar control endpoints conceal markedly different stress paths.</li>
+<li><strong>Collateral and emergency finance.</strong> Ordered settlement, executable bids and creditor deadlines determine when a marked asset yields cash. Modelled emergency support can move a retarget forward under specific assumptions about capacity and the block clock. Expected net costs, spendable funds and actual coordination are distinct constraints.</li>
+<li><strong>Energy and industry.</strong> The analysis separates facility electricity, fuel, generation, imported power and delivered work. Fixed-work efficiency benchmarks and modeled industry responses answer different questions. VI.06 remains open because synchronized operational histories and independently timed variation are missing.</li>
+<li><strong>Asset pricing and empirical scope.</strong> Weekly downside exposure, return volatility, broad monetary conditions, funding and executable market depth measure different objects. Same-week fits inform a descriptive risk comparison. Historical vintages, adjustment for multiple comparisons and adverse out-of-sample forecasting results bound the interpretation.</li>
+</ol>
+<section id="sec-original-abstract-findings" class="level3">
+<h3 class="anchored" data-anchor-id="sec-original-abstract-findings">Findings retained from the working-paper abstract</h3>
+<p>Bitcoin’s consensus rules govern native issuance and difficulty. Financial contracts, electricity markets and capital ownership govern many of the conditions under which the asset trades and the network operates. This continuation tests those distinctions against public financial filings, observed blocks, macroeconomic histories and explicit sector balance sheets. On two held-out Riot quarters, dated operating releases improve delivered-work forecasts. CleanSpark’s final-month work forecast improves with nine additional days of disclosures. Its quarterly BTC forecast worsens when the latest full quarter becomes available. Operational releases supply no comparable new meter or capital-spending evidence. On 459 matched weeks, zero return beats the tested weekly macro forecasts using both as-released and revised data. In 39 weeks of equity sell-offs, BTC lost 4.79 log points more than gold on average. Dollar swap operations after comparable 2020 and 2023 frequency announcements differed sharply in size, while timed BTC returns varied across five funding announcements. BTC fell after upside U.S. CPI news measured against prior-date Cleveland Fed nowcasts in the 140-event sample. Historical network work provides a small, unstable forecasting improvement over 144 blocks per day. Fees increase with observed time between headers in the 26,364-block panel. The association does not improve next-block fee predictions before the gap is known. The attainable path of mining work depends on both fee demand and the timing of retarget. In matched financial experiments, slower collateral settlement increases lender write-offs despite a higher BTC market mark. In a separate euro-area release-date test using 61 original annexes, zero return has lower forecast error than the loan-augmented model. In coupled fiscal stress simulations, procurement expectations sustain work only in the moderate stress case, while early lender losses are unchanged. These results bound the claims about monetary independence, resource use and solvency that can be made with the available data.</p>
+<p>JEL classifications E31, E44, E51, G12, G23, L94, Q41 and Q56. Keywords include Bitcoin, endogenous money, mining, stock-flow consistency, electricity and financial fragility.</p>
+</section>
+</section>
+<section id="sec-wp044-002" class="level2">
+<h2 class="anchored" data-anchor-id="sec-wp044-002">Findings and scope</h2>
+<ul>
+<li><p>Joining independent activity, issuance, software release and speculative-position proxies worsens BTC return forecasts. Held RMSE is 8.71 log percentage points versus 6.49 for BTC with credit and 6.52 for zero return. A post-halving shift puts 133 of 150 held issuance ratios below training support. <a href="../chapters/valuation.html#sec-wp044-056">Proxy comparison</a>.</p></li>
+<li><p>Fifteen Celsius reports distinguish BTC-equivalent liability coverage from asset accessibility. Two days before withdrawals stopped, reported assets were 104.4% of corresponding liabilities and tier 1 assets covered 3.2%. The BTFP bank panel uses a separate fiat reserve mechanism and finds material sensitivity to First Republic and size matching. <a href="../chapters/runs.html#sec-wp044-050">Celsius</a> · <a href="../chapters/bank-balance-sheets.html#sec-wp044-049">BTFP</a>.</p></li>
+<li><p>Removing BTC fair-value gains puts CleanSpark’s consolidated operating return below zero in both 2024 and 2025. Actual 2025 principal payments exceeded the prior year-end schedule by $77.201 million. The sale-inclusive operating-cash sensitivity remains below zero in both years. <a href="../chapters/issuer-evidence.html#sec-wp044-022">Annual returns</a>.</p></li>
+<li><p>Greenidge’s annual net electricity was 31.89% and 31.32% of recorded gas input in 2024 and 2025. Briscoe’s EIA wind energy column represents captured output energy. A published Soluna contract specifies how the grid import gate works and redacts its price threshold. <a href="../chapters/physical-accounting.html#sec-wp044-079">Primary energy</a>.</p></li>
+<li><p>Strategy’s 2026 third-quarter Bitcoin purchases were $588 million despite $5.407 billion in new net public-equity proceeds. Actual trading activity, cash receipts and net financing carry separate dates and units. <a href="../chapters/market-claims.html#sec-wp044-053">Strategy financing</a>.</p></li>
+<li><p>A Texas wholesale price result reproduces at $8.09/MWh after mining entry at night, or $6.39/MWh with equal county weights. Separately, Soluna reports actual use of curtailed wind energy and PUE for two project boundaries. <a href="../chapters/electricity-markets.html#sec-wp044-078">Texas market and site evidence</a>.</p></li>
+<li><p>Core Scientific continued mining during Chapter 11 and refinanced through cash, rolled principal and an undrawn commitment. Two further issuer studies distinguish group cash deficits, collateral settlements and externally financed repayments. <a href="../chapters/workouts.html#sec-wp044-020">Chapter 11 evidence</a> · <a href="../chapters/issuer-evidence.html#sec-wp044-021">Cash and debt maturities</a>.</p></li>
+<li><p>Stock-derived and transaction-based broad private debt impulses have opposite signs in 245 of 1,242 quarter-country comparisons in a fixed 27-country sample. Independent Federal Reserve comparison corrects the U.S. clock, and ECB entries trace nominal transactions, revaluation and other changes. <a href="../chapters/credit-accounts.html#sec-wp044-045">Debt transactions and the stock proxy</a>.</p></li>
+<li><p>The national-account bridge records who uses validation services and who temporarily acquires newly released BTC. The protocol quantities and signed stocks are unchanged across two modeled residency assignments, while equivalent current and capital account values differ. <a href="../chapters/institution.html#sec-wp044-009">Validation services and residency</a>.</p></li>
+<li><p>Greenidge’s 2022 average heat ratio predicts 2025 monitored heat input with an hourly RMSE of 21.16 MMBtu conditional on observed operations, versus 125.00 under the inherited 40% ratio. The fitted load-dependent curve gives a closer annual total and larger hourly errors than the average-ratio benchmark. <a href="../chapters/physical-accounting.html#sec-wp044-077">Held thermal comparison</a>.</p></li>
+<li><p>A variable-level index attaches code locations and original source manifest scope. Forty-seven reviewed definitions cover timing, account classes and empirical or conditional perimeters. <a href="../chapters/data-rights.html#sec-wp044-119">Variable provenance</a>.</p></li>
+<li><p>Six U.S. trusts holding 96.62% of the named 12-fund cohort report distinct nine-month cash and asset flows. IBIT’s recorded share capital rose while its cash purchase payments were below sale proceeds. The two Grayscale trusts have separate underlying order rules. <a href="../chapters/market-claims.html#sec-wp044-052">Trust basket and cash settlement</a>.</p></li>
+<li><p>Mathematical and methods appendices connect signed model flows, protocol conditions, behavioral closures and observed quantity or date definitions to the source and replay. The independent structure review verifies prior embedded figures and archival links. <a href="../chapters/sfc-matrices.html#sec-wp044-117">Methods and evidence</a>.</p></li>
+<li><p>The cross-model synthesis keeps mine cost floors, dollar finance, stress-state hedging and the fragility of intermediary credit on their corresponding outcomes and clocks. <a href="../chapters/viability.html#sec-wp044-118">Comparative conclusions</a>.</p></li>
+<li><p>The signed transaction-flow matrix adds 45,300 event rows across 16 sector columns. All 2,340 daily sector transaction totals balance, and the archived equity rolls independently reconcile 37,440 observations. <a href="../chapters/sfc-matrices.html#sec-wp044-034">Signed transaction and equity matrices</a>.</p></li>
+<li><p>The archived network inputs reconstruct eight original parameters. BIS all-reporting general-government credit reaches $105.829 trillion nominal and $104.777 trillion at reported market value in 2026 Q2. The emerging cohort lacks a published market measure. <a href="../chapters/bank-balance-sheets.html#sec-wp044-044">Sovereign and protocol anchors</a>.</p></li>
+<li><p>Among seven matched quarters, Riot’s median gross mining electricity cost was $46,313 per BTC and its median after credits was $36,797. MARA’s median owned electricity cost was $39,235 per owned BTC. <a href="../chapters/competition.html#sec-wp044-025">Issuer cost distributions</a>.</p></li>
+<li><p>The reported Greenidge day-ahead sale and signed real-time adjustments provide 1,733.91 MWh of recorded energy on January 15, 2022, against 2,299 MWh of EPA gross generation. The daily share of 75.4% is January’s highest. The difference does not identify the plant’s mining meter. <a href="../chapters/electricity-markets.html#sec-wp044-080">Greenidge wholesale settlements</a>.</p></li>
+<li><p>The ASIC turnover model compares fixed-work engineering savings with power after investment and dispatch adjust. Under the inherited price and ordinary retarget rules, the model saves 0.607 TWh in year one against fixed-work savings of 1.299 TWh. Cumulative power effects reverse in the fixed-difficulty case. <a href="../chapters/fleet-rebound.html#sec-wp044-018">Three-year turnover study</a>.</p></li>
+<li><p>The source audit matches individual URLs to published provider policies, separates compound URLs and retains scope exceptions. Access and a matched policy do not grant rights to redistribute the research bundle. <a href="../chapters/data-rights.html#sec-wp044-115">Reuse evidence</a>.</p></li>
+<li><p>The five visible spot bids reach 1 million USDT at 18 of 1,148 sampled openings. The same threshold is reached at 143 of 1,148 perpetual openings. The comparison measures displayed orders before a five-minute window and leaves actual execution and replenishment open. <a href="../chapters/clearing.html#sec-wp044-013">Opening book depth</a>.</p></li>
+<li><p>The capital overlay separates physical retirement, impairment, derecognition and settled cash. Under assumed 10% and 25% recovery prices, every positive case exhausts the same $25 million buyer account at different points in time. <a href="../chapters/fleet-rebound.html#sec-wp044-031">Retirement and cash recovery</a>.</p></li>
+<li><p>The nonbank maturity model produces 48 cash misses and 18 gross bank write-offs across 144 conditional cases. Positive pre-maturity marked equity occurs in 30 of the missed-payment cases. <a href="../chapters/runs.html#sec-wp044-032">Secondary nonbank settlement</a>.</p></li>
+<li><p>Reallocating the same potential bid budget across two funded buyers leaves aggregate trading paths unchanged in healthy cases. Disabling the dominant buyer for five days reduces cash recovery and increases lender losses in the half-price scenario. <a href="../chapters/clearing.html#sec-wp044-033">Bid concentration and buyer outages</a>.</p></li>
+<li><p>The weighted three-month dollar basis was negative in all 57 monthly observations. It reached −58.50 basis points in October 2022. The matched next-month BTC relationships have intervals that include zero, and the chart publication followed the tested outcomes. <a href="../chapters/offshore-dollar.html#sec-wp044-042">Dollar FX swap basis</a>.</p></li>
+<li><p>The expanded sector publication now includes 148,822 gross postings and the signed accounts for all 13 original cases. The independent audit rebuilds bilateral and sector closings and checks native valuation, debt, equipment and electricity balances at their stated perimeters. <a href="../chapters/sfc-core.html#sec-wp044-035">Expanded account schedules</a>.</p></li>
+<li><p>Keel ended mining at four U.S. sites and maintained power sales at two Pennsylvania sites. Its Q3 treasury sold 2,520 BTC and closed at a nominal remaining quantity. The same filing places revenue-generating HPC capacity outside the observed quarter. <a href="../chapters/workouts.html#sec-wp044-016">Keel industrial and treasury transition</a>.</p></li>
+<li><p>Keel reports 220 tons of mixed retired equipment routed for recycling in 25 pickups. The source gives no weights for recovered materials. The open S9 inventory supplies a separate component study, where model background choices change production impacts by greatly differing amounts across categories. <a href="../chapters/physical-accounting.html#sec-wp044-017">Materials and recycling evidence</a>.</p></li>
+<li><p>In the note-put scenarios, assumed cash restrictions, saleable BTC, bid capacity and credit separately determine when claims can settle. At a 90% lower BTC mark, liquidation of all 14,752 modeled available BTC leaves a $16.5 million gap in a full-exercise case without credit. <a href="../chapters/collateral.html#sec-wp044-015">Matched note-put paths</a>.</p></li>
+<li><p>Three ASIC contracts cover 186,000 devices and 43.2 EH/s of nameplate work. Two Pro specification versions imply about 3,211 or 3,361 tonnes of net equipment. Audited sales and impairment identify financial effects of withdrawal while physical destinations remain unknown. <a href="../chapters/hardware.html#sec-wp044-019">ASIC purchases and retirement</a>.</p></li>
+<li><p>CleanSpark earned $32,293 per BTC above power and utility costs at owned facilities in FY2026. Applying miner book depreciation makes that direct margin negative. The separate MARA cash comparison changes materially if holders exercise the December 2027 put. <a href="../chapters/hardware.html#sec-wp044-026">Mine cost and financing comparisons</a>.</p></li>
+<li><p>The 142 Australian release vintages expose six discrepant HTML date attributes and 182 changed next-release monthly prints. The extended BTC return forecast has 14.58 log points of RMSE compared with 13.64 for its BTC-only benchmark. <a href="../chapters/credit-countries.html#sec-wp044-051">Australian financial aggregates</a>.</p></li>
+<li><p>ARKB’s original Q3 2025 report groups BTC sales. A later report splits the same sales between redemptions and expenses. Circle’s Q3 2026 release records about $208 billion in gross USDC minting and redemption while circulation rose $0.6 billion. <a href="../chapters/market-claims.html#sec-wp044-057">Stablecoin, fund and institutional disclosure clocks</a>.</p></li>
+<li><p>In the September–November 2026 Eurosystem statements, total assets rose €6.2 billion while transactions reduced them by €50.3 billion. The quarter-end gold adjustment was €53.4 billion. The chapter also verifies the original dates and accounting scopes of selected Bank of Japan and Federal Reserve disclosures. <a href="../chapters/bank-balance-sheets.html#sec-wp044-058">Central-bank release comparison</a>.</p></li>
+<li><p>The 2026 Q2 BIS cross-border bank credit flow of $877 billion in the October release differs from $885.4 billion in the later extract. Currency, borrower and instrument perimeters matter when comparing international bank credit, debt securities and official liquidity. <a href="../chapters/offshore-dollar.html#sec-wp044-046">Cross-border scope and historical release</a>.</p></li>
+<li><p>The release-aware rolling analysis verifies 509 pairs of historical and fixed later-vintage estimates. Among 358 complete 52-week windows, the BTC coefficient on the financial conditions index changes sign between vintages 38 times. <a href="../chapters/liquidity.html#sec-wp044-061">Fixed-window vintage study</a>.</p></li>
+<li><p>Twelve named U.S. direct spot trusts reported about 1.29 million BTC at September 30, 2026. Eleven name Coinbase Custody in a role, covering 85.81% of the cohort holdings by contractual association. Provider allocations are conditional. The separate December pool capture measures block labels. <a href="../chapters/authority.html#sec-wp044-007">Custody and pool scope</a>.</p></li>
+<li><p>The viability comparison evaluates payments, portfolio service, physical costs, fee-funded security and debt under stated alternatives and distribution assumptions. It gives measurable rejection rules for seven propositions. <a href="../chapters/viability.html#sec-wp044-105">Viability and falsification</a>.</p></li>
+<li><p>Four sovereign yield curves, two real rates and recorded FX and spread measures cover 625 matched weeks. Zero return has lower error than the tested international model on 256 held weeks. Daily BTC returns around UK and euro-area OIS repricing show imprecise associations. <a href="../chapters/offshore-dollar.html#sec-wp044-047">International rates and FX</a>.</p></li>
+<li><p>The theory audit links the seven competing mechanisms to executed evidence and states which additional observations could distinguish their remaining predictions. It separates the Austrian banking alternatives and their implications under a fixed base. <a href="../chapters/theoretical-synthesis.html#sec-wp044-038">Comparative propositions</a>.</p></li>
+<li><p>Greenidge’s annual wholesale resale rose by 86.4 GWh between 2022 and 2025 while reported direct onsite use declined by 4.5 GWh. Its January 15, 2022 curtailment statement can be paired with observed generation and nodal prices. The public data leave the day’s mining and export split unidentified. <a href="../chapters/electricity-markets.html#sec-wp044-090">Greenidge electricity and prices</a>.</p></li>
+<li><p>The reserve study reconciles published facility stocks to the dates and coverage of Federal Reserve advances. Its 48 cases vary settlement access, bank credit and liability maturity on common opening balance sheets. <a href="../chapters/credit-regimes.html#sec-wp044-048">Settlement reserves and credit</a>.</p></li>
+<li><p>Matched workouts compare principal forbearance, debt relief, renewed credit, reserve support and retarget timing. Early attempts, capped funding and the fixed-difficulty path do not sustain the common threshold. <a href="../chapters/workouts.html#sec-wp044-027">Workout comparisons</a>.</p></li>
+<li><p>Nine clearing scenarios trace cash settlement, margin, funding and the resolution of matched derivative claims. The replay verifies each funding layer and ownership journal. <a href="../chapters/clearing.html#sec-wp044-028">Clearing waterfall</a>.</p></li>
+<li><p>The six Canadian systemically important bank reports give a common-date disclosure perimeter. Five provide comparable Bitcoin market-risk cells and RBC reports under the simplified approach. <a href="../chapters/runs.html#sec-wp044-029">Canadian bank disclosures</a>.</p></li>
+<li><p>The liquidation sample pairs recorded BTC quantities from two venues with Binance marks and open interest. Independent clock checks recover the archive timestamp shift and the four held dates show little forward signal. <a href="../chapters/clearing.html#sec-wp044-014">Liquidation and open-interest clocks</a>.</p></li>
+<li><p>The CFTC panel reconciles reported Bitcoin futures positioning in standard and micro CME contracts and two Coinbase Derivatives contracts. The settlement sensitivity uses explicit position and price assumptions. <a href="../chapters/market-claims.html#sec-wp044-030">Derivatives exposures</a>.</p></li>
+<li><p>The coordination analysis verifies 3,839 stale headers and distinguishes a 2026 two-block reorganization, the BIP-110 rule split, and selected evidence of block-template filtering. <a href="../chapters/institution.html#sec-wp044-012">Proof-of-work evidence</a>.</p></li>
+<li><p>The archived core and expanded models reconcile their opening mining balances and common day-one operating results. The comparison traces the financing and capital rules that drive later differences. <a href="../chapters/sfc-core.html#sec-wp044-036">Core model transition</a>.</p></li>
+<li><p>The Bitcoin Core UTXO index reconciles to scheduled issuance at 19 sampled heights. The model tests assumed key inaccessibility as a separately tracked opening stock while retaining the observed on-chain accounting. <a href="../chapters/institution.html#sec-wp044-011">Supply reconciliation and accessibility cases</a>.</p></li>
+<li><p>The institutional chronology now covers 34 milestones through the December 7, 2026 research cutoff, with separate event and disclosure dates where the record permits. It preserves the original timeline and reproduces the proof of work and timestamp of the SegWit activation block. <a href="../chapters/history.html#sec-wp044-005">Historical chronology</a>.</p></li>
+<li><p>In the 2025 U.S. survey, 1.95% of adults reported using a cryptocurrency to buy something or make a payment, compared with 8.80% who bought or held cryptocurrency as an investment. Square separately documents repeated BTC purchases, and Lugano’s invoices and settlements remain in Swiss francs even when the payer uses BTC. <a href="../chapters/history.html#sec-wp044-006">Household and merchant payment evidence</a>.</p></li>
+<li><p>At the April 2024 halving, the median fee in the first 150 blocks was 7.034 BTC and the window’s fees were 73.6% of gross coinbase compensation. One difficulty epoch later the median was 0.326 BTC. The late-2026 reference window’s median was 0.0206 BTC. The observed trajectories cannot identify future fee demand or security. <a href="../chapters/fees.html#sec-wp044-100">Per-block evidence</a>.</p></li>
+<li><p>A forecast combining the prior block’s queue snapshot with trailing fees reduces RMSE by 5.0% against a 144-block fee mean on the matched January 2025 outcomes. Its advantage over a six-block mean is uncertain, and restricting training to May 2024 erases the gain. <a href="../chapters/fees.html#sec-wp044-103">Queue forecast</a>, <a href="../chapters/independent-fees.html#sec-wp044-176">independent review</a>.</p></li>
+<li><p>The frozen fee forecast reduces RMSE by 4.7% against a 144-block mean across 607 of the 880 confirmed blocks on November 6–12, 2026. It also improves on the six-block mean in that subset. <a href="../chapters/fees.html#sec-wp044-104">November replication</a>.</p></li>
+<li><p>Eighty-four UK credit workbooks show that first-published consumer and mortgage flows were revised at every observed next release. In forecasts timed to the publication of both UK and euro-area releases, adding both transaction measures increases error on the 27 shared held origins. <a href="../chapters/credit-countries.html#sec-wp044-069">UK archive and forecasts</a>.</p></li>
+<li><p>Thirty-three comparable Canadian vintages extend the credit forecast to three regions. Across 18 held origins, adding Canadian mortgage and corporate borrowing measures raises 28-day Bitcoin return RMSE from 13.52 to 16.81 percentage points. The final 17 archived releases lack comparable chart tables. <a href="../chapters/credit-countries.html#sec-wp044-070">Canadian archive and forecasts</a>.</p></li>
+<li><p>The unchanged cost closures had higher operating-work and electricity forecast errors than simple persistence across two Riot quarters. The three facility groups and the company-wide electricity exhibits make different outcomes observable. Riot’s electricity exhibits disagree for earlier quarters. <a href="../chapters/issuer-evidence.html#sec-wp044-081">Operating work and electricity validation</a>.</p></li>
+<li><p>The identified Rockdale fixed-price blocks could cover at most 686.5 GWh of the 716 GWh site total in the measured 2021 window and 1,045.0 GWh of the 1,160 GWh total through August 2022. The 2021 disclosures conflict on who used the energy. <a href="../chapters/issuer-evidence.html#sec-wp044-086">Historical site bounds</a>.</p></li>
+<li><p>The March 2023 USDC tape traded below a static illustration of a full loss on Circle’s SVB deposits. The issuer’s reported redemption window follows reopening. An accounting repair caps the model’s payouts at submitted claims and preserves queues when settlement closes. <a href="../chapters/runs.html#sec-wp044-098">USDC event and settlement evidence</a>.</p></li>
+<li><p>CleanSpark’s filed terms imply a collateral-call boundary near $72,973 per BTC and a liquidation boundary near $67,568 for its reported September position. Both fixed-position boundaries are crossed in the observed tape. The contract and filings leave the actual collateral path and any lender sale unobserved. <a href="../chapters/collateral.html#sec-wp044-097">Miner collateral and settlement clocks</a>.</p></li>
+<li><p>Company costs have meaning within their reporting scope. Riot’s quarterly gross power spending, curtailment credits and recognized miner depreciation are different measures. CleanSpark’s owned-facility meter totals and final-month hashrate each supply evidence at different frequencies. MARA’s energized capacity and issuer-wide production have different ownership boundaries. Reporting distinctions are consequential for the model and explain why comparable delivered work is available for only one firm in the holdout. <a href="../chapters/competition.html#sec-wp044-074">Miner-quarter evidence</a>.</p></li>
+<li><p>Mining profitability, network cadence and borrower solvency may change at different times. The sector experiments preserve separate debt assets and liabilities, stablecoin redemption and BTC ownership. Their contractual assumptions and lack of matched borrower observations still limit systemic inference. <a href="../chapters/sfc-core.html#sec-wp044-089">Sector supplement</a>, <a href="../chapters/stress.html#sec-wp044-092">stress supplement</a>.</p></li>
+<li><p>Private credit and settlement base are different stocks. In a matched conditional comparison, term-funded loans coexist with an unchanged native base. An elastic fiat reserve facility temporarily expands the base without changing real activity relative to the matched BTC elastic-credit case at the simulated shock size. <a href="../chapters/credit-regimes.html#sec-wp044-099">Monetary supplement</a>.</p></li>
+</ul>
+</section>
+<section id="sec-wp044-003" class="level2">
+<h2 class="anchored" data-anchor-id="sec-wp044-003">Interpretation</h2>
+<p>Observed cost ratios reject a necessary production-accounting floor for BTC prices. They remain relevant to replacement investment, and hour-by-hour dispatch depends on money costs, opportunity costs and commercial contracts. Historical co-movement is compatible with priced risk exposure, independent funding effects or shared news. Causal evidence for those alternatives requires timed shocks and tests on matched transactions. Institutional evidence supports some actual payment use and the role of intermediaries, alongside evidence of drop-off and conversion into local fiat. It does not identify global transaction motives or beneficial ownership.</p>
+<p>The archive also supplies null findings, distinct theories and falsification criteria. A later finding should displace a provisional conclusion only on evidence capable of matching scope and timing. The code and current ledger give the exact gates. <a href="../chapters/evidence-access.html#ev-aaedab0b231628">Research completion ledger</a>, <a href="../chapters/independent-core.html#sec-wp044-108">independent review</a>, <a href="../chapters/independent-accounts.html#sec-wp044-179">archive review</a>, <a href="../chapters/evidence-access.html#ev-c836439402c1fd">handover checkpoint</a>.</p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const toggle = window.document.createElement('button');
+      toggle.type = "button";
+      toggle.setAttribute("role", "switch");
+      toggle.setAttribute("aria-checked", "false");
+      toggle.classList.add('top-right');
+      toggle.classList.add('quarto-color-scheme-toggle');
+      toggle.setAttribute("aria-label", "Toggle dark mode");
+      toggle.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      toggle.appendChild(i);
+      // Put the toggle in a landmark of its own, so that landmark navigation
+      // can reach it.
+      //
+      // The container is always a fresh direct child of body, and the toggle is
+      // never moved into page furniture that the theme or the author controls.
+      // The toggle is positioned against the page, so any ancestor that
+      // establishes a containing block captures it: a positioned element or a
+      // grid for position: absolute, and transform, filter, will-change or
+      // contain for position: fixed. A direct child of body has none of these
+      // to inherit, and the shift when one appears is silent and visual.
+      //
+      // ARIA says a document should have at most one banner, and axe reports a
+      // duplicate whether or not the banners carry distinct labels. So use a
+      // header when the page has no banner yet, and a named region otherwise.
+      //
+      // A header is a banner wherever it sits, unless it is inside sectioning
+      // content, so this cannot just look at the children of body: a custom
+      // page layout wraps the title block header in a plain div. An explicit
+      // role="banner" always counts.
+      const sectioning = 'article, aside, main, nav, section, [role="article"], [role="complementary"], [role="main"], [role="navigation"], [role="region"]';
+      const hasBanner = Array.from(
+        window.document.querySelectorAll('header:not([role]), [role="banner"]')
+      ).some(function(el) {
+        return el.hasAttribute("role") || el.closest(sectioning) === null;
+      });
+      const container = window.document.createElement(hasBanner ? "div" : "header");
+      if (hasBanner) {
+        container.setAttribute("role", "region");
+        container.setAttribute("aria-label", "Toggle dark mode");
+      }
+      container.classList.add('quarto-color-scheme-toggle-container');
+      container.appendChild(toggle);
+      window.document.body.appendChild(container);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/samsteprojects\.github\.io\/ThePoliticalEconomyOfBitcoin\/");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
+  <div class="nav-page nav-page-previous">
+      <a href="../chapters/literature.html" class="pagination-link" aria-label="Bitcoin in the economic literature">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-title">Bitcoin in the economic literature</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../chapters/reader-summary.html" class="pagination-link" aria-label="Summary for general readers">
+        <span class="nav-page-text"><span class="chapter-title">Summary for general readers</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
